@@ -3,7 +3,7 @@
 from .check import (
     _in_form,
     _key,
-    _matches,
+    _matches as _original_matches,
     _rule_stages,
     _units,
     check_notation as _original_check_notation,
@@ -13,7 +13,7 @@ from .check import (
 import re
 
 from .check import VOWEL_BASES
-from .rule_filter import QUALIFIERS, _patterns
+from .rule_filter import QUALIFIERS, SEMI, _patterns
 from .rules_v3 import BY_ID
 
 PROSE_WORDS = QUALIFIERS | {"ou"}
@@ -36,6 +36,16 @@ def check_notation(form: str) -> list:
     if any(unit.has_acute and unit.base not in VOWEL_BASES for unit in _units(form)):
         problems.append(f"{form}: acute stress must be on a vowel")
     return problems
+
+
+def _matches(key: str, sounds: set) -> bool:
+    """Match a sound, tolerating an omitted semivowel mark (̯) on either side.
+
+    The rule source writes i̯ / u̯ inconsistently; the evaluation stays strict.
+    """
+    return _original_matches(key, sounds) or _original_matches(
+        key.replace(SEMI, ""), {sound.replace(SEMI, "") for sound in sounds}
+    )
 
 
 def _could_match_either_way(first: str, second: str) -> bool:

@@ -2,6 +2,7 @@
 
 import unittest
 
+from src.evaluation import step_similarity
 from src.tools import check_v3
 
 
@@ -52,6 +53,17 @@ class V3ValidationTests(unittest.TestCase):
         for rule_id, before, after in cases:
             with self.subTest(rule=rule_id):
                 self.assertTrue(check_v3.check_step(before, after, rule_id)["ok"])
+
+    def test_omitted_semivowel_mark_does_not_break_a_valid_step(self):
+        result = check_v3.check_step("[mę́yyŭ]", "[míęyyŭ]", "diph_cond_e")
+        self.assertTrue(result["ok"], result["problems"])
+
+    def test_semivowel_tolerance_does_not_ignore_a_different_sound(self):
+        result = check_v3.check_step("[mę́yyŭ]", "[móęyyŭ]", "diph_cond_e")
+        self.assertFalse(result["ok"])
+
+    def test_evaluation_stays_strict_about_the_semivowel_mark(self):
+        self.assertNotEqual(step_similarity("[míęyyŭ]", "[míę̯yyŭ]"), 1.0)
 
     def test_unknown_conditions_do_not_block_a_possible_step(self):
         result = check_v3.check_step("[kópĭta]", "[kópta]", "syncope_pen")
