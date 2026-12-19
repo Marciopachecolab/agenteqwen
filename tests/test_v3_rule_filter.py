@@ -2,8 +2,9 @@
 
 import re
 import unittest
+from unittest.mock import patch
 
-from src.tools import check_v3, rules_v3
+from src.tools import check_v3, rule_filter, rules_v3
 
 
 class V3RuleFilterTests(unittest.TestCase):
@@ -50,7 +51,11 @@ class V3RuleFilterTests(unittest.TestCase):
         self.assertEqual(rules_v3.BY_ID["au_u_coalesc"]["after"], "au_monoph")
 
     def test_unreadable_change_is_kept(self):
-        self.assertTrue(rules_v3.can_apply("prothese", "[spáta]"))
+        # A synthetic rule: prothese, used here before, became readable in the 2026-12-18 audit.
+        unreadable = {"id": "synthetic_unreadable", "change": "voyelles finales (voir note) > Ø"}
+        with patch.dict(rules_v3.BY_ID, {unreadable["id"]: unreadable}):
+            self.assertIsNone(rule_filter._patterns(unreadable["change"]))
+            self.assertTrue(rules_v3.can_apply(unreadable["id"], "[pára]"))
 
     def test_no_valid_example_is_filtered_out(self):
         """If check_step accepts a rule's own example, its sounds must be found."""
