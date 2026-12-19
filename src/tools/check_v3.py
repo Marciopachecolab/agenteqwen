@@ -279,6 +279,18 @@ def _stress_moved(before: list, after: list) -> bool | None:
 _FORM_CHECKS = {"bascule": _stress_moved}
 
 
+def _possible_targets(rule_id: str, units: list) -> str:
+    """Name the sounds this rule may change in the word, so a retry can aim at them."""
+    checker = _CONDITION_CHECKS.get(rule_id)
+    if checker is None:
+        return ""
+    targets = [f"`{_show(unit)}` (sound {index + 1})" for index, unit in enumerate(units)
+               if checker(units, index)]
+    if not targets:
+        return ": no sound of this word meets its position condition"
+    return f": here it can only change {', '.join(targets)}"
+
+
 def check_step(previous_form: str, new_form: str, rule_id: str = "") -> dict:
     """Check notation and a single change using rules_v3.csv."""
     problems = check_notation(new_form)
@@ -312,6 +324,7 @@ def check_step(previous_form: str, new_form: str, rule_id: str = "") -> dict:
             condition_status = "violated"
             problems.append(
                 f"rule {rule_id} cannot apply to the changed sound in this position"
+                + _possible_targets(rule_id, before)
             )
         elif any(status is True for status in statuses):
             condition_status = "ok"

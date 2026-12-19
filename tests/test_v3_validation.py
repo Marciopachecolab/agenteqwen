@@ -156,6 +156,13 @@ class V3ValidationTests(unittest.TestCase):
                 self.assertTrue(result["ok"], result["problems"])
                 self.assertEqual(result["condition_status"], "ok")
 
+    def test_position_feedback_names_the_sounds_the_rule_can_change(self):
+        # Without the target the model deleted the final vowel eight times in a row.
+        problems = check_v3.check_step("[kópĭta]", "[kópĭt]", "syncope_pen")["problems"]
+        self.assertIn("`ĭ`", problems[-1])
+        problems = check_v3.check_step("[pásto]", "[páto]", "assourd")["problems"]
+        self.assertIn("no sound", problems[-1])
+
     def test_a_chain_rule_starts_from_its_first_stage(self):
         # Each rule is used once per word, so á > ẹ́ > íę̯ cannot start from an ẹ́ of another origin.
         self.assertFalse(check_v3.check_step("[t̮ẹ́ra]", "[t̮íę̯ra]", "bartsch_1")["ok"])
