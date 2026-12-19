@@ -1,7 +1,8 @@
 """Isolated V3 writer using the rules_v3.csv catalog.
 
-The existing V1 and V2 agents are not modified. Unverified rule and condition
-filters and jury-derived few-shot examples are intentionally disabled.
+The existing V1 and V2 agents are not modified. Unverified condition filters and
+jury-derived few-shot examples are intentionally disabled; the only optional
+filter is the conservative sound-presence filter.
 """
 
 import json
@@ -105,8 +106,9 @@ def solve(
 ) -> dict:
     """Run one derivation with the isolated writer and without unverified gates.
 
-    The optional arguments match the existing boost dispatcher. Rule filters and
-    corpus examples are rejected rather than silently enabled; only one run is
+    The optional arguments match the existing boost dispatcher. filter_rules
+    enables only the conservative sound-presence filter (rules_v3.can_apply).
+    Corpus examples are rejected rather than silently enabled; only one run is
     supported so that an experiment cannot accidentally launch best-of-N.
     """
     if jury_corpus or jury_k:
@@ -121,7 +123,7 @@ def solve(
     diagnostics: dict[str, Any] = {
         "rules_source": "src/tools/rules_v3.csv",
         "rules_sha256": SHA256,
-        "rule_filters": "disabled",
+        "rule_filters": "sound_presence" if filter_rules else "disabled",
         "fewshot": "disabled",
         "check_step_rejections_total": 0,
         "writer_outcomes": {},

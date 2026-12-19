@@ -160,6 +160,7 @@ class AgentTests(unittest.TestCase):
         self.assertEqual(result["prediction"]["final_form"], "[kópta]")
         self.assertEqual(result["diagnostics"]["writer_outcomes"]["accepted"], 1)
         self.assertEqual(result["diagnostics"]["rules_source"], "src/tools/rules_v3.csv")
+        self.assertEqual(result["diagnostics"]["rule_filters"], "disabled")
         self.assertEqual(len(prompts), 3)
         self.assertTrue(all("DO_NOT_SEND_UNREVIEWED_EXAMPLE" not in p for p in prompts))
         self.assertTrue(all("animam" not in p for p in prompts))
@@ -189,7 +190,7 @@ class AgentTests(unittest.TestCase):
             patch.object(agent, "rules_for", return_value=pool),
             patch.object(agent, "_call_raw_with_retry", side_effect=fake_call),
         ):
-            agent.solve(
+            result = agent.solve(
                 [{"role": "system", "content": "test"}],
                 "qwen3-vl:8b",
                 "http://localhost:11434",
@@ -201,6 +202,7 @@ class AgentTests(unittest.TestCase):
             )
         enum = schemas[1]["properties"]["rules"]["items"]["properties"]["rule_id"]["enum"]
         self.assertEqual(enum, ["syncope_pen"])
+        self.assertEqual(result["diagnostics"]["rule_filters"], "sound_presence")
 
     def test_rule_is_not_written_before_the_rule_it_follows(self):
         def fake_call(*args, **kwargs):
