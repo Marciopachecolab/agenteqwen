@@ -308,7 +308,53 @@ def _u_long_palat(units: list, index: int) -> bool:
     return unit.base == "u" and unit.quantity != "short" and SEMI not in unit.other_diacritics
 
 
+def _loi_position(units: list, index: int) -> bool:
+    # Tonic ẹ or œ̣ (or e, œ with no quality mark); never ā́ or an already open vowel.
+    unit = units[index]
+    return _tonic(units, index) and unit.base in ("e", "œ") and OGONEK not in unit.other_diacritics
+
+
+def _boulev_quant(units: list, index: int) -> bool:
+    # Free tonic not yet long; checked by two consonants other than occlusive + r, l.
+    unit = units[index]
+    if not _tonic(units, index) or unit.quantity == "long":
+        return False
+    first, second = _after(units, index), _after(units, index + 1)
+    return not (first is not None and second is not None and not _is_vowel(first)
+                and not _is_vowel(second) and not (first.base in OCCLUSIVES and second.base in "rl"))
+
+
+def _velar_l(units: list, index: int) -> bool:
+    # l before a consonant; a final l is kept in doubt.
+    return units[index].base == "l" and not _is_vowel(_after(units, index))
+
+
+def _r_final(units: list, index: int) -> bool:
+    return units[index].base in "rR" and not any(_is_vowel(unit) for unit in units[index + 1:])
+
+
+def _is_full_vowel(unit) -> bool:
+    return _is_vowel(unit) and SEMI not in unit.other_diacritics
+
+
+def _t_final_apres_c(units: list, index: int) -> bool:
+    # Final t after a consonant or a glide (y, w, i̯, u̯); after a full vowel it is t_final_apres_V.
+    return (units[index].base == "t" and index == len(units) - 1
+            and index > 0 and not _is_full_vowel(_before(units, index)))
+
+
+def _amuis_m_final(units: list, index: int) -> bool:
+    # Final m of a polysyllable (monosyllables keep it: rem > rien).
+    return units[index].base == "m" and index == len(units) - 1 and len(_nuclei(units)) >= 2
+
+
 _CONDITION_CHECKS = {
+    "loi_position": _loi_position,
+    "boulev_quant": _boulev_quant,
+    "velar_l": _velar_l,
+    "r_final": _r_final,
+    "t_final_apres_C": _t_final_apres_c,
+    "amuis_m_final": _amuis_m_final,
     "init_o_u": _init_o_u,
     "consonif": _consonif,
     "u_long_palat": _u_long_palat,
@@ -329,7 +375,6 @@ _CONDITION_CHECKS = {
     "s_preconson": _s_preconson,
     "t_final_apres_V": _t_final_apres_v,
     "a_init_palat": _a_init_palat,
-    "loi_position": _tonic,
     "diph_fr_a": _tonic,
     "spir_g_ei": _spir_g_ei,
 }
