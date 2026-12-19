@@ -14,7 +14,7 @@ import difflib
 import re
 
 from .check import VOWEL_BASES, _show
-from .rule_filter import QUALIFIERS, SEMI, _patterns
+from .rule_filter import QUALIFIERS, SEMI, _ends, _patterns
 from .rules_v3 import BY_ID
 
 PROSE_WORDS = QUALIFIERS | {"ou"}
@@ -363,6 +363,42 @@ def _final_consonant_added(before: list, after: list) -> bool:
 
 _FORM_CHECKS = {"bascule": _stress_moved, "prothese": _prothese_added, "yod_bry": _same_sounds,
                 "retab_fin": _final_consonant_added}
+
+
+def target_sounds(rule_id: str, change: str, form: str) -> list[int]:
+    """Indices of the sounds a rule may change in the form, to tell the writer beforehand.
+
+    From the position check when the rule has one; otherwise from the first stage
+    of a one-place change without a generic V or C (m > Ø, ŭ > ọ). Empty when
+    the hint would be unsure: contexts (a + n > ã), generic sounds, unreadable text.
+    """
+    units = _units(form)
+    checker = _CONDITION_CHECKS.get(rule_id)
+    if checker is not None:
+        return [index for index in range(len(units)) if checker(units, index)]
+    first_stages = " ; ".join(">".join(alt.split(">")[:2]) for alt in change.split(";") if ">" in alt)
+    patterns = _patterns(first_stages) if first_stages else None
+    if not patterns or any(len(places) != 1 for places in patterns):
+        return []
+    if any(unit.base in "VC" for places in patterns for seq in places[0] for unit in seq):
+        return []
+    found: set[int] = set()
+    for places in patterns:
+        for seq in places[0]:
+            for index in range(len(units)):
+                if _ends(units, index, [[seq]]):
+                    found.update(range(index, index + len(seq)))
+    return sorted(found)
+
+
+def target_hint(rule_id: str, change: str, form: str) -> str:
+    """French line for the writer naming the sounds it may change, or '' when unsure."""
+    indices = target_sounds(rule_id, change, form)
+    if not indices:
+        return ""
+    units = _units(form)
+    named = ", ".join(f"`{_show(units[index])}` (son {index + 1})" for index in indices)
+    return f"Sons que cette règle peut changer dans ce mot : {named}.\n"
 
 
 def position_possible(rule_id: str, form: str) -> bool:

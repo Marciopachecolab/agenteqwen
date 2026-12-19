@@ -67,6 +67,24 @@ class WriterTests(unittest.TestCase):
             "System",
         )
 
+    def first_request(self, rule_id, form):
+        from src.tools.rules_v3 import BY_ID
+        self.write([self.answer(False, form)], form=form, rule=BY_ID[rule_id])
+        return self.messages[0][1]["content"]
+
+    def test_first_request_names_the_sounds_the_rule_can_change(self):
+        # NIGRUM: the writer changed ŭ instead of deleting m; now it is told where m is.
+        self.assertIn("`m` (son 6)", self.first_request("amuis_m_final", "[nī́grŭm]"))
+
+    def test_position_hint_comes_from_the_position_check(self):
+        request = self.first_request("syncope_pen", "[pálĭtu]")
+        self.assertIn("`ĭ` (son 4)", request)
+        self.assertNotIn("`á`", request)
+
+    def test_chain_hint_uses_only_the_first_stage(self):
+        # bartsch_1 is á > ẹ́ > íę̯: an ẹ́ from ĭ must not be offered as its target.
+        self.assertNotIn("peut changer", self.first_request("bartsch_1", "[t̮ẹ́nĕrĕm]"))
+
     def test_equivalent_unicode_is_no_change_before_check_step_then_retries(self):
         first = self.answer(True, unicodedata.normalize("NFD", "[ápata]"))
         second = self.answer(True, "[ábata]")

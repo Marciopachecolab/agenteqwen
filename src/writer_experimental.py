@@ -4,7 +4,7 @@ import json
 from typing import Callable
 
 from .tools.check import _units, diff_units
-from .tools.check_v3 import check_notation, check_step
+from .tools.check_v3 import check_notation, check_step, target_hint
 from .tools.facts import word_facts
 
 
@@ -109,6 +109,7 @@ def write_rule(
                 f"Faits sur le mot :\n{word_facts(form)}\n\n"
                 f"Règle {rule['id']} ({rule['name']}) : {rule['change']}\n"
                 f"Conditions : {rule['conditions']}\n"
+                f"{target_hint(rule['id'], rule['change'], form)}"
                 f"{example_text}\n"
                 "Donne la forme entière après cette seule règle et explique pourquoi elle s'applique."
             ),
