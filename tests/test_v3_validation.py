@@ -156,6 +156,24 @@ class V3ValidationTests(unittest.TestCase):
                 self.assertTrue(result["ok"], result["problems"])
                 self.assertEqual(result["condition_status"], "ok")
 
+    def test_a_chain_rule_starts_from_its_first_stage(self):
+        # Each rule is used once per word, so á > ẹ́ > íę̯ cannot start from an ẹ́ of another origin.
+        self.assertFalse(check_v3.check_step("[t̮ẹ́ra]", "[t̮íę̯ra]", "bartsch_1")["ok"])
+        self.assertTrue(check_v3.check_step("[t̮ára]", "[t̮ẹ́ra]", "bartsch_1")["ok"])
+        self.assertTrue(check_v3.check_step("[t̮ára]", "[t̮íę̯ra]", "bartsch_1")["ok"])
+        self.assertIn("`ẹ`", check_v3.check_step("[t̮ẹ́ra]", "[t̮íę̯ra]", "bartsch_1")["problems"][0])
+
+    def test_chains_that_may_start_later_are_justified_chain_rules(self):
+        from src.tools.check import _rule_stages
+        from src.tools.rules_v3 import BY_ID
+
+        for rule_id in check_v3.CHAINS_MAY_START_LATER:
+            with self.subTest(rule=rule_id):
+                stages = _rule_stages(check_v3._sound_change(BY_ID[rule_id]["change"]))
+                self.assertTrue(any(len(alternative) >= 3 for alternative in stages))
+        # f from a devoiced final v (assourd) may fall before a consonant.
+        self.assertTrue(check_v3.check_step("[nẹ́fs]", "[nẹ́s]", "labiales_impl")["ok"])
+
     def test_legitimate_insertions_and_deletions_remain_possible(self):
         examples = [
             ("diph_fr_a", "[pará]", "[paráę]"),

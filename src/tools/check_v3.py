@@ -56,6 +56,17 @@ def _could_match_either_way(first: str, second: str) -> bool:
     return _matches(first, {second}) or _matches(second, {first})
 
 
+# A rule is used once per word, so a chain (á > ẹ́ > íę̯) starts from its first stage:
+# an ẹ́ of another origin is not Bartsch. These chains may start later, because another
+# rule can leave a word at one of their middle stages.
+CHAINS_MAY_START_LATER = frozenset({
+    "labiales_impl",    # f from a devoiced final v (assourd) falls before a consonant
+    "oe_final_amuis",   # final e̥ kept when e_central_oe was not applied
+    "palat_ke_interv",  # applied after yod_transition, so the word may hold y t͜s already
+    "ue_oe",            # XIIe ǘœ̣ then XIIIe œ̣́ (L p.34-35): the later stage stays reachable
+})
+
+
 def check_rule(rule_id: str, removed: list, added: list) -> str:
     """Compare changed units against the V3 rule's change field."""
     rule = BY_ID.get(rule_id)
@@ -67,8 +78,9 @@ def check_rule(rule_id: str, removed: list, added: list) -> str:
     change = _sound_change(rule["change"])
     alternatives = _rule_stages(change)
     readable = _patterns(change) is not None
+    later = rule_id in CHAINS_MAY_START_LATER
     for stages in alternatives:
-        for first in range(len(stages)):
+        for first in range(len(stages) if later else 1):
             for last in range(first + 1, len(stages)):
                 if all(_matches(key, stages[first]) for key in gone) and all(
                     _matches(key, stages[last]) for key in new
@@ -84,7 +96,7 @@ def check_rule(rule_id: str, removed: list, added: list) -> str:
                     ):
                         continue
                     return ""
-    lefts = [stage for stages in alternatives for stage in stages[:-1]]
+    lefts = [stage for stages in alternatives for stage in (stages[:-1] if later else stages[:1])]
     rights = [stage for stages in alternatives for stage in stages[1:]]
     bad_gone = [key for key in gone if not any(_matches(key, stage) for stage in lefts)]
     bad_new = [key for key in new if not any(_matches(key, stage) for stage in rights)]
