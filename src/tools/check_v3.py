@@ -264,7 +264,34 @@ def _kw_forte(units: list, index: int) -> bool:
             and not _is_vowel(_before(units, index - 1)))
 
 
+def _hiatus_y_w(units: list, index: int) -> bool:
+    return units[index].base in "ieu" and _is_vowel(_after(units, index))
+
+
+def _y_init(units: list, index: int) -> bool:
+    # Initial y, or yy after a consonant (dy forte); after a vowel, yy is dy_gy's.
+    if units[index].base != "y":
+        return False
+    start = index
+    while start > 0 and units[start - 1].base == "y":
+        start -= 1
+    return not _is_vowel(_before(units, start))
+
+
+def _palat_ng_ei(units: list, index: int) -> bool:
+    unit, following = units[index], _after(units, index)
+    if unit.base == "n":
+        return (following is not None and following.base in "kg"
+                and (beyond := _after(units, index + 1)) is not None and beyond.base in "ei")
+    previous = _before(units, index)
+    return (unit.base in "kg" and previous is not None and previous.base == "n"
+            and following is not None and following.base in "ei")
+
+
 _CONDITION_CHECKS = {
+    "hiatus_y_w": _hiatus_y_w,
+    "y_init": _y_init,
+    "palat_ng_ei": _palat_ng_ei,
     "palat_ge_forte": _palat_ge_forte,
     "kl_gl_interv": _kl_gl_interv,
     "nasal_i_u": _nasal_i_u,
@@ -322,7 +349,20 @@ def _same_sounds(before: list, after: list) -> bool:
     return sorted(_show(unit) for unit in before) == sorted(_show(unit) for unit in after)
 
 
-_FORM_CHECKS = {"bascule": _stress_moved, "prothese": _prothese_added, "yod_bry": _same_sounds}
+OGONEK = "\u0328"
+
+
+def _final_consonant_added(before: list, after: list) -> bool:
+    """For retab_fin: one consonant added at the end; R never after the closed e of -er."""
+    if len(after) != len(before) + 1 or after[:-1] != before or _is_vowel(after[-1]):
+        return False
+    last = before[-1] if before else None
+    after_closed_e = last is not None and last.base == "e" and OGONEK not in last.other_diacritics
+    return not (after_closed_e and after[-1].base in "rR")
+
+
+_FORM_CHECKS = {"bascule": _stress_moved, "prothese": _prothese_added, "yod_bry": _same_sounds,
+                "retab_fin": _final_consonant_added}
 
 
 def _possible_targets(rule_id: str, units: list) -> str:
