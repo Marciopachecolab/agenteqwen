@@ -99,7 +99,8 @@ def suffix(run: int) -> str:
 
 
 V3_CODE = ("run.py", "agent_boost_v3_writer.py", "writer_experimental.py", "evaluation_v3.py",
-           "tools/check_v3.py", "tools/rules_v3.py", "tools/check.py", "tools/facts.py")
+           "tools/check_v3.py", "tools/rules_v3.py", "tools/check.py", "tools/facts.py",
+           "tools/latin_v3.py")
 
 
 def _code_hashes() -> dict:

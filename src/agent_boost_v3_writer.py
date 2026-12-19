@@ -14,7 +14,7 @@ from typing import Any
 from .agent_steps import LATIN_SCHEMA, _year, brackets, century_label
 from .client import call_generate_raw
 from .tools.facts import word_facts
-from .tools.latin import latin_form
+from .tools.latin_v3 import latin_form
 from .tools.check_v3 import position_possible
 from .tools.rules_v3 import BY_ID, SHA256, can_apply, centuries, order_chosen, origin_applied, rules_for
 from .writer_experimental import write_rule
