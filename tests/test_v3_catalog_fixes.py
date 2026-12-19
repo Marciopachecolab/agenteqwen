@@ -1,0 +1,46 @@
+"""D4: contradictions inside the V3 catalog fixed, multi-stage rules split by date."""
+
+import unittest
+
+from src.tools import check_v3, rules_v3
+
+
+class CatalogFixTests(unittest.TestCase):
+    def test_kt_ps_change_is_restricted_to_kty(self):
+        self.assertEqual(rules_v3.BY_ID["kt_ps"]["change"], "kty > tty ; ps > ss")
+
+    def test_nasal_e_ouv_condition_matches_its_change(self):
+        rule = rules_v3.BY_ID["nasal_e_ouv"]
+        self.assertIn("ę̃", rule["conditions"])
+        self.assertNotIn("> ẹ̃", rule["conditions"])
+
+    def test_initial_a_palatal_stage_stops_at_the_sixth_century(self):
+        rule = rules_v3.BY_ID["a_init_palat"]
+        self.assertEqual((rule["date_start"], rule["date_end"]), ("500", "599"))
+        self.assertEqual(rule["change"], "a > ẹ")
+
+    def test_geminate_stages_are_dated_separately(self):
+        periods = {
+            label: {rule["id"] for rule in rules_v3.rules_for(start, end, set())}
+            for label, (start, end) in {
+                "IVe": (350, 399), "VIIe": (600, 699), "XVIIe": (1600, 1699),
+            }.items()
+        }
+        self.assertIn("gemin_ll_long", periods["IVe"])
+        self.assertNotIn("gemin", periods["IVe"])
+        self.assertIn("gemin", periods["VIIe"])
+        self.assertNotIn("gemin_rr", periods["VIIe"])
+        self.assertIn("gemin_rr", periods["XVIIe"])
+        self.assertNotIn("gemin", periods["XVIIe"])
+
+    def test_palatal_n_is_depalatalised_in_two_dated_stages(self):
+        first = check_v3.check_step("[k\u00e1n\u032e]", "[k\u00e1i\u032fn\u032e]", "depal")
+        self.assertTrue(first["ok"], first["problems"])
+        self.assertFalse(check_v3.check_step("[k\u00e1n\u032e]", "[k\u00e1i\u032fn]", "depal")["ok"])
+        second = check_v3.check_step("[k\u00e1i\u032fn\u032e]", "[k\u00e1i\u032fn]", "depal_n_impl")
+        self.assertTrue(second["ok"], second["problems"])
+        self.assertIn("depal_n_impl", {r["id"] for r in rules_v3.rules_for(1100, 1199, set())})
+
+
+if __name__ == "__main__":
+    unittest.main()

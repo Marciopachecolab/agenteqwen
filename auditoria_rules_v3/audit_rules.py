@@ -4,7 +4,7 @@ Uso:
     python auditoria_rules_v3/audit_rules.py
 
 Nao altera src/tools/rules.csv nem o pipeline. Escreve:
-    src/tools/rules_v3.csv          (UTF-8 sem BOM, 113 linhas, mesmos cabecalhos)
+    src/tools/rules_v3.csv          (UTF-8 sem BOM, mesmos cabecalhos; 113 regras originais + NEW_RULES)
     auditoria_rules_v3/diff_summary.md
     auditoria_rules_v3/pool_simulation.txt  (simulacao rule_filter antes/depois)
 """
@@ -126,12 +126,13 @@ CORRECTIONS: dict[str, dict[str, str]] = {
         "after": "",
     },
     "a_init_palat": {
+        "change": "a > ẹ",
         "conditions": "a initial libre précédé d'une consonne palatale (entravé: maintenu)",
-        "date_end": "1099",
-        "date_label": "VIe s. (> e̥ XIe s.)",
+        "date_end": "599",
+        "date_label": "VIe s.",
         "after": "",
         "example": "caballos: [tšavállos] > [tšẹvállos] (VIe s.)",
-        "to_check": "",
+        "to_check": "XIe s. (ẹ > e̥) traité par init_centr",
     },
     "nasal_prefermeture": {
         "conditions": "ę, ǫ ouvertes, et 2e élément de áę, devant m, n ou n̮",
@@ -160,7 +161,7 @@ CORRECTIONS: dict[str, dict[str, str]] = {
         "after": "nasal_prefermeture",
     },
     "nasal_e_ouv": {
-        "conditions": "e nasalisé: syllabe entravée ou initiale > ã (XIe²); syllabe ouverte > ẹ̃ (seigneur)",
+        "conditions": "e nasalisé: syllabe entravée ou initiale > ã (XIe²); syllabe ouverte > ę̃ (seigneur)",
         "source": "L ch.6 pp.71-73",
     },
     "nasal_diph_1": {
@@ -200,6 +201,7 @@ CORRECTIONS: dict[str, dict[str, str]] = {
         "conditions": "dy/gy intervocaliques > yy (Ier s.); dy fort: yy > d̦ž (IIIe s.); gy fort non documenté",
     },
     "kt_ps": {
+        "change": "kty > tty ; ps > ss",
         "conditions": "kty > tty (voie forte, IIe s.); ps > ss sans source Léonard (Straka seul)",
     },
     "palat_ty": {
@@ -265,10 +267,13 @@ CORRECTIONS: dict[str, dict[str, str]] = {
         "after": "sonorisation",
     },
     "depal": {
-        "change": "t͜š > tš ; t͜s > ts ; d͜ž > dž ; d͜z > dz ; s̮ > s ; z̮ > z ; n̮ implosif > i̯n",
-        "conditions": "consonnes palatalisées (sauf l̮ et n̮ intervocalique); n̮ implosif: i̯n̮ au VIIe s., n au XIIe s. (voir palat_ngn)",
+        "change": "t͜š > tš ; t͜s > ts ; d͜ž > dž ; d͜z > dz ; s̮ > s ; z̮ > z ; n̮ implosif > i̯n̮",
+        "conditions": "consonnes palatalisées (sauf l̮ et n̮ intervocalique); n̮ implosif: i̯n̮ au VIIe s., puis n̮ > n au XIIe s. (voir depal_n_impl)",
     },
-    "gemin": {"date_label": "VIIe s. (ll après voyelle longue: fin IVe² ; rr: XVIIe s.)"},
+    "gemin": {
+        "date_label": "VIIe s.",
+        "conditions": "toutes les géminées sauf ll après voyelle longue (voir gemin_ll_long) et rr (voir gemin_rr)",
+    },
     "epenth_t": {
         "change": "ns > nts ; n̮s > n̮ts",
         "conditions": "n/m + s final après apocope (m > n d'abord)",
@@ -298,6 +303,52 @@ CORRECTIONS["amuis_fin"] = {
 for _k in ("amuisfin_placeholder", "amuisfin", "amuisfin2"):
     CORRECTIONS.pop(_k, None)
 
+# Regras novas: etapas que uma linha antiga juntava com datas diferentes (Léonard)
+NEW_RULES: list[dict[str, str]] = [
+    {
+        "id": "gemin_ll_long",
+        "name": "réduction de la géminée",
+        "change": "ll > l",
+        "conditions": "ll après voyelle longue",
+        "date_start": "350",
+        "date_end": "399",
+        "date_label": "fin IVe²",
+        "after": "",
+        "example": "",
+        "example_source": "none",
+        "source": "L p.177",
+        "to_check": "",
+    },
+    {
+        "id": "gemin_rr",
+        "name": "réduction de la géminée",
+        "change": "rr > r",
+        "conditions": "rr (simplification tardive)",
+        "date_start": "1600",
+        "date_end": "1699",
+        "date_label": "XVIIe s.",
+        "after": "",
+        "example": "",
+        "example_source": "none",
+        "source": "L p.177",
+        "to_check": "",
+    },
+    {
+        "id": "depal_n_impl",
+        "name": "dépalatalisation",
+        "change": "n̮ > n",
+        "conditions": "n̮ implosif après émission du yod (voir depal)",
+        "date_start": "1100",
+        "date_end": "1199",
+        "date_label": "XIIe s.",
+        "after": "depal",
+        "example": "",
+        "example_source": "none",
+        "source": "L p.132",
+        "to_check": "",
+    },
+]
+
 
 def apply(rows: list[dict[str, str]]) -> list[dict[str, str]]:
     """Aplica CORRECTIONS linha a linha, preservando ordem e campos."""
@@ -311,10 +362,11 @@ def apply(rows: list[dict[str, str]]) -> list[dict[str, str]]:
 
 
 def validate(headers: list[str], rows: list[dict[str, str]], orig: list[dict[str, str]]) -> list[str]:
-    """Validacoes obrigatorias da Fase F; devolve lista de problemas."""
+    """Validacoes obrigatorias do catalogo; devolve lista de problemas."""
     problems: list[str] = []
-    if len(rows) != 113:
-        problems.append(f"linhas={len(rows)} != 113")
+    missing = {r["id"] for r in orig} - {r["id"] for r in rows}
+    if missing:
+        problems.append(f"regras originais ausentes: {sorted(missing)}")
     ids = [r["id"] for r in rows]
     if len(set(ids)) != len(ids):
         problems.append(f"ids duplicados: {[i for i, c in Counter(ids).items() if c > 1]}")
@@ -352,7 +404,6 @@ def validate(headers: list[str], rows: list[dict[str, str]], orig: list[dict[str
     for rid in ids:
         if state.get(rid, 0) == 0:
             visit(rid, [])
-    _ = orig
     return problems
 
 
@@ -416,7 +467,14 @@ def diff_report(headers: list[str], orig: list[dict[str, str]], new: list[dict[s
             lines.append(f"  - antes: `{before}`")
             lines.append(f"  - depois: `{after}`")
         lines.append("")
-    lines.insert(4, f"Regras alteradas: {changed}/{len(orig)}")
+    for row in new[len(orig):]:
+        changed += 1
+        lines.append(f"## `{row['id']}` (nouvelle règle)")
+        for field in headers:
+            if row[field]:
+                lines.append(f"- `{field}`: `{row[field]}`")
+        lines.append("")
+    lines.insert(4, f"Regras alteradas: {changed}/{len(orig)} (+{len(new) - len(orig)} novas)")
     return "\n".join(lines)
 
 
@@ -424,7 +482,7 @@ def main() -> int:
     """Gera rules_v3.csv, valida, simula pools e escreve diff/simulacao."""
     OUTDIR.mkdir(parents=True, exist_ok=True)
     headers, orig = load(SRC)
-    new = apply(orig)
+    new = apply(orig) + [dict(row) for row in NEW_RULES]
     problems = validate(headers, new, orig)
     write_csv(DST, headers, new)
     raw = DST.read_bytes()
@@ -440,7 +498,7 @@ def main() -> int:
         for p in problems:
             print(f" - {p}")
         return 1
-    print("validacao OK (113 linhas, ids unicos, datas, DAG after, sem BOM)")
+    print(f"validacao OK ({len(new)} linhas, ids unicos, datas, DAG after, sem BOM)")
     return 0
 
 

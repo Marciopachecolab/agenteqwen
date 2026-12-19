@@ -26,7 +26,9 @@ def v3_rules():
 class V3RuleSourceTests(unittest.TestCase):
     def test_classifier_and_validator_share_the_complete_v3_catalog(self):
         expected = v3_rules()
-        self.assertEqual(len(expected), 113)
+        with (ROOT / "src" / "tools" / "rules.csv").open(encoding="utf-8-sig", newline="") as source:
+            original_ids = {row["id"] for row in csv.DictReader(source)}
+        self.assertLessEqual(original_ids, set(expected), "a V1 rule disappeared from V3")
         self.assertEqual(agent.BY_ID, expected)
         self.assertIs(agent.BY_ID, rules_v3.BY_ID)
         self.assertIs(check_v3.BY_ID, rules_v3.BY_ID)

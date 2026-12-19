@@ -2,7 +2,7 @@
 
 Gerado por `auditoria_rules_v3/audit_rules.py`. Apenas correcoes decididas; nenhum id removido/adicionado; cabecalhos identicos.
 
-Regras alteradas: 66/113
+Regras alteradas: 69/113 (+3 novas)
 ## `amuis_n_s`
 - `change`
   - antes: `ns > s ; nf > f`
@@ -53,6 +53,9 @@ Regras alteradas: 66/113
   - depois: `dy/gy intervocaliques > yy (Ier s.); dy fort: yy > d̦ž (IIIe s.); gy fort non documenté`
 
 ## `kt_ps`
+- `change`
+  - antes: `kt > tt ; ps > ss`
+  - depois: `kty > tty ; ps > ss`
 - `conditions`
   - antes: `géminées: maintien, renouvellement, création (groupes consonantiques intérieurs)`
   - depois: `kty > tty (voie forte, IIe s.); ps > ss sans source Léonard (Straka seul)`
@@ -291,12 +294,9 @@ Regras alteradas: 66/113
   - depois: ``
 
 ## `a_init_palat`
-- `date_end`
-  - antes: `599`
-  - depois: `1099`
-- `date_label`
-  - antes: `VIe s.`
-  - depois: `VIe s. (> e̥ XIe s.)`
+- `change`
+  - antes: `a > ẹ (VIe s.) > e̥ (XIe s.)`
+  - depois: `a > ẹ`
 - `after`
   - antes: `palat_ka`
   - depois: ``
@@ -305,7 +305,7 @@ Regras alteradas: 66/113
   - depois: `caballos: [tšavállos] > [tšẹvállos] (VIe s.)`
 - `to_check`
   - antes: `exemple reconstruit, vérifier la fiche`
-  - depois: ``
+  - depois: `XIe s. (ẹ > e̥) traité par init_centr`
 
 ## `nasal_prefermeture`
 - `conditions`
@@ -344,15 +344,15 @@ Regras alteradas: 66/113
 ## `depal`
 - `change`
   - antes: `t͜š > tš ; t͜s > ts ; d͜ž > dž ; s̮ > s ; n̮ implosif > i̯n`
-  - depois: `t͜š > tš ; t͜s > ts ; d͜ž > dž ; d͜z > dz ; s̮ > s ; z̮ > z ; n̮ implosif > i̯n`
+  - depois: `t͜š > tš ; t͜s > ts ; d͜ž > dž ; d͜z > dz ; s̮ > s ; z̮ > z ; n̮ implosif > i̯n̮`
 - `conditions`
   - antes: `consonnes palatalisées (sauf l̮ et n̮ intervocalique, qui restent palatales)`
-  - depois: `consonnes palatalisées (sauf l̮ et n̮ intervocalique); n̮ implosif: i̯n̮ au VIIe s., n au XIIe s. (voir palat_ngn)`
+  - depois: `consonnes palatalisées (sauf l̮ et n̮ intervocalique); n̮ implosif: i̯n̮ au VIIe s., puis n̮ > n au XIIe s. (voir depal_n_impl)`
 
 ## `gemin`
-- `date_label`
-  - antes: `VIIe s.`
-  - depois: `VIIe s. (ll après voyelle longue: fin IVe² ; rr: XVIIe s.)`
+- `conditions`
+  - antes: `toutes les géminées; ll après voyelle longue dès la fin du IVe s.; rr maintenu jusqu'au XVIIe s.`
+  - depois: `toutes les géminées sauf ll après voyelle longue (voir gemin_ll_long) et rr (voir gemin_rr)`
 
 ## `epenth_t`
 - `change`
@@ -406,7 +406,7 @@ Regras alteradas: 66/113
 ## `nasal_e_ouv`
 - `conditions`
   - antes: `e nasalisé`
-  - depois: `e nasalisé: syllabe entravée ou initiale > ã (XIe²); syllabe ouverte > ẹ̃ (seigneur)`
+  - depois: `e nasalisé: syllabe entravée ou initiale > ã (XIe²); syllabe ouverte > ę̃ (seigneur)`
 - `source`
   - antes: `L p.141`
   - depois: `L ch.6 pp.71-73`
@@ -557,3 +557,37 @@ Regras alteradas: 66/113
 - `date_label`
   - antes: `XVIIIe s.²`
   - depois: `XIIIe s. (populaire) – XVIIIe² (généralisé)`
+
+## `gemin_ll_long` (nouvelle règle)
+- `id`: `gemin_ll_long`
+- `name`: `réduction de la géminée`
+- `change`: `ll > l`
+- `conditions`: `ll après voyelle longue`
+- `date_start`: `350`
+- `date_end`: `399`
+- `date_label`: `fin IVe²`
+- `example_source`: `none`
+- `source`: `L p.177`
+
+## `gemin_rr` (nouvelle règle)
+- `id`: `gemin_rr`
+- `name`: `réduction de la géminée`
+- `change`: `rr > r`
+- `conditions`: `rr (simplification tardive)`
+- `date_start`: `1600`
+- `date_end`: `1699`
+- `date_label`: `XVIIe s.`
+- `example_source`: `none`
+- `source`: `L p.177`
+
+## `depal_n_impl` (nouvelle règle)
+- `id`: `depal_n_impl`
+- `name`: `dépalatalisation`
+- `change`: `n̮ > n`
+- `conditions`: `n̮ implosif après émission du yod (voir depal)`
+- `date_start`: `1100`
+- `date_end`: `1199`
+- `date_label`: `XIIe s.`
+- `after`: `depal`
+- `example_source`: `none`
+- `source`: `L p.132`
