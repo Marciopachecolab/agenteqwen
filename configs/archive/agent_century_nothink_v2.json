@@ -1,0 +1,11 @@
+{
+  "name": "agent_century_nothink_v2",
+  "based_on": "agent/agent_century_nothink",
+  "change": "centuries close less easily: a form sent back unchanged counts as 'this rule does not apply' (skipped) instead of a rejection, 3 rejections block only that rule and not the whole century, and the call limit is the number of rules + 5 instead of 8 (agent_century.py)",
+  "output": "agent",
+  "provider": "kaggle",
+  "prompt": "v4",
+  "agent": "century",
+  "convert_ipa": true,
+  "extra": {"reasoning_effort": "none"}
+}

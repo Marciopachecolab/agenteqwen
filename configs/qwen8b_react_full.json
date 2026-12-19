@@ -1,0 +1,19 @@
+{
+  "name": "qwen8b_react_full",
+  "based_on": "agent/qwen8b_agent-latin-rules",
+  "change": "ReAct completo com todas as tools (latin_form, rules_in_period, search_rules, get_rule, check_step, write_form), max_input_tokens para forçar submit_answer, provider Ollama local igual à V2teste",
+  "output": "agent",
+  "provider": "ollama",
+  "prompt": "react-rules",
+  "agent": true,
+  "tools": ["latin_form", "rules_in_period", "search_rules", "get_rule", "check_step", "write_form"],
+  "max_turns": 15,
+  "turn_sleep": 0.5,
+  "max_input_tokens": 2600,
+  "convert_ipa": true,
+  "extra": {
+    "num_predict": 1024,
+    "num_ctx": 3072,
+    "temperature": 0.3
+  }
+}

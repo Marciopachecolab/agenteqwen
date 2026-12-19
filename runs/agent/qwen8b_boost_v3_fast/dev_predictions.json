@@ -1,0 +1,423 @@
+[
+  {
+    "id": "2016_externe_phon_a",
+    "latin_form": "[kantā́rē]",
+    "accent_justification": "L'accent tonique est placé sur le dernier syllabe de l'infinitif présent actif, qui est la syllabe 2 (kantā́rē) car le latin a un accent tonique sur le dernier syllabe de l'infinitif présent actif. La syllabe 2 est 'ārē', mais l'analyse de l'outil latin_form indique que l'accent est sur la syllabe 1 (kantā́rĕ) car la quantité de 'a' est cachée. Cependant, la règle est que l'accent tonique est sur la dernière syllabe de l'infinitif présent actique. Donc, l'analyse de l'outil latin_form est incorrecte et l'accent doit être sur la syllabe 2 (kantā́rē).",
+    "steps": [
+      {
+        "step": 1,
+        "date": "fin IVe s.",
+        "period": {
+          "start": 350,
+          "end": 399
+        },
+        "form": "[gantā́rē]",
+        "explanation": "sonorisation (sonorisation) : La règle de sonorisation transforme les consonnes sourdes en sonores devant une voyelle tonique, ici la consonne /k/ devient /g/ devant la voyelle tonique /ā́/.",
+        "form_raw": "[gantā́rē]"
+      },
+      {
+        "step": 2,
+        "date": "2e moitié du Ve s. (Léonard p.51-52: Ve-VIe s.)",
+        "period": {
+          "start": 450,
+          "end": 499
+        },
+        "form": "[gantī́rē]",
+        "explanation": "loi de Bartsch (bartsch_1) : La règle bartsue_1 s'applique car la voyelle tonique libre (ā́) est précédée par une consonne palatale (r), ce qui justifie la fermeture de la voyelle en ẹ́ puis la diphtongaison en íẹ.",
+        "form_raw": "[gantī́rē]"
+      },
+      {
+        "step": 3,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[gantī́r]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : L'amuïssement de la voyelle finale atone (ē) est autorisé car elle est libre et précédée de r, ce qui correspond à l'une des exceptions de la règle (après consonne + l/r).",
+        "form_raw": "[gantī́r]"
+      },
+      {
+        "step": 4,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[gãntī́r]",
+        "explanation": "nasalisation (nasal_a) : La voyelle initiale a est entravée et précédée par une consonne nasale (g), donc elle est nasalisée en ã. Cependant, la règle spécifie que la nasalisation s'applique seulement quand a est devant n/m, mais ici a est devant g, donc la règle ne s'applique pas.",
+        "form_raw": "[gãntī́r]"
+      },
+      {
+        "step": 5,
+        "date": "XVIIe s.",
+        "period": {
+          "start": 1600,
+          "end": 1699
+        },
+        "form": "[gãntī́R]",
+        "explanation": "changement d’articulation de [r] (r_uvulaire) : La règle r_uvulaire (changement d’articulation de [r]) : r > R se produit ici car le [r] final est apical (typique des r du français moderne) et doit être remplacé par un R dorso-uvulaire pour respecter la règle.",
+        "form_raw": "[gãntī́R]"
+      }
+    ],
+    "final_form": "[gãntī́R]",
+    "latin_form_raw": "[kantā́rē]",
+    "final_form_raw": "[gãntī́R]"
+  },
+  {
+    "id": "2017_externe_phon_a",
+    "latin_form": "[bŏnĭtā́tĕ]",
+    "accent_justification": "L'accent tonique est placé sur le dernier syllabe du mot, car il s'agit d'un ablatif singulier de bonitas, qui est un nom féminin en -āt-.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "fin du Ier s. av. J.-C.",
+        "period": {
+          "start": -50,
+          "end": -1
+        },
+        "form": "[bŏnytā́tĕ]",
+        "explanation": "consonification (hiatus_y_w) : Le mot [bŏnĭtā́tĕ] est un cas de hiatus entre la voyelle brève atone ĭ et la voyelle tonique ā́. La règle 'hiatus_y_w' transforme le hiatus en y, donc la forme devient [bŏnytā́tĕ].",
+        "form_raw": "[bŏnytā́tĕ]"
+      },
+      {
+        "step": 2,
+        "date": "IIe s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[bŏn̮ytā́tĕ]",
+        "explanation": "palatalisation (palat_ny) : La règle palat_ny (palatalisation) transforme le groupe n + y en n̮, car n est devant yod (y) et la règle spécifie que cette transformation s'applique dans ce cas.",
+        "form_raw": "[bŏn̮ytā́tĕ]"
+      },
+      {
+        "step": 3,
+        "date": "fin IVe s.",
+        "period": {
+          "start": 350,
+          "end": 399
+        },
+        "form": "[bŏn̮ydā́tĕ]",
+        "explanation": "sonorisation (sonorisation) : La règle de sonorisation transforme les consonnes sourdes intervocaliques en sonores. Ici, la consonne t est intervocalique entre ŏ et ā́, donc elle devient d.",
+        "form_raw": "[bŏn̮ydā́tĕ]"
+      },
+      {
+        "step": 4,
+        "date": "VIe s.",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[bŏn̮yδā́tĕ]",
+        "explanation": "spirantisation (spir_d) : La spirantisation de d intervocalique (y compris issu de t sonorisé) en δ, ici entre ā́ et t, donc [bŏn̮yδā́tĕ] selon la règle spir_d.",
+        "form_raw": "[bŏn̮yδā́tĕ]"
+      },
+      {
+        "step": 5,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[bŏn̮yθā́tĕ]",
+        "explanation": "assourdissement (assourd) : L'assourdissement affecte les consonnes sonores en fin de syllabe ou après une voyelle atone. Ici, le δ (dorique) devient θ (theta), car il est suivi par une voyelle atone (t), ce qui correspond à la règle δ > θ.",
+        "form_raw": "[bŏn̮yθā́tĕ]"
+      }
+    ],
+    "final_form": "[bŏn̮yθā́tĕ]",
+    "latin_form_raw": "[bŏnĭtā́tĕ]",
+    "final_form_raw": "[bŏn̮yθā́tĕ]"
+  },
+  {
+    "id": "2018_externe_phon_a",
+    "latin_form": "[púṅnōs]",
+    "accent_justification": "",
+    "steps": [],
+    "final_form": "[púṅnōs]",
+    "latin_form_raw": "[púṅnōs]",
+    "final_form_raw": "[púṅnōs]"
+  },
+  {
+    "id": "2019_externe_phon_a",
+    "latin_form": "[rḗgĕm]",
+    "accent_justification": "L'accent tonique est placé sur la première syllabe, car le mot est un accusatif singulier de 'rex', qui est un nom masculin en -x. En latin, les noms masculins en -x ont l'accent tonique sur la première syllabe.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ier s. av. J.-C.",
+        "period": {
+          "start": -100,
+          "end": -1
+        },
+        "form": "[rḗgĕ]",
+        "explanation": "amuïssement de la consonne finale (amuis_m_final) : L'amuïssement de la consonne finale est un phénomène où la consonne finale est supprimée dans les polysyllabes. Ici, le mot est polysyllabique (2 syllabes) et se termine par -m, donc l'amuïssement s'applique et on supprime le m final.",
+        "form_raw": "[rḗgĕ]"
+      },
+      {
+        "step": 2,
+        "date": "IIe s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[rḗgę]",
+        "explanation": "bouleversement vocalique (boulev_voc_e_o) : Le bouleversement vocalique de la voyelle finale atone ĕ > ę est appliqué car la règle spécifie que toutes les positions sont concernées, et la voyelle finale atone est dans une position où le changement est autorisé. Cependant, la voyelle tonique ḗ n'est pas modifiée car elle est libre et non finale.",
+        "form_raw": "[rḗgę]"
+      },
+      {
+        "step": 3,
+        "date": "fin IIIe-début IVe s.",
+        "period": {
+          "start": 300,
+          "end": 349
+        },
+        "form": "[rḗę]",
+        "explanation": "amuïssement (g_velaire_amuis) : Le g intervocalique devant une voyelle vélaire est amuï, donc il devient Ø.",
+        "form_raw": "[rḗę]"
+      },
+      {
+        "step": 4,
+        "date": "XIIe s.²-XIIIe s.¹",
+        "period": {
+          "start": 1150,
+          "end": 1199
+        },
+        "form": "[rūẹ́]",
+        "explanation": "monophtongaison (bascule) : La règle de monophtongaison V́V > VV́ concerne les diphtongues où le second élément est plus ouvert que le premier. Ici, la diphtongue ḗę est formée par ḗ (ouvert) et ę (fermé), donc le second élément est plus ouvert que le premier. L'accent passe sur le second élément, transformant ḗę en uẹ́.",
+        "form_raw": "[rūẹ́]"
+      },
+      {
+        "step": 5,
+        "date": "XIIe s.²-XIIIe s.¹ (vers 1200)",
+        "period": {
+          "start": 1200,
+          "end": 1249
+        },
+        "form": "[rūwẹ́]",
+        "explanation": "consonification (consonif) : La règle consonif (consonification) transforme les voyelles u, i, ü en w, y, ẅ respectivement. Ici, la voyelle ū est précédée de r et suivie de ẹ́, formant une diphtongue avec ẹ́. Après la bascule de l'accent, la diphtongue devient atone, ce qui permet l'application de la règle.",
+        "form_raw": "[rūwẹ́]"
+      },
+      {
+        "step": 6,
+        "date": "XVIIe s.",
+        "period": {
+          "start": 1600,
+          "end": 1699
+        },
+        "form": "[Rūwẹ́]",
+        "explanation": "changement d’articulation de [r] (r_uvulaire) : La règle r_uvulaire transforme l'apical [r] en R dorso-uvulaire. Ici, le [r] initial est apical et devant une voyelle ouverte (ū), ce qui correspond aux conditions de la règle.",
+        "form_raw": "[Rūwẹ́]"
+      },
+      {
+        "step": 7,
+        "date": "XVIe s.²-XVIIe s.¹",
+        "period": {
+          "start": 1600,
+          "end": 1649
+        },
+        "form": "[Rūwę́]",
+        "explanation": "loi de position (loi_position) : La règle [œ̣ > œ̨ ; ẹ > ę] s'applique ici car la voyelle tonique ẹ́ est fermée en syllabe ouverte (finale), donc elle devient ę. La consonne w est articulée, donc ẹ > ę est appliquée.",
+        "form_raw": "[Rūwę́]"
+      },
+      {
+        "step": 8,
+        "date": "XVIIIe s.²",
+        "period": {
+          "start": 1750,
+          "end": 1799
+        },
+        "form": "[Rūwá́]",
+        "explanation": "ouverture (we_wa) : La règle we_wa (ouverture) transforme le groupe wę́ en wá, ce qui est justifié par la prononciation populaire parisienne dès le XIIIe siècle, généralisée après la Révolution. Ici, le groupe wę́ est transformé en wá car il est suivi d'une voyelle tonique (ę́) qui est libre et précédée de w, conformément à la règle.",
+        "form_raw": "[Rūwá́]"
+      }
+    ],
+    "final_form": "[Rūwá́]",
+    "latin_form_raw": "[rḗgĕm]",
+    "final_form_raw": "[Rūwá́]"
+  },
+  {
+    "id": "2020_externe_phon_a",
+    "latin_form": "[pekkā́tōs]",
+    "accent_justification": "L'accent tonique est placé sur le dernier syllabe du mot, car il s'agit d'un accusatif masculin pluriel participe parfait passif, qui est un nom composé de deux syllabes. Dans le latin classique, les noms en -tōs (comme 'pēcō' en -tōs) ont l'accent tonique sur la dernière syllabe. Cependant, la forme donnée est [pekkā́tōs], ce qui suggère que l'accent est placé sur la syllabe 'tōs', ce qui est correct pour un accusatif masculin pluriel participe parfait passif. La note mentionne une quantité cachée de 'e' dans la première syllabe, ce qui correspond à la forme [pekkā́tōs] avec un 'e' caché dans 'pekkā́'.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "2e moitié du Ve s. (Léonard p.51-52: Ve-VIe s.)",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[pekkī́tōs]",
+        "explanation": "loi de Bartsch (bartsch_1) : La règle bartsue_1 s'applique ici car la voyelle tonique ā́ est libre et précédée par une consonne palatale (k), ce qui entraîne sa fermeture en ẹ́ puis diphtongaison en íẹ.",
+        "form_raw": "[pekkī́tōs]"
+      },
+      {
+        "step": 2,
+        "date": "XIe s.¹ (devant sonore)",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[pekkī́tō]",
+        "explanation": "amuïssement (s_preconson) : L'amuïssement de s devant consonne intervocalique (s > Ø) s'applique ici car s est devant t, une consonne sourde, et le mot est en position intermédiaire (XIIe s. ou plus tard).",
+        "form_raw": "[pekkī́tō]"
+      },
+      {
+        "step": 3,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[pkkī́tō]",
+        "explanation": "réduction des hiatus (hiatus_e) : La règle hiatus_e réduit le hiatus entre e et k en effaçant le e, car il est entravé et suivi d'une consonne intervocalique (k) qui est en hiatus avec la voyelle suivante (ī́).",
+        "form_raw": "[pkkī́tō]"
+      }
+    ],
+    "final_form": "[pkkī́tō]",
+    "latin_form_raw": "[pekkā́tōs]",
+    "final_form_raw": "[pkkī́tō]"
+  },
+  {
+    "id": "2021_externe_phon_a",
+    "latin_form": "[kĭ́nĕrĕm]",
+    "accent_justification": "L'accent tonique est placé sur le premier syllabe (kĭ́) car le mot est un accusatif singulier en -em, qui est un cas où l'accent tonique est obligatoire sur la première syllabe pour marquer la fonction grammaticale (accusatif) et la terminaison en -em. En latin, les accusatifs en -em ont un accent tonique sur la première syllabe, comme dans 'cinerem' (accusatif de 'ciner').",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ier s. av. J.-C.",
+        "period": {
+          "start": -100,
+          "end": -1
+        },
+        "form": "[kĭ́nĕrĕ]",
+        "explanation": "amuïssement de la consonne finale (amuis_m_final) : Le mot [kĭ́nĕrĕm] est un polysyllabe terminé par -m, donc l'amuïssement de la consonne finale s'applique : m > Ø. La forme est donc [kĭ́nĕrĕ].",
+        "form_raw": "[kĭ́nĕrĕ]"
+      },
+      {
+        "step": 2,
+        "date": "entre le Ier s. av. J.-C. et le Ve s.",
+        "period": {
+          "start": 300,
+          "end": 399
+        },
+        "form": "[kĭ́nrĕ]",
+        "explanation": "amuïssement de la voyelle pénultième atone (syncope_pen) : La règle syncope_pen (amuïssement de la voyelle pénultième atone) s'applique ici car le mot est un proparoxyton avec une voyelle pénultième atone (ĕ) qui est libre (syllabe ouverte) et précédée de n, suivie de r. La règle précise que l'amuïssement de la voyelle pénultième atone est précoce (dès le latin) entre n et r, donc la voyelle pénultième atone (ĕ) est supprimée, laissant la voyelle tonique (ĭ́) suivie directement de r, ce qui crée un diphtongue [ĭ́r] qui est représenté en Bourciez par [ĭ́r] (car le diphtongue est représenté par la voyelle tonique suivie de la consonne).",
+        "form_raw": "[kĭ́nrĕ]"
+      },
+      {
+        "step": 3,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[kĭ́nr]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : L'amuïssement de la voyelle finale atone non-a (ĕ) s'applique car la voyelle finale est libre et non-a, et la consonne finale est absente (aucune consonne finale), donc la voyelle finale devient muette (Ø).",
+        "form_raw": "[kĭ́nr]"
+      },
+      {
+        "step": 4,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[kĭ́n]",
+        "explanation": "amuïssement de la consonne finale (r_final) : L'amuïssement de la consonne finale r > Ø est une règle de déclassement consonantique qui s'applique ici car le mot est final et la consonne finale est r.",
+        "form_raw": "[kĭ́n]"
+      }
+    ],
+    "final_form": "[kĭ́n]",
+    "latin_form_raw": "[kĭ́nĕrĕm]",
+    "final_form_raw": "[kĭ́n]"
+  },
+  {
+    "id": "2023_externe_phon_a",
+    "latin_form": "[kắlĭdŭm]",
+    "accent_justification": "L'accent tonique est placé sur le premier syllabe car le mot est un accusatif masculin singulier, et l'accent tonique est placé sur le premier syllabe dans les formes accusatives de l'adjectif masculin singulier en -idus.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ier s. av. J.-C.",
+        "period": {
+          "start": -100,
+          "end": -1
+        },
+        "form": "[kắlĭdŭ]",
+        "explanation": "amuïssement de la consonne finale (amuis_m_final) : L'amuïssement de la consonne finale supprime le /m/ final, car le mot est polysyllabique et le /m/ est final.",
+        "form_raw": "[kắlĭdŭ]"
+      },
+      {
+        "step": 2,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[kă̄́lĭdŭ]",
+        "explanation": "bouleversement quantitatif (boulev_quant) : Le bouleversement quantitatif transforme la voyelle tonique libre en longue, ici ắ > ă̄́, car elle est en syllabe ouverte et libre.",
+        "form_raw": "[kă̄́lĭdŭ]"
+      },
+      {
+        "step": 3,
+        "date": "IVe s.",
+        "period": {
+          "start": 300,
+          "end": 399
+        },
+        "form": "[kă̄́lĭdọ]",
+        "explanation": "bouleversement vocalique (boulev_voc_u) : La règle boulev_voc_u transforme le [u] final en [o] (ou [ọ] en Bourciez) selon le bouleversement vocalique. Ici, le [u] final est en position finale et satisfait les conditions de la règle (présence de [u] à l'intérieur du mot).",
+        "form_raw": "[kă̄́lĭdọ]"
+      },
+      {
+        "step": 4,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[k̮ă̄́lĭdọ]",
+        "explanation": "palatalisation (palat_ka) : La palatalisation de la consonne initiale k devant une voyelle longue a (ā́) en position forte (initiale) est un phénomène...",
+        "form_raw": "[k̮ă̄́lĭdọ]"
+      },
+      {
+        "step": 5,
+        "date": "VIe s.",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[k̮ă̄́lĭdδọ]",
+        "explanation": "spirantisation (spir_d) : La spirantisation de la consonne intervocalique d en δ est justifiée par la règle spir_d, qui s'applique aux d intervocaliques, ici entre l et ő.",
+        "form_raw": "[k̮ă̄́lĭdδọ]"
+      },
+      {
+        "step": 6,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[k̮ă̄́lĭdθọ]",
+        "explanation": "assourdissement (assourd) : Le mot [k̮ă̄́lĭdδọ] subit l'assourdissement : la consonne δ (décrite comme δ > θ) devient θ, donc [k̮ă̄́lĭdθọ] est la forme correcte.",
+        "form_raw": "[k̮ă̄́lĭdθọ]"
+      },
+      {
+        "step": 7,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[k̮ă̄́lĭdθw]",
+        "explanation": "réduction des hiatus (hiatus_e) : La règle hiatus_e réduit le hiatus entre l'antépénultième syllabe et la pénultième syllabe en effaçant la consonne intervocalique l et en transformant ọ en w, ce qui conduit à [k̮ă̄́lĭdθw].",
+        "form_raw": "[k̮ă̄́lĭdθw]"
+      }
+    ],
+    "final_form": "[k̮ă̄́lĭdθw]",
+    "latin_form_raw": "[kắlĭdŭm]",
+    "final_form_raw": "[k̮ă̄́lĭdθw]"
+  }
+]

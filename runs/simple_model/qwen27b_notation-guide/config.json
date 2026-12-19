@@ -1,0 +1,17 @@
+{
+  "name": "qwen27b_notation-guide",
+  "based_on": "baselines/qwen27b",
+  "change": "a short guide to the Bourciez notation is added to prompt v1 (prompt v3); no IPA conversion, as in the baseline",
+  "output": "simple_model",
+  "provider": "groq",
+  "prompt": "v3",
+  "convert_ipa": false,
+  "model": "qwen/qwen3.8-27b",
+  "sleep": 60,
+  "extra": {
+    "reasoning_effort": "medium",
+    "reasoning_format": "parsed",
+    "max_completion_tokens": 4000
+  },
+  "last_run": "2026-12-14T11:16:46+00:00"
+}

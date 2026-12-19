@@ -1,0 +1,20 @@
+{
+  "name": "qwen8b_boost_react",
+  "based_on": "agent/qwen8b_boost_v2teste",
+  "change": "Bounded ReAct (B): micro-loop por século com validador de conditions + check_step + fallback determinístico. Provider Ollama nativo (call_generate_raw).",
+  "output": "agent",
+  "provider": "ollama",
+  "prompt": "v4",
+  "agent": "boost_react",
+  "filter_rules": true,
+  "jury_corpus": "data/dataset/phonetics/test.json",
+  "jury_k": 2,
+  "best_of_n": 3,
+  "turn_sleep": 0.5,
+  "convert_ipa": true,
+  "extra": {
+    "num_predict": 1024,
+    "num_ctx": 3072,
+    "temperature": 0.3
+  }
+}

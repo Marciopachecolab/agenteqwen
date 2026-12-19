@@ -1,0 +1,19 @@
+{
+  "name": "qwen8b_boost_v3_writer",
+  "change": "V3 isolada com rules_v3.csv; sem filtros não verificados ou few-shot do júri.",
+  "output": "agent",
+  "provider": "ollama",
+  "model": "qwen3-vl:8b",
+  "prompt": "v4",
+  "agent": "boost_v3_writer",
+  "filter_rules": false,
+  "jury_k": 0,
+  "best_of_n": 1,
+  "turn_sleep": 0.3,
+  "convert_ipa": true,
+  "extra": {
+    "num_predict": 512,
+    "num_ctx": 3072,
+    "temperature": 0.3
+  }
+}

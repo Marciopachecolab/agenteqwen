@@ -1,0 +1,401 @@
+[
+  {
+    "id": "2016_externe_phon_a",
+    "latin_form": "[kantā́rĕ]",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Perte de la terminaison -e (liquide + vowel) et rapprochement de la syllabe finale (-rĕ) en -r.",
+        "form": "[kantār]",
+        "period": {
+          "end": 599,
+          "start": 500
+        },
+        "step": 1,
+        "form_raw": "[kantār]"
+      },
+      {
+        "date": "XIIe s.",
+        "explanation": "Mutation de la consonne [k] en [ʃ] (palatalisation) devant la voyelle ouverte [a], typique de l'ancien français.",
+        "form": "[chantar]",
+        "period": {
+          "end": 1199,
+          "start": 1100
+        },
+        "step": 2,
+        "form_raw": "[chantar]"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "Maintien de [a] et [t] sans changement phonétique majeur, avec éventuelle désaccentuation de la syllabe finale.",
+        "form": "[chantar]",
+        "period": {
+          "end": 1499,
+          "start": 1400
+        },
+        "step": 3,
+        "form_raw": "[chantar]"
+      },
+      {
+        "date": "XVIIe s.",
+        "explanation": "Désaccentuation de la syllabe finale et évolutions diacritiques : [a] → [ɑ̃] (nasalisation), [r] → [ʁ] (dégagement de l'apostrophe).",
+        "form": "[šã́te̥r]",
+        "period": {
+          "end": 1699,
+          "start": 1600
+        },
+        "step": 4,
+        "form_raw": "[ʃɑ̃tər]"
+      }
+    ],
+    "accent_justification": "L'accent tonique en latin sur la première syllabe (kantā́rĕ) est justifié par la règle des accords en -are, où le ton tombe sur la syllabe médiane ou finale. Ici, la syllabe finale (-rĕ) est accentuée car le radical (cant-) est court et le suffixe -are est long.",
+    "final_form": "[šã́te̥r]",
+    "latin_form_raw": "[kantā́rĕ]",
+    "final_form_raw": "[ʃɑ̃tər]"
+  },
+  {
+    "id": "2017_externe_phon_a",
+    "accent_justification": "L'accent tonique en latin sur la syllabe penultième (« -ātĕ ») est typique des mots en -ātum, où la quantité de la voyelle longue est marquée par l'accent.",
+    "final_form": "[bonté]",
+    "latin_form": "[bŏnĭtā́tĕ]",
+    "steps": [
+      {
+        "date": "XIe-XIIe s.",
+        "explanation": "Perte du suffixe -te (ablatif singulier) en ancien français, conservation de la quantité de la voyelle « -ā ».",
+        "form": "[bŏnĭtā]",
+        "period": {
+          "end": 1200,
+          "start": 1000
+        },
+        "step": 1,
+        "form_raw": "[bŏnĭtā]"
+      },
+      {
+        "date": "XIIIe s.",
+        "explanation": "Réduction de la voyelle longue « ā » en « ā » (quantité courte) et déplacement de l'accent sur la syllabe antépénultième (« -îtă »).",
+        "form": "[bŏnîtă]",
+        "period": {
+          "end": 1300,
+          "start": 1200
+        },
+        "step": 2,
+        "form_raw": "[bŏnîtă]"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "Diphthongisation de « -îtă » en « -ōtă » (rapprochement de la voyelle et du « t »).",
+        "form": "[bŏnōtă]",
+        "period": {
+          "end": 1500,
+          "start": 1400
+        },
+        "step": 3,
+        "form_raw": "[bŏnōtă]"
+      },
+      {
+        "date": "XVIe s.",
+        "explanation": "Perte de la voyelle finale « -ă » et déplacement de l'accent sur la première syllabe (« -onté »), avec évolutions de la voyelle « -ō » en « -o ».",
+        "form": "[bonté]",
+        "period": {
+          "end": 1600,
+          "start": 1500
+        },
+        "step": 4,
+        "form_raw": "[bonté]"
+      }
+    ],
+    "latin_form_raw": "[bŏnĭtā́tĕ]",
+    "final_form_raw": "[bonté]"
+  },
+  {
+    "id": "2018_externe_phon_a",
+    "final_form": "[pǫ̃́]",
+    "latin_form": "[púṅnōs]",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Perte du suffixe -os en accusatif pluriel (pugnōs → pugnō). La syllabe finale -ōs se réduit à -ō.",
+        "form": "[púṅnō]",
+        "period": {
+          "end": 999,
+          "start": 800
+        },
+        "step": 1,
+        "form_raw": "[púṅnō]"
+      },
+      {
+        "date": "Xe s.",
+        "explanation": "Changement de la voyelle « u » en « ū » (quantité cachée) et évolution de la syllabe « ūn » en « ūn » (consonne nasale persistante).",
+        "form": "[pūṅō]",
+        "period": {
+          "end": 1099,
+          "start": 900
+        },
+        "step": 2,
+        "form_raw": "[pūṅō]"
+      },
+      {
+        "date": "XIe s.",
+        "explanation": "Nasalisation de la voyelle finale (-ō → -ɔ̃) sous l'effet de la consonne nasale « n » (muta cum liquida). La voyelle « ū » s'efface en « o » par rapprochement vocalique.",
+        "form": "[pǫ̃́]",
+        "period": {
+          "end": 1199,
+          "start": 1000
+        },
+        "step": 3,
+        "form_raw": "[pɔ̃]"
+      }
+    ],
+    "accent_justification": "Accent initial sur la première syllabe en latin (púṅnōs) pour les noms masculins en -us, conformément aux règles de stress latines.",
+    "latin_form_raw": "[púṅnōs]",
+    "final_form_raw": "[pɔ̃]"
+  },
+  {
+    "id": "2019_externe_phon_a",
+    "final_form": "[rę́]",
+    "latin_form": "[rḗgĕm]",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Perte du final -m (mutatio cum liquida: -m est un liquide et est supprimé en ancien français).",
+        "form": "[rḗgē]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 1,
+        "form_raw": "[rḗgē]"
+      },
+      {
+        "date": "XIe-XIIIe s.",
+        "explanation": "Courte quantité de la voyelle /e/ (la longue /ē/ devient courte en ancien français, cf. rēg vs. rēgē).",
+        "form": "[rēg]",
+        "period": {
+          "end": 1299,
+          "start": 1000
+        },
+        "step": 2,
+        "form_raw": "[rēg]"
+      },
+      {
+        "date": "XVIe s.",
+        "explanation": "Évolution de /e/ en /ɛ/ (ouverture de la voyelle en français moderne).",
+        "form": "[rę́]",
+        "period": {
+          "end": 1599,
+          "start": 1500
+        },
+        "step": 3,
+        "form_raw": "[rɛ]"
+      }
+    ],
+    "accent_justification": "L'accent tonique sur la première syllabe (rḗgĕm) reflète la règle latine de stress initial pour les noms masculins en -em, accusatif singulier de rex.",
+    "latin_form_raw": "[rḗgĕm]",
+    "final_form_raw": "[rɛ]"
+  },
+  {
+    "id": "2020_externe_phon_a",
+    "latin_form": "[pekkā́tōs]",
+    "steps": [
+      {
+        "date": "VIIe-VIIIe s.",
+        "explanation": "La fin -atos du participe passif devient -az en ancien français (perte du 't' et évolution de l'« o » en « a »).",
+        "form": "[pekkāz]",
+        "period": {
+          "end": 800,
+          "start": 500
+        },
+        "step": 1,
+        "form_raw": "[pekkāz]"
+      },
+      {
+        "date": "XIIe-XIIIe s.",
+        "explanation": "La voyelle « a » de la première syllabe s'assouplit en « e » (chute de la quantité longue).",
+        "form": "[pekkēz]",
+        "period": {
+          "end": 1300,
+          "start": 1100
+        },
+        "step": 2,
+        "form_raw": "[pekkēz]"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "Le cluster « kk » latins se déclasse en [ʃ] (ch), et le « z » persiste comme marque de plural.",
+        "form": "[pešẹ́z]",
+        "period": {
+          "end": 1499,
+          "start": 1400
+        },
+        "step": 3,
+        "form_raw": "[peʃez]"
+      },
+      {
+        "date": "XVIe s.",
+        "explanation": "Le « z » du plural devient « s » en français moderne, mais la forme « pechiez » persiste comme variante archaïque.",
+        "form": "[peší]",
+        "period": {
+          "end": 1599,
+          "start": 1500
+        },
+        "step": 4,
+        "form_raw": "[peʃi]"
+      }
+    ],
+    "accent_justification": "L'accent tonique en latin sur la première syllabe (pekkā́tōs) est justifié par la règle de l'accentuation latine sur les voyelles longues. La syllabe 'pekkā' contient une voyelle longue 'ā', ce qui explique la position de l'accent.",
+    "final_form": "[peší]",
+    "latin_form_raw": "[pekkā́tōs]",
+    "final_form_raw": "[peʃi]"
+  },
+  {
+    "id": "2021_externe_phon_a",
+    "accent_justification": "L'accent tonique se trouve sur la première syllabe en latin, conformément à la règle de l'accentuation sur la syllabe penultième, modifiée ici par la présence de la terminaison -erem qui déplace l'accent.",
+    "final_form": "[sã́dR]",
+    "latin_form": "[kĭ́nĕrĕm]",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Perte de la terminaison -em (mutatio cum liquida) et nasalisation de la voyelle finale (-ĕm → -ɛ̃) sous l'influence du suffixe -erem.",
+        "form": "[ki̯nę̃́d]",
+        "period": {
+          "end": 699,
+          "start": 500
+        },
+        "step": 1,
+        "form_raw": "[kɪ̯nɛ̃d]"
+      },
+      {
+        "date": "XIIe s.",
+        "explanation": "Palatalisation du /k/ en /s/ (évolution du /k/ en /s/ en ancien français) et perte de la voyelle /i/.",
+        "form": "[si̯nę̃́d]",
+        "period": {
+          "end": 1199,
+          "start": 1100
+        },
+        "step": 2,
+        "form_raw": "[sɪ̯nɛ̃d]"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "Évolution de la voyelle /ɛ̃/ en /ɑ̃/ (mutation de la voyelle) et substitution du /d/ par /ʁ/ (évolution des consonnes finales).",
+        "form": "[sã́dR]",
+        "period": {
+          "end": 1499,
+          "start": 1400
+        },
+        "step": 3,
+        "form_raw": "[sɑ̃dʁ]"
+      }
+    ],
+    "latin_form_raw": "[kĭ́nĕrĕm]",
+    "final_form_raw": "[sɑ̃dʁ]"
+  },
+  {
+    "id": "2022_externe_phon_a",
+    "accent_justification": "L'accent tonique sur la syllabe [ō] s'explique par la règle des longues voyelles suivies de consonnes liquides ou nasales, qui accentuent la syllabe précédente.",
+    "final_form": "[męyǫ́]",
+    "latin_form": "[mĕlĭṓrĕm]",
+    "steps": [
+      {
+        "date": "XIe s.",
+        "explanation": "Perte du suffixe -em (accusatif singulier) et réduction de [ĭ] à [ō] sous l'effet de la liaison consonantique.",
+        "form": "[mĕlĭōr]",
+        "period": {
+          "end": 1099,
+          "start": 1000
+        },
+        "step": 1,
+        "form_raw": "[mĕlĭōr]"
+      },
+      {
+        "date": "XIIe s.",
+        "explanation": "Montant de [ō] à [ɛ] sous l'influence du [r], et évolutions de [ĭ] à [ɛ] par rapprochement vocalique.",
+        "form": "[męlę́r]",
+        "period": {
+          "end": 1199,
+          "start": 1100
+        },
+        "step": 2,
+        "form_raw": "[mɛlɛr]"
+      },
+      {
+        "date": "XIVe s.",
+        "explanation": "Perte de la voyelle [ɛ] entre [m] et [r], et évolutions de [ĭ] à [ɔ] par effacement de la syllabe médiane.",
+        "form": "[męlǫ́r]",
+        "period": {
+          "end": 1399,
+          "start": 1300
+        },
+        "step": 3,
+        "form_raw": "[mɛlɔr]"
+      },
+      {
+        "date": "XVIe s.",
+        "explanation": "Montant de [ɔ] à [jɔ] sous l'effet de l'apocope et de la rondeur labiale, aboutissant à la forme moderne.",
+        "form": "[męyǫ́]",
+        "period": {
+          "end": 1599,
+          "start": 1500
+        },
+        "step": 4,
+        "form_raw": "[mɛjɔ]"
+      }
+    ],
+    "latin_form_raw": "[mĕlĭṓrĕm]",
+    "final_form_raw": "[mɛjɔ]"
+  },
+  {
+    "id": "2023_externe_phon_a",
+    "accent_justification": "L'accent tonique en latin tombe sur la syllabe penultième, ici la syllabe « li », donc l'accent sur le « i ».",
+    "final_form": "[šaú]",
+    "latin_form": "[kālī́dŭm]",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Transcription latine avec quantités et accent selon la norme latine.",
+        "form": "[kālī́dŭm]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 1,
+        "form_raw": "[kālī́dŭm]"
+      },
+      {
+        "date": "XIe-XIIe s.",
+        "explanation": "Mutation « muta cum liquida » : le « l » est remplacé par un « ch », et la syllabe « li » devient « chī ».",
+        "form": "[kāchīdŭm]",
+        "period": {
+          "end": 1199,
+          "start": 1000
+        },
+        "step": 2,
+        "form_raw": "[kāchīdŭm]"
+      },
+      {
+        "date": "XIIIe s.",
+        "explanation": "Évolution du « d » en « ō » (diphtongue) et suppression du « d » en ancien français.",
+        "form": "[kāchōd]",
+        "period": {
+          "end": 1299,
+          "start": 1200
+        },
+        "step": 3,
+        "form_raw": "[kāchōd]"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "Perte du « k » et évolution du « chō » en « ʃaʊ » (prononciation moderne).",
+        "form": "[šaú]",
+        "period": {
+          "end": 1499,
+          "start": 1400
+        },
+        "step": 4,
+        "form_raw": "[ʃaʊ]"
+      }
+    ],
+    "latin_form_raw": "[kālī́dŭm]",
+    "final_form_raw": "[ʃaʊ]"
+  }
+]

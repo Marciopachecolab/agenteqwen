@@ -1,0 +1,10 @@
+{
+  "name": "agent_team",
+  "based_on": "agent/agent_stepwise",
+  "change": "the code still goes century by century, but each century is worked on by three agents with one question each: a selector (which rule applies next?), a reviewer (do this one rule's conditions fit the word?) and a writer (the new form, in a loop with check_step); the selector and the reviewer also get facts about the word computed by the code (agent_team.py, tools/facts.py)",
+  "output": "agent",
+  "provider": "kaggle",
+  "prompt": "v4",
+  "agent": "team",
+  "convert_ipa": true
+}

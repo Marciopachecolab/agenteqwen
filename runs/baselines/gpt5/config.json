@@ -1,0 +1,10 @@
+{
+  "name": "gpt5",
+  "output": "baselines",
+  "provider": "azure",
+  "prompt": "v1",
+  "model": "gpt-5",
+  "sleep": 1,
+  "extra": {},
+  "last_run": "2026-12-01T15:08:53+00:00"
+}

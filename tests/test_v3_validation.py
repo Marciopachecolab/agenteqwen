@@ -1,0 +1,75 @@
+"""Known V3 validation regressions and conservative condition handling."""
+
+import unittest
+
+from src.tools import check_v3
+
+
+class V3ValidationTests(unittest.TestCase):
+    def test_sonorisation_cannot_insert_an_unrelated_b(self):
+        result = check_v3.check_step("[káta]", "[kábta]", "sonorisation")
+        self.assertFalse(result["ok"])
+
+    def test_sonorisation_cannot_delete_p_without_a_replacement(self):
+        result = check_v3.check_step("[ápata]", "[áata]", "sonorisation")
+        self.assertFalse(result["ok"])
+
+    def test_simple_substitutions_cannot_be_only_insertions_or_deletions(self):
+        cases = [
+            ("assourd", "[káta]", "[kápta]"),
+            ("assourd", "[kábta]", "[káta]"),
+            ("spir_d", "[káta]", "[káδta]"),
+            ("spir_d", "[kádta]", "[káta]"),
+        ]
+        for rule_id, before, after in cases:
+            with self.subTest(rule=rule_id, before=before):
+                self.assertFalse(check_v3.check_step(before, after, rule_id)["ok"])
+
+    def test_initial_k_is_not_intervocalic_sonorisation(self):
+        result = check_v3.check_step("[káta]", "[gáta]", "sonorisation")
+        self.assertFalse(result["ok"])
+        self.assertEqual(result["condition_status"], "violated")
+
+    def test_accent_on_a_consonant_is_not_valid_notation(self):
+        self.assertTrue(check_v3.check_notation("[ḱata]"))
+
+    def test_prose_words_in_change_are_not_accepted_as_sounds(self):
+        cases = [
+            ("ae_oe", "[k\u00e1el\u016dm]", "[k\u00f3l\u016dm]"),
+            ("prothese", "[sp\u00e1ta]", "[ssp\u00e1ta]"),
+            ("nasal_e_ouv", "[b\u1eb9\u0303\u0301n]", "[\u00e3\u1eb9\u0303\u0301n]"),
+        ]
+        for rule_id, before, after in cases:
+            with self.subTest(rule=rule_id):
+                self.assertFalse(check_v3.check_step(before, after, rule_id)["ok"])
+
+    def test_rules_with_prose_still_accept_their_real_changes(self):
+        cases = [
+            ("ae_oe", "[k\u00e1el\u016dm]", "[k\u0119\u0301l\u016dm]"),
+            ("prothese", "[sp\u00e1ta]", "[\u012dsp\u00e1ta]"),
+            ("nasal_e_ouv", "[b\u1eb9\u0303\u0301n]", "[b\u0119\u0303\u0301n]"),
+        ]
+        for rule_id, before, after in cases:
+            with self.subTest(rule=rule_id):
+                self.assertTrue(check_v3.check_step(before, after, rule_id)["ok"])
+
+    def test_unknown_conditions_do_not_block_a_possible_step(self):
+        result = check_v3.check_step("[kópĭta]", "[kópta]", "syncope_pen")
+        self.assertTrue(result["ok"])
+        self.assertEqual(result["condition_status"], "unknown")
+        self.assertTrue(result["warnings"])
+
+    def test_legitimate_insertions_and_deletions_remain_possible(self):
+        examples = [
+            ("diph_fr_a", "[pará]", "[paráę]"),
+            ("syncope_pen", "[kópĭta]", "[kópta]"),
+            ("sonorisation", "[ápata]", "[ábata]"),
+            ("prothese", "[spáta]", "[ĭspáta]"),
+        ]
+        for rule_id, before, after in examples:
+            with self.subTest(rule=rule_id):
+                self.assertTrue(check_v3.check_step(before, after, rule_id)["ok"])
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,9 @@
+{
+  "name": "qwen27b_prompt-english",
+  "based_on": "simple_model/qwen27b_ipa-conversion",
+  "change": "instructions in English instead of French",
+  "output": "simple_model",
+  "provider": "groq",
+  "prompt": "v1-en",
+  "convert_ipa": true
+}

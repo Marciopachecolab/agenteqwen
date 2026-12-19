@@ -1,0 +1,13 @@
+{
+  "name": "agent_team_conditions",
+  "based_on": "agent/agent_team_filter",
+  "change": "the reviewer must check at least one condition before it decides (in agent_team_filter it could leave the list empty, and then refused good rules); if the list is still empty, it is asked again",
+  "output": "agent",
+  "provider": "kaggle",
+  "prompt": "v4",
+  "agent": "team",
+  "convert_ipa": true,
+  "filter_rules": true,
+  "thinking": ["writer"],
+  "force_conditions": true
+}

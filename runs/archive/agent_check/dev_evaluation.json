@@ -1,0 +1,165 @@
+{
+  "run": {
+    "name": "agent_check",
+    "based_on": "agent/agent_period",
+    "change": "tool check_step added: checks each step (notation, what changed, agreement with the rule's change field); the prompt asks to check each step before keeping it (prompt react-check)",
+    "output": "agent",
+    "provider": "kaggle",
+    "prompt": "react-check",
+    "agent": true,
+    "tools": [
+      "latin_form",
+      "rules_in_period",
+      "check_step"
+    ],
+    "max_turns": 30,
+    "convert_ipa": true,
+    "model": "qwen3:8b",
+    "sleep": 0,
+    "extra": {},
+    "last_run": "2026-12-15T17:29:35+00:00"
+  },
+  "split": "dev",
+  "run_number": 1,
+  "summary": {
+    "entries_scored": 1,
+    "entries_total": 8,
+    "no_prediction": [
+      "2017_externe_phon_a",
+      "2018_externe_phon_a",
+      "2019_externe_phon_a",
+      "2020_externe_phon_a",
+      "2021_externe_phon_a",
+      "2022_externe_phon_a",
+      "2023_externe_phon_a"
+    ],
+    "latin_form_correct": 1,
+    "final_form_correct": 0,
+    "exact_recall": 0.0,
+    "exact_precision": 0.0,
+    "recall": 0.0,
+    "precision": 0.0,
+    "order": null,
+    "date_accuracy": null,
+    "etymon_score": 1.0,
+    "transformation_score": 0.0,
+    "tag_counts": {
+      "stress": 4,
+      "missing_chars": 4,
+      "substituted_chars": 1
+    }
+  },
+  "entries": [
+    {
+      "id": "2016_externe_phon_a",
+      "word": "cantare > chanter",
+      "latin_form": {
+        "jury": "[kantáre]",
+        "model": "[kantā́rĕ]"
+      },
+      "jury_steps": [
+        "[kantáre]",
+        "[k̮antáre]",
+        "[t̮antáre]",
+        "[t͜šantáre]",
+        "[t͜šantáęre]",
+        "[t͜šantę̄́re]",
+        "[tšantę̄́re]",
+        "[tšantę̄́r]",
+        "[tšãntę̄́r]",
+        "[tšãntẹ̄́r]",
+        "[šãntẹ́r]",
+        "[šãntẹ́]",
+        "[šãtẹ́]"
+      ],
+      "etymon": {
+        "score": 1.0,
+        "deductions": [],
+        "warnings": [],
+        "segmental_edits": 0,
+        "stress_ok": true,
+        "has_brackets": true,
+        "has_ipa": false,
+        "tags": []
+      },
+      "transformations": {
+        "score": 0.0,
+        "base_score": 0.0,
+        "recall": 0.0,
+        "order": 0.0,
+        "precision": 0.0,
+        "final_form": 0.0,
+        "deductions": [],
+        "warnings": [],
+        "exact_recall": 0.0,
+        "exact_precision": 0.0,
+        "date_accuracy": null,
+        "steps": [
+          {
+            "step": 1,
+            "form": "[kantār]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[kantáre]",
+            "tags": [
+              "stress",
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 2,
+            "form": "[kantā]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[kantáre]",
+            "tags": [
+              "stress",
+              "missing_chars:2"
+            ]
+          },
+          {
+            "step": 3,
+            "form": "[kant̥e]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[kantáre]",
+            "tags": [
+              "stress",
+              "substituted_chars:1",
+              "missing_chars:2"
+            ]
+          },
+          {
+            "step": 4,
+            "form": "[šã́t]",
+            "status": "wrong",
+            "gold_step": 13,
+            "gold_form": "[šãtẹ́]",
+            "tags": [
+              "stress",
+              "missing_chars:1"
+            ]
+          }
+        ],
+        "missing_gold_steps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "original_forms": {
+        "[šã́t]": "[ʃɑ̃t]"
+      }
+    }
+  ]
+}

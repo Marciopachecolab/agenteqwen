@@ -1,0 +1,17 @@
+# pixi environments
+.pixi/*
+!.pixi/config.toml
+data/raw
+__pycache__/
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+HANDOFF.md
+.env
+
+# LaTeX build output
+report/build/
+
+# kept local only
+report/
+.vscode/

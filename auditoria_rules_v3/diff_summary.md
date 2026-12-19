@@ -1,0 +1,559 @@
+# Diff summary — rules.csv -> rules_v3.csv (Fase F)
+
+Gerado por `auditoria_rules_v3/audit_rules.py`. Apenas correcoes decididas; nenhum id removido/adicionado; cabecalhos identicos.
+
+Regras alteradas: 66/113
+## `amuis_n_s`
+- `change`
+  - antes: `ns > s ; nf > f`
+  - depois: `ns > s`
+- `conditions`
+  - antes: `n devant s ou f; maintenu par analogie dans les préfixes in-, con-, com-`
+  - depois: `n devant s; maintenu par analogie dans les préfixes in-, con-, com-`
+- `to_check`
+  - antes: `date_start approximative ('époque archaïque')`
+  - depois: `nf > f supprime (sans source Léonard); date_start approximative ('époque archaïque')`
+
+## `hiatus_accent`
+- `change`
+  - antes: `í/ é tonique en hiatus des proparoxytons: l'accent passe sur la voyelle suivante`
+  - depois: `íV > yV́ ; éV > yV́`
+- `conditions`
+  - antes: `proparoxyton dont la voyelle tonique est ĭ/ĕ en hiatus (muliere > mulyére)`
+  - depois: `proparoxyton dont la voyelle tonique est ĭ/ĕ en hiatus (muliere > mulyére); paroxyton: pas de déplacement (VÍA > voie)`
+- `after`
+  - antes: `hiatus_y_w`
+  - depois: ``
+
+## `b_w_spirant`
+- `change`
+  - antes: `b > β ; w > β`
+  - depois: `V + b > V + β ; V + w > V + β ; V + br > V + βr ; V + wr > V + βr`
+- `conditions`
+  - antes: `b et w intervocaliques (aussi dans les groupes br, wr)`
+  - depois: `b intervocalique (jamais initiale); w intervocalique; aussi dans les groupes br, wr`
+
+## `w_init_beta`
+- `conditions`
+  - antes: `w initial`
+  - depois: `w initial uniquement (b/w latin)`
+- `example`
+  - antes: ``
+  - depois: `videre: [wídere] > [βídere]`
+- `example_source`
+  - antes: `none`
+  - depois: `leonard`
+- `to_check`
+  - antes: `Straka: 'tend à passer'; pas d'exemple lu`
+  - depois: `Straka: 'tend à passer'`
+
+## `dy_gy`
+- `conditions`
+  - antes: `d ou g devant yod`
+  - depois: `dy/gy intervocaliques > yy (Ier s.); dy fort: yy > d̦ž (IIIe s.); gy fort non documenté`
+
+## `kt_ps`
+- `conditions`
+  - antes: `géminées: maintien, renouvellement, création (groupes consonantiques intérieurs)`
+  - depois: `kty > tty (voie forte, IIe s.); ps > ss sans source Léonard (Straka seul)`
+
+## `boulev_quant`
+- `change`
+  - antes: `V́ libre > V̄́ (allongement) ; autres voyelles brèves`
+  - depois: `V́ libre > V̄́`
+
+## `boulev_voc_e_o`
+- `date_end`
+  - antes: `199`
+  - depois: `499`
+- `date_label`
+  - antes: `IIe s.`
+  - depois: `IIe s. ; ā, ă > a IIe–Ve s.`
+
+## `au_monoph`
+- `change`
+  - antes: `au̯ > ǫ`
+  - depois: `au̯ > aǫ > âǫ > ǫ́`
+- `conditions`
+  - antes: `diphtongue au̯ (latine ou romane), toutes positions`
+  - depois: `diphtongue au̯ latine ou romane, toutes positions; non issue de ł (XVIe s.)`
+- `date_label`
+  - antes: `milieu et 2e moitié du Ve s.`
+  - depois: `fin Ve s.`
+- `to_check`
+  - antes: `Léonard: au̯ > aǫ > ǫ (étape intermédiaire)`
+  - depois: ``
+
+## `syncope_pret`
+- `change`
+  - antes: `V > Ø (a > ẹ > e̥ maintenu)`
+  - depois: `V > Ø ; V > ẹ`
+- `conditions`
+  - antes: `voyelle prétonique interne (contrefinale) autre que a, en syllabe ouverte; en syllabe fermée elle passe à ẹ; a s'affaiblit en ẹ (VIIe s.) puis e̥`
+  - depois: `voyelle prétonique interne (contrefinale): syllabe libre Ø (a > ẹ > ə VIIe s.); syllabe entravée > ẹ (a maintenu); deux prétoniques: la 1ère Ø, la 2nde maintenue (sauf 1ère = a)`
+- `date_label`
+  - antes: `entre le IIIe et le Ve s.`
+  - depois: `IIIe–Ve s. (a libre > ẹ > ə VIIe s.)`
+- `to_check`
+  - antes: `datation relative: avant ou après la sonorisation (fin IVe) selon que la sourde se sonorise ou non`
+  - depois: ``
+
+## `epenthese`
+- `conditions`
+  - antes: `contact de deux consonnes après amuïssement d'une voyelle pénultième ou prétonique`
+  - depois: `contact de deux consonnes après amuïssement d'une voyelle pénultième ou prétonique interne`
+
+## `init_fermeture`
+- `date_start`
+  - antes: `300`
+  - depois: `350`
+
+## `velar_l`
+- `conditions`
+  - antes: `l devant consonne (antéconsonantique)`
+  - depois: `l devant consonne (antéconsonantique), primaire ou secondaire après syncope/apocope`
+- `date_end`
+  - antes: `299`
+  - depois: `899`
+- `date_label`
+  - antes: `IIIe s. (l antéconsonantique primaire); sinon dès que l touche une consonne`
+  - depois: `IIIe s. (primaire) ; secondaire dès le contact jusqu'au IXe s.`
+- `example`
+  - antes: ``
+  - depois: `alba: [álba] > [áłba] (IIIe s.)`
+- `example_source`
+  - antes: `none`
+  - depois: `leonard`
+
+## `diph_cond_e`
+- `change`
+  - antes: `ę́ + y, l̮, n̮ > ę́ę > íę`
+  - depois: `ę́ > ę́ę̯ > íę̯`
+- `conditions`
+  - antes: `ę ouvert tonique entravé par yod, l̮ ou n̮`
+  - depois: `ę ouvert tonique entravé par yod, l̮ ou n̮: + y tritongue íę̯ + i̯ > í (VIIe/IXe); + l̮/n̮ sans yod de transition, évolution romane régulière`
+- `to_check`
+  - antes: `idem pour ǫ (L p.48, non lu)`
+  - depois: `diph_cond_o absente: règle ǫ́ + y/l̮/n̮ (IVe²) à créer — lacune V3`
+
+## `palat_ty`
+- `conditions`
+  - antes: `t devant yod en position forte; intervocalique: + yod de transition et sonorisation`
+  - depois: `t devant yod en position forte, y compris kty > tty; intervocalique: + yod de transition et sonorisation`
+
+## `palat_ly`
+- `conditions`
+  - antes: `l devant yod`
+  - depois: `l devant yod; sans yod de transition (Francien); pas de dépalatalisation au VIIe s.`
+
+## `palat_sy`
+- `conditions`
+  - antes: `s devant yod`
+  - depois: `s simple devant yod (ss + y: pas de sonorisation, i̯s au VIIe s.)`
+
+## `palat_ngn`
+- `change`
+  - antes: `ṅn > n̮n̮ (+ yod de transition)`
+  - depois: `ṅn > n̮n̮`
+- `conditions`
+  - antes: `groupe ṅn (graphie gn)`
+  - depois: `groupe ṅn (graphie gn): intervocalique [ɲ]; implosif i̯n̮ au VIIe s. (voir depal)`
+
+## `yod_transition`
+- `conditions`
+  - antes: `consonne palatalisée intervocalique (k̮/t̮, s̮, n̮n̮...); pas après consonne; pas devant l̮, n̮ simples selon Léonard`
+  - depois: `consonne palatalisée intervocalique (k̮/t̮ de k + e,i et t + y, s̮, ss̮, r̮); jamais devant l̮, n̮ simples intervocaliques; n̮ implosif seulement au VIIe s.`
+
+## `dental_ke`
+- `conditions`
+  - antes: `k̮ issu de k + e, i (ou + y)`
+  - depois: `k̮ issu de k + e, i (branche + y: voir palat_ky, IIe s.)`
+
+## `assib_ke`
+- `date_label`
+  - antes: `IIIe s.`
+  - depois: `IIe s. (y) ; IIIe s. (e,i)`
+
+## `palat_ke_interv`
+- `after`
+  - antes: ``
+  - depois: `yod_transition`
+
+## `y_init`
+- `conditions`
+  - antes: `yod initial (graphie i/j)`
+  - depois: `yod initial (graphie i/j); aussi yy issu de dy fort (initial ou post-consonantique)`
+
+## `beta_v`
+- `conditions`
+  - antes: `β entre voyelles palatales ou devant r (br, wr)`
+  - depois: `β devant voyelle palatale, en initiale, ou βr; exception -ávi > Ø; branche Φ > β: IVe².`
+
+## `beta_amuis`
+- `conditions`
+  - antes: `β au contact d'une voyelle vélaire (o, u)`
+  - depois: `β au contact d'une voyelle vélaire; branche Φ > β: IVe².`
+- `date_start`
+  - antes: `250`
+  - depois: `200`
+- `date_end`
+  - antes: `349`
+  - depois: `299`
+- `date_label`
+  - antes: `fin IIIe-début IVe s.`
+  - depois: `IIIe s.`
+
+## `kg_preconson`
+- `change`
+  - antes: `k, g > y`
+  - depois: `ks > ys ; kt > yt`
+- `conditions`
+  - antes: `k ou g devant consonne`
+  - depois: `k implosif devant s ou t seulement (kr/gr: autre phénomène)`
+- `date_start`
+  - antes: `250`
+  - depois: `200`
+- `date_end`
+  - antes: `349`
+  - depois: `299`
+- `date_label`
+  - antes: `fin IIIe-début IVe s.`
+  - depois: `IIIe s.`
+- `to_check`
+  - antes: `Léonard (ch.11) traite k+t et k+s séparément: dates à vérifier p.170`
+  - depois: ``
+
+## `sonorisation`
+- `change`
+  - antes: `p > b ; t > d ; k > g ; f > β ; s > z`
+  - depois: `V + p > V + b ; V + t > V + d ; V + k > V + g ; V + f > V + β ; V + s > V + z ; V + kw > V + gw ; y + t͜s > y + d͜z ; y + t͜š > y + d͜ž`
+- `conditions`
+  - antes: `consonne sourde intervocalique (aussi devant r); aussi les affriquées après yod de transition (yt͜s > yd͜z)`
+  - depois: `consonne sourde entre voyelles (aussi devant r); aussi les affriquées après yod de transition (yt͜s > yd͜z, yt͜š > ydž)`
+
+## `g_ou_amuis`
+- `change`
+  - antes: `g (< k) > Ø`
+  - depois: `g > γ > Ø`
+- `conditions`
+  - antes: `g issu de k intervocalique devant o, u`
+  - depois: `g (< k) intervocalique devant o, u, ou après o, u devant a`
+
+## `g_a_y`
+- `change`
+  - antes: `g (< k) > y`
+  - depois: `g > γ > y`
+- `conditions`
+  - antes: `après a, e, i et devant a (k intervocalique sonorisé)`
+  - depois: `après a, e, i et devant a (k intervocalique sonorisé); jamais après o, u (blocage vélaire, voir g_ou_amuis)`
+
+## `palat_ka`
+- `conditions`
+  - antes: `k devant a, en position forte (initiale ou après consonne); k implosif ne se palatalise pas`
+  - depois: `k devant a, en position forte (initiale ou après consonne); k implosif ne se palatalise pas; issu de syncope < IVe² (k fort); syncope > IVe²: k > g, voir palat_ga`
+
+## `palat_ga`
+- `conditions`
+  - antes: `g devant a, en position forte`
+  - depois: `g devant a, en position forte; aussi k sonorisé (IVe²) suivi de syncope tardive (manger)`
+- `after`
+  - antes: ``
+  - depois: `sonorisation`
+
+## `diph_fr_a`
+- `change`
+  - antes: `á > áa > áę`
+  - depois: `á > áę`
+- `date_label`
+  - antes: `VIe s.`
+  - depois: `VIe s. (diphtongaison supposée)`
+
+## `diph_fr_o`
+- `change`
+  - antes: `ọ́ > ọ́ọ > ọ́u̯`
+  - depois: `ọ́ > ọ́u̯`
+
+## `bartsch_1`
+- `change`
+  - antes: `á > ẹ́ > íẹ`
+  - depois: `á > ẹ́ > íę̯`
+- `conditions`
+  - antes: `a tonique libre précédé d'une consonne palatale: fermeture de á en ẹ́ sous l'influence de la palatale, puis diphtongaison en íẹ (Léonard retient cette explication; autre explication: á > áę > íaę > íẹ)`
+  - depois: `a tonique libre précédé d'une consonne palatale (entravé: maintenu); réduction yẹ́ > ẹ́ XIIIe s. après l̦, n̦, š, ž ou par analogie`
+- `date_end`
+  - antes: `599`
+  - depois: `499`
+- `date_label`
+  - antes: `2e moitié du Ve s. (Léonard p.51-52: Ve-VIe s.)`
+  - depois: `Ve s.²`
+- `after`
+  - antes: `palat_ka`
+  - depois: ``
+
+## `a_init_palat`
+- `date_end`
+  - antes: `599`
+  - depois: `1099`
+- `date_label`
+  - antes: `VIe s.`
+  - depois: `VIe s. (> e̥ XIe s.)`
+- `after`
+  - antes: `palat_ka`
+  - depois: ``
+- `example`
+  - antes: `caballos: [t͜šaβállos] > [t͜šẹβállos]`
+  - depois: `caballos: [tšavállos] > [tšẹvállos] (VIe s.)`
+- `to_check`
+  - antes: `exemple reconstruit, vérifier la fiche`
+  - depois: ``
+
+## `nasal_prefermeture`
+- `conditions`
+  - antes: `voyelle devant m, n ou n̮`
+  - depois: `ę, ǫ ouvertes, et 2e élément de áę, devant m, n ou n̮`
+- `after`
+  - antes: ``
+  - depois: `boulev_voc_e_o`
+
+## `diph_ie_rappr`
+- `example`
+  - antes: ``
+  - depois: `caelum: [kíęlŭ] > [kíẹlŭ] (VIIe s.)`
+- `example_source`
+  - antes: `none`
+  - depois: `leonard`
+
+## `diph_uo_rappr`
+- `example`
+  - antes: ``
+  - depois: `opera: [úǫpera] > [úọpera] (VIIe s.)`
+- `example_source`
+  - antes: `none`
+  - depois: `leonard`
+
+## `amuis_fin`
+- `conditions`
+  - antes: `voyelle finale atone autre que a. Exceptions (e̥ de soutien): après consonne + l/r, après syncope tardive de la pénultième, après les affriquées dž/tš, après ł + m/n, yy + r, mn`
+  - depois: `voyelle finale atone autre que a. Exceptions (e̥ de soutien): après consonne + l/r; après syncope tardive de la pénultième; après les affriquées dž/tš; après ł + m/n, yy + r, mn; -nt 3e pers. plur.; hiatus précoce incorporé en diphtongue; emprunts germaniques et cultismes`
+
+## `affaib_fin`
+- `change`
+  - antes: `a > e̥ ; (voyelle de soutien) > e̥`
+  - depois: `a > e̥ ; V > e̥`
+
+## `depal`
+- `change`
+  - antes: `t͜š > tš ; t͜s > ts ; d͜ž > dž ; s̮ > s ; n̮ implosif > i̯n`
+  - depois: `t͜š > tš ; t͜s > ts ; d͜ž > dž ; d͜z > dz ; s̮ > s ; z̮ > z ; n̮ implosif > i̯n`
+- `conditions`
+  - antes: `consonnes palatalisées (sauf l̮ et n̮ intervocalique, qui restent palatales)`
+  - depois: `consonnes palatalisées (sauf l̮ et n̮ intervocalique); n̮ implosif: i̯n̮ au VIIe s., n au XIIe s. (voir palat_ngn)`
+
+## `gemin`
+- `date_label`
+  - antes: `VIIe s.`
+  - depois: `VIIe s. (ll après voyelle longue: fin IVe² ; rr: XVIIe s.)`
+
+## `epenth_t`
+- `change`
+  - antes: `n̮s > n̮ts`
+  - depois: `ns > nts ; n̮s > n̮ts`
+- `conditions`
+  - antes: `n̮ + s final`
+  - depois: `n/m + s final après apocope (m > n d'abord)`
+
+## `groupe_3c`
+- `change`
+  - antes: `C1 C2 C3 > C1 C3 ; ttš > tš`
+  - depois: `CCC > CC ; ttš > tš`
+- `conditions`
+  - antes: `groupe de trois consonnes (la médiane s'efface); géminée devant affriquée`
+  - depois: `groupe de trois consonnes (la médiane s'efface), sauf groupes avec s; géminée devant affriquée`
+
+## `coalesc_y`
+- `conditions`
+  - antes: `yod devant consonne ou final se vocalise et forme une diphtongue avec la voyelle précédente`
+  - depois: `yod vocalisé en i̯ devant consonne, en finale ou devant voyelle (tritongues íę̯ + i̯, úǫ̯ + i̯ inclus); date selon l'origine du yod`
+- `date_start`
+  - antes: `800`
+  - depois: `600`
+- `date_label`
+  - antes: `IXe s. (VIIe devant n̮ implosif)`
+  - depois: `VIIe s. (yod voyelle) ; IXe s. (yod consonne)`
+
+## `nasal_diph_2`
+- `change`
+  - antes: `V i̯ + n > V ĩ`
+  - depois: `V i̯ > V ĩ`
+- `conditions`
+  - antes: `second élément d'une diphtongue devant consonne nasale`
+  - depois: `second élément d'une diphtongue devant m, n ou n̦ (Xe s.)`
+- `after`
+  - antes: ``
+  - depois: `nasal_prefermeture`
+
+## `nasal_e`
+- `change`
+  - antes: `ẹ, ę + n/m > ẹ̃, ę̃`
+  - depois: `ẹ + n/m > ẹ̃`
+- `conditions`
+  - antes: `e devant consonne nasale, positions initiale et tonique`
+  - depois: `ẹ (< ę, VIIe s.) devant m, n ou n̮, toutes positions; ə central: jamais nasalisé`
+- `after`
+  - antes: ``
+  - depois: `nasal_prefermeture`
+
+## `nasal_e_ouv`
+- `conditions`
+  - antes: `e nasalisé`
+  - depois: `e nasalisé: syllabe entravée ou initiale > ã (XIe²); syllabe ouverte > ẹ̃ (seigneur)`
+- `source`
+  - antes: `L p.141`
+  - depois: `L ch.6 pp.71-73`
+
+## `nasal_diph_1`
+- `change`
+  - antes: `premier élément de diphtongue + Ṽ > Ṽ`
+  - depois: `áị̯ > á̃ị̯̃ ; ẹ́i̯ > ẹ̃́ĩ̯`
+- `conditions`
+  - antes: `premier élément d'une diphtongue dont le second est déjà nasalisé`
+  - depois: `premier élément de aị̯ / ẹ́i̯ déjà nasalisé (XIe s.); íę̯ / úǫ̯ exclus (í, ú jamais nasalisés)`
+
+## `vocal_l`
+- `conditions`
+  - antes: `l vélaire devant consonne`
+  - depois: `l vélaire devant consonne, y compris secondaire après syncope/apocope (VIIe s.)`
+- `example`
+  - antes: ``
+  - depois: `alba: [áłba] > [áu̯ba] (XIe s.)`
+- `example_source`
+  - antes: `none`
+  - depois: `leonard`
+
+## `oi_ue`
+- `date_start`
+  - antes: `1100`
+  - depois: `1150`
+- `date_label`
+  - antes: `XIIe s.`
+  - depois: `XIIe²`
+
+## `bascule`
+- `change`
+  - antes: `V́V > VV́ (úẹ > uẹ́ ; íẹ > iẹ́ ; ṹẹ̃ > ũẹ̃́)`
+  - depois: `V́V > VV́`
+- `conditions`
+  - antes: `diphtongue dont le second élément est plus ouvert que le premier: l'accent passe sur le second (réduction de la diphtongue)`
+  - depois: `diphtongue à deux éléments dont le second est plus ouvert que le premier: l'accent passe sur le second; hors tritongues íę̯ + i̯ et úǫ̯ + i̯`
+
+## `consonif`
+- `change`
+  - antes: `u > w ; i > y ; ü > ẅ`
+  - depois: `u̯ > w ; i̯ > y ; ü̯ > ẅ`
+
+## `oeu_oe`
+- `date_start`
+  - antes: `1175`
+  - depois: `1200`
+- `date_label`
+  - antes: `fin XIIe-XIIIe s.¹`
+  - depois: `XIIIe¹`
+
+## `ai_e`
+- `conditions`
+  - antes: `diphtongue ai (toutes positions)`
+  - depois: `ai̯ issu de a + y > i̯ (coalescence VIIe/IXe s.), toutes positions; monophtongaison XIIe s.`
+- `after`
+  - antes: ``
+  - depois: `coalesc_y`
+
+## `o_nasal`
+- `conditions`
+  - antes: `o devant consonne nasale`
+  - depois: `ọ fermé devant m, n ou n̮ (libre et entravé)`
+- `date_start`
+  - antes: `1100`
+  - depois: `1150`
+- `date_label`
+  - antes: `XIIe s.`
+  - depois: `XIIe²`
+- `after`
+  - antes: ``
+  - depois: `nasal_prefermeture`
+
+## `we_ouv`
+- `change`
+  - antes: `wẹ́ > wę́ (> wá dans la langue populaire)`
+  - depois: `wẹ́ > wę́`
+- `conditions`
+  - antes: `ẹ après w`
+  - depois: `wẹ́ issu de ẹ́i̯/ọ́i̯ via úẹ (loi, foi)`
+- `after`
+  - antes: `bascule`
+  - depois: `consonif`
+- `example`
+  - antes: ``
+  - depois: `loi: [lwẹ́] > [lwę́] (XIIIe s.)`
+- `example_source`
+  - antes: `none`
+  - depois: `leonard`
+
+## `s_preconson`
+- `date_label`
+  - antes: `XIe s.¹ (devant sonore)`
+  - depois: `XIe¹ (devant sonore) ; XIIe² (devant sourde)`
+
+## `hiatus_e`
+- `change`
+  - antes: `e̥ > Ø (en hiatus) ; ọ en hiatus > w`
+  - depois: `e̥ > Ø ; ọ > w`
+- `conditions`
+  - antes: `voyelle en hiatus après effacement d'une consonne intervocalique`
+  - depois: `e̥ secondaire ou ọ en hiatus après effacement d'une consonne intervocalique; hors a + i (traïtre)`
+
+## `e_central_oe`
+- `conditions`
+  - antes: `e̥ central (final ou initial)`
+  - depois: `e̥ central (final, initial ou interne)`
+
+## `erasme`
+- `change`
+  - antes: `œ > ẹ (certains mots) ; u initial > ọ/ǫ (certains mots)`
+  - depois: `œ > ẹ ; u initial > ọ`
+- `conditions`
+  - antes: `voyelles initiales, 2e moitié du XVIe s.; selon les mots`
+  - depois: `voyelles initiales, 2e moitié du XVIe s., selon les mots; querelle des ouïstes jusqu'au milieu du XVIIe s.`
+
+## `loi_position`
+- `conditions`
+  - antes: `voyelle tonique: fermée en syllabe ouverte (finale), ouverte devant consonne prononcée`
+  - depois: `voyelle tonique moyenne (ẹ, œ̣): fermée en syllabe ouverte/finale, ouverte devant consonne articulée`
+- `date_end`
+  - antes: `1649`
+  - depois: `1799`
+- `date_label`
+  - antes: `XVIe s.²-XVIIe s.¹`
+  - depois: `XVIe²–XVIIe¹ (œ̣) ; XVIIIe s. (ẹ < á)`
+
+## `denasal`
+- `conditions`
+  - antes: `voyelle nasale + consonne nasale`
+  - depois: `voyelle nasale + consonne nasale: explosive/intervocalique = voyelle oralisée, nasale maintenue (cultes in/ün); implosive/finale = nasale amuïe, voyelle nasale maintenue avec allongement`
+
+## `retab_fin`
+- `conditions`
+  - antes: `restitution savante, sauf infinitifs en -er`
+  - depois: `restitution sélective: R en -ir, -oir, -eur et monosyllabes; autres consonnes finales en monosyllabes; jamais en infinitifs -er`
+
+## `oe_final_amuis`
+- `change`
+  - antes: `œ > (ə) > Ø`
+  - depois: `œ > e̥ > Ø`
+
+## `we_wa`
+- `date_start`
+  - antes: `1750`
+  - depois: `1200`
+- `date_label`
+  - antes: `XVIIIe s.²`
+  - depois: `XIIIe s. (populaire) – XVIIIe² (généralisé)`

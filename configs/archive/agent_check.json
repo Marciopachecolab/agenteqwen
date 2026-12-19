@@ -1,0 +1,12 @@
+{
+  "name": "agent_check",
+  "based_on": "agent/agent_period",
+  "change": "tool check_step added: checks each step (notation, what changed, agreement with the rule's change field); the prompt asks to check each step before keeping it (prompt react-check)",
+  "output": "agent",
+  "provider": "kaggle",
+  "prompt": "react-check",
+  "agent": true,
+  "tools": ["latin_form", "rules_in_period", "check_step"],
+  "max_turns": 30,
+  "convert_ipa": true
+}

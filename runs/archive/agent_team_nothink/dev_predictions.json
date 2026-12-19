@@ -1,0 +1,45 @@
+[
+  {
+    "id": "2016_externe_phon_a",
+    "latin_form": "[kantā́rĕ]",
+    "accent_justification": "L'accent tonique tombe sur la syllabe contenant la voyelle longue 'ā' dans la première syllabe, car le radical du verbe est *cant-*, qui est un radical vocalique avec un 'a' long. Dans le latin classique, les verbes en -āre (du type *cantāre*) portent l'accent sur la syllabe contenant la voyelle longue du radical, même si cette syllabe est suivie d'une syllabe muette (comme -ĕ- dans ce cas). Cette règle s'applique également au verbe *cantāre*, qui est un verbe de la première conjugaison, au radical *cant-*, et qui se conjugue comme *cantō, cantāre, cantāvi, cantātum*.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "fin IIIe-début IVe s.",
+        "period": {
+          "start": 250,
+          "end": 299
+        },
+        "form": "[kantā́r̮ĕ]",
+        "explanation": "palatalisation (palat_ry) : La palatalisation du r devant le yod (y) transforme le r en r̮, conformément à la règle palat_ry. Ici, le r est suivi de y, donc il subit la palatalisation.",
+        "form_raw": "[kantā́r̮ĕ]"
+      },
+      {
+        "step": 2,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[k̮antā́r̮ĕ]",
+        "explanation": "palatalisation (palat_ka) : La palatalisation du k devant la voyelle a en position forte transforme le k en k̮, conformément à la règle palat_ka. Ici, le k est en position initiale devant la voyelle a, donc la règle s'applique.",
+        "form_raw": "[k̮antā́r̮ĕ]"
+      },
+      {
+        "step": 3,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[k̮antā́r̮]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : L'amuïssement de la voyelle finale (V > Ø) s'applique ici car la voyelle finale « ĕ » est atone, et le mot se termine par une consonne (r̮), ce qui correspond à l'une des conditions de la règle. La voyelle finale disparaît, laissant une consonne finale muette.",
+        "form_raw": "[k̮antā́r̮]"
+      }
+    ],
+    "final_form": "[k̮antā́r̮]",
+    "latin_form_raw": "[kantā́rĕ]",
+    "final_form_raw": "[k̮antā́r̮]"
+  }
+]

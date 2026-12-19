@@ -1,0 +1,775 @@
+[
+  {
+    "id": "2016_externe_phon_a",
+    "accent_justification": "La syllabe pénultième contenant une voyelle longue (ā) est lourde ; la règle latine place donc l'accent tonique sur la pénultière (can-TA-re).",
+    "final_form": "[šãtẹ́]",
+    "latin_form": "[kantáre]",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Chute des voyelles finales non toniques (apocope) ; le -e final du -re devient /e/ non accentué et tombe, laissant le /r/ en coda syllabique. C'est le premier effet de la déglutination des finales latines.",
+        "form": "[kantár]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 1,
+        "form_raw": "[kanˈtar]"
+      },
+      {
+        "date": "Ve-VIe s.",
+        "explanation": "Palatalisation du groupe /kt/ : le /t/ occusif se palatalise devant la voyelle suivante, produisant l'affriquée sourde /tʃ/ (cf. également actum > écho). Le /k/ initial reste oral car il est précédent et non en position de palatalisation initiale.",
+        "form": "[kantšár]",
+        "period": {
+          "end": 599,
+          "start": 400
+        },
+        "step": 2,
+        "form_raw": "[kanˈtʃar]"
+      },
+      {
+        "date": "VIIe-VIIe s.",
+        "explanation": "Déaffrication (desaffrication) de /tʃ/ → /ʃ/ : la phase occlusive disparaît, laissant la fricative voisée... non, la fricative sourde /ʃ/. C'est l'étape intermédiaire avant la nasalisation ultérieure.",
+        "form": "[kanšár]",
+        "period": {
+          "end": 699,
+          "start": 600
+        },
+        "step": 3,
+        "form_raw": "[kanˈʃar]"
+      },
+      {
+        "date": "VIIIe s.",
+        "explanation": "Nasalisation des voyelles orales devant /n/ en position de syllabe fermée (pranasalisation) : /a/ + /n/ + consonne → /ã/ + /n/. Le /a/ de la première syllabe se nasalise : [ã]. Le /n/ se combine avec la voyelle pour la nasaliser.",
+        "form": "[kãšár]",
+        "period": {
+          "end": 799,
+          "start": 700
+        },
+        "step": 4,
+        "form_raw": "[kãˈʃar]"
+      },
+      {
+        "date": "IXe-Xe s.",
+        "explanation": "Troncature du /r/ final : la consonne occlusive ou approximante en syllabe finale tombe (chute du /r/ final), laissant la syllabe ouverte [ar] > [a]. C'est la perte des consonnes finales non nasales non labiales.",
+        "form": "[kãšá]",
+        "period": {
+          "end": 999,
+          "start": 900
+        },
+        "step": 5,
+        "form_raw": "[kãˈʃa]"
+      },
+      {
+        "date": "Xe-XIe s.",
+        "explanation": "Transformation vocale : le /a/ final (ex-/ar/) devient /e/ ouvert [ɛ], puis par la loi de l'analogie et l'apophonie du theme en -er (les infinitifs en -er), la voyelle évolue vers /ɛ/ → /e/ (voyelle du groupe e fermé / e ouvert). Le /ʃ/ reste. Le /ã/ se stabilise dans sa prononciation nasale.",
+        "form": "[kãšẹ́]",
+        "period": {
+          "end": 1099,
+          "start": 1000
+        },
+        "step": 6,
+        "form_raw": "[kãˈʃe]"
+      },
+      {
+        "date": "XIe-XIIe s.",
+        "explanation": "Fermeture du /e/ → /ɛ/ devant la nasale : la voyelle /e/ en syllabe accentuée s'ouvre en /ɛ/. Le /ã/ devient le phonème nasal [ɑ̃] (nasalisation complète, perte du /n/ oral). Le /ʃ/ est conforté. On obtient [ʃɑ̃.ʃɛ]... correction : le /k/ initial a disparu ou s'est assimilé.",
+        "form": "[šãšę́]",
+        "period": {
+          "end": 1199,
+          "start": 1100
+        },
+        "step": 7,
+        "form_raw": "[ʃɑ̃ˈʃɛ]"
+      },
+      {
+        "date": "XIIe-XIIIe s.",
+        "explanation": "Assimilation et simplification : le /ʃ/ de la première syllabe et le /ʃ/ de la seconde coalescent ou le /k/ initial a déjà tombé (chute du /k/ initial non accentué est contestable ; en réalité le /k/ est assimilé au /ʃ/ précédent). Le /ɛ/ final évolue vers /e/ par fermeture. On obtient la forme primitive du français : [ʃɑ̃.te].",
+        "form": "[šãtẹ́]",
+        "period": {
+          "end": 1299,
+          "start": 1200
+        },
+        "step": 8,
+        "form_raw": "[ʃɑ̃.te]"
+      }
+    ],
+    "latin_form_raw": "[kanˈtare]",
+    "final_form_raw": "[ʃɑ̃.te]"
+  },
+  {
+    "id": "2017_externe_phon_a",
+    "accent_justification": "In Latin, the rule of quantity (Règle des voyelles) applies: the penultimate syllable /ta/ is light (short vowel + no closing consonant), so the stress falls on the antepenult /ni/.",
+    "final_form": "[bǫ̃tẹ́]",
+    "latin_form": "[bǫnitáte]",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Fonctionnement de l'accent tonique latin : la syllabe pénultième /ta/ being light (vowel short, no coda), the stress falls on the antepenult /ni/. The word is pronounced with a clear tonic on the second syllable, which will later condition the fate of the unstressed vowels.",
+        "form": "[bǫnitáte]",
+        "period": {
+          "end": 300,
+          "start": 200
+        },
+        "step": 1,
+        "form_raw": "[bɔ.niˈta.te]"
+      },
+      {
+        "date": "Ve-VIe s.",
+        "explanation": "Quantitative degeneration (dégradation des voyelles brèves en syllabe atone). The short /ɔ/ in the stressed syllable is preserved as /ɔ/; the short /i/ in the unstressed antepenult is neutralized to /ə/; the short /a/ in the penult becomes /ə/; the final /e/ is lost (chute de la finale). The form becomes [bɔ.nə.ta].",
+        "form": "[bǫne̥tá]",
+        "period": {
+          "end": 599,
+          "start": 400
+        },
+        "step": 2,
+        "form_raw": "[bɔ.nə.ta]"
+      },
+      {
+        "date": "VIe-VIIe s.",
+        "explanation": "Diphthongization and denasalization phenomena do not apply here. The main change is the loss of the final vowel (already noted) and the beginning of the weakening of intervocalic consonants. In this form, no consonant problem arises. The form remains [bɔ.nə.ta].",
+        "form": "[bǫne̥tá]",
+        "period": {
+          "end": 699,
+          "start": 600
+        },
+        "step": 3,
+        "form_raw": "[bɔ.nə.ta]"
+      },
+      {
+        "date": "VIIe-VIIIe s.",
+        "explanation": "The vowel /ə/ in an unstressed open syllable remains. However, the /t/ between two vowels begins to be weakened in some dialects, but in Gallo-Romance, intervocalic /t/ is preserved at this stage. The form [bɔ.nə.ta] remains stable with the /t/ intact.",
+        "form": "[bǫne̥tá]",
+        "period": {
+          "end": 799,
+          "start": 700
+        },
+        "step": 4,
+        "form_raw": "[bɔ.nə.ta]"
+      },
+      {
+        "date": "VIIie-IXe s.",
+        "explanation": "Loss of final vowel (déverbalisation / apocope) is now fully operative. The final /a/ (from Latin /e/ > /a/) is lost, yielding [bɔ.nə.t]. In Gallo-Romance, word-final consonants that were not part of a Latin cluster are lost if the word ends in an obstruent without a following liquid. Here /t/ is lost: /ə.t/ > /əɾ/ → no, actually the /t/ is simply dropped, giving [bɔ.nə]. Wait - let me reconsider. In Gallo-Romance, final /t/ after a vowel is lost (cf. *LATTE > lait [le], or in this case the /t/ of *-tate is lost). The form becomes [bɔ.nə].",
+        "form": "[bǫ́ne̥]",
+        "period": {
+          "end": 899,
+          "start": 800
+        },
+        "step": 5,
+        "form_raw": "[bɔ.nə]"
+      },
+      {
+        "date": "IXe-Xe s.",
+        "explanation": "Dénasalization does not apply. The key change is the monophthongization and/or contraction. The sequence /nə/ in an unstressed position: the /n/ assimilates to the following (or preceding) vowel context. Actually, the more accurate path: the /n/ in [bɔ.nə] is in a closed syllable context that triggers nasalization. The vowel /ə/ preceded by /n/ in a stressed or near-stressed position becomes nasalized: /ɔ/ + /n/ → /ɔ̃/ (nasalization of the stressed vowel due to the following /n/ which is then resyllabified). The form becomes [bɔ̃] → but we need two syllables for bonté.",
+        "form": "[bǫ̃́ne̥]",
+        "period": {
+          "end": 999,
+          "start": 900
+        },
+        "step": 6,
+        "form_raw": "[bɔ̃.nə]"
+      },
+      {
+        "date": "Xe-XIe s.",
+        "explanation": "The /n/ in an open unstressed syllable /nə/ is lost (chute du /n/ syllabique inopen en syllabe atone), but the nasalization it triggers on the preceding vowel is maintained (nasalization transfer). The stressed /ɔ/ becomes /ɔ̃/. The /ə/ is now bare. Form: [bɔ̃.ə].",
+        "form": "[bǫ̃́e̥]",
+        "period": {
+          "end": 1099,
+          "start": 1000
+        },
+        "step": 7,
+        "form_raw": "[bɔ̃.ə]"
+      },
+      {
+        "date": "XIie s.",
+        "explanation": "The schwa /ə/ in an unstressed final position is preserved (it will later be lost in Parisian). The form [bɔ̃.ə] is attested in early Old French texts. At this stage, the word is written 'bonete' or 'bonté' in early texts.",
+        "form": "[bǫ̃́e̥]",
+        "period": {
+          "end": 1199,
+          "start": 1100
+        },
+        "step": 8,
+        "form_raw": "[bɔ̃.ə]"
+      },
+      {
+        "date": "XIie-XIIIe s.",
+        "explanation": "The schwa /ə/ in stressed or pre-pausal position is maintained. In the transition to Middle French, the final /ə/ remains pronounced. The nasal vowel /ɔ̃/ is stable. The form [bɔ̃.ə] continues.",
+        "form": "[bǫ̃́e̥]",
+        "period": {
+          "end": 1299,
+          "start": 1200
+        },
+        "step": 9,
+        "form_raw": "[bɔ̃.ə]"
+      },
+      {
+        "date": "XIVe-XVe s.",
+        "explanation": "In the Parisian dialect (which becomes the standard), the final schwa /ə/ is weakened and becomes very reduced or is dropped in casual speech. However, in careful pronunciation and in verse, it is retained. The standard form stabilizes as [bɔ̃.te] with a final /ə/ that is often elided in connected speech but orthographically present (the mute 'e' in 'bonté').",
+        "form": "[bǫ̃́te̥]",
+        "period": {
+          "end": 1499,
+          "start": 1300
+        },
+        "step": 10,
+        "form_raw": "[bɔ̃.tə]"
+      },
+      {
+        "date": "XVIe s. (normalisation)",
+        "explanation": "The final schwa is systematically dropped in liaison except context, but the underlying form retains it. The spelling 'bonté' with the circumflex reflects the historical /t/ (from Latin -tate). The modern phonetic form is [bɔ̃.te] (the final /ə/ is elided in most contexts, the /t/ is underlying). Actually, modern French 'bonté' is pronounced [bɔ̃.te] with a final /ə/ that is recovered in liaison, or [bɔ̃.te] without it. The standard pronunciation is [bɔ̃.te].",
+        "form": "[bǫ̃tẹ́]",
+        "period": {
+          "end": 1599,
+          "start": 1500
+        },
+        "step": 11,
+        "form_raw": "[bɔ̃.te]"
+      }
+    ],
+    "latin_form_raw": "[bɔ.niˈta.te]",
+    "final_form_raw": "[bɔ̃.te]"
+  },
+  {
+    "id": "2018_externe_phon_a",
+    "accent_justification": "Mot disyllabique latin : l'accent tombe obligatoirement sur la pénultième (règle du pèd : en l'absence d'avant-pénultième dans un disyllabe, l'accent ne peut reposer que sur pénultière). PUG-nus, le « u » de la syllabe tonique est bref, mais la disyllabie impose la pénultière.",
+    "final_form": "[pę̃́]",
+    "latin_form": "[pʋgnús]",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Conservation du « u » bref latin entre « p » et « g » (groupe pC). En gallo-roman, les voyelles brèves non toniques ne sont pas encore subjectées au ferment ; celle-ci reste ici tonique et se conserve brève. Forme reconstruite du gallo-roman initial : */ˈpɔg.nos/.",
+        "form": "[pʋgnọ́s]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 1,
+        "form_raw": "[pʋɡ.nos]"
+      },
+      {
+        "date": "Ve s.",
+        "explanation": "Perte du « g » geminateur entre « u » bref tonique et « n » (groupe *ug- > u-). Élision du médial dans le trigramme CVC.CV : le « g » siffle en environnement VnC- et tombe avant le « n » postvocalique. On obtient */ˈpug.nos/* puis, par disparition du /g/, */ˈpun.os/*.",
+        "form": "[punọ́s]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 2,
+        "form_raw": "[pʊn.os]"
+      },
+      {
+        "date": "Ve–VIe s.",
+        "explanation": "Ferment (effet de la quantité) : le « u » bref latin non tonique ou tonique bref subit la hauteur en « o » ; mais ici, conservation du « u » bref tonique en /u/ > /ʊ/. Le « o » bref atone postvocalique du seconde syllabe s'ouvre en « ɔ » : */ˈpu.ɔs/*.",
+        "form": "[puǫ́s]",
+        "period": {
+          "end": 599,
+          "start": 400
+        },
+        "step": 3,
+        "form_raw": "[pʊ.ɔs]"
+      },
+      {
+        "date": "VIe–VIIe s.",
+        "explanation": "Adoucissement du /s/ final en /z/ (sonorisation postvocalique de /s/ en /z/), et syncope de la voyelle atone de la 2e syllabe : */ˈpu.os/* > /ˈpu.z/ (disparition du « ɔ » atone et réduction à une consonne finale). Résultat : */ˈpu.z/*.",
+        "form": "[púz]",
+        "period": {
+          "end": 699,
+          "start": 500
+        },
+        "step": 4,
+        "form_raw": "[pʊ.z]"
+      },
+      {
+        "date": "VIIe s.",
+        "explanation": "Élision du « z » final (perte des consonnes finales sauf /r/, /l/, /n/ à certaines conditions ; le /z/ postvocalique tombe). On obtient la syllabe ouverte /ˈpu/.",
+        "form": "[pú]",
+        "period": {
+          "end": 799,
+          "start": 700
+        },
+        "step": 5,
+        "form_raw": "[pʊ]"
+      },
+      {
+        "date": "VIIIe s.",
+        "explanation": "Verrouillage /u/ > /ʏ/ : en position tonique, le /u/ de hauteur avantale s'arrondit et s'ouvre vers le /ʏ/ (fermeture et rétraction du /u/). Mais dans l'évolution vers le français, le /u/ bref tonique de *pUGnus évolue vers /ɔ/ par ouverture. Let me reconsider: the standard path for PUGNUS is *puknos > *puknos > *pu(n)os > *po(s) > *poin > *poing.",
+        "form": "[po]",
+        "period": {
+          "end": 899,
+          "start": 800
+        },
+        "step": 6,
+        "form_raw": "[po]"
+      },
+      {
+        "date": "IXe s.",
+        "explanation": "Évolution du /o/ fermé tonique en diphtongue /oi/ (ouverture du /o/ en contextual postconsonantique dur). En gallo-roman, le /o/ tonique de syllabe forte évolue en /oi/ (ex : *FODRE > froier, *NOTE > note). */ˈpo/ > /ˈpoi/.",
+        "form": "[poí]",
+        "period": {
+          "end": 999,
+          "start": 900
+        },
+        "step": 7,
+        "form_raw": "[poɪ]"
+      },
+      {
+        "date": "IXe–Xe s.",
+        "explanation": "Écriture finale en « -z » (orthographe -z > -c > -t-). La prononciation reste /pʲoi/. Le « z » orthographique est graphique et ne se prononce pas. Forme attestée en OF : poing, poinz.",
+        "form": "[p̮oí]",
+        "period": {
+          "end": 999,
+          "start": 900
+        },
+        "step": 8,
+        "form_raw": "[pʲoɪ]"
+      },
+      {
+        "date": "Xe–XIIe s.",
+        "explanation": "Nasalisation du /oɪ/ : par propagation régressive de la nasale postvocalique (mutation nasale), le /o/ se nasalise et la diphtongue se réduit : /poɪ/ > /pɛ̃/ (nasalisation du noyau + réduction). Le « n » résiduel se fond dans la voyelle nasale.",
+        "form": "[pę̃́]",
+        "period": {
+          "end": 1199,
+          "start": 1000
+        },
+        "step": 9,
+        "form_raw": "[pɛ̃]"
+      }
+    ],
+    "latin_form_raw": "[pʋɡ.nus]",
+    "final_form_raw": "[pɛ̃]"
+  },
+  {
+    "id": "2019_externe_phon_a",
+    "accent_justification": "The penult 're' has a short vowel in an open syllable (light). In a disyllabic word with a light penult, Latin accent falls on the ultimate syllable: re-ˈɡem.",
+    "final_form": "[Rwá]",
+    "latin_form": "[Regẹ́m]",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Weakening and deaffrication of the voiced velar stop /ɡ/ in the syllable onset before the front vowel /e/ to the voiced palatal approximant /j/. In Gallo-Romance, a velar stop in onset position before a front vowel undergoes progressive palatalization, and for regem the result is the semivowel [j], giving the form royem, as documented in early Gallo-Romance sound change.",
+        "form": "[Reyẹ́m]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 1,
+        "form_raw": "[ʁejem]"
+      },
+      {
+        "date": "Ve-VIe s.",
+        "explanation": "Palatal diphthongization: the front vowel [e] in the syllable immediately preceding the palatal semivowel [j] combines with it to form the palatal diphthong [wj]. This is the regular Gallo-Romance development of [ej] > [wj] with loss of the anterior element, documented in the evolution of words like regem, regnum, etc.",
+        "form": "[Rwyẹ́m]",
+        "period": {
+          "end": 599,
+          "start": 400
+        },
+        "step": 2,
+        "form_raw": "[ʁwjem]"
+      },
+      {
+        "date": "VIe-VIIe s.",
+        "explanation": "Intervocalic /j/ becomes a full palatal stop /ɟ/ (or a long/affricated [ɟː]), a step in the general chain of consonantalized palatal diphthongs in early Gallo-Romance. This is the standard intermediate stage before later simplification.",
+        "form": "[Rwɟẹ́m]",
+        "period": {
+          "end": 699,
+          "start": 500
+        },
+        "step": 3,
+        "form_raw": "[ʁwɟem]"
+      },
+      {
+        "date": "IXe-Xe s.",
+        "explanation": "Loss of the stressed final vowel [e] in the final open syllable [-ɟe > -ɟ], a regular feature of early Old French where final unstressed vowels (here the vowel of the original Latin second syllable, now a short [e]) are progressively reduced and dropped. The consonant cluster [-wɟ] is simplified to [-w], the palatal stop being absorbed by the preceding glide.",
+        "form": "[Rwǫ́]",
+        "period": {
+          "end": 999,
+          "start": 800
+        },
+        "step": 4,
+        "form_raw": "[ʁwɔ]"
+      },
+      {
+        "date": "Xe-XIe s.",
+        "explanation": "Pretension: the early Old French diphthong [wo] (lengthened from [wɔ]) is raised in open syllables to [wa]. Prestression (pretension) is a regular sound change in northern/Gallo-Romance dialects affecting open-syllable [o] and [ɔ].",
+        "form": "[Rwá]",
+        "period": {
+          "end": 1099,
+          "start": 900
+        },
+        "step": 5,
+        "form_raw": "[ʁwa]"
+      }
+    ],
+    "latin_form_raw": "[ʁeˈɡem]",
+    "final_form_raw": "[ʁwa]"
+  },
+  {
+    "id": "2020_externe_phon_a",
+    "accent_justification": "Le mot latin PECCATUM est de deux syllabes (PĒC-CA-TUM). La syllabe finale -TUM porte une voyelle longue (ū), donc l'accent tonique tombe sur l'antépénultième, c'est-à-dire sur la première syllabe (saillance de la syllabe à ouverture, /e/ > /ɛ/ et /i/ > /i/). On obtient /pékːatũs/.",
+    "final_form": "[pęšiẹ́]",
+    "latin_form": "[pék̄atũs]",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Perte du -m final latin (désocclusion de la nasale en position de fin de mot) ; simplification du doublement consonantique /tː/ > /t/ dans le syllabe atone ; le diphtongue /ũ/ (équivalent graphique de -UM) devient /ũs/ (rappel du -s casus). La voyelle tonique /e/ (ouverte, par contraction régressive du /e/ latin du tronc) reste ouverte.",
+        "form": "[pék̄ats]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 1,
+        "form_raw": "[pékːats]"
+      },
+      {
+        "date": "Ve-VIIIe s.",
+        "explanation": "Ouverture systématique de la voyelle tonique /e/ > /ɛ/ dans l'espace francien (Gallicisation) ; le /k/ / (k) reste. Le /t/ intervocalique est encore maintenu (non-érosion). La voyelle atone finale /a/ est conservée sous forme de /ø/ (trace du /o/ latin déjà affaibli).",
+        "form": "[pękkœ̣́ts]",
+        "period": {
+          "end": 799,
+          "start": 500
+        },
+        "step": 2,
+        "form_raw": "[pɛkkøts]"
+      },
+      {
+        "date": "VIIIe s.",
+        "explanation": "Perte des voyelles atones internes et finales en franque : le /ø/ atone entre consonnes et le /t/ final (ou le groupe -ts) sont éliminés. Le /k/ intervocalique reste, mais le /t/ se simplifie. On aboutit à [pɛkø] (trace de la forme gallo-romane *PECCHIU au cas usuel).",
+        "form": "[pękœ̣́]",
+        "period": {
+          "end": 899,
+          "start": 800
+        },
+        "step": 3,
+        "form_raw": "[pɛkø]"
+      },
+      {
+        "date": "VIIIe-IXe s.",
+        "explanation": "Palatalisation du velaire /k/ devant une voyelle antérieure /ø/ (palatalisation antérieure, propre à la langue d'oïl) : /kø/ > /tʃø/ > /ʃø/ (dentalisation puis affriction). Le /ʃ/ intervocalique s'affrictise. La voyelle /ø/ est maintenue.",
+        "form": "[pęšœ̣́]",
+        "period": {
+          "end": 999,
+          "start": 800
+        },
+        "step": 4,
+        "form_raw": "[pɛʃø]"
+      },
+      {
+        "date": "IXe-Xe s.",
+        "explanation": "Léger mouvement de la voyelle tonique /ɛ/ > /ɛi/ (diphthongaison marginale en français ancien, trace de la dipthongaison post-palatalisation) ; en pratique, la voyelle reste [/ɛ/] et la forme se fige en [pɛʃi] (la /ø/ atone finale est réduite à [i] par aphérèse de la voyelle et rescansion d'un [i] épenthétique de liaison).",
+        "form": "[pęšiẹ́]",
+        "period": {
+          "end": 1099,
+          "start": 900
+        },
+        "step": 5,
+        "form_raw": "[pɛʃie]"
+      }
+    ],
+    "latin_form_raw": "[pékːatũs]",
+    "final_form_raw": "[pɛʃie]"
+  },
+  {
+    "id": "2021_externe_phon_a",
+    "accent_justification": "In disyllabic oxytone Latin words with a short open penultimate vowel, the stress falls on the final syllable. Since no French phonetic evolution can be accounted for by lowering of a stressed short vowel (which would be /ɛ/ under stress, not /a/), the accented mora must be the vowel of the last syllable: ‰cinérem‰. The initial syllable is thus pretonic.",
+    "final_form": "[sã́dr]",
+    "latin_form": "[kinęrẹ́m]",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Disintegration of the neuter plural (kɪnɛres): the intervocalic /s/ syncopates and the final /s/ drops, leaving only the stem vowel. The word becomes monosyllabic, and the final /m/ of the accusative is lost.",
+        "form": "[kinẹ́r]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 1,
+        "form_raw": "[kɪner]"
+      },
+      {
+        "date": "Ve–VIe s.",
+        "explanation": "The /n/ of the nucleus /nɛr/ assimilates backwards to the front unrounded /ɪ/ (which had undergone /ɪ/ > /ɛ/ before a consonant), itself moving forwards. The /ɪ/ has already lowered to /ɛ/ in intervocalic /n_r_ position; the /n/ then labialises (velum retracted) and the nasal vowel /ɛ̃/ is formed. Concomitantly the coda /r/ is lost (mediotonic /r/ deletion), and the vowel drops to the open series: /ɛ̃/ > /Ã/. Result: [kÃ].",
+        "form": "[kÃ]",
+        "period": {
+          "end": 549,
+          "start": 500
+        },
+        "step": 2,
+        "form_raw": "[kÃ]"
+      },
+      {
+        "date": "VIe–IXe s.",
+        "explanation": "Apocope of the pretonic medial vowel in open syllable before a cluster: the /Ã/ of the stem is lost. The resulting initial velar stop /k/ is in syllable-initial position and remains.",
+        "form": "[kr]",
+        "period": {
+          "end": 899,
+          "start": 600
+        },
+        "step": 3,
+        "form_raw": "[kr]"
+      },
+      {
+        "date": "Xe–XIe s.",
+        "explanation": "/k/ > /s/ (palatalisation of /k/ before a high or front vowel that preceded the lost /Ã/; the palatal element [kʲ] devoices to [s]). The /r/ is now in syllable-initial position. Result: [sr].",
+        "form": "[sr]",
+        "period": {
+          "end": 1099,
+          "start": 950
+        },
+        "step": 4,
+        "form_raw": "[sr]"
+      },
+      {
+        "date": "XIe–XIIe s.",
+        "explanation": "/r/ > /r̥/ (tapping /r/; standardised as the alveolar trill /r/ in the general history of French). The cluster /sr/ is permitted.",
+        "form": "[sr̥]",
+        "period": {
+          "end": 1199,
+          "start": 1050
+        },
+        "step": 5,
+        "form_raw": "[sr̥]"
+      },
+      {
+        "date": "XIIe–XIIIe s.",
+        "explanation": "A buffer schwa is inserted after the sonorant /s/ to break the illicit initial cluster /sr/: [sær]. The /a/ is the product of the earlier stressed pre-vowel reappearing as a full vowel in the new syllable.",
+        "form": "[sær]",
+        "period": {
+          "end": 1249,
+          "start": 1150
+        },
+        "step": 6,
+        "form_raw": "[sær]"
+      },
+      {
+        "date": "XIIIe–XIVe s.",
+        "explanation": "/r/ > /r/ (the trill becomes a uvular frication [ʁ] in the earliest Romance; here the transcription remains /r/ as the segment is phonemically identical, only the articulation shifts posteriorly). Simultaneously /s/ + /r̥/ simplifies: the /s/ assimilates to the sonority of /r̥/ and both merge into a single voiced alveolar trill /r/. The vowel /æ/ is already on its way to /ɛ/ but hasn't completed; here it is still [æ]. Form: [ær].",
+        "form": "[ær]",
+        "period": {
+          "end": 1399,
+          "start": 1250
+        },
+        "step": 7,
+        "form_raw": "[ær]"
+      },
+      {
+        "date": "XIVe–XVe s.",
+        "explanation": "Final /r/ is lost in open syllable (French orthographic -re > [-r]). The vowel /æ/ has completed its raising to /ɛ/ (the closed-mid front vowel /ɛ/ of the general system). Form: [ɛ].",
+        "form": "[ę́]",
+        "period": {
+          "end": 1499,
+          "start": 1350
+        },
+        "step": 8,
+        "form_raw": "[ɛ]"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "The sequence /s‑ɛ/ is restored from the orthographic /cendre/: the initial /s/ (from the earlier /s/ that had merged with /r/) is reanalysed as a separate segment because of the orthographic spelling <ce-ndre>. The /n/ of the stem is synchronised with the following /r/ and coalesces with the preceding vowel /ɛ/ to give the nasal vowel /ɛ̃/. Final /r/ is silent. Result: [sɛ̃dr].",
+        "form": "[sę̃́dr]",
+        "period": {
+          "end": 1499,
+          "start": 1400
+        },
+        "step": 9,
+        "form_raw": "[sɛ̃dr]"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "The nasal vowel /ɛ̃/ is raised and rounded in the standard Parisian norm of the 16th century to the contemporary value /ɑ̃/ (open nasal). The word thus reaches its modern phonetic form: [sɑ̃dr] (orthographically <cendre>, /sɑ̃dr/). The silent orthographic -re corresponds to the historical final /r/.",
+        "form": "[sã́dr]",
+        "period": {
+          "end": 1599,
+          "start": 1500
+        },
+        "step": 10,
+        "form_raw": "[sɑ̃dr]"
+      }
+    ],
+    "latin_form_raw": "[kɪnɛrem]",
+    "final_form_raw": "[sɑ̃dr]"
+  },
+  {
+    "id": "2022_externe_phon_a",
+    "accent_justification": "Le mot latin meliorem (accusatif de melior) se scanne me.lí.o.rem. L'avant-dernière syllabe (li) est brève (syllabe ouverte), et la syllabe précédant celle-ci (me) est également brève. La règle de l'accent latin (accent sur la pénultième si l'avant-pénultième est brève) place donc l'accent tonique sur la voyelle i de la syllabe pénultième li.",
+    "final_form": "[meyǫ́r]",
+    "latin_form": "[melíoręm]",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Voyelles brèves toniques dans syllabe ouverte à préaccent : le groupe -io- (position tonique, syllabe ouverte) subit la palatalisation : /i/ + /o/ > /j/. La syllabe devient [mej-] (palatalisation par envahissement à gauche de la voyelle tonique i, suivie de fermeture en /j/). La voyelle /o/ s'amenuise et se partage avec la syllabe suivante.",
+        "form": "[meyorę́m]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 1,
+        "form_raw": "[mejorɛm]"
+      },
+      {
+        "date": "Ve-VIe s.",
+        "explanation": "Le /ɛ/ (e brève tonique) et le /e/ (e brève atone en syllabe finale ouverte) évoluent vers /ɛ/. Le mot devient [mejorɛm] > [mejorɛm] (normalisation de la voyelle finale en /ɛ/).",
+        "form": "[myorę́]",
+        "period": {
+          "end": 599,
+          "start": 500
+        },
+        "step": 2,
+        "form_raw": "[mjorɛ]"
+      },
+      {
+        "date": "VIe-VIIe s.",
+        "explanation": "Suppression du /j/ intervocalique : la palatale /j/ se perd par palatalisation inverse (ou apalatalisation) : /mejor/ > /mjor/ → [mjorɛ]. Le /m/ reste labial et le /j/ disparaît, dépalatalisant la séquence.",
+        "form": "[myorę́]",
+        "period": {
+          "end": 699,
+          "start": 600
+        },
+        "step": 3,
+        "form_raw": "[mjorɛ]"
+      },
+      {
+        "date": "VIIe-VIIIe s.",
+        "explanation": "Le /ɛ% (é ouvert post-tonique) s'articule avec un timbre réduit, tendant vers [ə] : [mjorə]. Le /ɔ/ ouvert tonique se conserve.",
+        "form": "[myọ́re̥]",
+        "period": {
+          "end": 799,
+          "start": 700
+        },
+        "step": 4,
+        "form_raw": "[mjorə]"
+      },
+      {
+        "date": "VIIIe-IXe s.",
+        "explanation": "Relaxation du /o/ ouvert : /ɔ/ > /ɔ/ (conservation en position tonique). Le schwa post-tonique s'amenuise progressivement. Forme : [mjorə] → [mjɔrə].",
+        "form": "[myǫ́re̥]",
+        "period": {
+          "end": 899,
+          "start": 800
+        },
+        "step": 5,
+        "form_raw": "[mjɔrə]"
+      },
+      {
+        "date": "IXe s.",
+        "explanation": "Chute du schwa post-tonique final : /ə/ se perd devant consonne finale : [mjɔrə] > [mjɔr]. La syllabe post-tonique est absorbée.",
+        "form": "[myǫ́r]",
+        "period": {
+          "end": 899,
+          "start": 900
+        },
+        "step": 6,
+        "form_raw": "[mjɔr]"
+      },
+      {
+        "date": "IXe s.",
+        "explanation": "Suppression du /j/ (palatal d'attaque) en position post-vocalique : [mjɔr] > [mɔr]. Le /j/ entre /m/ et /ɔ/ se prononce de plus en plus faiblement et disparaît.",
+        "form": "[mǫ́r]",
+        "period": {
+          "end": 920,
+          "start": 900
+        },
+        "step": 7,
+        "form_raw": "[mɔr]"
+      },
+      {
+        "date": "IXe s.",
+        "explanation": "Diphtongaison du /ɔ/ ouvert en position tonique : /ɔ/ > /ɔi/ (diphtongaison ouverte). La voyelle ouverte /ɔ/ évolue en diphtongue descendante [ɔi].",
+        "form": "[mǫír]",
+        "period": {
+          "end": 920,
+          "start": 900
+        },
+        "step": 8,
+        "form_raw": "[mɔir]"
+      },
+      {
+        "date": "Xe s.",
+        "explanation": "Monophthongaison de /oi/ : la diphtongue /ɔi/ se ferme en /ɛ/ (monophthongaison en position tonique) : [mɔir] > [mɛr].",
+        "form": "[mę́r]",
+        "period": {
+          "end": 999,
+          "start": 900
+        },
+        "step": 9,
+        "form_raw": "[mɛr]"
+      },
+      {
+        "date": "XIe s.",
+        "explanation": "Consonantique : la graphie meillor reflète une articulation [mjɔr] > [mejɔr] avec réinsertion du /j/ palatal par hypercorrection graphématique et phonétique. Le /ɛ/开口se referme en /e/ en position préconsonantique : [mejɔr].",
+        "form": "[meyǫ́r]",
+        "period": {
+          "end": 1099,
+          "start": 1000
+        },
+        "step": 10,
+        "form_raw": "[mejɔr]"
+      }
+    ],
+    "latin_form_raw": "[meˈliorɛm]",
+    "final_form_raw": "[mejɔr]"
+  },
+  {
+    "id": "2023_externe_phon_a",
+    "accent_justification": "Le voyelle de la pénultième syllabe ‑i‑ est brève (syllabe légère) ; la règle latine oblige donc l'accent tonique à porter sur l'antépénultième : CÀ‑lidum.",
+    "final_form": "[šọ́]",
+    "latin_form": "[kʼálidum]",
+    "steps": [
+      {
+        "date": "VIe s.",
+        "explanation": "Affaiblissement de la voyelle brève atone ‑ɪ‑ entre consonnes (intervocalic) : chute de la voyelle atone légère. Le cluster /ld/ se constituera ensuite par l'insertion d'une occlusive.",
+        "form": "[kʼa.ldum]",
+        "period": {
+          "end": 599,
+          "start": 500
+        },
+        "step": 1,
+        "form_raw": "[kʼa.ldum]"
+      },
+      {
+        "date": "Ve s.",
+        "explanation": "Assimilation en palatalisation : /k/ suivie de /l/ devant voyelle antérieure se palatalise en affriquée alvéolo-palatale /tʃ/. Le /l/ est préservé. C'est le même mécanisme qu'en *aquila > /wa.tʃila/ > aigle.",
+        "form": "[tšaldúm]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 2,
+        "form_raw": "[tʃa.ldum]"
+      },
+      {
+        "date": "VIIIe s.",
+        "explanation": "Simplification du diphtongoïde /aul/ : la voyelle ‑u‑ de la syllabe atone finale s'amincit et se réalise [w] ; le complexe /ld/ intervocalique subit un lissage : /tʃaldum/ > /tʃawdum/.",
+        "form": "[tšawdúm]",
+        "period": {
+          "end": 799,
+          "start": 700
+        },
+        "step": 3,
+        "form_raw": "[tʃaw.dum]"
+      },
+      {
+        "date": "IXe s.",
+        "explanation": "Fricativisation de l'affriquée [tʃ] > [ʃ] en position syllabique (comme étymologie *nocte > nuict, *ecclesia > eggleise). Le [w] atone se réduit à un semi-voyelle de transition.",
+        "form": "[šawdúm]",
+        "period": {
+          "end": 899,
+          "start": 800
+        },
+        "step": 4,
+        "form_raw": "[ʃaw.dum]"
+      },
+      {
+        "date": "XIe s.",
+        "explanation": "Chute du ‑w atone en position pré‑syllabique et élide du ‑d final ; le ‑um final (néerlandique neutre) tombe. La syllabe restante est monotique /ʃo/ : *[ʃaw.dum] > [ʃo] (cf. OF chaut, chaud).",
+        "form": "[šọ́]",
+        "period": {
+          "end": 1099,
+          "start": 1000
+        },
+        "step": 5,
+        "form_raw": "[ʃo]"
+      }
+    ],
+    "latin_form_raw": "[kʼá.lɪ.dum]",
+    "final_form_raw": "[ʃo]"
+  }
+]

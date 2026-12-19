@@ -1,0 +1,21 @@
+{
+  "name": "qwen14b_agent-latin-rules-ex",
+  "based_on": "agent/qwen14b_agent-latin-rules",
+  "change": "one worked example added to the prompt (sancta > sainte, jury report 2014, after Zink), showing at each step why a rule's conditions hold or not (prompt react-rules-ex); same as qwen8b_agent-latin-rules-ex with qwen3:14b",
+  "output": "agent",
+  "provider": "kaggle",
+  "model": "qwen3:14b",
+  "prompt": "react-rules-ex",
+  "agent": true,
+  "tools": [
+    "latin_form",
+    "rules_in_period",
+    "search_rules",
+    "get_rule"
+  ],
+  "max_turns": 15,
+  "convert_ipa": true,
+  "sleep": 0,
+  "extra": {},
+  "last_run": "2026-12-17T21:14:18+00:00"
+}

@@ -1,0 +1,21 @@
+{
+  "name": "qwen14b_agent-latin-rules",
+  "based_on": "agent/qwen8b_agent-latin-rules",
+  "change": "same agent, bigger model: qwen3:14b instead of qwen3:8b",
+  "output": "agent",
+  "provider": "kaggle",
+  "model": "qwen3:14b",
+  "prompt": "react-rules",
+  "agent": true,
+  "tools": [
+    "latin_form",
+    "rules_in_period",
+    "search_rules",
+    "get_rule"
+  ],
+  "max_turns": 15,
+  "convert_ipa": true,
+  "sleep": 0,
+  "extra": {},
+  "last_run": "2026-12-17T20:12:00+00:00"
+}

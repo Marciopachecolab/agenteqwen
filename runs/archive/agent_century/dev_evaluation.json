@@ -1,0 +1,194 @@
+{
+  "run": {
+    "name": "agent_century",
+    "based_on": "agent/agent_stepwise",
+    "change": "same century-by-century driving as agent_stepwise, but inside each century a small ReAct loop: the model applies rules one at a time with apply_rule, each step checked by check_step (rejected steps come back with the problems), and ends the century with done_century; only accepted steps go into the answer (agent_century.py)",
+    "output": "agent",
+    "provider": "kaggle",
+    "prompt": "v4",
+    "agent": "century",
+    "convert_ipa": true,
+    "model": "qwen3:8b",
+    "sleep": 0,
+    "extra": {},
+    "last_run": "2026-12-15T17:43:57+00:00"
+  },
+  "split": "dev",
+  "run_number": 1,
+  "summary": {
+    "entries_scored": 1,
+    "entries_total": 8,
+    "no_prediction": [
+      "2017_externe_phon_a",
+      "2018_externe_phon_a",
+      "2019_externe_phon_a",
+      "2020_externe_phon_a",
+      "2021_externe_phon_a",
+      "2022_externe_phon_a",
+      "2023_externe_phon_a"
+    ],
+    "latin_form_correct": 1,
+    "final_form_correct": 0,
+    "exact_recall": 0.154,
+    "exact_precision": 0.25,
+    "recall": 0.154,
+    "precision": 0.25,
+    "order": 1.0,
+    "date_accuracy": 1.0,
+    "etymon_score": 1.0,
+    "transformation_score": 0.352,
+    "tag_counts": {
+      "extra_chars": 5,
+      "substituted_chars": 5,
+      "stress": 2,
+      "unrelated": 1
+    }
+  },
+  "entries": [
+    {
+      "id": "2016_externe_phon_a",
+      "word": "cantare > chanter",
+      "latin_form": {
+        "jury": "[kantáre]",
+        "model": "[kantā́rĕ]"
+      },
+      "jury_steps": [
+        "[kantáre]",
+        "[k̮antáre]",
+        "[t̮antáre]",
+        "[t͜šantáre]",
+        "[t͜šantáęre]",
+        "[t͜šantę̄́re]",
+        "[tšantę̄́re]",
+        "[tšantę̄́r]",
+        "[tšãntę̄́r]",
+        "[tšãntẹ̄́r]",
+        "[šãntẹ́r]",
+        "[šãntẹ́]",
+        "[šãtẹ́]"
+      ],
+      "etymon": {
+        "score": 1.0,
+        "deductions": [],
+        "warnings": [],
+        "segmental_edits": 0,
+        "stress_ok": true,
+        "has_brackets": true,
+        "has_ipa": false,
+        "tags": []
+      },
+      "transformations": {
+        "score": 0.3519,
+        "base_score": 0.3519,
+        "recall": 0.1538,
+        "order": 1.0,
+        "precision": 0.25,
+        "final_form": 0.0,
+        "deductions": [],
+        "warnings": [],
+        "exact_recall": 0.1538,
+        "exact_precision": 0.25,
+        "date_accuracy": 1.0,
+        "steps": [
+          {
+            "step": 1,
+            "form": "[k̮antā́rĕ]",
+            "status": "exact",
+            "gold_step": 2,
+            "gold_form": "[k̮antáre]",
+            "tags": []
+          },
+          {
+            "step": 2,
+            "form": "[t̮antā́rĕ]",
+            "status": "exact",
+            "gold_step": 3,
+            "gold_form": "[t̮antáre]",
+            "tags": []
+          },
+          {
+            "step": 3,
+            "form": "[t̮intíẹrĕ]",
+            "status": "wrong",
+            "gold_step": 3,
+            "gold_form": "[t̮antáre]",
+            "tags": [
+              "stress",
+              "substituted_chars:2",
+              "extra_chars:1"
+            ]
+          },
+          {
+            "step": 4,
+            "form": "[t̮intíẹr]",
+            "status": "wrong",
+            "gold_step": 11,
+            "gold_form": "[šãntẹ́r]",
+            "tags": [
+              "stress",
+              "substituted_chars:2",
+              "extra_chars:1"
+            ]
+          },
+          {
+            "step": 5,
+            "form": "[t̮intiẹ́r]",
+            "status": "wrong",
+            "gold_step": 11,
+            "gold_form": "[šãntẹ́r]",
+            "tags": [
+              "substituted_chars:2",
+              "extra_chars:1"
+            ]
+          },
+          {
+            "step": 6,
+            "form": "[t̮intyẹ́r]",
+            "status": "wrong",
+            "gold_step": 11,
+            "gold_form": "[šãntẹ́r]",
+            "tags": [
+              "substituted_chars:2",
+              "extra_chars:1"
+            ]
+          },
+          {
+            "step": 7,
+            "form": "[t̮intyẹ́]",
+            "status": "wrong",
+            "gold_step": 12,
+            "gold_form": "[šãntẹ́]",
+            "tags": [
+              "substituted_chars:2",
+              "extra_chars:1"
+            ]
+          },
+          {
+            "step": 8,
+            "form": "[t̮intyę́]",
+            "status": "wrong",
+            "gold_step": 3,
+            "gold_form": "[t̮antáre]",
+            "tags": [
+              "unrelated"
+            ]
+          }
+        ],
+        "missing_gold_steps": [
+          1,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "original_forms": {}
+    }
+  ]
+}

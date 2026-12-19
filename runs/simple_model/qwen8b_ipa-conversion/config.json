@@ -1,0 +1,14 @@
+{
+  "name": "qwen8b_ipa-conversion",
+  "based_on": "baselines/qwen8b",
+  "change": "same answers as the qwen3-8b baseline (no new call), with IPA symbols converted to Bourciez notation",
+  "output": "simple_model",
+  "provider": "kaggle",
+  "prompt": "v4",
+  "reuse_responses": "baselines/qwen8b",
+  "convert_ipa": true,
+  "model": "qwen3:8b",
+  "sleep": 0,
+  "extra": {},
+  "last_run": "2026-12-06T10:09:41+00:00"
+}

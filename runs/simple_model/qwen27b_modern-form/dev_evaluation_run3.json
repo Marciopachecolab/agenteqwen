@@ -1,0 +1,1277 @@
+{
+  "run": {
+    "name": "03_modern-form",
+    "based_on": "01_ipa-conversion",
+    "change": "the modern French word is added to the prompt (prompt v2), e.g. regem > rei (français moderne : roi)",
+    "output": "runs",
+    "provider": "groq",
+    "prompt": "v2",
+    "convert_ipa": true,
+    "model": "qwen/qwen3.8-27b",
+    "sleep": 60,
+    "extra": {
+      "reasoning_effort": "medium",
+      "reasoning_format": "parsed",
+      "max_completion_tokens": 4000
+    },
+    "last_run": "2026-12-02T16:09:25+00:00"
+  },
+  "split": "dev",
+  "run_number": 3,
+  "summary": {
+    "entries_scored": 7,
+    "entries_total": 8,
+    "no_prediction": [
+      "2020_externe_phon_a"
+    ],
+    "latin_form_correct": 1,
+    "final_form_correct": 2,
+    "exact_recall": 0.025,
+    "exact_precision": 0.027,
+    "recall": 0.025,
+    "precision": 0.027,
+    "order": null,
+    "date_accuracy": 0.0,
+    "etymon_score": 0.371,
+    "transformation_score": 0.058,
+    "tag_counts": {
+      "unrelated": 28,
+      "missing_chars": 16,
+      "substituted_chars": 16,
+      "diacritic": 15,
+      "stress": 12,
+      "wrong_date": 2,
+      "extra_chars": 2
+    }
+  },
+  "entries": [
+    {
+      "id": "2016_externe_phon_a",
+      "word": "cantare > chanter",
+      "latin_form": {
+        "jury": "[kantáre]",
+        "model": "[kantáre]"
+      },
+      "jury_steps": [
+        "[kantáre]",
+        "[k̮antáre]",
+        "[t̮antáre]",
+        "[t͜šantáre]",
+        "[t͜šantáęre]",
+        "[t͜šantę̄́re]",
+        "[tšantę̄́re]",
+        "[tšantę̄́r]",
+        "[tšãntę̄́r]",
+        "[tšãntẹ̄́r]",
+        "[šãntẹ́r]",
+        "[šãntẹ́]",
+        "[šãtẹ́]"
+      ],
+      "etymon": {
+        "score": 1.0,
+        "deductions": [],
+        "warnings": [],
+        "segmental_edits": 0,
+        "stress_ok": true,
+        "has_brackets": true,
+        "has_ipa": false,
+        "tags": []
+      },
+      "transformations": {
+        "score": 0.1976,
+        "base_score": 0.1976,
+        "recall": 0.0769,
+        "order": 0.0,
+        "precision": 0.0909,
+        "final_form": 1.0,
+        "deductions": [],
+        "warnings": [],
+        "exact_recall": 0.0769,
+        "exact_precision": 0.0909,
+        "date_accuracy": 0.0,
+        "steps": [
+          {
+            "step": 1,
+            "form": "[kántre]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[kantáre]",
+            "tags": [
+              "stress",
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 2,
+            "form": "[kányre]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[kantáre]",
+            "tags": [
+              "stress",
+              "substituted_chars:1",
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 3,
+            "form": "[kán̮e]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[kantáre]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 4,
+            "form": "[šán̮e]",
+            "status": "wrong",
+            "gold_step": 13,
+            "gold_form": "[šãtẹ́]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 5,
+            "form": "[šã́n̮e]",
+            "status": "wrong",
+            "gold_step": 13,
+            "gold_form": "[šãtẹ́]",
+            "tags": [
+              "stress",
+              "diacritic:1",
+              "substituted_chars:1"
+            ]
+          },
+          {
+            "step": 6,
+            "form": "[šã́e]",
+            "status": "wrong",
+            "gold_step": 13,
+            "gold_form": "[šãtẹ́]",
+            "tags": [
+              "stress",
+              "diacritic:1",
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 7,
+            "form": "[šã́]",
+            "status": "wrong",
+            "gold_step": 13,
+            "gold_form": "[šãtẹ́]",
+            "tags": [
+              "stress",
+              "missing_chars:2"
+            ]
+          },
+          {
+            "step": 8,
+            "form": "[ã]",
+            "status": "wrong",
+            "gold_step": 13,
+            "gold_form": "[šãtẹ́]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 9,
+            "form": "[šã́]",
+            "status": "wrong",
+            "gold_step": 13,
+            "gold_form": "[šãtẹ́]",
+            "tags": [
+              "stress",
+              "missing_chars:2"
+            ]
+          },
+          {
+            "step": 10,
+            "form": "[šã́t]",
+            "status": "wrong",
+            "gold_step": 13,
+            "gold_form": "[šãtẹ́]",
+            "tags": [
+              "stress",
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 11,
+            "form": "[šãtẹ́]",
+            "status": "exact",
+            "gold_step": 13,
+            "gold_form": "[šãtẹ́]",
+            "tags": [
+              "wrong_date"
+            ]
+          }
+        ],
+        "missing_gold_steps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "original_forms": {
+        "[šãtẹ́]": "[ʃɑ̃te]",
+        "[šã́t]": "[ʃɑ̃t]",
+        "[šã́]": "[ˈʃã]",
+        "[šã́e]": "[ˈʃãe]",
+        "[šã́n̮e]": "[ˈʃãɲe]",
+        "[šán̮e]": "[ˈʃaɲe]",
+        "[kán̮e]": "[ˈkaɲe]",
+        "[kányre]": "[ˈkanjre]",
+        "[kántre]": "[ˈkantre]",
+        "[kantáre]": "[kanˈtare]"
+      }
+    },
+    {
+      "id": "2017_externe_phon_a",
+      "word": "bonitate > bonté",
+      "latin_form": {
+        "jury": "[bŏnĭtā́tĕ]",
+        "model": "[bonítate]"
+      },
+      "jury_steps": [
+        "[bǫnĭtátę]",
+        "[bǫnẹtā́tę]",
+        "[bǫntā́tę]",
+        "[bọntā́tę]",
+        "[bọntā́dę]",
+        "[bọntā́δę]",
+        "[bọntáęδę]",
+        "[bọntę̄́δę]",
+        "[bọntę̄́δ]",
+        "[bọntę̄́θ]",
+        "[bọntę̄́]",
+        "[bọntẹ̄́]",
+        "[bọ̃ntẹ̄́]",
+        "[bǫ̃ntẹ̄́]",
+        "[bǫ̃tẹ́]"
+      ],
+      "etymon": {
+        "score": 0.5,
+        "deductions": [
+          "Missing, duplicated, or misplaced tonic stress (´) (-0.50)"
+        ],
+        "warnings": [
+          "Quantity (short) omitted on 'o' (0.00 penalty)",
+          "Quantity (short) omitted on 'i' (0.00 penalty)",
+          "Quantity (long) omitted on 'a' (0.00 penalty)",
+          "Quantity (short) omitted on 'e' (0.00 penalty)"
+        ],
+        "segmental_edits": 0,
+        "stress_ok": false,
+        "has_brackets": true,
+        "has_ipa": false,
+        "tags": [
+          "stress"
+        ]
+      },
+      "transformations": {
+        "score": 0.0,
+        "base_score": 0.0,
+        "recall": 0.0,
+        "order": 0.0,
+        "precision": 0.0,
+        "final_form": 0.0,
+        "deductions": [],
+        "warnings": [],
+        "exact_recall": 0.0,
+        "exact_precision": 0.0,
+        "date_accuracy": null,
+        "steps": [
+          {
+            "step": 1,
+            "form": "[bonẹ́tate]",
+            "status": "wrong",
+            "gold_step": 2,
+            "gold_form": "[bǫnẹtā́tę]",
+            "tags": [
+              "stress",
+              "diacritic:2"
+            ]
+          },
+          {
+            "step": 2,
+            "form": "[bontę́]",
+            "status": "wrong",
+            "gold_step": 11,
+            "gold_form": "[bọntę̄́]",
+            "tags": [
+              "diacritic:1"
+            ]
+          },
+          {
+            "step": 3,
+            "form": "[boltę́]",
+            "status": "wrong",
+            "gold_step": 11,
+            "gold_form": "[bọntę̄́]",
+            "tags": [
+              "diacritic:1",
+              "substituted_chars:1"
+            ]
+          },
+          {
+            "step": 4,
+            "form": "[bolí]",
+            "status": "wrong",
+            "gold_step": 15,
+            "gold_form": "[bǫ̃tẹ́]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 5,
+            "form": "[boní]",
+            "status": "wrong",
+            "gold_step": 11,
+            "gold_form": "[bọntę̄́]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 6,
+            "form": "[bonę́]",
+            "status": "wrong",
+            "gold_step": 11,
+            "gold_form": "[bọntę̄́]",
+            "tags": [
+              "diacritic:1",
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 7,
+            "form": "[bǫnę́]",
+            "status": "wrong",
+            "gold_step": 11,
+            "gold_form": "[bọntę̄́]",
+            "tags": [
+              "diacritic:1",
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 8,
+            "form": "[bǫ́n]",
+            "status": "wrong",
+            "gold_step": 11,
+            "gold_form": "[bọntę̄́]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 9,
+            "form": "[bǫnáte]",
+            "status": "wrong",
+            "gold_step": 3,
+            "gold_form": "[bǫntā́tę]",
+            "tags": [
+              "diacritic:1",
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 10,
+            "form": "[bǫǫ́te]",
+            "status": "wrong",
+            "gold_step": 11,
+            "gold_form": "[bọntę̄́]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 11,
+            "form": "[bǫtẹ́]",
+            "status": "wrong",
+            "gold_step": 15,
+            "gold_form": "[bǫ̃tẹ́]",
+            "tags": [
+              "diacritic:1"
+            ]
+          }
+        ],
+        "missing_gold_steps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "original_forms": {
+        "[bǫtẹ́]": "[bɔ.te]",
+        "[bǫǫ́te]": "[bɔˈɔ.te]",
+        "[bǫnáte]": "[bɔˈn.a.te]",
+        "[bǫ́n]": "[bɔn]",
+        "[bǫnę́]": "[bɔˈn.ɛ]",
+        "[bonę́]": "[boˈn.ɛ]",
+        "[boní]": "[boˈn.i]",
+        "[bolí]": "[boˈl.i]",
+        "[boltę́]": "[boˈl.tɛ]",
+        "[bontę́]": "[boˈn.tɛ]",
+        "[bonẹ́tate]": "[boˈne.ta.te]",
+        "[bonítate]": "[boˈni.ta.te]"
+      }
+    },
+    {
+      "id": "2018_externe_phon_a",
+      "word": "pugnos > poinz",
+      "latin_form": {
+        "jury": "[pŭ́ṅnōs]",
+        "model": "[pugnǫ́s]"
+      },
+      "jury_steps": [
+        "[pŭ́ṅnọs]",
+        "[pŭ́yn̮n̮ọs]",
+        "[pọ́yn̮n̮ọs]",
+        "[pọ́yn̮ọs]",
+        "[pọ́yn̮s]",
+        "[pọ́yn̮ts]",
+        "[pọ́i̯nts]",
+        "[pọ́ĩnts]",
+        "[pọ̃́ĩnts]",
+        "[pọ̃́ẹ̃nts]",
+        "[pṹẹ̃nts]",
+        "[pũẹ̃́nts]",
+        "[pwẹ̃́nts]",
+        "[pwẹ̃́ns]",
+        "[pwę̃́ns]",
+        "[pwę̃́n(s)]",
+        "[pwę̃́]"
+      ],
+      "etymon": {
+        "score": 0.0,
+        "deductions": [
+          "Segmental edits: 2 (-0.70)",
+          "Missing, duplicated, or misplaced tonic stress (´) (-0.50)"
+        ],
+        "warnings": [
+          "Quantity (short) omitted on 'u' (0.00 penalty)"
+        ],
+        "segmental_edits": 2,
+        "stress_ok": false,
+        "has_brackets": true,
+        "has_ipa": false,
+        "tags": [
+          "stress",
+          "diacritic:1",
+          "substituted_chars:1"
+        ]
+      },
+      "transformations": {
+        "score": 0.0,
+        "base_score": 0.0,
+        "recall": 0.0,
+        "order": 0.0,
+        "precision": 0.0,
+        "final_form": 0.0,
+        "deductions": [],
+        "warnings": [],
+        "exact_recall": 0.0,
+        "exact_precision": 0.0,
+        "date_accuracy": null,
+        "steps": [
+          {
+            "step": 1,
+            "form": "[pun̮ús]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[pŭ́ṅnọs]",
+            "tags": [
+              "stress",
+              "diacritic:1",
+              "substituted_chars:1",
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 2,
+            "form": "[šušin̮ú]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[pŭ́ṅnọs]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 3,
+            "form": "[šun̮ú]",
+            "status": "wrong",
+            "gold_step": 5,
+            "gold_form": "[pọ́yn̮s]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 4,
+            "form": "[šūn̮ú]",
+            "status": "wrong",
+            "gold_step": 5,
+            "gold_form": "[pọ́yn̮s]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 5,
+            "form": "[šūn̮ús]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[pŭ́ṅnọs]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 6,
+            "form": "[šūn̮ú]",
+            "status": "wrong",
+            "gold_step": 5,
+            "gold_form": "[pọ́yn̮s]",
+            "tags": [
+              "unrelated"
+            ]
+          }
+        ],
+        "missing_gold_steps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      },
+      "original_forms": {
+        "[šūn̮ú]": "[ʃuːɲu]",
+        "[šūn̮ús]": "[ʃuːɲus]",
+        "[šun̮ú]": "[ʃuɲu]",
+        "[šušin̮ú]": "[ʃuʃiɲu]",
+        "[pun̮ús]": "[puɲus]",
+        "[pugnǫ́s]": "[puɡˈnɔs]"
+      }
+    },
+    {
+      "id": "2019_externe_phon_a",
+      "word": "regem > rei",
+      "latin_form": {
+        "jury": "[rḗgem]",
+        "model": "[rę́gęm]"
+      },
+      "jury_steps": [
+        "[rḗge]",
+        "[rẹ́ge]",
+        "[rẹ́yye]",
+        "[rẹ́y]",
+        "[rẹ́i̯]",
+        "[rǫ́i̯]",
+        "[rúẹ̯]",
+        "[rwẹ́]",
+        "[rwę́]",
+        "[Rwę́]",
+        "[Rwá]"
+      ],
+      "etymon": {
+        "score": 0.3,
+        "deductions": [
+          "Segmental edits: 2 (-0.70)"
+        ],
+        "warnings": [],
+        "segmental_edits": 2,
+        "stress_ok": true,
+        "has_brackets": true,
+        "has_ipa": false,
+        "tags": [
+          "diacritic:2"
+        ]
+      },
+      "transformations": {
+        "score": 0.0,
+        "base_score": 0.0,
+        "recall": 0.0,
+        "order": 0.0,
+        "precision": 0.0,
+        "final_form": 0.0,
+        "deductions": [],
+        "warnings": [],
+        "exact_recall": 0.0,
+        "exact_precision": 0.0,
+        "date_accuracy": null,
+        "steps": [
+          {
+            "step": 1,
+            "form": "[rę́gę]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[rḗge]",
+            "tags": [
+              "diacritic:2"
+            ]
+          },
+          {
+            "step": 2,
+            "form": "[rę́ge]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[rḗge]",
+            "tags": [
+              "diacritic:1"
+            ]
+          },
+          {
+            "step": 3,
+            "form": "[rę́dže]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[rḗge]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 4,
+            "form": "[rę́dž]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[rḗge]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 5,
+            "form": "[rę́ž]",
+            "status": "wrong",
+            "gold_step": 4,
+            "gold_form": "[rẹ́y]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 6,
+            "form": "[rę́y]",
+            "status": "wrong",
+            "gold_step": 4,
+            "gold_form": "[rẹ́y]",
+            "tags": [
+              "diacritic:1"
+            ]
+          },
+          {
+            "step": 7,
+            "form": "[rę́w]",
+            "status": "wrong",
+            "gold_step": 4,
+            "gold_form": "[rẹ́y]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 8,
+            "form": "[rẹ́u]",
+            "status": "wrong",
+            "gold_step": 4,
+            "gold_form": "[rẹ́y]",
+            "tags": [
+              "substituted_chars:1"
+            ]
+          },
+          {
+            "step": 9,
+            "form": "[rẹ́w]",
+            "status": "wrong",
+            "gold_step": 4,
+            "gold_form": "[rẹ́y]",
+            "tags": [
+              "substituted_chars:1"
+            ]
+          },
+          {
+            "step": 10,
+            "form": "[rę́w]",
+            "status": "wrong",
+            "gold_step": 4,
+            "gold_form": "[rẹ́y]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 11,
+            "form": "[rẹ́w]",
+            "status": "wrong",
+            "gold_step": 4,
+            "gold_form": "[rẹ́y]",
+            "tags": [
+              "substituted_chars:1"
+            ]
+          },
+          {
+            "step": 12,
+            "form": "[rę́w]",
+            "status": "wrong",
+            "gold_step": 4,
+            "gold_form": "[rẹ́y]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 13,
+            "form": "[rwá]",
+            "status": "wrong",
+            "gold_step": 8,
+            "gold_form": "[rwẹ́]",
+            "tags": [
+              "substituted_chars:1"
+            ]
+          },
+          {
+            "step": 14,
+            "form": "[wá]",
+            "status": "wrong",
+            "gold_step": 11,
+            "gold_form": "[Rwá]",
+            "tags": [
+              "missing_chars:1"
+            ]
+          }
+        ],
+        "missing_gold_steps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "original_forms": {
+        "[wá]": "[ˈwa]",
+        "[rwá]": "[ˈɾwa]",
+        "[rę́w]": "[ˈrɛw]",
+        "[rẹ́w]": "[ˈrew]",
+        "[rẹ́u]": "[ˈreʊ]",
+        "[rę́y]": "[ˈrɛj]",
+        "[rę́ž]": "[ˈrɛʒ]",
+        "[rę́dž]": "[ˈrɛdʒ]",
+        "[rę́dže]": "[ˈrɛdʒe]",
+        "[rę́ge]": "[ˈrɛɡe]",
+        "[rę́gę]": "[ˈrɛɡɛ]",
+        "[rę́gęm]": "[ˈrɛɡɛm]"
+      }
+    },
+    {
+      "id": "2021_externe_phon_a",
+      "word": "cinerem > cendre",
+      "latin_form": {
+        "jury": "[kĭ́nĕre(m)]",
+        "model": "[kíneręm]"
+      },
+      "jury_steps": [
+        "[kẹ́nęrę]",
+        "[t͜sẹ́ndrę]",
+        "[tsẹ́ndrę]",
+        "[tsẹ́ndre̥]",
+        "[tsẹ̃́ndre̥]",
+        "[tsã́ndre̥]",
+        "[sã́ndre̥]",
+        "[sã́ndrœ]",
+        "[sã́drœ]",
+        "[sã́dR]"
+      ],
+      "etymon": {
+        "score": 0.65,
+        "deductions": [
+          "Segmental edits: 1 (-0.35)"
+        ],
+        "warnings": [
+          "Quantity (short) omitted on 'i' (0.00 penalty)",
+          "Quantity (short) omitted on 'e' (0.00 penalty)"
+        ],
+        "segmental_edits": 1,
+        "stress_ok": true,
+        "has_brackets": true,
+        "has_ipa": false,
+        "tags": [
+          "diacritic:1"
+        ]
+      },
+      "transformations": {
+        "score": 0.21,
+        "base_score": 0.21,
+        "recall": 0.1,
+        "order": 0.0,
+        "precision": 0.1,
+        "final_form": 1.0,
+        "deductions": [],
+        "warnings": [],
+        "exact_recall": 0.1,
+        "exact_precision": 0.1,
+        "date_accuracy": 0.0,
+        "steps": [
+          {
+            "step": 1,
+            "form": "[tšíneręm]",
+            "status": "wrong",
+            "gold_step": 3,
+            "gold_form": "[tsẹ́ndrę]",
+            "tags": [
+              "diacritic:1",
+              "substituted_chars:2",
+              "extra_chars:1"
+            ]
+          },
+          {
+            "step": 2,
+            "form": "[tšnẹ́ręm]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[kẹ́nęrę]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 3,
+            "form": "[tsrę́m]",
+            "status": "wrong",
+            "gold_step": 3,
+            "gold_form": "[tsẹ́ndrę]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 4,
+            "form": "[zrę́m]",
+            "status": "wrong",
+            "gold_step": 10,
+            "gold_form": "[sã́dR]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 5,
+            "form": "[zę́m]",
+            "status": "wrong",
+            "gold_step": 10,
+            "gold_form": "[sã́dR]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 6,
+            "form": "[zę́]",
+            "status": "wrong",
+            "gold_step": 10,
+            "gold_form": "[sã́dR]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 7,
+            "form": "[zę̃́dR]",
+            "status": "wrong",
+            "gold_step": 10,
+            "gold_form": "[sã́dR]",
+            "tags": [
+              "substituted_chars:2"
+            ]
+          },
+          {
+            "step": 8,
+            "form": "[sę̃́R]",
+            "status": "wrong",
+            "gold_step": 10,
+            "gold_form": "[sã́dR]",
+            "tags": [
+              "stress",
+              "substituted_chars:1",
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 9,
+            "form": "[sã́R]",
+            "status": "wrong",
+            "gold_step": 10,
+            "gold_form": "[sã́dR]",
+            "tags": [
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 10,
+            "form": "[sã́dR]",
+            "status": "exact",
+            "gold_step": 10,
+            "gold_form": "[sã́dR]",
+            "tags": [
+              "wrong_date"
+            ]
+          }
+        ],
+        "missing_gold_steps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      "original_forms": {
+        "[sã́dR]": "[sɑ̃dʁ]",
+        "[sã́R]": "[sɑ̃ʁ]",
+        "[sę̃́R]": "[sɛ̃ʁ]",
+        "[zę̃́dR]": "[zɛ̃dʁ]",
+        "[zę́]": "[ˈzɛ]",
+        "[zę́m]": "[ˈzɛm]",
+        "[zrę́m]": "[ˈzrɛm]",
+        "[tsrę́m]": "[ˈtsrɛm]",
+        "[tšnẹ́ręm]": "[ˈtʃne‿rɛm]",
+        "[tšíneręm]": "[ˈtʃine‿rɛm]",
+        "[kíneręm]": "[ˈkine‿rɛm]"
+      }
+    },
+    {
+      "id": "2022_externe_phon_a",
+      "word": "meliorem > meillor",
+      "latin_form": {
+        "jury": "[melĭṓre(m)]",
+        "model": "[męlíoęm]"
+      },
+      "jury_steps": [
+        "[melyṓre]",
+        "[meyl̮yọ́re] / [mel̮ọ́re]",
+        "[mẹyl̮yọ́re] / [mẹl̮ọ́re]",
+        "[mẹyl̮yọ́ure] / [mẹl̮ọ́ure]",
+        "[mẹl̮ọ́ur]",
+        "[mẹl̮ẹ́ur]",
+        "[męl̮œ̣́ur]",
+        "[męl̮œ̣́r]",
+        "[męl̮œ̣́r] / [męyœ̣́r]",
+        "[męl̮œ̣́]",
+        "[męl̮œ̨́R]",
+        "[męyœ̨́R]"
+      ],
+      "etymon": {
+        "score": 0.0,
+        "deductions": [
+          "Segmental edits: 3 (-1.05)",
+          "Missing, duplicated, or misplaced tonic stress (´) (-0.50)"
+        ],
+        "warnings": [
+          "Quantity (short) omitted on 'i' (0.00 penalty)",
+          "Quantity (long) omitted on 'o' (0.00 penalty)"
+        ],
+        "segmental_edits": 3,
+        "stress_ok": false,
+        "has_brackets": true,
+        "has_ipa": false,
+        "tags": [
+          "stress",
+          "diacritic:2",
+          "missing_chars:1"
+        ]
+      },
+      "transformations": {
+        "score": 0.0,
+        "base_score": 0.0,
+        "recall": 0.0,
+        "order": 0.0,
+        "precision": 0.0,
+        "final_form": 0.0,
+        "deductions": [],
+        "warnings": [],
+        "exact_recall": 0.0,
+        "exact_precision": 0.0,
+        "date_accuracy": null,
+        "steps": [
+          {
+            "step": 1,
+            "form": "[męlíęr]",
+            "status": "wrong",
+            "gold_step": 7,
+            "gold_form": "[męl̮œ̣́ur]",
+            "tags": [
+              "diacritic:1",
+              "substituted_chars:2"
+            ]
+          },
+          {
+            "step": 2,
+            "form": "[męwíęr]",
+            "status": "wrong",
+            "gold_step": 7,
+            "gold_form": "[męl̮œ̣́ur]",
+            "tags": [
+              "substituted_chars:3"
+            ]
+          },
+          {
+            "step": 3,
+            "form": "[męǘr]",
+            "status": "wrong",
+            "gold_step": 8,
+            "gold_form": "[męl̮œ̣́r]",
+            "tags": [
+              "substituted_chars:1",
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 4,
+            "form": "[mœ́r]",
+            "status": "wrong",
+            "gold_step": 8,
+            "gold_form": "[męl̮œ̣́r]",
+            "tags": [
+              "unrelated"
+            ]
+          }
+        ],
+        "missing_gold_steps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "original_forms": {
+        "[mœ́r]": "[mœˈr]",
+        "[męǘr]": "[mɛˈy.r]",
+        "[męwíęr]": "[mɛˈwi.ɛr]",
+        "[męlíęr]": "[mɛˈli.ɛr]",
+        "[męlíoęm]": "[mɛˈli.o.ɛm]"
+      }
+    },
+    {
+      "id": "2023_externe_phon_a",
+      "word": "calidum > chaut",
+      "latin_form": {
+        "jury": "[kálĭdŭm]",
+        "model": "[kęlidúm]"
+      },
+      "jury_steps": [
+        "[kálĭdŭ(m)]",
+        "[kál(ĭ)dŭ]",
+        "[káłdŭ]",
+        "[k̮áłdŭ]",
+        "[t̮áłdŭ]",
+        "[t͜šáłdŭ]",
+        "[t͜šáłdọ]",
+        "[tšáłdọ]",
+        "[tšáłd]",
+        "[tšáłt]",
+        "[tšáu̯t]",
+        "[šáu̯t]",
+        "[šáu̯(t)]",
+        "[šáọ]",
+        "[šấọ]",
+        "[šọ́]"
+      ],
+      "etymon": {
+        "score": 0.15,
+        "deductions": [
+          "Segmental edits: 1 (-0.35)",
+          "Missing, duplicated, or misplaced tonic stress (´) (-0.50)"
+        ],
+        "warnings": [
+          "Quantity (short) omitted on 'i' (0.00 penalty)",
+          "Quantity (short) omitted on 'u' (0.00 penalty)"
+        ],
+        "segmental_edits": 1,
+        "stress_ok": false,
+        "has_brackets": true,
+        "has_ipa": false,
+        "tags": [
+          "stress",
+          "substituted_chars:1"
+        ]
+      },
+      "transformations": {
+        "score": 0.0,
+        "base_score": 0.0,
+        "recall": 0.0,
+        "order": 0.0,
+        "precision": 0.0,
+        "final_form": 0.0,
+        "deductions": [],
+        "warnings": [],
+        "exact_recall": 0.0,
+        "exact_precision": 0.0,
+        "date_accuracy": null,
+        "steps": [
+          {
+            "step": 1,
+            "form": "[kęlíd]",
+            "status": "wrong",
+            "gold_step": 2,
+            "gold_form": "[kál(ĭ)dŭ]",
+            "tags": [
+              "stress",
+              "substituted_chars:1",
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 2,
+            "form": "[keaylíd]",
+            "status": "wrong",
+            "gold_step": 2,
+            "gold_form": "[kál(ĭ)dŭ]",
+            "tags": [
+              "stress",
+              "extra_chars:2",
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 3,
+            "form": "[ke.li.d]",
+            "status": "wrong",
+            "gold_step": 2,
+            "gold_form": "[kál(ĭ)dŭ]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 4,
+            "form": "[kẹ́ge̥ž]",
+            "status": "wrong",
+            "gold_step": 3,
+            "gold_form": "[káłdŭ]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 5,
+            "form": "[kežẹ́]",
+            "status": "wrong",
+            "gold_step": 3,
+            "gold_form": "[káłdŭ]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 6,
+            "form": "[žẹ́]",
+            "status": "wrong",
+            "gold_step": 16,
+            "gold_form": "[šọ́]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 7,
+            "form": "[žọ́]",
+            "status": "wrong",
+            "gold_step": 16,
+            "gold_form": "[šọ́]",
+            "tags": [
+              "substituted_chars:1"
+            ]
+          }
+        ],
+        "missing_gold_steps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "original_forms": {
+        "[žọ́]": "[ʒo]",
+        "[žẹ́]": "[ʒe]",
+        "[kežẹ́]": "[ke.ʒe]",
+        "[kẹ́ge̥ž]": "[ke.ɡəʒ]",
+        "[keaylíd]": "[ke.aj.li.d]",
+        "[kęlíd]": "[kɛ.li.d]",
+        "[kęlidúm]": "[kɛ.li.dum]"
+      }
+    }
+  ]
+}

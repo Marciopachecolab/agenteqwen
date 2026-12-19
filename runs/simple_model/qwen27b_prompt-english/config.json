@@ -1,0 +1,17 @@
+{
+  "name": "qwen27b_prompt-english",
+  "based_on": "simple_model/qwen27b_ipa-conversion",
+  "change": "instructions in English instead of French",
+  "output": "simple_model",
+  "provider": "groq",
+  "prompt": "v1-en",
+  "convert_ipa": true,
+  "model": "qwen/qwen3.8-27b",
+  "sleep": 60,
+  "extra": {
+    "reasoning_effort": "medium",
+    "reasoning_format": "parsed",
+    "max_completion_tokens": 4000
+  },
+  "last_run": "2026-12-02T14:17:07+00:00"
+}

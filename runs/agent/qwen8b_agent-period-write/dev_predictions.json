@@ -1,0 +1,654 @@
+[
+  {
+    "id": "2017_externe_phon_a",
+    "final_form": "[bǫ̃tę́]",
+    "latin_form": "[bŏnĭtā́tĕ]",
+    "accent_justification": "L'accent tonique est sur la syllabe fermée par ṅ (tonique entravée), donc pas de diphtongaison.",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Syncope de la voyelle pénultième atone (syncope_pen) dans un proparoxyton.",
+        "form": "[bŏnĭtā́t]",
+        "period": {
+          "end": 500,
+          "start": 401
+        },
+        "step": 1,
+        "form_raw": "[bŏnĭtā́t]"
+      },
+      {
+        "date": "IIe s.",
+        "explanation": "Bouleversement vocalique (boulev_voc_e_o) transformant ĕ en ǫ et ā en ǫ.",
+        "form": "[bǫnitàt]",
+        "period": {
+          "end": 200,
+          "start": 101
+        },
+        "step": 2,
+        "form_raw": "[bǫnitàt]"
+      },
+      {
+        "date": "IIIe s.",
+        "explanation": "Syncope de la voyelle prétonique interne (syncope_pret) dans une syllabe fermée.",
+        "form": "[bǫnìt]",
+        "period": {
+          "end": 400,
+          "start": 301
+        },
+        "step": 3,
+        "form_raw": "[bǫnìt]"
+      },
+      {
+        "date": "IIIe s.",
+        "explanation": "Affaiblissement de la voyelle finale (finale_proparox) pour un proparoxyton.",
+        "form": "[bǫnìe̥]",
+        "period": {
+          "end": 400,
+          "start": 301
+        },
+        "step": 4,
+        "form_raw": "[bǫnìe̥]"
+      },
+      {
+        "date": "VIIe s.",
+        "explanation": "Amuïssement de la voyelle finale atone (amuis_fin) conservant a → e̥.",
+        "form": "[bǫnìe]",
+        "period": {
+          "end": 700,
+          "start": 601
+        },
+        "step": 5,
+        "form_raw": "[bǫnìe]"
+      },
+      {
+        "date": "VIIe s.",
+        "explanation": "Dépalatalisation (depal) ne changeant pas la forme car n̮ est implosif et ne suit pas de consonne.",
+        "form": "[bǫnìe]",
+        "period": {
+          "end": 700,
+          "start": 601
+        },
+        "step": 6,
+        "form_raw": "[bǫnìe]"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "Nasalisation du n et évolutions diacritiques non modélisées par les règles.",
+        "form": "[bǫ̃tę́]",
+        "period": {
+          "end": 1500,
+          "start": 1401
+        },
+        "step": 7,
+        "form_raw": "[bɔ̃tɛ]"
+      }
+    ],
+    "latin_form_raw": "[bŏnĭtā́tĕ]",
+    "final_form_raw": "[bɔ̃tɛ]"
+  },
+  {
+    "id": "2018_externe_phon_a",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Application de la règle depal (dépalatalisation du n̮ implosif en i̯n).",
+        "form": "pú i̯n nōs",
+        "period": {
+          "end": 600,
+          "start": 500
+        },
+        "step": 1,
+        "form_raw": "pú i̯n nōs"
+      },
+      {
+        "date": "VIIIe s.",
+        "explanation": "Palatalisation du u en ü (règle u_long_palat).",
+        "form": "pü i̯n nōs",
+        "period": {
+          "end": 900,
+          "start": 800
+        },
+        "step": 2,
+        "form_raw": "pü i̯n nōs"
+      },
+      {
+        "date": "IXe s.",
+        "explanation": "Nasalisation du diphtongue i̯ avant n (règle nasal_diph_2).",
+        "form": "pü ĩ nōs",
+        "period": {
+          "end": 1000,
+          "start": 900
+        },
+        "step": 3,
+        "form_raw": "pü ĩ nōs"
+      },
+      {
+        "date": "XIe s.",
+        "explanation": "Nasalisation du premier élément du diphtongue (règle nasal_diph_1).",
+        "form": "Ṽ ĩ nōs",
+        "period": {
+          "end": 1200,
+          "start": 1100
+        },
+        "step": 4,
+        "form_raw": "Ṽ ĩ nōs"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "Centralisation de ü en o, mutation de n en z (règles de centralisation et de mutatio consonantique).",
+        "form": "pǫ̃́z",
+        "period": {
+          "end": 1600,
+          "start": 1500
+        },
+        "step": 5,
+        "form_raw": "pɔ̃z"
+      }
+    ],
+    "final_form": "[pǫ̃́z]",
+    "latin_form": "[púṅnōs]",
+    "accent_justification": "Accent sur la première syllabe (pú) en raison de la structure syllabique et de la position de la voyelle tonique libre non précédée de consonne palatale.",
+    "latin_form_raw": "[púṅnōs]",
+    "final_form_raw": "[pɔ̃z]"
+  },
+  {
+    "id": "2019_externe_phon_a",
+    "latin_form": "[rḗgĕm]",
+    "accent_justification": "Accent sur la première syllabe (rḗgĕm) : le mot est un proparoxyton (accent sur la première syllabe), et la voyelle tonique est ĕ, qui reste en position forte.",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Yod de transition (rẏg) : le k palatalisé (k̮) devient yod devant g, selon la règle yod_transition.",
+        "form": "[rẏg]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 1,
+        "form_raw": "[rẏg]"
+      },
+      {
+        "date": "Ve s.",
+        "explanation": "Sonorisation (rẏg) : les consonnes sourdes p, t, k deviennent b, d, g, mais ici le k est palatalisé et reste k̮.",
+        "form": "[rẏg]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 2,
+        "form_raw": "[rẏg]"
+      },
+      {
+        "date": "Ve s.",
+        "explanation": "Bouleversement vocalique (rẏg) : la voyelle ē devient ẹ, mais la voyelle finale reste ɡ.",
+        "form": "[rẏg]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 3,
+        "form_raw": "[rẏg]"
+      },
+      {
+        "date": "Ve s.",
+        "explanation": "Bouleversement vocalique (rọg) : la voyelle ǫ (ouverte) devient ọ (fermée), selon la règle boulev_voc_u.",
+        "form": "[rọg]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 4,
+        "form_raw": "[rọg]"
+      },
+      {
+        "date": "Ve s.",
+        "explanation": "Bouleversement vocalique final (rɔg) : la voyelle ǫ finale devient ɔ, selon boulev_voc_u_final.",
+        "form": "[rǫ́g]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 5,
+        "form_raw": "[rɔg]"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "Diphtongaison et réduction (rɛi) : la voyelle ɔ se réduit à ɛ, et le g est éliminé par amuïssement, laissant une diphtongue ɛi.",
+        "form": "[ręí]",
+        "period": {
+          "end": 1499,
+          "start": 1400
+        },
+        "step": 6,
+        "form_raw": "[rɛi]"
+      },
+      {
+        "date": "XVIe s.",
+        "explanation": "Stabilisation (rɛi) : la diphtongue ɛi devient la voyelle ɛi, stable en français moderne.",
+        "form": "[ręí]",
+        "period": {
+          "end": 1599,
+          "start": 1500
+        },
+        "step": 7,
+        "form_raw": "[rɛi]"
+      }
+    ],
+    "final_form": "[ręí]",
+    "latin_form_raw": "[rḗgĕm]",
+    "final_form_raw": "[rɛi]"
+  },
+  {
+    "id": "2016_externe_phon_a",
+    "latin_form": "[kantā́rĕ]",
+    "accent_justification": "Accent sur la syllabe pénultième (a) en raison de la quantité longue et de la structure syllabique",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Palatalisation de k devant a (palat_ka)",
+        "form": "[k̮antā́rĕ]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 1,
+        "form_raw": "[k̮antā́rĕ]"
+      },
+      {
+        "date": "VIIe s.",
+        "explanation": "Dépalatalisation et fermeture des voyelles (depal + nasal_prefermeture)",
+        "form": "[k̮a i̯n tá i̯ rĕ]",
+        "period": {
+          "end": 699,
+          "start": 600
+        },
+        "step": 2,
+        "form_raw": "[k̮a i̯n tá i̯ rĕ]"
+      },
+      {
+        "date": "VIIe s.",
+        "explanation": "Amuïssement de la voyelle finale (amuis_fin)",
+        "form": "[k̮a n tá rĕ]",
+        "period": {
+          "end": 699,
+          "start": 600
+        },
+        "step": 3,
+        "form_raw": "[k̮a n tá rĕ]"
+      },
+      {
+        "date": "VIIe s.",
+        "explanation": "Affaiblissement de la voyelle finale (affaib_fin)",
+        "form": "[k̮e̥ n t̥e̥ rĕ]",
+        "period": {
+          "end": 699,
+          "start": 600
+        },
+        "step": 4,
+        "form_raw": "[k̮e̥ n t̥e̥ rĕ]"
+      },
+      {
+        "date": "VIIe s.",
+        "explanation": "Assourdissement des sonorants (assourd)",
+        "form": "kentère",
+        "period": {
+          "end": 699,
+          "start": 600
+        },
+        "step": 5,
+        "form_raw": "kentère"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "Nasalisation du n et évolution de e̥ en œ (nasal_diph_2 + e_central_oe)",
+        "form": "[sę̃tœ́]",
+        "period": {
+          "end": 1499,
+          "start": 1400
+        },
+        "step": 6,
+        "form_raw": "[sɛ̃tœ]"
+      },
+      {
+        "date": "XVIIe s.",
+        "explanation": "Denasalisation de la voyelle finale (denasal)",
+        "form": "[sę̃́tǝ]",
+        "period": {
+          "end": 1699,
+          "start": 1600
+        },
+        "step": 7,
+        "form_raw": "[sɛ̃tǝ]"
+      },
+      {
+        "date": "XVIIIe s.",
+        "explanation": "Perte de la voyelle finale (perte de e̥)",
+        "form": "[sę̃́t]",
+        "period": {
+          "end": 1799,
+          "start": 1700
+        },
+        "step": 8,
+        "form_raw": "[sɛ̃t]"
+      },
+      {
+        "date": "XIXe s.",
+        "explanation": "Stabilisation de la prononciation (stabilisation)",
+        "form": "[sę̃́t]",
+        "period": {
+          "end": 1899,
+          "start": 1800
+        },
+        "step": 9,
+        "form_raw": "[sɛ̃t]"
+      },
+      {
+        "date": "XXe s.",
+        "explanation": "Prononciation standardisée (standardisation)",
+        "form": "[sę̃́t]",
+        "period": {
+          "end": 1999,
+          "start": 1900
+        },
+        "step": 10,
+        "form_raw": "[sɛ̃t]"
+      }
+    ],
+    "final_form": "[sę̃́t]",
+    "latin_form_raw": "[kantā́rĕ]",
+    "final_form_raw": "[sɛ̃t]"
+  },
+  {
+    "id": "2020_externe_phon_a",
+    "final_form": "[p e t͜š i ǝ]",
+    "latin_form": "[pekkā́tōs]",
+    "accent_justification": "Accent sur le a (tonique libre en syllabe ouverte), avec une quantité cachée inconnue dans la première syllabe",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Palatalisation de k + a > k̮ (rule palat_ka)",
+        "form": "[pek̮kǫ́s]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 1,
+        "form_raw": "[p e k̮ k ɔ s]"
+      },
+      {
+        "date": "Ve s.",
+        "explanation": "Dentalisation de k̮ > t̮ (rule dental_ka)",
+        "form": "[pet̮tǫ́s]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 2,
+        "form_raw": "[p e t̮ t ɔ s]"
+      },
+      {
+        "date": "Ve s.",
+        "explanation": "Assibilation de t̮ > t͜š (rule assib_ka)",
+        "form": "[pet͜štǫ́s]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 3,
+        "form_raw": "[p e t͜š t ɔ s]"
+      },
+      {
+        "date": "Ve s.",
+        "explanation": "Affaiblissement de la voyelle finale (rule finale_proparox)",
+        "form": "[pet͜štǫ́e̥]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 4,
+        "form_raw": "[p e t͜š t ɔ e̥]"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "Transformation de ɔ > i et e̥ > ǝ (diphtongaison et réduction finale)",
+        "form": "[p e t͜š t i ǝ]",
+        "period": {
+          "end": 1499,
+          "start": 1400
+        },
+        "step": 5,
+        "form_raw": "[p e t͜š t i ǝ]"
+      },
+      {
+        "date": "XVIe s.",
+        "explanation": "Stabilisation de la prononciation moderne",
+        "form": "[p e t͜š i ǝ]",
+        "period": {
+          "end": 1599,
+          "start": 1500
+        },
+        "step": 6,
+        "form_raw": "[p e t͜š i ǝ]"
+      }
+    ],
+    "latin_form_raw": "[pekkā́tōs]",
+    "final_form_raw": "[p e t͜š i ǝ]"
+  },
+  {
+    "id": "2021_externe_phon_a",
+    "latin_form": "[kĭ́nis]",
+    "accent_justification": "Accent sur la première syllabe (proparoxyton)",
+    "steps": [
+      {
+        "date": "Ier s. av. J.-C.",
+        "explanation": "Amuïssement de [n] devant [s] (règle amuis_n_s)",
+        "form": "[kĭ́sis]",
+        "period": {
+          "end": 100,
+          "start": -100
+        },
+        "step": 1,
+        "form_raw": "[kĭ́sis]"
+      },
+      {
+        "date": "Ier s. av. J.-C.",
+        "explanation": "Consonification des voyelles brèves en hiatus (règle hiatus_y_w)",
+        "form": "[kyssy]",
+        "period": {
+          "end": 100,
+          "start": -100
+        },
+        "step": 2,
+        "form_raw": "[kyssy]"
+      },
+      {
+        "date": "IIIe s.",
+        "explanation": "Bouleversement quantitatif (règle boulev_quant)",
+        "form": "[kʏssy]",
+        "period": {
+          "end": 300,
+          "start": 200
+        },
+        "step": 3,
+        "form_raw": "[kʏssy]"
+      },
+      {
+        "date": "début IIIe s.",
+        "explanation": "Affaiblissement de la voyelle finale (règle finale_proparox)",
+        "form": "kʏs̩e̥",
+        "period": {
+          "end": 200,
+          "start": 100
+        },
+        "step": 4,
+        "form_raw": "kʏs̩e̥"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "Réduction de e̥ en œ (règle e_central_oe)",
+        "form": "kʏs̩œ",
+        "period": {
+          "end": 1500,
+          "start": 1400
+        },
+        "step": 5,
+        "form_raw": "kʏs̩œ"
+      }
+    ],
+    "final_form": "kʏs̩œ",
+    "latin_form_raw": "[kĭ́nis]",
+    "final_form_raw": "kʏs̩œ"
+  },
+  {
+    "id": "2023_externe_phon_a",
+    "final_form": "[t͜svd]",
+    "latin_form": "[kālī́dŭm]",
+    "accent_justification": "Accent sur la syllabe fermée par ṅ (quantité longue) ; la syllabe finale est ouverte et atone",
+    "steps": [
+      {
+        "date": "Ier s. av. J.-C.",
+        "explanation": "Amuïssement de -m final (rule_id: amuis_m_final) ; la syllabe finale est ouverte et atone",
+        "form": "[kālī́dŭ]",
+        "period": {
+          "end": 100,
+          "start": -100
+        },
+        "step": 1,
+        "form_raw": "[kālī́dŭ]"
+      },
+      {
+        "date": "IIe s.",
+        "explanation": "Syncope de la voyelle pénultième atone (rule_id: syncope_pen) ; le mot est proparoxyton",
+        "form": "[kālíd]",
+        "period": {
+          "end": 200,
+          "start": 101
+        },
+        "step": 2,
+        "form_raw": "[kālíd]"
+      },
+      {
+        "date": "IIIe s.",
+        "explanation": "Affaiblissement de la voyelle finale (rule_id: finale_proparox) ; la voyelle finale est atone et devient e̥",
+        "form": "[kālīd]",
+        "period": {
+          "end": 399,
+          "start": 300
+        },
+        "step": 3,
+        "form_raw": "[kālīd]"
+      },
+      {
+        "date": "IIIe s.",
+        "explanation": "Palatalisation de k + y (rule_id: palat_ky) ; k devient t͜s devant yod",
+        "form": "[t͜sālīd]",
+        "period": {
+          "end": 399,
+          "start": 300
+        },
+        "step": 4,
+        "form_raw": "[t͜sālīd]"
+      },
+      {
+        "date": "IVe s.",
+        "explanation": "Syncope de la voyelle prétonique interne (rule_id: syncope_pret) ; la syllabe est fermée par d",
+        "form": "[t͜sld]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 5,
+        "form_raw": "[t͜sld]"
+      },
+      {
+        "date": "IIIe s.",
+        "explanation": "Renforcement de β en v (rule_id: beta_v) ; β entre voyelles palatales devient v",
+        "form": "[t͜svd]",
+        "period": {
+          "end": 399,
+          "start": 300
+        },
+        "step": 6,
+        "form_raw": "[t͜svd]"
+      }
+    ],
+    "latin_form_raw": "[kālī́dŭm]",
+    "final_form_raw": "[t͜svd]"
+  },
+  {
+    "id": "2022_externe_phon_a",
+    "accent_justification": "Accent sur la syllabe avant-dernière (proparoxytone) ; la voyelle tonique est entravée par le ṅ, donc pas de diphtongaison.",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Bouleversement vocalique (boulev_voc_e_o) : ĕ > ę, ō > ǫ ; la voyelle tonique est entravée par le ṅ, donc pas de diphtongaison.",
+        "form": "[męlìǫręm]",
+        "period": {
+          "end": 1000,
+          "start": 500
+        },
+        "step": 1,
+        "form_raw": "[męlìǫręm]"
+      },
+      {
+        "date": "VIIe s.",
+        "explanation": "Amuïssement de la voyelle finale (amuis_fin) : ę > Ø (la voyelle finale est atone et non a, donc s'efface).",
+        "form": "[męlìǫröm]",
+        "period": {
+          "end": 700,
+          "start": 600
+        },
+        "step": 2,
+        "form_raw": "[męlìǫröm]"
+      },
+      {
+        "date": "VIIe s.",
+        "explanation": "Dépalatalisation (depal) : t͜s > ts ; n̮ implosif > i̯n (le n̮ est devant t, donc implosif).",
+        "form": "męliǫrǫ́m",
+        "period": {
+          "end": 700,
+          "start": 600
+        },
+        "step": 3,
+        "form_raw": "mɛlɪɔrɔm"
+      },
+      {
+        "date": "XIe s.",
+        "explanation": "Nasalisation (nasal_diph_2) : i̯ + n > ĩ (le second élément d'une diphtongue devant consonne nasale).",
+        "form": "męliǫrǫ́m",
+        "period": {
+          "end": 1100,
+          "start": 1000
+        },
+        "step": 4,
+        "form_raw": "mɛlɪɔrɔm"
+      },
+      {
+        "date": "XIe s.",
+        "explanation": "Affaiblissement de la voyelle finale (affaib_fin) : a > e̥ (la voyelle finale est a, donc s'affaiblit en e̥).",
+        "form": "męliǫrǫ́m",
+        "period": {
+          "end": 1100,
+          "start": 1000
+        },
+        "step": 5,
+        "form_raw": "mɛlɪɔrɔm"
+      },
+      {
+        "date": "XIIIe s.",
+        "explanation": "Palatalisation (palat_ry) : r + y > r̮ (le r devant yod devient r̮, puis coalescence avec le yod de transition).",
+        "form": "[męyl̮ǫ́r]",
+        "period": {
+          "end": 1300,
+          "start": 1200
+        },
+        "step": 6,
+        "form_raw": "[mɛjʎɔr]"
+      }
+    ],
+    "final_form": "[męyl̮ǫ́r]",
+    "latin_form": "[mĕlĭṓrĕm]",
+    "latin_form_raw": "[mĕlĭṓrĕm]",
+    "final_form_raw": "[mɛjʎɔr]"
+  }
+]

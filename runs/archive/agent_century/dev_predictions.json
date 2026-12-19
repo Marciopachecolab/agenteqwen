@@ -1,0 +1,100 @@
+[
+  {
+    "id": "2016_externe_phon_a",
+    "latin_form": "[kantā́rĕ]",
+    "accent_justification": "Dans les infinitifs latins terminés en -are, l'accent tonique tombe sur la syllabe antépénultième. Ici, la syllabe « tār » est la syllabe antépénultième (deuxième syllabe) de « kantā́rĕ », ce qui justifie l'accent sur cette syllabe. La note mentionne une quantité cachée de « a » dans la première syllabe, ce qui pourrait indiquer que cette syllabe est longue, mais l'accent reste sur la syllabe antépénultième conformément aux règles de l'accentuation latine.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[k̮antā́rĕ]",
+        "explanation": "palatalisation (palat_ka) : La règle palat_ka s'applique car le k est devant une a en position forte (initiale).",
+        "form_raw": "[k̮antā́rĕ]"
+      },
+      {
+        "step": 2,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[t̮antā́rĕ]",
+        "explanation": "dentalisation (dental_ka) : La règle dental_ka s'applique car le k̮ issu de k + a devient t̮.",
+        "form_raw": "[t̮antā́rĕ]"
+      },
+      {
+        "step": 3,
+        "date": "2e moitié du Ve s. (Léonard p.51-52: Ve-VIe s.)",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[t̮intíẹrĕ]",
+        "explanation": "loi de Bartsch (bartsch_1) : Le 'ā' est un a tonique libre précédé de la consonne palatale 't̮', ce qui déclenche la fermeture de 'á' en 'ẹ́' puis la diphtongaison en 'íẹ' (comme dans l'exemple de basiare).",
+        "form_raw": "[t̮intíẹrĕ]"
+      },
+      {
+        "step": 4,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[t̮intíẹr]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : La voyelle finale 'ĕ' est atone et non 'a', donc elle est amuïssee (V > Ø) selon les conditions de la règle.",
+        "form_raw": "[t̮intíẹr]"
+      },
+      {
+        "step": 5,
+        "date": "XIIe s.²-XIIIe s.¹",
+        "period": {
+          "start": 1200,
+          "end": 1249
+        },
+        "form": "[t̮intiẹ́r]",
+        "explanation": "monophtongaison (bascule) : La diphtongue 'íẹ' (i + e) est réduite en 'iẹ́' avec l'accent sur le second élément (e), conformément à la règle de bascule.",
+        "form_raw": "[t̮intiẹ́r]"
+      },
+      {
+        "step": 6,
+        "date": "XIIe s.²-XIIIe s.¹ (vers 1200)",
+        "period": {
+          "start": 1200,
+          "end": 1249
+        },
+        "form": "[t̮intyẹ́r]",
+        "explanation": "consonification (consonif) : Le premier élément de la diphtongue 'i' devient 'y' après la bascule, selon la règle consonif.",
+        "form_raw": "[t̮intyẹ́r]"
+      },
+      {
+        "step": 7,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[t̮intyẹ́]",
+        "explanation": "amuïssement de la consonne finale (r_final) : la forme actuelle se termine par un r final, qui est supprimé selon la règle r_final.",
+        "form_raw": "[t̮intyẹ́]"
+      },
+      {
+        "step": 8,
+        "date": "XVIe s.²-XVIIe s.¹",
+        "period": {
+          "start": 1550,
+          "end": 1599
+        },
+        "form": "[t̮intyę́]",
+        "explanation": "loi de position (loi_position) : la voyelle ẹ est en syllabe ouverte (finale), donc elle devient ę selon la règle loi_position",
+        "form_raw": "[t̮intyę́]"
+      }
+    ],
+    "final_form": "[t̮intyę́]",
+    "latin_form_raw": "[kantā́rĕ]",
+    "final_form_raw": "[t̮intyę́]"
+  }
+]

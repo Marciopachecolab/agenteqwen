@@ -1,0 +1,10 @@
+{
+  "name": "agent_century",
+  "based_on": "agent/agent_stepwise",
+  "change": "same century-by-century driving as agent_stepwise, but inside each century a small ReAct loop: the model applies rules one at a time with apply_rule, each step checked by check_step (rejected steps come back with the problems), and ends the century with done_century; only accepted steps go into the answer (agent_century.py)",
+  "output": "agent",
+  "provider": "kaggle",
+  "prompt": "v4",
+  "agent": "century",
+  "convert_ipa": true
+}

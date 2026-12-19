@@ -1,0 +1,56 @@
+[
+  {
+    "id": "2016_externe_phon_a",
+    "latin_form": "[kantā́rĕ]",
+    "accent_justification": "L'accent tonique tombe sur la syllabe médiane du mot, qui contient la voyelle longue 'ā'. Dans le latin classique, l'accent tonique se place généralement sur la syllabe médiane dans les mots d'au moins trois syllabes, surtout dans les formes verbales comme l'infinitif présent actif. La syllabe 'ā' est la deuxième syllabe du mot [kantā́rĕ], et elle est donc la syllabe médiane, ce qui justifie la position de l'accent.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IIe s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[kantā́rę]",
+        "explanation": "bouleversement vocalique (boulev_voc_e_o) : La règle boulev_voc_e_o implique un bouleversement vocalique où la voyelle ĕ devient ę, ce qui correspond à un changement d'aperture (ouverture) de la voyelle. Ici, le son ĕ (dans [kantā́rĕ]) est remplacé par ę, conservant l'accent aigu sur la voyelle tonique (ā́) qui reste inchangée. La règle s'applique car elle spécifie explicitement la transformation de ĕ en ę, sans altérer la position de l'accent.",
+        "form_raw": "[kantā́rę]"
+      },
+      {
+        "step": 2,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[kantā́r]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : L'amuïssement de la voyelle finale transforme la voyelle finale ę en Ø, car elle est une voyelle finale atone (non 'a') et n'est pas suivie d'une consonne + l/r, d'une syncope tardive, d'affriquées dž/tš, de ł + m/n, yy + r, ou mn. L'accent reste sur la voyelle tonique ă.",
+        "form_raw": "[kantā́r]"
+      },
+      {
+        "step": 3,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[kantã́r]",
+        "explanation": "nasalisation (nasal_a) : La voyelle 'a' est nasalisée en 'ã' car elle est suivie de la consonne nasale 'n', conformément à la règle de nasalisation. Cela reflète une évolution historique où les voyelles antérieures à des consonnes nasales devaient être nasalisées, comme dans le français ancien.",
+        "form_raw": "[kantã́r]"
+      },
+      {
+        "step": 4,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[kantã́]",
+        "explanation": "amuïssement de la consonne finale (r_final) : L'amuïssement de la consonne finale consiste à supprimer la consonne finale dans certains contextes, ici le 'r' final. Ce phénomène s'applique ici car le 'r' est bien en position finale et la règle spécifie de le remplacer par Ø (disparition), donc le 'r' est supprimé.",
+        "form_raw": "[kantã́]"
+      }
+    ],
+    "final_form": "[kantã́]",
+    "latin_form_raw": "[kantā́rĕ]",
+    "final_form_raw": "[kantã́]"
+  }
+]

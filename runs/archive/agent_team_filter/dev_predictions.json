@@ -1,0 +1,89 @@
+[
+  {
+    "id": "2016_externe_phon_a",
+    "latin_form": "[kantā́rĕ]",
+    "accent_justification": "L'accent tonique tombe sur la syllabe médiane 'an' du mot 'cantā́rĕ', car le radical du verbe est 'cant-' (du grec 'kant-'), et dans la conjugaison latine des verbes en -āre, l'accent tonique se place sur la syllabe médiane de la racine, même si la syllabe finale est ouverte. Cela s'explique par la règle de l'accentuation médiane dans les verbes en -āre, qui s'applique même en cas de quantité douteuse (comme l'indique la note 'hidden quantity of 'a' in syllable 1 unknown').",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IIe s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[kantā́rę]",
+        "explanation": "bouleversement vocalique (boulev_voc_e_o) : La règle boulev_voc_e_o implique un boulevement vocalique où ĕ (fermé) devient ę (ouvert). Le mot [kantā́rĕ] contient ĕ en position médiane, qui est remplacé par ę, conservant l'accent aigu sur la première voyelle (ā́) comme indiqué par la règle.",
+        "form_raw": "[kantā́rę]"
+      },
+      {
+        "step": 2,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[k̮antā́rę]",
+        "explanation": "palatalisation (palat_ka) : La consonne 'k' initiale devant la voyelle 'a' subit une palatalisation (k > k̮) selon la règle palat_ka, car elle occupe une position forte (initiale) et n'est pas implosive. Cette transformation est typique des processus de palatalisation historique en français, où les consonnes dentales ou labiales s'approchent des voyelles avantières, modifiant leur articulation.",
+        "form_raw": "[k̮antā́rę]"
+      },
+      {
+        "step": 3,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[t̮antā́rę]",
+        "explanation": "dentalisation (dental_ka) : La règle de dentalisation transforme le son [k̮] issu de [k + a] en [t̮], un phénomène typique de la phonétique historique où les consonnes labiales deviennent dentales dans certains contextes, ici en liaison avec la voyelle [a].",
+        "form_raw": "[t̮antā́rę]"
+      },
+      {
+        "step": 4,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[t͜šantā́rę]",
+        "explanation": "assibilation (assib_ka) : L'assibilation transforme la consonne initiale t̮ (issue de k + a) en t͜š, un fricatif sourd, en raison de la proximité avec la voyelle suivante. Cela illustre l'assimilation de la consonne à la voyelle, typique en français pour atténuer les sons durs.",
+        "form_raw": "[t͜šantā́rę]"
+      },
+      {
+        "step": 5,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[t͜šãntā́rę]",
+        "explanation": "nasalisation (nasal_a) : La règle nasal_a s'applique car la voyelle 'a' est suivie de la consonne nasale 'n', ce qui entraîne sa nasalisation en 'ã'. L'accent reste sur la voyelle tonique du mot, qui est la 'a' de la syllabe finale.",
+        "form_raw": "[t͜šãntā́rę]"
+      },
+      {
+        "step": 6,
+        "date": "XIIIe s.",
+        "period": {
+          "start": 1200,
+          "end": 1299
+        },
+        "form": "[t͜šãnā́rę]",
+        "explanation": "amuïssement de la consonne finale (t_final_apres_C) : Le t final est supprimé après la consonne n, conformément à la règle d'amuïssement de la consonne finale. Le t est le dernier son du mot et est précédé par la consonne n, ce qui active la règle.",
+        "form_raw": "[t͜šãnā́rę]"
+      },
+      {
+        "step": 7,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[t͜šãnā́ę]",
+        "explanation": "amuïssement de la consonne finale (r_final) : La règle d'amuïssement de la consonne finale supprime la consonne finale [r], laissant le [ę] comme dernier son. Cela correspond à la disparition de la consonne finale en -er, comme dans 'bâtir' → 'bât', où le [r] est remplacé par Ø. Ici, le [r] est final et est donc supprimé, laissant [ę].",
+        "form_raw": "[t͜šãnā́ę]"
+      }
+    ],
+    "final_form": "[t͜šãnā́ę]",
+    "latin_form_raw": "[kantā́rĕ]",
+    "final_form_raw": "[t͜šãnā́ę]"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "name": "gpt5_agent-rules",
+  "based_on": "baselines/gpt5",
+  "change": "ReAct agent with tools latin_form, rules_in_period, search_rules, get_rule; walks through the derivation period by period (prompt react-v2)",
+  "output": "agent",
+  "provider": "azure",
+  "prompt": "react-v2",
+  "agent": true,
+  "tools": [
+    "latin_form",
+    "rules_in_period",
+    "search_rules",
+    "get_rule"
+  ],
+  "max_turns": 25,
+  "convert_ipa": true,
+  "model": "gpt-5",
+  "sleep": 1,
+  "extra": {},
+  "last_run": "2026-12-02T17:50:51+00:00"
+}

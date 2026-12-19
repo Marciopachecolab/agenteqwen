@@ -1,0 +1,12 @@
+{
+  "name": "qwen8b_agent-latin-rules-ex",
+  "based_on": "agent/qwen8b_agent-latin-rules",
+  "change": "one worked example added to the prompt (sancta > sainte, jury report 2014, after Zink)",
+  "output": "agent",
+  "provider": "kaggle",
+  "prompt": "react-rules-ex",
+  "agent": true,
+  "tools": ["latin_form", "rules_in_period", "search_rules", "get_rule"],
+  "max_turns": 15,
+  "convert_ipa": true
+}

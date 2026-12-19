@@ -1,0 +1,9 @@
+{
+  "name": "qwen27b_notation-guide",
+  "based_on": "baselines/qwen27b",
+  "change": "a short guide to the Bourciez notation is added to prompt v1 (prompt v3); no IPA conversion, as in the baseline",
+  "output": "simple_model",
+  "provider": "groq",
+  "prompt": "v3",
+  "convert_ipa": false
+}

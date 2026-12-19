@@ -1,0 +1,17 @@
+{
+  "name": "qwen8b_workflow-team",
+  "based_on": "archive/agent_team_conditions",
+  "change": "the selector thinks and gives the whole list of rules of the century in one call (before: one rule at a time, without thinking); the reviewer and the writer still take the rules one by one",
+  "output": "agent",
+  "provider": "kaggle",
+  "prompt": "v4",
+  "agent": "team",
+  "convert_ipa": true,
+  "filter_rules": true,
+  "thinking": [
+    "selector",
+    "writer"
+  ],
+  "force_conditions": true,
+  "plan_century": true
+}

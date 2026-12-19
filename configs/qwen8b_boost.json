@@ -1,0 +1,16 @@
+{
+  "name": "qwen8b_boost",
+  "based_on": "agent/qwen8b_workflow-centuries",
+  "change": "agent rebuilt for a small Qwen (src/agent_boost.py): code drives century by century; the model only CLASSIFIES which pre-filtered rules apply and WRITES each form with a check_step repair loop; adds jury few-shot (src/jury_examples.py) and best-of-N. Target: 0.25 recall.",
+  "note": "Model: qwen3-vl:8b on LOCAL Ollama. The client now uses /api/generate with raw=true + format(json_schema) + temperature=0 (the only mode that returns valid JSON without getting stuck in the thinking renderer; see TUTORIAL_boost.md). Few-shot corpus is test.json (disjoint from dev), so evaluating on dev has no leakage. Before evaluating on TEST, switch jury_corpus to a corpus disjoint from test. NOTE: temperature=0 makes runs deterministic, so best_of_n adds no value now; lower it to 1 if you want faster runs.",
+  "output": "agent",
+  "provider": "ollama",
+  "prompt": "v4",
+  "agent": "boost",
+  "filter_rules": true,
+  "jury_corpus": "data/dataset/phonetics/test.json",
+  "jury_k": 2,
+  "best_of_n": 1,
+  "convert_ipa": true,
+  "extra": {"num_predict": 800, "num_ctx": 2048, "temperature": 0}
+}

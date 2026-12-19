@@ -1,0 +1,56 @@
+[
+  {
+    "id": "2016_externe_phon_a",
+    "latin_form": "[kantā́rĕ]",
+    "accent_justification": "L'accent tonique se place sur la syllabe contenant la voyelle longue 'ā' dans la première syllabe, car le radical du verbe est 'cant-' (du latin *cantāre*), et le suffixe '-ār-' indique une forme infinitive. L'accent tonique est donc sur la première syllabe, conformément aux règles de l'accentuation latine dans les formes infinitives actives.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IXe s. (VIIe devant n̮ implosif)",
+        "period": {
+          "start": 800,
+          "end": 899
+        },
+        "form": "[kantā́rē]",
+        "explanation": "diphtongue par coalescence (coalesc_y) : Le yod devant la consonne 'r' se vocalise et forme une diphtongue avec la voyelle précédente 'a'.",
+        "form_raw": "[kantā́rē]"
+      },
+      {
+        "step": 2,
+        "date": "XVe s.",
+        "period": {
+          "start": 1400,
+          "end": 1499
+        },
+        "form": "[kantā́rœē]",
+        "explanation": "labialisation (e_central_oe) : La forme actuelle contient un e̥ central en position finale, ce qui remplit les conditions de la règle e_central_oe.",
+        "form_raw": "[kantā́rœē]"
+      },
+      {
+        "step": 3,
+        "date": "fin XVIe-1re moitié XVIIe s.",
+        "period": {
+          "start": 1600,
+          "end": 1649
+        },
+        "form": "[kantā́rœ]",
+        "explanation": "dénasalisation partielle (denasal) : La forme actuelle [kantā́rœ] contient une voyelle nasale + consonne nasale, ce qui remplit les conditions de la règle 'denasal'.",
+        "form_raw": "[kantā́rœ]"
+      },
+      {
+        "step": 4,
+        "date": "XVIIe s.",
+        "period": {
+          "start": 1600,
+          "end": 1699
+        },
+        "form": "[kantā́r]",
+        "explanation": "amuïssement (oe_final_amuis) : La forme actuelle [kantā́rœ] contient une voyelle finale œ, ce qui remplit les conditions de la règle 'oe_final_amuis'.",
+        "form_raw": "[kantā́r]"
+      }
+    ],
+    "final_form": "[kantā́r]",
+    "latin_form_raw": "[kantā́rĕ]",
+    "final_form_raw": "[kantā́r]"
+  }
+]

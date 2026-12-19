@@ -1,0 +1,17 @@
+{
+  "name": "qwen27b_modern-form",
+  "based_on": "simple_model/qwen27b_ipa-conversion",
+  "change": "the modern French word is added to the prompt (prompt v2), e.g. regem > rei (français moderne : roi)",
+  "output": "simple_model",
+  "provider": "groq",
+  "prompt": "v2",
+  "convert_ipa": true,
+  "model": "qwen/qwen3.8-27b",
+  "sleep": 60,
+  "extra": {
+    "reasoning_effort": "medium",
+    "reasoning_format": "parsed",
+    "max_completion_tokens": 4000
+  },
+  "last_run": "2026-12-02T16:09:25+00:00"
+}

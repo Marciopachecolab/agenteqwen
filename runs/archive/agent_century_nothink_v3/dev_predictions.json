@@ -1,0 +1,78 @@
+[
+  {
+    "id": "2016_externe_phon_a",
+    "latin_form": "[kantā́rĕ]",
+    "accent_justification": "L'accent tonique tombe sur la syllabe médiane de la racine verbale, suivant la règle de la quantité longue en -ā- dans le radical verbal. La syllabe finale -ĕ- est brève et ne porte pas l'accent. La place de l'accent est confirmée par la correspondance avec le français moderne 'chanter', où l'accent tonique est sur la syllabe médiane, traduisant la position de l'accent latin.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "entre le Ier s. av. J.-C. et le Ve s.",
+        "period": {
+          "start": 0,
+          "end": 99
+        },
+        "form": "[kantā́r]",
+        "explanation": "amuïssement de la voyelle pénultième atone (syncope_pen) : La forme actuelle [kantā́rĕ] contient une voyelle pénultième atone dans un proparoxyton. La règle 'syncope_pen' s'applique : la voyelle pénultième est supprimée.",
+        "form_raw": "[kantā́r]"
+      },
+      {
+        "step": 2,
+        "date": "IIe s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[inkantā́r]",
+        "explanation": "voyelle prothétique (prothese) : La forme actuelle [kantā́r] commence par s + consonne (k), donc la prothèse Ø > ĭ (> ẹ) s'applique.",
+        "form_raw": "[inkantā́r]"
+      },
+      {
+        "step": 3,
+        "date": "2e moitié du Ve s. (Léonard p.51-52: Ve-VIe s.)",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[inkantíẹr]",
+        "explanation": "loi de Bartsch (bartsch_1) : La voyelle tonique 'á' est précédée d'une consonne palatale 'n', donc elle est fermée en 'ẹ́', puis diphtongisée en 'íẹ' selon la règle bartsch_1.",
+        "form_raw": "[inkantíẹr]"
+      },
+      {
+        "step": 4,
+        "date": "IXe s. (VIIe devant n̮ implosif)",
+        "period": {
+          "start": 800,
+          "end": 899
+        },
+        "form": "[inkantíi̯r]",
+        "explanation": "diphtongue par coalescence (coalesc_y) : Le yod devant consonne se vocalise et forme une diphtongue avec la voyelle précédente.",
+        "form_raw": "[inkantíi̯r]"
+      },
+      {
+        "step": 5,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[inkãntíi̯r]",
+        "explanation": "nasalisation (nasal_a) : La voyelle 'a' est suivie de 'n', donc la règle de nasalisation de 'a' s'applique.",
+        "form_raw": "[inkãntíi̯r]"
+      },
+      {
+        "step": 6,
+        "date": "XVIIe s.",
+        "period": {
+          "start": 1600,
+          "end": 1699
+        },
+        "form": "[inkãntíi̯R]",
+        "explanation": "changement d’articulation de [r] (r_uvulaire) : La règle s'applique à la forme actuelle car le r est apical et devient R dorso-uvulaire.",
+        "form_raw": "[inkãntíi̯R]"
+      }
+    ],
+    "final_form": "[inkãntíi̯R]",
+    "latin_form_raw": "[kantā́rĕ]",
+    "final_form_raw": "[inkãntíi̯R]"
+  }
+]

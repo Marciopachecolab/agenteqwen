@@ -1,0 +1,23 @@
+[
+  {
+    "id": "2016_externe_phon_a",
+    "latin_form": "[kantā́rĕ]",
+    "accent_justification": "L’accent tonique est placé sur la syllabe « ā́ » car c’est la syllabe médiane de la paire de syllabes muettes « an-ta » dans le mot *cantā́rĕ*. En latin, l’accent tonique se place sur la syllabe médiane de la paire de syllabes muettes, conformément à la règle de l’accentuation médiane.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "entre le Ier s. av. J.-C. et le Ve s.",
+        "period": {
+          "start": 300,
+          "end": 399
+        },
+        "form": "[kantā́r]",
+        "explanation": "amuïssement de la voyelle pénultième atone (syncope_pen) : La voyelle pénultième atone des proparoxytons est supprimée.",
+        "form_raw": "[kantā́r]"
+      }
+    ],
+    "final_form": "[kantā́r]",
+    "latin_form_raw": "[kantā́rĕ]",
+    "final_form_raw": "[kantā́r]"
+  }
+]

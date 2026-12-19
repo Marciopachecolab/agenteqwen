@@ -1,0 +1,56 @@
+[
+  {
+    "id": "2016_externe_phon_a",
+    "accent_justification": "Accent sur la syllabe pénultième (proparoxytone) dans le latin classique",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Syncope de la voyelle pénultième atone (syncope_pen)",
+        "form": "[kantār]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 1,
+        "form_raw": "[kantār]"
+      },
+      {
+        "date": "IIIe s.",
+        "explanation": "Affaiblissement de la voyelle finale (finale_proparox)",
+        "form": "[kantā]",
+        "period": {
+          "end": 299,
+          "start": 200
+        },
+        "step": 2,
+        "form_raw": "[kantā]"
+      },
+      {
+        "date": "VIe s.",
+        "explanation": "Bouleversement quantitatif (boulev_quant) et muta cum liquida",
+        "form": "[kant̥e]",
+        "period": {
+          "end": 599,
+          "start": 500
+        },
+        "step": 3,
+        "form_raw": "[kant̥e]"
+      },
+      {
+        "date": "XIe s.",
+        "explanation": "Palatalisation du 'k' en 't͜s' (palat_ka), assibilation en 'ʃ' (assib_ka), et nasalisation de la voyelle (diph_fr_a)",
+        "form": "[šã́t]",
+        "period": {
+          "end": 1099,
+          "start": 1000
+        },
+        "step": 4,
+        "form_raw": "[ʃɑ̃t]"
+      }
+    ],
+    "final_form": "[šã́t]",
+    "latin_form": "[kantā́rĕ]",
+    "latin_form_raw": "[kantā́rĕ]",
+    "final_form_raw": "[ʃɑ̃t]"
+  }
+]

@@ -1,0 +1,448 @@
+"""Auditoria offline Fase F: gera rules_v3.csv a partir de rules.csv.
+
+Uso:
+    python auditoria_rules_v3/audit_rules.py
+
+Nao altera src/tools/rules.csv nem o pipeline. Escreve:
+    src/tools/rules_v3.csv          (UTF-8 sem BOM, 113 linhas, mesmos cabecalhos)
+    auditoria_rules_v3/diff_summary.md
+    auditoria_rules_v3/pool_simulation.txt  (simulacao rule_filter antes/depois)
+"""
+
+from __future__ import annotations
+
+import csv
+import unicodedata
+from collections import Counter
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SRC = ROOT / "src" / "tools" / "rules.csv"
+DST = ROOT / "src" / "tools" / "rules_v3.csv"
+OUTDIR = ROOT / "auditoria_rules_v3"
+
+
+def load(path: Path) -> tuple[list[str], list[dict[str, str]]]:
+    """Le CSV com utf-8-sig (compat) e devolve (cabecalhos, linhas)."""
+    with path.open(encoding="utf-8-sig", newline="") as fh:
+        reader = csv.DictReader(fh)
+        return list(reader.fieldnames or []), list(reader)
+
+
+# campo -> novo valor, apenas correcoes com evidencia em reference-guide/capitulo/ficha
+CORRECTIONS: dict[str, dict[str, str]] = {
+    "amuis_n_s": {
+        "change": "ns > s",
+        "conditions": "n devant s; maintenu par analogie dans les préfixes in-, con-, com-",
+        "to_check": "nf > f supprime (sans source Léonard); date_start approximative ('époque archaïque')",
+    },
+    "hiatus_accent": {
+        "change": "íV > yV́ ; éV > yV́",
+        "conditions": "proparoxyton dont la voyelle tonique est ĭ/ĕ en hiatus (muliere > mulyére); paroxyton: pas de déplacement (VÍA > voie)",
+        "after": "",
+    },
+    "boulev_quant": {
+        "change": "V́ libre > V̄́",
+        "to_check": "",
+    },
+    "boulev_voc_e_o": {
+        "date_end": "499",
+        "date_label": "IIe s. ; ā, ă > a IIe–Ve s.",
+    },
+    "au_monoph": {
+        "change": "au̯ > aǫ > âǫ > ǫ́",
+        "conditions": "diphtongue au̯ latine ou romane, toutes positions; non issue de ł (XVIe s.)",
+        "date_label": "fin Ve s.",
+        "to_check": "",
+    },
+    "syncope_pret": {
+        "change": "V > Ø ; V > ẹ",
+        "conditions": "voyelle prétonique interne (contrefinale): syllabe libre Ø (a > ẹ > ə VIIe s.); syllabe entravée > ẹ (a maintenu); deux prétoniques: la 1ère Ø, la 2nde maintenue (sauf 1ère = a)",
+        "date_label": "IIIe–Ve s. (a libre > ẹ > ə VIIe s.)",
+        "to_check": "",
+    },
+    "epenthese": {
+        "conditions": "contact de deux consonnes après amuïssement d'une voyelle pénultième ou prétonique interne",
+    },
+    "init_fermeture": {"date_start": "350"},
+    "velar_l": {
+        "date_end": "899",
+        "date_label": "IIIe s. (primaire) ; secondaire dès le contact jusqu'au IXe s.",
+        "conditions": "l devant consonne (antéconsonantique), primaire ou secondaire après syncope/apocope",
+        "example": "alba: [álba] > [áłba] (IIIe s.)",
+        "example_source": "leonard",
+    },
+    "amuisfin_placeholder": {},
+    "amuisfin": {},
+    "amuisfin2": {},
+    "affaib_fin": {"change": "a > e̥ ; V > e̥"},
+    "hiatus_e": {
+        "change": "e̥ > Ø ; ọ > w",
+        "conditions": "e̥ secondaire ou ọ en hiatus après effacement d'une consonne intervocalique; hors a + i (traïtre)",
+    },
+    "e_central_oe": {
+        "conditions": "e̥ central (final, initial ou interne)",
+    },
+    "oe_final_amuis": {"change": "œ > e̥ > Ø"},
+    "erasme": {
+        "change": "œ > ẹ ; u initial > ọ",
+        "conditions": "voyelles initiales, 2e moitié du XVIe s., selon les mots; querelle des ouïstes jusqu'au milieu du XVIIe s.",
+    },
+    "diph_fr_a": {
+        "change": "á > áę",
+        "date_label": "VIe s. (diphtongaison supposée)",
+    },
+    "diph_fr_o": {"change": "ọ́ > ọ́u̯"},
+    "loi_position": {
+        "date_end": "1799",
+        "date_label": "XVIe²–XVIIe¹ (œ̣) ; XVIIIe s. (ẹ < á)",
+        "conditions": "voyelle tonique moyenne (ẹ, œ̣): fermée en syllabe ouverte/finale, ouverte devant consonne articulée",
+    },
+    "oi_ue": {"date_start": "1150", "date_end": "1199", "date_label": "XIIe²"},
+    "oeu_oe": {"date_start": "1200", "date_end": "1249", "date_label": "XIIIe¹"},
+    "we_ouv": {
+        "change": "wẹ́ > wę́",
+        "conditions": "wẹ́ issu de ẹ́i̯/ọ́i̯ via úẹ (loi, foi)",
+        "after": "consonif",
+        "example": "loi: [lwẹ́] > [lwę́] (XIIIe s.)",
+        "example_source": "leonard",
+    },
+    "we_wa": {
+        "date_start": "1200",
+        "date_end": "1799",
+        "date_label": "XIIIe s. (populaire) – XVIIIe² (généralisé)",
+    },
+    "diph_cond_e": {
+        "change": "ę́ > ę́ę̯ > íę̯",
+        "conditions": "ę ouvert tonique entravé par yod, l̮ ou n̮: + y tritongue íę̯ + i̯ > í (VIIe/IXe); + l̮/n̮ sans yod de transition, évolution romane régulière",
+        "to_check": "diph_cond_o absente: règle ǫ́ + y/l̮/n̮ (IVe²) à créer — lacune V3",
+    },
+    "bartsch_1": {
+        "change": "á > ẹ́ > íę̯",
+        "conditions": "a tonique libre précédé d'une consonne palatale (entravé: maintenu); réduction yẹ́ > ẹ́ XIIIe s. après l̦, n̦, š, ž ou par analogie",
+        "date_start": "450",
+        "date_end": "499",
+        "date_label": "Ve s.²",
+        "after": "",
+    },
+    "a_init_palat": {
+        "conditions": "a initial libre précédé d'une consonne palatale (entravé: maintenu)",
+        "date_end": "1099",
+        "date_label": "VIe s. (> e̥ XIe s.)",
+        "after": "",
+        "example": "caballos: [tšavállos] > [tšẹvállos] (VIe s.)",
+        "to_check": "",
+    },
+    "nasal_prefermeture": {
+        "conditions": "ę, ǫ ouvertes, et 2e élément de áę, devant m, n ou n̮",
+        "after": "boulev_voc_e_o",
+    },
+    "coalesc_y": {
+        "date_start": "600",
+        "date_end": "899",
+        "date_label": "VIIe s. (yod voyelle) ; IXe s. (yod consonne)",
+        "conditions": "yod vocalisé en i̯ devant consonne, en finale ou devant voyelle (tritongues íę̯ + i̯, úǫ̯ + i̯ inclus); date selon l'origine du yod",
+    },
+    "vocal_l": {
+        "conditions": "l vélaire devant consonne, y compris secondaire après syncope/apocope (VIIe s.)",
+        "example": "alba: [áłba] > [áu̯ba] (XIe s.)",
+        "example_source": "leonard",
+        "to_check": "",
+    },
+    "nasal_diph_2": {
+        "change": "V i̯ > V ĩ",
+        "conditions": "second élément d'une diphtongue devant m, n ou n̦ (Xe s.)",
+        "after": "nasal_prefermeture",
+    },
+    "nasal_e": {
+        "change": "ẹ + n/m > ẹ̃",
+        "conditions": "ẹ (< ę, VIIe s.) devant m, n ou n̮, toutes positions; ə central: jamais nasalisé",
+        "after": "nasal_prefermeture",
+    },
+    "nasal_e_ouv": {
+        "conditions": "e nasalisé: syllabe entravée ou initiale > ã (XIe²); syllabe ouverte > ẹ̃ (seigneur)",
+        "source": "L ch.6 pp.71-73",
+    },
+    "nasal_diph_1": {
+        "change": "áị̯ > á̃ị̯̃ ; ẹ́i̯ > ẹ̃́ĩ̯",
+        "conditions": "premier élément de aị̯ / ẹ́i̯ déjà nasalisé (XIe s.); íę̯ / úǫ̯ exclus (í, ú jamais nasalisés)",
+    },
+    "o_nasal": {
+        "date_start": "1150",
+        "date_end": "1199",
+        "date_label": "XIIe²",
+        "conditions": "ọ fermé devant m, n ou n̮ (libre et entravé)",
+        "after": "nasal_prefermeture",
+    },
+    "denasal": {
+        "conditions": "voyelle nasale + consonne nasale: explosive/intervocalique = voyelle oralisée, nasale maintenue (cultes in/ün); implosive/finale = nasale amuïe, voyelle nasale maintenue avec allongement",
+    },
+    "ai_e": {
+        "conditions": "ai̯ issu de a + y > i̯ (coalescence VIIe/IXe s.), toutes positions; monophtongaison XIIe s.",
+        "after": "coalesc_y",
+    },
+    "bascule": {
+        "change": "V́V > VV́",
+        "conditions": "diphtongue à deux éléments dont le second est plus ouvert que le premier: l'accent passe sur le second; hors tritongues íę̯ + i̯ et úǫ̯ + i̯",
+    },
+    "consonif": {"change": "u̯ > w ; i̯ > y ; ü̯ > ẅ"},
+    "b_w_spirant": {
+        "change": "V + b > V + β ; V + w > V + β ; V + br > V + βr ; V + wr > V + βr",
+        "conditions": "b intervocalique (jamais initiale); w intervocalique; aussi dans les groupes br, wr",
+    },
+    "w_init_beta": {
+        "conditions": "w initial uniquement (b/w latin)",
+        "example": "videre: [wídere] > [βídere]",
+        "example_source": "leonard",
+        "to_check": "Straka: 'tend à passer'",
+    },
+    "dy_gy": {
+        "conditions": "dy/gy intervocaliques > yy (Ier s.); dy fort: yy > d̦ž (IIIe s.); gy fort non documenté",
+    },
+    "kt_ps": {
+        "conditions": "kty > tty (voie forte, IIe s.); ps > ss sans source Léonard (Straka seul)",
+    },
+    "palat_ty": {
+        "conditions": "t devant yod en position forte, y compris kty > tty; intervocalique: + yod de transition et sonorisation",
+    },
+    "palat_ly": {
+        "conditions": "l devant yod; sans yod de transition (Francien); pas de dépalatalisation au VIIe s.",
+    },
+    "palat_sy": {
+        "conditions": "s simple devant yod (ss + y: pas de sonorisation, i̯s au VIIe s.)",
+    },
+    "palat_ngn": {
+        "change": "ṅn > n̮n̮",
+        "conditions": "groupe ṅn (graphie gn): intervocalique [ɲ]; implosif i̯n̮ au VIIe s. (voir depal)",
+    },
+    "yod_transition": {
+        "conditions": "consonne palatalisée intervocalique (k̮/t̮ de k + e,i et t + y, s̮, ss̮, r̮); jamais devant l̮, n̮ simples intervocaliques; n̮ implosif seulement au VIIe s.",
+    },
+    "dental_ke": {
+        "conditions": "k̮ issu de k + e, i (branche + y: voir palat_ky, IIe s.)",
+    },
+    "assib_ke": {
+        "date_label": "IIe s. (y) ; IIIe s. (e,i)",
+    },
+    "palat_ke_interv": {"after": "yod_transition"},
+    "y_init": {
+        "conditions": "yod initial (graphie i/j); aussi yy issu de dy fort (initial ou post-consonantique)",
+    },
+    "beta_v": {
+        "conditions": "β devant voyelle palatale, en initiale, ou βr; exception -ávi > Ø; branche Φ > β: IVe².",
+    },
+    "beta_amuis": {
+        "date_start": "200",
+        "date_end": "299",
+        "date_label": "IIIe s.",
+        "conditions": "β au contact d'une voyelle vélaire; branche Φ > β: IVe².",
+    },
+    "kg_preconson": {
+        "change": "ks > ys ; kt > yt",
+        "conditions": "k implosif devant s ou t seulement (kr/gr: autre phénomène)",
+        "date_start": "200",
+        "date_end": "299",
+        "date_label": "IIIe s.",
+        "to_check": "",
+    },
+    "sonorisation": {
+        "change": "V + p > V + b ; V + t > V + d ; V + k > V + g ; V + f > V + β ; V + s > V + z ; V + kw > V + gw ; y + t͜s > y + d͜z ; y + t͜š > y + d͜ž",
+        "conditions": "consonne sourde entre voyelles (aussi devant r); aussi les affriquées après yod de transition (yt͜s > yd͜z, yt͜š > ydž)",
+    },
+    "g_ou_amuis": {
+        "change": "g > γ > Ø",
+        "conditions": "g (< k) intervocalique devant o, u, ou après o, u devant a",
+    },
+    "g_a_y": {
+        "change": "g > γ > y",
+        "conditions": "après a, e, i et devant a (k intervocalique sonorisé); jamais après o, u (blocage vélaire, voir g_ou_amuis)",
+    },
+    "palat_ka": {
+        "conditions": "k devant a, en position forte (initiale ou après consonne); k implosif ne se palatalise pas; issu de syncope < IVe² (k fort); syncope > IVe²: k > g, voir palat_ga",
+    },
+    "palat_ga": {
+        "conditions": "g devant a, en position forte; aussi k sonorisé (IVe²) suivi de syncope tardive (manger)",
+        "after": "sonorisation",
+    },
+    "depal": {
+        "change": "t͜š > tš ; t͜s > ts ; d͜ž > dž ; d͜z > dz ; s̮ > s ; z̮ > z ; n̮ implosif > i̯n",
+        "conditions": "consonnes palatalisées (sauf l̮ et n̮ intervocalique); n̮ implosif: i̯n̮ au VIIe s., n au XIIe s. (voir palat_ngn)",
+    },
+    "gemin": {"date_label": "VIIe s. (ll après voyelle longue: fin IVe² ; rr: XVIIe s.)"},
+    "epenth_t": {
+        "change": "ns > nts ; n̮s > n̮ts",
+        "conditions": "n/m + s final après apocope (m > n d'abord)",
+    },
+    "groupe_3c": {
+        "change": "CCC > CC ; ttš > tš",
+        "conditions": "groupe de trois consonnes (la médiane s'efface), sauf groupes avec s; géminée devant affriquée",
+    },
+    "s_preconson": {"date_label": "XIe¹ (devant sonore) ; XIIe² (devant sourde)"},
+    "retab_fin": {
+        "conditions": "restitution sélective: R en -ir, -oir, -eur et monosyllabes; autres consonnes finales en monosyllabes; jamais en infinitifs -er",
+    },
+    "diph_ie_rappr": {
+        "example": "caelum: [kíęlŭ] > [kíẹlŭ] (VIIe s.)",
+        "example_source": "leonard",
+    },
+    "diph_uo_rappr": {
+        "example": "opera: [úǫpera] > [úọpera] (VIIe s.)",
+        "example_source": "leonard",
+    },
+}
+
+# amuis_fin: adicionado via chave real (placeholder removido apos validacao de cobertura)
+CORRECTIONS["amuis_fin"] = {
+    "conditions": "voyelle finale atone autre que a. Exceptions (e̥ de soutien): après consonne + l/r; après syncope tardive de la pénultième; après les affriquées dž/tš; après ł + m/n, yy + r, mn; -nt 3e pers. plur.; hiatus précoce incorporé en diphtongue; emprunts germaniques et cultismes",
+}
+for _k in ("amuisfin_placeholder", "amuisfin", "amuisfin2"):
+    CORRECTIONS.pop(_k, None)
+
+
+def apply(rows: list[dict[str, str]]) -> list[dict[str, str]]:
+    """Aplica CORRECTIONS linha a linha, preservando ordem e campos."""
+    out: list[dict[str, str]] = []
+    for row in rows:
+        new = dict(row)
+        for field, value in CORRECTIONS.get(row["id"], {}).items():
+            new[field] = value
+        out.append(new)
+    return out
+
+
+def validate(headers: list[str], rows: list[dict[str, str]], orig: list[dict[str, str]]) -> list[str]:
+    """Validacoes obrigatorias da Fase F; devolve lista de problemas."""
+    problems: list[str] = []
+    if len(rows) != 113:
+        problems.append(f"linhas={len(rows)} != 113")
+    ids = [r["id"] for r in rows]
+    if len(set(ids)) != len(ids):
+        problems.append(f"ids duplicados: {[i for i, c in Counter(ids).items() if c > 1]}")
+    by_id = {r["id"]: r for r in rows}
+    unknown = set(CORRECTIONS) - set(by_id)
+    if unknown:
+        problems.append(f"CORRECTIONS com ids inexistentes: {sorted(unknown)}")
+    for r in rows:
+        try:
+            start, end = int(r["date_start"]), int(r["date_end"])
+            if start > end:
+                problems.append(f"{r['id']}: date_start {start} > date_end {end}")
+        except ValueError:
+            problems.append(f"{r['id']}: datas nao inteiras {r['date_start']!r}/{r['date_end']!r}")
+        after = r["after"].strip()
+        if after and after not in by_id:
+            problems.append(f"{r['id']}: after inexistente {after!r}")
+        if r["id"] in CORRECTIONS and not r["change"].strip():
+            problems.append(f"{r['id']}: change vazio apos correcao")
+        if r["id"] in CORRECTIONS and not r["conditions"].strip():
+            problems.append(f"{r['id']}: conditions vazio apos correcao")
+    # ciclo no DAG after
+    state: dict[str, int] = {}
+
+    def visit(node: str, stack: list[str]) -> None:
+        state[node] = 1
+        nxt = by_id[node]["after"].strip()
+        if nxt in by_id:
+            if state.get(nxt) == 1:
+                problems.append(f"ciclo after: {' -> '.join(stack + [node, nxt])}")
+            elif state.get(nxt, 0) == 0:
+                visit(nxt, stack + [node])
+        state[node] = 2
+
+    for rid in ids:
+        if state.get(rid, 0) == 0:
+            visit(rid, [])
+    _ = orig
+    return problems
+
+
+def write_csv(path: Path, headers: list[str], rows: list[dict[str, str]]) -> None:
+    """Grava UTF-8 sem BOM."""
+    with path.open("w", encoding="utf-8", newline="") as fh:
+        writer = csv.DictWriter(fh, fieldnames=headers, lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(rows)
+
+
+def simulate(orig: list[dict[str, str]], new: list[dict[str, str]]) -> str:
+    """Simula rule_filter.can_apply com rules.csv e com rules_v3.csv (read-only)."""
+    import sys
+
+    sys.path.insert(0, str(ROOT))
+    from src.tools import rule_filter
+
+    forms = ["[kantā́rē]", "[bŏnĭtā́tĕ]", "[pŭ́ṅnōs]"]
+    lines: list[str] = []
+    for label, dataset in (("rules.csv (original)", orig), ("rules_v3.csv (corrigido)", new)):
+        rule_filter.BY_ID = {r["id"]: r for r in dataset}
+        rule_filter.RULES = dataset
+        lines.append(f"== {label} ==")
+        for form in forms:
+            kept = [r["id"] for r in dataset if rule_filter.can_apply(r["id"], form)]
+            lines.append(f"{form}: {len(kept)} regras mantidas")
+            lines.append(f"  mantidas: {' '.join(kept)}")
+        none_ids = [r["id"] for r in dataset if rule_filter._patterns(r["change"]) is None]
+        lines.append(f"_patterns is None ({len(none_ids)}): {' '.join(none_ids)}")
+        lines.append("")
+    lines.append("== diferencas de pool (v3 - original / original - v3) ==")
+    for form in forms:
+        pools = []
+        for dataset in (orig, new):
+            rule_filter.BY_ID = {r["id"]: r for r in dataset}
+            rule_filter.RULES = dataset
+            pools.append({r["id"] for r in dataset if rule_filter.can_apply(r["id"], form)})
+        lines.append(f"{form}: ganha {sorted(pools[1] - pools[0])} | perde {sorted(pools[0] - pools[1])}")
+    return "\n".join(lines) + "\n"
+
+
+def diff_report(headers: list[str], orig: list[dict[str, str]], new: list[dict[str, str]]) -> str:
+    """Resumo campo a campo antes/depois."""
+    lines = [
+        "# Diff summary — rules.csv -> rules_v3.csv (Fase F)",
+        "",
+        "Gerado por `auditoria_rules_v3/audit_rules.py`. Apenas correcoes decididas; "
+        "nenhum id removido/adicionado; cabecalhos identicos.",
+        "",
+    ]
+    changed = 0
+    for o, n in zip(orig, new):
+        diffs = [(f, o[f], n[f]) for f in headers if o[f] != n[f]]
+        if not diffs:
+            continue
+        changed += 1
+        lines.append(f"## `{o['id']}`")
+        for field, before, after in diffs:
+            lines.append(f"- `{field}`")
+            lines.append(f"  - antes: `{before}`")
+            lines.append(f"  - depois: `{after}`")
+        lines.append("")
+    lines.insert(4, f"Regras alteradas: {changed}/{len(orig)}")
+    return "\n".join(lines)
+
+
+def main() -> int:
+    """Gera rules_v3.csv, valida, simula pools e escreve diff/simulacao."""
+    OUTDIR.mkdir(parents=True, exist_ok=True)
+    headers, orig = load(SRC)
+    new = apply(orig)
+    problems = validate(headers, new, orig)
+    write_csv(DST, headers, new)
+    raw = DST.read_bytes()
+    if raw.startswith(b"\xef\xbb\xbf"):
+        problems.append("rules_v3.csv gravado COM BOM")
+    (OUTDIR / "diff_summary.md").write_text(
+        diff_report(headers, orig, new), encoding="utf-8"
+    )
+    (OUTDIR / "pool_simulation.txt").write_text(simulate(orig, new), encoding="utf-8")
+    print(unicodedata.normalize("NFC", f"regras={len(new)} alteradas={sum(1 for o, n in zip(orig, new) if o != n)}"))
+    if problems:
+        print("PROBLEMAS:")
+        for p in problems:
+            print(f" - {p}")
+        return 1
+    print("validacao OK (113 linhas, ids unicos, datas, DAG after, sem BOM)")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

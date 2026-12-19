@@ -1,0 +1,12 @@
+{
+  "name": "agent_period",
+  "based_on": "agent/agent_latin_rules",
+  "change": "search_rules and get_rule removed (never called in agent_latin_rules), from the tools and the prompt (prompt react-period); steps now numbered by the code",
+  "output": "agent",
+  "provider": "kaggle",
+  "prompt": "react-period",
+  "agent": true,
+  "tools": ["latin_form", "rules_in_period"],
+  "max_turns": 15,
+  "convert_ipa": true
+}

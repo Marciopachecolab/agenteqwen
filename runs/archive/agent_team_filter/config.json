@@ -1,0 +1,18 @@
+{
+  "name": "agent_team_filter",
+  "based_on": "agent/agent_team_nothink",
+  "change": "the code first removes the rules whose sounds are not in the word, so the selector chooses from a shorter list (tools/rule_filter.py); and the writer thinks, while the selector and the reviewer still don't",
+  "output": "agent",
+  "provider": "kaggle",
+  "prompt": "v4",
+  "agent": "team",
+  "convert_ipa": true,
+  "filter_rules": true,
+  "thinking": [
+    "writer"
+  ],
+  "model": "qwen3:8b",
+  "sleep": 0,
+  "extra": {},
+  "last_run": "2026-12-16T20:42:49+00:00"
+}

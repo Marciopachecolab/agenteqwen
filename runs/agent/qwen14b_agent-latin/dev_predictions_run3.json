@@ -1,0 +1,423 @@
+[
+  {
+    "id": "2016_externe_phon_a",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Perte de la voyelle finale (e) dans l'infinitif, typique du latin vulgaire.",
+        "form": "[kantārē]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 1,
+        "form_raw": "[kantārē]"
+      },
+      {
+        "date": "VIIe s.",
+        "explanation": "Le /k/ initial devient [ʃ] en présence de /a/ (muta cum liquida), un phénomène courant dans le latin vulgaire.",
+        "form": "[šantā́r]",
+        "period": {
+          "end": 699,
+          "start": 600
+        },
+        "step": 2,
+        "form_raw": "[ʃantār]"
+      },
+      {
+        "date": "Xe s.",
+        "explanation": "Nasalisation de la voyelle /a/ en /ã/ dans les syllabes ouvertes, typique de l'ancien français.",
+        "form": "[šãntā́r]",
+        "period": {
+          "end": 999,
+          "start": 900
+        },
+        "step": 3,
+        "form_raw": "[ʃãntār]"
+      },
+      {
+        "date": "XIIe s.",
+        "explanation": "Perte de la voyelle finale (ā) en raison de la tendance à la réduction des voyelles dans les syllabes fermées.",
+        "form": "[šãntár]",
+        "period": {
+          "end": 1199,
+          "start": 1100
+        },
+        "step": 4,
+        "form_raw": "[ʃãntar]"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "L'apocope de la finale /r/ dans les mots à valeur verbale, courante en ancien français.",
+        "form": "[šãntá]",
+        "period": {
+          "end": 1499,
+          "start": 1400
+        },
+        "step": 5,
+        "form_raw": "[ʃãnta]"
+      }
+    ],
+    "final_form": "[šã̃tá]",
+    "latin_form": "[kantā́rĕ]",
+    "accent_justification": "L'accent tonique est sur la syllabe penultième (ā) car, dans le latin classique, le stress s'applique généralement sur la syllabe longue penultième dans les infinitifs en -āre. La quantité de la première syllabe (a) est inconnue, mais l'accent est justifié par la règle du stress dans les infinitifs.",
+    "latin_form_raw": "[kantā́rĕ]",
+    "final_form_raw": "[ʃã̃.ta]"
+  },
+  {
+    "id": "2017_externe_phon_a",
+    "latin_form": "[bŏnĭtā́tĕ]",
+    "accent_justification": "L'accent tonique est sur la syllabe penultième (« ŭtā́tĕ »), conformément aux règles de l'accentuation latine pour les noms de la 3e déclinaison en -itas, où l'accent se place sur la syllabe précédant la dernière (ici, la syllabe « tā́tĕ »). Cependant, dans l'analyse de la forme latine, le mot « bonitate » est en abl. sing. de « bonitas », et l'accent est donc sur la syllabe « ŭtā́tĕ ».",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Perte de la finale -e non accentuée, commune en vulgaire latin. La syllabe finale (« -tā́tĕ ») devient « -tā́t » avec perte du -e non accentué.",
+        "form": "[bōnĭtā́t]",
+        "period": {
+          "end": 599,
+          "start": 400
+        },
+        "step": 1,
+        "form_raw": "[bōnĭtā́t]"
+      },
+      {
+        "date": "VIIe s.",
+        "explanation": "Évolution de l'« i » en « a » dans les syllabes non accentuées, phénomène de dévocalisation. L'« i » de « -nĭtā́t » disparaît, laissant « -nā́t ».",
+        "form": "[bōnā́t]",
+        "period": {
+          "end": 699,
+          "start": 600
+        },
+        "step": 2,
+        "form_raw": "[bōnā́t]"
+      },
+      {
+        "date": "IXe s.",
+        "explanation": "L'« a » accentuée devient « o » (vowel shift), et la finale « -t » reste, préfigurant la nasalisation future.",
+        "form": "[bōnōt]",
+        "period": {
+          "end": 899,
+          "start": 800
+        },
+        "step": 3,
+        "form_raw": "[bōnōt]"
+      },
+      {
+        "date": "XIIe s.",
+        "explanation": "Stabilisation de la forme en ancien français, avec la « t » finale maintenue, bien que l'accent se déplace sur la syllabe « -ōt » (décalage accentuel).",
+        "form": "[bōnōt]",
+        "period": {
+          "end": 1199,
+          "start": 1100
+        },
+        "step": 4,
+        "form_raw": "[bōnōt]"
+      }
+    ],
+    "final_form": "[bǫ̃tẹ́]",
+    "latin_form_raw": "[bŏnĭtā́tĕ]",
+    "final_form_raw": "[bɔ̃.te]"
+  },
+  {
+    "id": "2018_externe_phon_a",
+    "accent_justification": "L'accent est sur la première syllabe car le 'ū' est long (syllabe 1) et la syllabe 2 a une quantité cachée inconnue. En latin, l'accent tonique se place sur la syllabe la plus longue, ici la première.",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Perte de la consonne 'g' (muta cum liquida) et modification des voyelles : 'ū' → 'o', 'n' → 'i' (diphthongaison), perte du 's' final. Le 'n' final devient 'nz' par ajout du marqueur pluriel.",
+        "form": "[poinz]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 1,
+        "form_raw": "[poinz]"
+      },
+      {
+        "date": "XIIe s.",
+        "explanation": "Diphthongaison de 'oi' en 'oi̯' (élongation de la voyelle 'o' en présence de 'i'). Le 'z' reste comme marqueur pluriel.",
+        "form": "[poi̯nz]",
+        "period": {
+          "end": 1199,
+          "start": 1100
+        },
+        "step": 2,
+        "form_raw": "[poi̯nz]"
+      },
+      {
+        "date": "XVIe s.",
+        "explanation": "Nasalisation de la voyelle 'oi̯' en 'ɛ̃' (influence de l'article démonstratif 'ce' ou du contexte syntaxique). Perte du 'z' final par élimination du marqueur pluriel non nécessaire.",
+        "form": "[pwę̃́]",
+        "period": {
+          "end": 1599,
+          "start": 1500
+        },
+        "step": 3,
+        "form_raw": "[pwɛ̃]"
+      }
+    ],
+    "final_form": "[pwę̃́]",
+    "latin_form": "[púṅnōs]",
+    "latin_form_raw": "[púṅnōs]",
+    "final_form_raw": "[pwɛ̃]"
+  },
+  {
+    "id": "2020_externe_phon_a",
+    "final_form": "[péchéz]",
+    "latin_form": "[pekkā́tōs]",
+    "accent_justification": "L'accent tonique est sur la syllabe médiane (ā) conformément aux règles du latin classique pour le participe parfait passif, où la syllabe longue est accentuée.",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Perte des consonnes finales (ōs), allongement de l'« e » caché en « ē » par la chute de la consonne suivante, et dérivation du mot en français ancien.",
+        "form": "[pekēz]",
+        "period": {
+          "end": 700,
+          "start": 400
+        },
+        "step": 1,
+        "form_raw": "[pekēz]"
+      },
+      {
+        "date": "Xe s.",
+        "explanation": "Palatalisation de la voyelle « ē » en « i » (mutation i-majeure) due à l'influence d'une consonne palatale précédente (t → c).",
+        "form": "[peki̯ez]",
+        "period": {
+          "end": 1100,
+          "start": 800
+        },
+        "step": 2,
+        "form_raw": "[peki̯ez]"
+      },
+      {
+        "date": "XIIe s.",
+        "explanation": "Perte de la voyelle palatale « i » (ébauche de la voyelle close « e »).",
+        "form": "[pekēz]",
+        "period": {
+          "end": 1300,
+          "start": 1100
+        },
+        "step": 3,
+        "form_raw": "[pekēz]"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "Élongation de la voyelle « e » en « é » et substitution du « z » (pluriel ancien) par le « s » moderne.",
+        "form": "[péchéz]",
+        "period": {
+          "end": 1500,
+          "start": 1400
+        },
+        "step": 4,
+        "form_raw": "[péchéz]"
+      }
+    ],
+    "latin_form_raw": "[pekkā́tōs]",
+    "final_form_raw": "[péchéz]"
+  },
+  {
+    "id": "2019_externe_phon_a",
+    "latin_form": "[rḗgĕm]",
+    "accent_justification": "L'accent tonique est sur la première syllabe (« ré ») car en latin, le stress tombe sur la syllabe penultième lorsqu'elle est longue. La syllabe « ré » contient une voyelle longue (ā) dans un syllabe fermée (« -gem »), ce qui justifie l'accent aigu sur le premier « e ».",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Perte du -m final en latin vulgaire, qui était fréquente dans les formes accusatives singulières.",
+        "form": "[rēgē]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 1,
+        "form_raw": "[rēgē]"
+      },
+      {
+        "date": "VIIe s.",
+        "explanation": "Perte de la voyelle finale (« -ē ») dans les syllabes fermées, typique de l'évolution du latin vulgaire vers le français ancien.",
+        "form": "[rēg]",
+        "period": {
+          "end": 699,
+          "start": 600
+        },
+        "step": 2,
+        "form_raw": "[rēg]"
+      },
+      {
+        "date": "IXe s.",
+        "explanation": "Évolution de la voyelle longue « ē » en « ei », typique du français ancien, accompagnée de la perte de la consonne finale (« -g ») dans certaines formes.",
+        "form": "[rei]",
+        "period": {
+          "end": 899,
+          "start": 800
+        },
+        "step": 3,
+        "form_raw": "[rei]"
+      },
+      {
+        "date": "XIIe s.",
+        "explanation": "Le « ei » se ferme en « oi », un phénomène courant en français moyen, influencé par la tendance à la fermeture des diphtongues.",
+        "form": "[roi]",
+        "period": {
+          "end": 1199,
+          "start": 1100
+        },
+        "step": 4,
+        "form_raw": "[roi]"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "Le « oi » se prononce comme [wa] en français moderne, suite à la simplification des diphtongues et à la modification de la prononciation des voyelles fermées.",
+        "form": "[rwa]",
+        "period": {
+          "end": 1499,
+          "start": 1400
+        },
+        "step": 5,
+        "form_raw": "[rwa]"
+      }
+    ],
+    "final_form": "[rwa]",
+    "latin_form_raw": "[rḗgĕm]",
+    "final_form_raw": "[rwa]"
+  },
+  {
+    "id": "2021_externe_phon_a",
+    "final_form": "[kę̃́dR]",
+    "latin_form": "[kĭ́nĕrĕm]",
+    "accent_justification": "L'accent est sur la première syllabe car, en latin, le stress tombe sur la syllabe penultième longue (« ne » est longue en raison de la voyelle longue « e » et du consonantique final « r »).",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Perte du « m » final (caractéristique des formes accusatives en -em dans le latin vulgaire) et évolution des voyelles : « i » > « e » (diphthongation), « e » > « e » (maintenu), « r » > « r » (maintenu).",
+        "form": "[kęnęrę́]",
+        "period": {
+          "end": 700,
+          "start": 400
+        },
+        "step": 1,
+        "form_raw": "[kɛnɛrɛ]"
+      },
+      {
+        "date": "Xe s.",
+        "explanation": "Perte du « e » avant le « r » (simplification consonantique) et nasalisation du « e » en « e » (nasalisation des voyelles avant « r » en ancien français).",
+        "form": "[kę́ndr]",
+        "period": {
+          "end": 1200,
+          "start": 1000
+        },
+        "step": 2,
+        "form_raw": "[kɛndr]"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "Nasalisation complète du « e » en « ã » (phénomène de nasalisation des voyelles antérieures en ancien français) et évolution du « r » en fricatif [ʁ] (évolution des consonnes latérales en français).",
+        "form": "[kę̃́dR]",
+        "period": {
+          "end": 1500,
+          "start": 1400
+        },
+        "step": 3,
+        "form_raw": "[kɛ̃dʁ]"
+      }
+    ],
+    "latin_form_raw": "[kĭ́nĕrĕm]",
+    "final_form_raw": "[kɛ̃dʁ]"
+  },
+  {
+    "id": "2023_externe_phon_a",
+    "latin_form": "[kắlĭdŭm]",
+    "accent_justification": "L'accent tonique en latin est sur la syllabe penultième (kắ-li-dŭm) car le mot est un adjectif masculin singulier en accusatif, qui suit la loi des syllabes ouvertes (syllabe terminée par une voyelle).",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Perte du -m final en latin vulgaire (syllabe fermée → ouverte)",
+        "form": "[kaldum]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 1,
+        "form_raw": "[kaldum]"
+      },
+      {
+        "date": "VIe s.",
+        "explanation": "Voyelle médiane /i/ → /ɔ/ par influence de la syllabe suivante (loi des voyelles médianes) et allongement de la voyelle /a/ en /ɔ/",
+        "form": "[kaldǫ́]",
+        "period": {
+          "end": 599,
+          "start": 500
+        },
+        "step": 2,
+        "form_raw": "[kaldɔ]"
+      },
+      {
+        "date": "VIIIe s.",
+        "explanation": "Perte de la syllabe finale /dum/ → /t/ (simplification consonantique) et /i/ → /o/ par évolution des voyelles médianes",
+        "form": "[kaut]",
+        "period": {
+          "end": 799,
+          "start": 700
+        },
+        "step": 3,
+        "form_raw": "[kaut]"
+      },
+      {
+        "date": "XIIe s.",
+        "explanation": "Affaiblissement de /k/ → /ʃ/ (dévocalisation) et /a/ → /o/ par évolution des voyelles",
+        "form": "[šọ́]",
+        "period": {
+          "end": 1199,
+          "start": 1100
+        },
+        "step": 4,
+        "form_raw": "[ʃo]"
+      }
+    ],
+    "final_form": "[šọ́]",
+    "latin_form_raw": "[kắlĭdŭm]",
+    "final_form_raw": "[ʃo]"
+  },
+  {
+    "id": "2022_externe_phon_a",
+    "latin_form": "[mĕ́lĭŏr]",
+    "accent_justification": "L'accent est sur la première syllabe car la syllabe penultième (« li ») est longue (le « i » est long en latin), donc la syllabe tonique est la première.",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Perte du « r » final, typique du latin vulgaire.",
+        "form": "[mĕ́liō]",
+        "period": {
+          "end": 6,
+          "start": 1
+        },
+        "step": 1,
+        "form_raw": "[mĕ́liō]"
+      },
+      {
+        "date": "IXe s.",
+        "explanation": "Le « i » devient « e » (évolution des voyelles latines en ancien français), et le « o » devient « a ».",
+        "form": "[męyǫ́r]",
+        "period": {
+          "end": 1000,
+          "start": 900
+        },
+        "step": 2,
+        "form_raw": "[mɛjɔr]"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "Perte du « i » dans la syllabe médiane, typique de l'évolution vers le français moderne.",
+        "form": "[męyœ́r]",
+        "period": {
+          "end": 1500,
+          "start": 1400
+        },
+        "step": 3,
+        "form_raw": "[mɛjœr]"
+      }
+    ],
+    "final_form": "[męyœ́r]",
+    "latin_form_raw": "[mĕ́lĭŏr]",
+    "final_form_raw": "[mɛjœr]"
+  }
+]

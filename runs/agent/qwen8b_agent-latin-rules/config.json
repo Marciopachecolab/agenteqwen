@@ -1,0 +1,21 @@
+{
+  "name": "qwen8b_agent-latin-rules",
+  "based_on": "agent/qwen8b_agent-latin",
+  "change": "the three rule tools are added (rules_in_period, search_rules, get_rule), with their description and a period-by-period method in the prompt (prompt react-rules)",
+  "output": "agent",
+  "provider": "kaggle",
+  "prompt": "react-rules",
+  "agent": true,
+  "tools": [
+    "latin_form",
+    "rules_in_period",
+    "search_rules",
+    "get_rule"
+  ],
+  "max_turns": 15,
+  "convert_ipa": true,
+  "model": "qwen3:8b",
+  "sleep": 0,
+  "extra": {},
+  "last_run": "2026-12-06T10:09:42+00:00"
+}

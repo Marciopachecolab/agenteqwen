@@ -1,0 +1,610 @@
+[
+  {
+    "id": "2016_externe_phon_a",
+    "latin_form": "[kantā́rĕ]",
+    "accent_justification": "Dans le latin, les infinitifs des verbes en -are (comme cantare) portent l'accent tonique sur la seconde syllabe (« -ār- »). Cela correspond à la norme de l'accentuation latine pour les verbes de première conjugaison. La forme « kantā́rĕ » reflète donc correctement l'accent sur la syllabe « -ār- », contrairement à une erreur possible de placement de l'accent sur la première syllabe. La transition vers le français a conservé cette position d'accent, même si le son « -ā- » s'est transformé en « -a- » dans « chanter ».",
+    "steps": [
+      {
+        "step": 1,
+        "date": "début IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[kantā́rĕ]",
+        "explanation": "affaiblissement de la voyelle finale (finale_proparox) : La voyelle finale [ĕ] des proparoxytons est affaiblie en [e̥]",
+        "form_raw": "[kantā́rĕ]"
+      },
+      {
+        "step": 2,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[k̮antārĕ]",
+        "explanation": "palatalisation (palat_ka) : k devant a, en position forte (initiale)",
+        "form_raw": "[k̮antārĕ]"
+      },
+      {
+        "step": 3,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[t̮antārĕ]",
+        "explanation": "dentalisation (dental_ka) : k̮ issu de k + a",
+        "form_raw": "[t̮antārĕ]"
+      },
+      {
+        "step": 4,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[t͜šantārĕ]",
+        "explanation": "assibilation (assib_ka) : t̮ issu de k + a",
+        "form_raw": "[t͜šantārĕ]"
+      },
+      {
+        "step": 5,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[t͜šantār]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : amuïssement de la voyelle finale 'e' (non 'a')",
+        "form_raw": "[t͜šantār]"
+      },
+      {
+        "step": 6,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[tšantār]",
+        "explanation": "dépalatalisation (depal) : depalatalisation de t͜š en tš",
+        "form_raw": "[tšantār]"
+      },
+      {
+        "step": 7,
+        "date": "Xe s.",
+        "period": {
+          "start": 900,
+          "end": 999
+        },
+        "form": "[tšantār]",
+        "explanation": "nasalisation (nasal_diph_2) : La voyelle 'a' est suivie d'une consonne nasale 'n', ce qui provoque la nasalisation de la voyelle.",
+        "form_raw": "[tšantār]"
+      },
+      {
+        "step": 8,
+        "date": "XIIIe s.",
+        "period": {
+          "start": 1200,
+          "end": 1299
+        },
+        "form": "[šantār]",
+        "explanation": "réduction de l’affriquée (reduc_affr) : Affriquée tš > š (réduction des affriquées)",
+        "form_raw": "[šantār]"
+      },
+      {
+        "step": 9,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[šantā]",
+        "explanation": "amuïssement de la consonne finale (r_final) : r final supprimé",
+        "form_raw": "[šantā]"
+      }
+    ],
+    "final_form": "[šantā]",
+    "latin_form_raw": "[kantā́rĕ]",
+    "final_form_raw": "[šantā]"
+  },
+  {
+    "id": "2017_externe_phon_a",
+    "latin_form": "[bŏnĭtā́tĕ]",
+    "accent_justification": "L'accent tonique se place sur la syllabe **tā** (troisième syllabe), qui est la syllabe antépénultième. En latin, l'accent se situe généralement sur la syllabe antépénultième lorsqu'une voyelle longue est présente dans cette position. Ici, la forme ablative singulier de *bonitas* (bō-ni-tās) perd la voyelle finale *-s* et reçoit un *-tĕ*, ce qui place l'accent sur la syllabe **tā** (antépénultième) pour respecter la règle de l'accentuation latine.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ier s. (oe, certains ae) ; IIe s. (ae > ę)",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[bŏnĭtętĕ]",
+        "explanation": "monophtongaison (ae_oe) : La voyelle [ĕ] provient de ae, qui est transformée en ę selon la règle ae_oe (IIe s.).",
+        "form_raw": "[bŏnĭtętĕ]"
+      },
+      {
+        "step": 2,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[bŏnẹtętĕ]",
+        "explanation": "bouleversement vocalique (boulev_voc_i) : Changement de 'ĭ' en 'ẹ' (IIIe s.)",
+        "form_raw": "[bŏnẹtętĕ]"
+      },
+      {
+        "step": 3,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[bŏnĭtītĕ]",
+        "explanation": "diphtongaison spontanée (diph_romane_e) : Allongement de 'ę' en 'íę' (IIIe s.)",
+        "form_raw": "[bŏnĭtītĕ]"
+      },
+      {
+        "step": 4,
+        "date": "XIIe s.",
+        "period": {
+          "start": 1100,
+          "end": 1199
+        },
+        "form": "[bọ̃nĭtītĕ]",
+        "explanation": "nasalisation (o_nasal) : o devant consonne nasale (n) : ọ + n > ọ̃",
+        "form_raw": "[bọ̃nĭtītĕ]"
+      },
+      {
+        "step": 5,
+        "date": "XIIIe s.",
+        "period": {
+          "start": 1200,
+          "end": 1299
+        },
+        "form": "[bǫ̃nĭtītĕ]",
+        "explanation": "action ouvrante de la nasalisation (o_nasal_ouv) : o nasalisé (ọ̃) → ǫ̃ (XIIIe s.)",
+        "form_raw": "[bǫ̃nĭtītĕ]"
+      },
+      {
+        "step": 6,
+        "date": "fin XVIe-1re moitié XVIIe s.",
+        "period": {
+          "start": 1575,
+          "end": 1599
+        },
+        "form": "[bǫnĭtītĕ]",
+        "explanation": "dénasalisation partielle (denasal) : La voyelle nasale [ǫ̃] suivie de la consonne nasale 'n' subit la dénasalisation (Ṽ + n implosive > Ṽ) selon la règle denasal.",
+        "form_raw": "[bǫnĭtītĕ]"
+      }
+    ],
+    "final_form": "[bǫnĭtītĕ]",
+    "latin_form_raw": "[bŏnĭtā́tĕ]",
+    "final_form_raw": "[bǫnĭtītĕ]"
+  },
+  {
+    "id": "2018_externe_phon_a",
+    "latin_form": "[pugnāe]",
+    "accent_justification": "L'accent tonique se place sur la première syllabe (pugnāe) car, dans le cas des noms en -a (comme pugna), le pluriel en -ae (pugnae) conserve l'accent sur la première syllabe, même si le suffixe -ae modifie la quantité de la syllabe finale.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "début IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[pugnāe]",
+        "explanation": "affaiblissement de la voyelle finale (finale_proparox) : La voyelle finale [e] d'un proparoxyton devient e̥.",
+        "form_raw": "[pugnāe]"
+      },
+      {
+        "step": 2,
+        "date": "fin IIIe-début IVe s.",
+        "period": {
+          "start": 300,
+          "end": 349
+        },
+        "form": "[puy nāe]",
+        "explanation": "fausse palatalisation (kg_preconson) : g avant consonne (n) → y",
+        "form_raw": "[puy nāe]"
+      },
+      {
+        "step": 3,
+        "date": "fin IVe s.",
+        "period": {
+          "start": 350,
+          "end": 399
+        },
+        "form": "[bugnāe]",
+        "explanation": "sonorisation (sonorisation) : p sourd intervocalique → b",
+        "form_raw": "[bugnāe]"
+      },
+      {
+        "step": 4,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[bugnā]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : La voyelle finale 'e' est atone et non 'a', donc elle est amuisie en [bugnā].",
+        "form_raw": "[bugnā]"
+      },
+      {
+        "step": 5,
+        "date": "VIIIe s.",
+        "period": {
+          "start": 700,
+          "end": 799
+        },
+        "form": "[bügnā]",
+        "explanation": "palatalisation de [u] (u_long_palat) : Le u (ū latin) en position intermédiaire devient ü",
+        "form_raw": "[bügnā]"
+      },
+      {
+        "step": 6,
+        "date": "XIIIe-XVIIIe s.²",
+        "period": {
+          "start": 1500,
+          "end": 1599
+        },
+        "form": "[bügnā]",
+        "explanation": "relâchement de [l̮] en [y] (l_mouille_y) : Le l mouillé (l̮) est remplacé par y dans la forme actuelle.",
+        "form_raw": "[bügnā]"
+      },
+      {
+        "step": 7,
+        "date": "fin XVIe-1re moitié XVIIe s.",
+        "period": {
+          "start": 1600,
+          "end": 1649
+        },
+        "form": "[bügnā]",
+        "explanation": "dénasalisation partielle (denasal) : La voyelle nasale [ü̃] suivie de la consonne nasale [n] est transformée en [ün], conformément à la règle de dénasalisation.",
+        "form_raw": "[bügnā]"
+      }
+    ],
+    "final_form": "[bügnā]",
+    "latin_form_raw": "[pugnāe]",
+    "final_form_raw": "[bügnā]"
+  },
+  {
+    "id": "2019_externe_phon_a",
+    "latin_form": "[règę́m]",
+    "accent_justification": "Dans le cas des noms masculins de la deuxième déclinaison, l'accent tonique dans la forme accusatif singulier (regem) tombe sur la première syllabe. Cela s'explique par la norme classique de la déclinaison latine, où l'accent est généralement placé sur la première syllabe des noms de la deuxième déclinaison, sauf pour les noms terminant en -ius (ex. regius). Ici, 'rex' est un nom de la deuxième déclinaison, et son accusatif singulier 'regem' suit cette règle.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ier s. av. J.-C.",
+        "period": {
+          "start": -100,
+          "end": -1
+        },
+        "form": "[règę́]",
+        "explanation": "amuïssement de la consonne finale (amuis_m_final) : Le -m final de polysyllabe est supprimé",
+        "form_raw": "[règɛ]"
+      },
+      {
+        "step": 2,
+        "date": "IIe s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[ręgę́]",
+        "explanation": "bouleversement vocalique (boulev_voc_e_o) : Changement de ĕ > ɛ (IIe s.)",
+        "form_raw": "[rɛ ɡɛ]"
+      },
+      {
+        "step": 3,
+        "date": "fin XIe s.",
+        "period": {
+          "start": 1050,
+          "end": 1099
+        },
+        "form": "[ãgę́]",
+        "explanation": "action ouvrante de la nasalisation (nasal_e_ouv) : Le premier ɛ (nasalisé) initial devient ã (règle applicable aux positions entravé ou initiales)",
+        "form_raw": "[ã ɡɛ]"
+      }
+    ],
+    "final_form": "[ãgę́]",
+    "latin_form_raw": "[règɛm]",
+    "final_form_raw": "[ã ɡɛ]"
+  },
+  {
+    "id": "2020_externe_phon_a",
+    "latin_form": "[peccātōs]",
+    "accent_justification": "L'accent tonique se place sur la syllabe penultième en latin, c'est-à-dire sur la syllabe « ca » de « peccatos ». La division syllabique est « pecca-tos », donc l'accent tombe sur le « a » de la syllabe « ca ». Cela correspond à la règle de l'accentuation latine, où l'accent est généralement sur la syllabe penultième, sauf dans les cas d'exception (comme les noms en -ōs).",
+    "steps": [
+      {
+        "step": 1,
+        "date": "entre le Ier s. av. J.-C. et le Ve s.",
+        "period": {
+          "start": 0,
+          "end": 99
+        },
+        "form": "[peccatōs]",
+        "explanation": "amuïssement de la voyelle pénultième atone (syncope_pen) : La voyelle pénultième atone de proparoxyton (peccatōs) est supprimée entre l/r et consonne (cc et t).",
+        "form_raw": "[peccatōs]"
+      },
+      {
+        "step": 2,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[peccatōs]",
+        "explanation": "bouleversement quantitatif (boulev_quant) : Allongement de la voyelle tonique libre (ō) en syllabe ouverte (proparoxytone).",
+        "form_raw": "[peccatōs]"
+      },
+      {
+        "step": 3,
+        "date": "fin IVe s.",
+        "period": {
+          "start": 350,
+          "end": 399
+        },
+        "form": "[peccadōs]",
+        "explanation": "sonorisation (sonorisation) : Le 't' intervocalique est sonorisé en 'd' (règle 13).",
+        "form_raw": "[peccadōs]"
+      }
+    ],
+    "final_form": "[peccadōs]",
+    "latin_form_raw": "[peccātōs]",
+    "final_form_raw": "[peccadōs]"
+  },
+  {
+    "id": "2021_externe_phon_a",
+    "latin_form": "[kĭ́nĕrĕm]",
+    "accent_justification": "L'accent tonique est placé sur la première syllabe (kĭ́) car il s'agit de la forme accusative singulier d'un nom de première déclinaison (ciner). Dans la déclinaison première, le nom masculin en -er (ciner) a pour accusatif singulier 'cinere', dont la forme latine est [kĭnĕrĕm], avec l'accent sur la première syllabe. L'outil latin_form a correctement identifié cette forme, même si la correspondance avec 'cendre' nécessite une évolutions phonétiques comme la suppression de la finale -e et la modification de la syllabe finale.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ier s. av. J.-C.",
+        "period": {
+          "start": -100,
+          "end": -1
+        },
+        "form": "[kĭ́nĕrĕ]",
+        "explanation": "amuïssement de la consonne finale (amuis_m_final) : Le -m final des polysyllabes est supprimé.",
+        "form_raw": "[kĭ́nĕrĕ]"
+      },
+      {
+        "step": 2,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[kẹ́nĕrĕ]",
+        "explanation": "bouleversement vocalique (boulev_voc_i) : Changement de [ĭ] en [ẹ] pour toutes positions (règle IIIe s.)",
+        "form_raw": "[kẹ́nĕrĕ]"
+      },
+      {
+        "step": 3,
+        "date": "début IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[kĭ́nĕr̥]",
+        "explanation": "affaiblissement de la voyelle finale (finale_proparox) : Voyelle finale des proparoxytons > [e̥] (règle début IIIe s.)",
+        "form_raw": "[kĭ́nĕr̥]"
+      },
+      {
+        "step": 4,
+        "date": "entre le IIIe et le Ve s.",
+        "period": {
+          "start": 300,
+          "end": 399
+        },
+        "form": "[kĭ́nĕr̥]",
+        "explanation": "amuïssement de la voyelle prétonique interne (syncope_pret) : Voyelle prétonique interne (contrefinale) en syllabe fermée ([nĕr̥]) est passée à ẹ.",
+        "form_raw": "[kĭ́nĕr̥]"
+      },
+      {
+        "step": 5,
+        "date": "fin XIe s.",
+        "period": {
+          "start": 1050,
+          "end": 1099
+        },
+        "form": "[kĭ́nĕ̃r̥]",
+        "explanation": "action ouvrante de la nasalisation (nasal_e_ouv) : Le 'e' est nasalisé avant la consonne nasale /r̥/ (position tonique libre), donc ẹ̃ → ę̃",
+        "form_raw": "[kĭ́nĕ̃r̥]"
+      },
+      {
+        "step": 6,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[kĭ́nĕ̃r̥]",
+        "explanation": "nasalisation (nasal_e) : Le 'e' est avant la consonne nasale /n/ (position tonique libre), donc ę → ę̃",
+        "form_raw": "[kĭ́nĕ̃r̥]"
+      },
+      {
+        "step": 7,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[kĭ́nĕ̃]",
+        "explanation": "amuïssement de la consonne finale (r_final) : r final > Ø",
+        "form_raw": "[kĭ́nĕ̃]"
+      }
+    ],
+    "final_form": "[kĭ́nĕ̃]",
+    "latin_form_raw": "[kĭ́nĕrĕm]",
+    "final_form_raw": "[kĭ́nĕ̃]"
+  },
+  {
+    "id": "2022_externe_phon_a",
+    "latin_form": "[mĕlĭṓrĕm]",
+    "accent_justification": "L'accent tonique est placé sur la syllabe « ō » de « meliorem » car, dans le cas de l'accusatif masculin singulier du comparatif de « bonus », le ton se situe sur la syllabe médiane de la forme. Cependant, cette analyse peut être contestée, car la forme correcte du comparatif de « bonus » est « melior » (nominatif), et son accusatif devrait être « melium » ([mēlĭūm]), avec l'accent sur la syllabe « ū ».",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ier s. av. J.-C.",
+        "period": {
+          "start": -100,
+          "end": -1
+        },
+        "form": "[mĕlĭṓrĕ]",
+        "explanation": "amuïssement de la consonne finale (amuis_m_final) : le -m final des polysyllabes est supprimé",
+        "form_raw": "[mĕlĭṓrĕ]"
+      },
+      {
+        "step": 2,
+        "date": "entre le Ier s. av. J.-C. et le Ve s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[mĕlōrĕ]",
+        "explanation": "amuïssement de la voyelle pénultième atone (syncope_pen) : Syncope de la voyelle pénultième atone (ĭ) d'un proparoxytone.",
+        "form_raw": "[mĕlōrĕ]"
+      },
+      {
+        "step": 3,
+        "date": "IIe s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[męlōrę]",
+        "explanation": "bouleversement vocalique (boulev_voc_e_o) : Changement des quantités vocales (ĕ → ę, ō → ọ).",
+        "form_raw": "[męlōrę]"
+      },
+      {
+        "step": 4,
+        "date": "début IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[męlōre̥]",
+        "explanation": "affaiblissement de la voyelle finale (finale_proparox) : La voyelle finale [ę] d’un proparoxytone est affaiblie en [e̥]",
+        "form_raw": "[męlōre̥]"
+      },
+      {
+        "step": 5,
+        "date": "fin IVe s.",
+        "period": {
+          "start": 300,
+          "end": 399
+        },
+        "form": "[mẹlōre̥]",
+        "explanation": "fermeture de la voyelle initiale atone (init_fermeture) : La voyelle initiale atone ę (dans [mę]) devient ẹ selon la règle de fermeture initiale.",
+        "form_raw": "[mẹlōre̥]"
+      },
+      {
+        "step": 6,
+        "date": "entre le IIIe et le Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[mẹlōre̥]",
+        "explanation": "amuïssement de la voyelle prétonique interne (syncope_pret) : La syllabe ouverte 'a' (dans 'melior') devient 'ẹ' en syllabe fermée, conformément à la syncope prétonique.",
+        "form_raw": "[mẹlōre̥]"
+      },
+      {
+        "step": 7,
+        "date": "fin XIe s.",
+        "period": {
+          "start": 1050,
+          "end": 1099
+        },
+        "form": "[mãlōre̥]",
+        "explanation": "action ouvrante de la nasalisation (nasal_e_ouv) : Le e nasalisé (ẹ) en position ouverte (initial) devient ã.",
+        "form_raw": "[mãlōre̥]"
+      },
+      {
+        "step": 8,
+        "date": "fin XIIe-XIIIe s.¹",
+        "period": {
+          "start": 1175,
+          "end": 1199
+        },
+        "form": "[mãlōre̥]",
+        "explanation": "monophtongaison (oeu_oe) : Diphtongue œ̣́u̯ (issue de eu) s'amui à œ̣́ (réduction de la diphtongue)",
+        "form_raw": "[mãlōre̥]"
+      },
+      {
+        "step": 9,
+        "date": "XIIIe-XVIIIe s.²",
+        "period": {
+          "start": 1400,
+          "end": 1499
+        },
+        "form": "[mãyōre̥]",
+        "explanation": "relâchement de [l̮] en [y] (l_mouille_y) : Le l mouillé (l̮) est remplacé par y selon la règle de l'XVe s.",
+        "form_raw": "[mãyōre̥]"
+      },
+      {
+        "step": 10,
+        "date": "XVIIe s.",
+        "period": {
+          "start": 1600,
+          "end": 1699
+        },
+        "form": "[mãyōR̥]",
+        "explanation": "changement d’articulation de [r] (r_uvulaire) : r apical > R dorso-uvulaire devant une voyelle (e̥)",
+        "form_raw": "[mãyōR̥]"
+      }
+    ],
+    "final_form": "[mãyōR̥]",
+    "latin_form_raw": "[mĕlĭṓrĕm]",
+    "final_form_raw": "[mãyōR̥]"
+  },
+  {
+    "id": "2023_externe_phon_a",
+    "latin_form": "[kālī́dŭm]",
+    "accent_justification": "L'accent tonique se place sur la syllabe « lī » (deuxième syllabe) car, dans le nominatif singulier des noms neutres du premier groupe, l'accent est toujours sur la syllabe penultième. « calidum » est un nom neutre du premier groupe (declinaison du nom « cōnsul »), donc l'accent tonique est sur la syllabe « lī ».",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ier s. av. J.-C.",
+        "period": {
+          "start": -100,
+          "end": -1
+        },
+        "form": "[kālī́dŭ]",
+        "explanation": "amuïssement de la consonne finale (amuis_m_final) : Le m final de polysyllabe est supprimé.",
+        "form_raw": "[kālī́dŭ]"
+      },
+      {
+        "step": 2,
+        "date": "IIe s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[kalī́dŭ]",
+        "explanation": "bouleversement vocalique (boulev_voc_e_o) : La voyelle longue ā devient a (quantité → aperture), conformément aux règles de la IIe s.",
+        "form_raw": "[kalī́dŭ]"
+      },
+      {
+        "step": 3,
+        "date": "début IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[kalī́d̥]",
+        "explanation": "affaiblissement de la voyelle finale (finale_proparox) : Voyelle finale des proparoxytons > e̥",
+        "form_raw": "[kalī́d̥]"
+      }
+    ],
+    "final_form": "[kalī́d̥]",
+    "latin_form_raw": "[kālī́dŭm]",
+    "final_form_raw": "[kalī́d̥]"
+  }
+]

@@ -1,0 +1,401 @@
+[
+  {
+    "id": "2016_externe_phon_a",
+    "accent_justification": "L'accent tonique initial sur la première syllabe de [kantā́rĕ] s'explique par la quantité longue de la voyelle 'a' et la faiblesse du 'e' final. La note mentionne une quantité cachée inconnue, ce qui rend l'analyse ambiguë.",
+    "final_form": "[šã́te̥r]",
+    "latin_form": "[kantā́rĕ]",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Perte du 'e' final et raccourcissement de la quantité de 'a' en 'a' (quantité courte).",
+        "form": "[kantār]",
+        "period": {
+          "end": 599,
+          "start": 500
+        },
+        "step": 1,
+        "form_raw": "[kantār]"
+      },
+      {
+        "date": "XIIe-XIIIe s.",
+        "explanation": "La syllabe finale '-r' est accentuée (muta cum liquida), ce qui déplace l'accent sur la deuxième syllabe, mais la prononciation reste approximative.",
+        "form": "[kánte̥r]",
+        "period": {
+          "end": 1300,
+          "start": 1100
+        },
+        "step": 2,
+        "form_raw": "[kantər]"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "La voyelle 'a' de la première syllabe est rapprochée en 'a' (phonétique du français ancien), et le 't' influence la prononciation de la voyelle.",
+        "form": "[chánte̥r]",
+        "period": {
+          "end": 1499,
+          "start": 1400
+        },
+        "step": 3,
+        "form_raw": "[chantər]"
+      },
+      {
+        "date": "XVIe s.",
+        "explanation": "La consonne 't' est aspirée en [ʃ], et la voyelle 'a' devient [ɑ̃] en raison de la liaison avec le 'n' (rapprochement phonétique).",
+        "form": "[šã́te̥r]",
+        "period": {
+          "end": 1599,
+          "start": 1500
+        },
+        "step": 4,
+        "form_raw": "[ʃɑ̃tər]"
+      }
+    ],
+    "latin_form_raw": "[kantā́rĕ]",
+    "final_form_raw": "[ʃɑ̃tər]"
+  },
+  {
+    "id": "2017_externe_phon_a",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Perte du suffixe -te (ablatif singulier) en ancien français, laissant [bŏnĭtā].",
+        "form": "[bŏnĭtā]",
+        "period": {
+          "end": 599,
+          "start": 500
+        },
+        "step": 1,
+        "form_raw": "[bŏnĭtā]"
+      },
+      {
+        "date": "XIe s.",
+        "explanation": "La voyelle « i » est supprimée (mutation de la consonne), et la voyelle « a » est élidée en -tā, avec un accent sur la syllabe finale (-tā).",
+        "form": "[bontā]",
+        "period": {
+          "end": 1099,
+          "start": 1000
+        },
+        "step": 2,
+        "form_raw": "[bontā]"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "La voyelle « a » devient « é » par élision et accentuation finale, avec un accent tonique sur la syllabe finale (-té).",
+        "form": "[bonté]",
+        "period": {
+          "end": 1499,
+          "start": 1400
+        },
+        "step": 3,
+        "form_raw": "[bonté]"
+      },
+      {
+        "date": "XVIIe s.",
+        "explanation": "La voyelle « o » est nasalisée (dû à la consonne suivante « t »), et la voyelle finale « é » devient « ɛ » en français moderne.",
+        "form": "[bǫ̃tę́]",
+        "period": {
+          "end": 1699,
+          "start": 1600
+        },
+        "step": 4,
+        "form_raw": "[bɔ̃tɛ]"
+      }
+    ],
+    "accent_justification": "L'accent tonique en latin tombe sur la syllabe penultième (« -tā́- ») selon la règle des mots finissant par une voyelle ou une liquide/métalique. Ici, le mot latin finit par -te (liquide), donc l'accent est sur la syllabe penultième.",
+    "final_form": "[bǫ̃tę́]",
+    "latin_form": "[bŏnĭtā́tĕ]",
+    "latin_form_raw": "[bŏnĭtā́tĕ]",
+    "final_form_raw": "[bɔ̃tɛ]"
+  },
+  {
+    "id": "2018_externe_phon_a",
+    "final_form": "[poĩ́ṅ]",
+    "latin_form": "[púṅnōs]",
+    "steps": [
+      {
+        "date": "XIIe s.",
+        "explanation": "Mutation de 'n' en 'l' (muta cum liquida) et évolution de 'ū' en 'oi' (changement de quantité). La terminaison '-ns' devient '-nz' en ancien français.",
+        "form": "[poinz]",
+        "period": {
+          "end": 1200,
+          "start": 1100
+        },
+        "step": 1,
+        "form_raw": "[poinz]"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "Perte de la consonne finale 'z' et évolution de 'nz' en 'ŋ' (dissimilation consonantique). La voyelle 'oi' devient 'oi̯' avec un sonnant.",
+        "form": "[poĩ́ṅ]",
+        "period": {
+          "end": 1500,
+          "start": 1400
+        },
+        "step": 2,
+        "form_raw": "[poɪ̃ŋ]"
+      }
+    ],
+    "accent_justification": "Accent sur la première syllabe en latin (púṅnōs), traditionnellement stressé sur la syllabe initiale pour les noms masculins. Cette position est conservée en ancien français (poinz) et en français moderne (poing).",
+    "latin_form_raw": "[púṅnōs]",
+    "final_form_raw": "[poɪ̃ŋ]"
+  },
+  {
+    "id": "2019_externe_phon_a",
+    "accent_justification": "L'accent tonique en latin tombe sur la première syllabe du mot, même en cas de suffixe. Ici, le radical « rex » a un accent sur la première syllabe, et le suffixe -em ne modifie pas cette position.",
+    "final_form": "[Reí]",
+    "latin_form": "[rḗgĕm]",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Perte du -m (mutatio cum liquida: -m (liquide) est supprimé après un consonant oral, laissant le -e (vocalique) en position finale. L'accent reste sur la première syllabe.",
+        "form": "[rḗi]",
+        "period": {
+          "end": 599,
+          "start": 500
+        },
+        "step": 1,
+        "form_raw": "[rḗi]"
+      },
+      {
+        "date": "XIIe-XVe s.",
+        "explanation": "Évolution de la voyelle « e » en /e/ et de « i » en /aɪ/ sous l'influence du français. L'accent reste sur la première syllabe, conformément aux règles de l'ancien français.",
+        "form": "[Reí]",
+        "period": {
+          "end": 1499,
+          "start": 1100
+        },
+        "step": 2,
+        "form_raw": "[ʁeɪ]"
+      }
+    ],
+    "latin_form_raw": "[rḗgĕm]",
+    "final_form_raw": "[ʁeɪ]"
+  },
+  {
+    "id": "2020_externe_phon_a",
+    "accent_justification": "L'accent tonique initial en latin (pekkā́tōs) est justifié par la règle d'accentuation latine sur la première syllabe, bien que la quantité de l'« e » dans la première syllabe soit inconnue.",
+    "final_form": "[péchés]",
+    "latin_form": "[pekkā́tōs]",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Perte du suffixe -os (pluriel) et évolution de l'« ā » en « e » (dû à la chute de la quantité longue dans le latin médiéval).",
+        "form": "[pekkāt]",
+        "period": {
+          "end": 699,
+          "start": 500
+        },
+        "step": 1,
+        "form_raw": "[pekkāt]"
+      },
+      {
+        "date": "XIe s.",
+        "explanation": "Changement de l'« k » en « ch » (réduction de l'aspiration latine) et accentuation sur la deuxième syllabe (mutation de l'accent).",
+        "form": "[pechét]",
+        "period": {
+          "end": 1099,
+          "start": 1000
+        },
+        "step": 2,
+        "form_raw": "[pechét]"
+      },
+      {
+        "date": "XIIe s.",
+        "explanation": "Transformation du -t en -z (pluriel masculin en -z) et éventuelle déclinaison en -iez (forme du pluriel en ancien français).",
+        "form": "[pechiez]",
+        "period": {
+          "end": 1199,
+          "start": 1100
+        },
+        "step": 3,
+        "form_raw": "[pechiez]"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "Accentuation sur la deuxième syllabe (« é ») et stabilisation du -z en -s (pluriel moderne).",
+        "form": "[péchés]",
+        "period": {
+          "end": 1499,
+          "start": 1400
+        },
+        "step": 4,
+        "form_raw": "[péchés]"
+      }
+    ],
+    "latin_form_raw": "[pekkā́tōs]",
+    "final_form_raw": "[péchés]"
+  },
+  {
+    "id": "2021_externe_phon_a",
+    "accent_justification": "L'accent tonique se situe sur le premier syllabe (kĭ́nĕrĕm) en latin, conformément à la règle de l'accentuation sur le radical du verbe. Dans le cas de 'cinerem', l'accent reste sur la première syllabe même après la perte du -m.",
+    "final_form": "[sę̃́dR]",
+    "latin_form": "[kĭ́nĕrĕm]",
+    "steps": [
+      {
+        "date": "VIIe s.",
+        "explanation": "Perte du -m en fin de mot, typique de la désinence accusative en -em > -e en ancien français.",
+        "form": "[kĭ́nĕrĕ]",
+        "period": {
+          "end": 599,
+          "start": 500
+        },
+        "step": 1,
+        "form_raw": "[kĭ́nĕrĕ]"
+      },
+      {
+        "date": "XIe-XIIe s.",
+        "explanation": "Changement de la voyelle médiale /i/ en /e/ (mutation de voyelle) pour correspondre à la prononciation de la langue vernaculaire.",
+        "form": "[kĕnĕr]",
+        "period": {
+          "end": 1199,
+          "start": 1000
+        },
+        "step": 2,
+        "form_raw": "[kĕnĕr]"
+      },
+      {
+        "date": "XIIIe s.",
+        "explanation": "Perte de la consonne initiale /k/ en /s/ (mutation consonantique) et rapprochement de la voyelle /ĕ/ en /ɛ̃/ (évolutions de la langue romane).",
+        "form": "[sę̃́n]",
+        "period": {
+          "end": 1299,
+          "start": 1200
+        },
+        "step": 3,
+        "form_raw": "[sɛ̃n]"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "Perte de la consonne /n/ et remplacement de /r/ par /ʁ/ (évolution de la consonne finale vers le son nasal français moderne).",
+        "form": "[sę̃́dR]",
+        "period": {
+          "end": 1499,
+          "start": 1400
+        },
+        "step": 4,
+        "form_raw": "[sɛ̃dʁ]"
+      }
+    ],
+    "latin_form_raw": "[kĭ́nĕrĕm]",
+    "final_form_raw": "[sɛ̃dʁ]"
+  },
+  {
+    "id": "2022_externe_phon_a",
+    "accent_justification": "L'accent tonique tombe sur la troisième syllabe (ō) en latin, car le suffixe -orem (comparatif) oblige une quantité longue sur le « o », et la règle de l'accent sur la syllabe médiane (muta cum liquida) s'applique.",
+    "final_form": "[męlǫ́r]",
+    "latin_form": "[mĕlĭṓrĕm]",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Forme latine originale avec accent sur la troisième syllabe (ō) et quantité longue sur le « o ».",
+        "form": "[mĕlĭṓrĕm]",
+        "period": {
+          "end": 599,
+          "start": 500
+        },
+        "step": 1,
+        "form_raw": "[mĕlĭṓrĕm]"
+      },
+      {
+        "date": "XIIe s.",
+        "explanation": "Perte du suffixe -em (cas accusatif) et rapprochement des voyelles (ĕ → ē, ō → ō).",
+        "form": "[mēlōr]",
+        "period": {
+          "end": 1199,
+          "start": 1100
+        },
+        "step": 2,
+        "form_raw": "[mēlōr]"
+      },
+      {
+        "date": "XIVe s.",
+        "explanation": "Ouverture du « o » en « ɔ » et suppression de l'accent tonique.",
+        "form": "[mēlǫ́r]",
+        "period": {
+          "end": 1399,
+          "start": 1300
+        },
+        "step": 3,
+        "form_raw": "[mēlɔr]"
+      },
+      {
+        "date": "XVIe s.",
+        "explanation": "Réduction du « e » initial en « ɛ » et stabilisation de la prononciation.",
+        "form": "[męlǫ́r]",
+        "period": {
+          "end": 1599,
+          "start": 1500
+        },
+        "step": 4,
+        "form_raw": "[mɛlɔr]"
+      }
+    ],
+    "latin_form_raw": "[mĕlĭṓrĕm]",
+    "final_form_raw": "[mɛlɔr]"
+  },
+  {
+    "id": "2023_externe_phon_a",
+    "final_form": "[šọ́]",
+    "latin_form": "[kālī́dŭm]",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Forme latine originale avec accent sur la syllabe médiane (kālī́dŭm).",
+        "form": "[kālī́dŭm]",
+        "period": {
+          "end": 499,
+          "start": 100
+        },
+        "step": 1,
+        "form_raw": "[kālī́dŭm]"
+      },
+      {
+        "date": "Xe s.",
+        "explanation": "Perte du -m final en ancien français, conservant l'accent sur la syllabe médiane.",
+        "form": "[kālīd]",
+        "period": {
+          "end": 999,
+          "start": 900
+        },
+        "step": 2,
+        "form_raw": "[kālīd]"
+      },
+      {
+        "date": "XIe s.",
+        "explanation": "Palatalisation de /l/ en /ch/ (muta cum liquida) sous l'influence de la voyelle suivante.",
+        "form": "[kald]",
+        "period": {
+          "end": 1099,
+          "start": 1000
+        },
+        "step": 3,
+        "form_raw": "[kald]"
+      },
+      {
+        "date": "XIIIe s.",
+        "explanation": "Fronting de /a/ en /o/ et perte du /d/ en moyen français.",
+        "form": "[kōd]",
+        "period": {
+          "end": 1299,
+          "start": 1200
+        },
+        "step": 4,
+        "form_raw": "[kōd]"
+      },
+      {
+        "date": "XVIe s.",
+        "explanation": "Perte du /k/ et simplification de /kōd/ en [ʃo] en français moderne.",
+        "form": "[šọ́]",
+        "period": {
+          "end": 1599,
+          "start": 1500
+        },
+        "step": 5,
+        "form_raw": "[ʃo]"
+      }
+    ],
+    "accent_justification": "L'accent tonique sur la syllabe médiane (kālī́dŭm) est justifié par la règle de l'accent tonique latine sur la syllabe penultième, qui se conserve dans les formes nominales comme calidum.",
+    "latin_form_raw": "[kālī́dŭm]",
+    "final_form_raw": "[ʃo]"
+  }
+]

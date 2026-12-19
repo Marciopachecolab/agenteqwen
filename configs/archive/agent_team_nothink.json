@@ -1,0 +1,11 @@
+{
+  "name": "agent_team_nothink",
+  "based_on": "agent/agent_team",
+  "change": "same as agent_team, with Qwen's thinking turned off (reasoning_effort none), to make it much faster",
+  "output": "agent",
+  "provider": "kaggle",
+  "prompt": "v4",
+  "agent": "team",
+  "convert_ipa": true,
+  "extra": {"reasoning_effort": "none"}
+}

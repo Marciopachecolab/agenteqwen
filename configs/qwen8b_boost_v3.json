@@ -1,0 +1,21 @@
+{
+  "name": "qwen8b_boost_v3",
+  "based_on": "agent/qwen8b_boost_v2teste",
+  "change": "V3: rules_v3.csv (Fase F auditado) + validador de conditions integrado no loop do classificador. Mesmo provider/modelo V2teste.",
+  "output": "agent",
+  "provider": "ollama",
+  "prompt": "v4",
+  "agent": "boost_v2",
+  "filter_rules": true,
+  "check_conditions": true,
+  "jury_corpus": "data/dataset/phonetics/test.json",
+  "jury_k": 2,
+  "best_of_n": 3,
+  "turn_sleep": 0.5,
+  "convert_ipa": true,
+  "extra": {
+    "num_predict": 1024,
+    "num_ctx": 3072,
+    "temperature": 0.3
+  }
+}

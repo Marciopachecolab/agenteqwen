@@ -1,0 +1,144 @@
+[
+  {
+    "id": "2016_externe_phon_a",
+    "latin_form": "[kantā́rĕ]",
+    "accent_justification": "Infinitif latin en -āre : la pénultième contient ā long (syllabe lourde), donc l’accent porte sur la pénultième (cantā́re).",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[k̮antā́rĕ]",
+        "explanation": "Palatalisation de k devant a en position forte (initiale) : k + a > k̮.",
+        "form_raw": "[k̮antā́rĕ]"
+      },
+      {
+        "step": 2,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[t̮antā́rĕ]",
+        "explanation": "Dentalisation de la palatale issue de k + a : k̮ > t̮.",
+        "form_raw": "[t̮antā́rĕ]"
+      },
+      {
+        "step": 3,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[t͜šantā́rĕ]",
+        "explanation": "Assibilation de t̮ : t̮ > t͜š (début du ch français).",
+        "form_raw": "[t͜šantā́rĕ]"
+      },
+      {
+        "step": 4,
+        "date": "VIe s.",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[t͜šantáęrĕ]",
+        "explanation": "Diphtongaison spontanée de a tonique libre : á > áa > áę.",
+        "form_raw": "[t͜šantáęrĕ]"
+      },
+      {
+        "step": 5,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[t͜šantę̄́rĕ]",
+        "explanation": "Monophtongaison de la diphtongue issue de a tonique : áę > ę̄́.",
+        "form_raw": "[t͜šantę̄́rĕ]"
+      },
+      {
+        "step": 6,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[t͜šantę̄́r]",
+        "explanation": "Amuïssement de la voyelle finale atone : V final (≠ a) > Ø ; chute de -ĕ.",
+        "form_raw": "[t͜šantę̄́r]"
+      },
+      {
+        "step": 7,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[tšantę̄́r]",
+        "explanation": "Dépalatalisation des affriquées : t͜š > tš.",
+        "form_raw": "[tšantę̄́r]"
+      },
+      {
+        "step": 8,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[tšantẹ̄́r]",
+        "explanation": "Fermeture de ę̄́ issu de a tonique : ę̄́ > ẹ̄́.",
+        "form_raw": "[tšantẹ̄́r]"
+      },
+      {
+        "step": 9,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[tšãntẹ̄́r]",
+        "explanation": "Nasalisation de a devant n : a + n > ã (devant consonne).",
+        "form_raw": "[tšãntẹ̄́r]"
+      },
+      {
+        "step": 10,
+        "date": "XIIIe s.",
+        "period": {
+          "start": 1200,
+          "end": 1299
+        },
+        "form": "[šãntẹ̄́r]",
+        "explanation": "Réduction de l’affriquée : tš > š (ch fricative).",
+        "form_raw": "[šãntẹ̄́r]"
+      },
+      {
+        "step": 11,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[šãntẹ̄́]",
+        "explanation": "Amuïssement de r final : r > Ø (les infinitifs en -er ne seront pas « restitués » par la suite).",
+        "form_raw": "[šãntẹ̄́]"
+      },
+      {
+        "step": 12,
+        "date": "fin XVIe–début XVIIe s.",
+        "period": {
+          "start": 1550,
+          "end": 1649
+        },
+        "form": "[šãtẹ̄́]",
+        "explanation": "Dénasalisation partielle : Ṽ + n implosive > Ṽ ; perte de n après voyelle nasale devant consonne (ãnt > ãt).",
+        "form_raw": "[šãtẹ̄́]"
+      }
+    ],
+    "final_form": "[šãtẹ]",
+    "latin_form_raw": "[kantā́rĕ]",
+    "final_form_raw": "[šãtẹ]"
+  }
+]

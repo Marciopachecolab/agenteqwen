@@ -1,0 +1,24 @@
+{
+  "name": "qwen8b_boost_v2teste",
+  "based_on": "agent/qwen8b_boost",
+  "change": "V2teste (preserva boost original): num_ctx=3072/num_predict=1024, few-shot apenas no classificador, temperature=0.3 best_of_n=3 turn_sleep=0.5, proxy score com penalidade por rejeições check_step, diagnostics por palavra.",
+  "note": "Modelo: qwen3-vl:8b local Ollama via /api/generate raw+format. Few-shot corpus=test.json (disjunto de dev) — sem vazamento em dev. Antes de avaliar em TEST, trocar jury_corpus para corpus disjunto de test e/ou usar exclude_split=test.",
+  "output": "agent",
+  "provider": "ollama",
+  "prompt": "v4",
+  "agent": "boost_v2",
+  "filter_rules": true,
+  "jury_corpus": "data/dataset/phonetics/test.json",
+  "jury_k": 2,
+  "best_of_n": 3,
+  "turn_sleep": 0.5,
+  "convert_ipa": true,
+  "extra": {
+    "num_predict": 1024,
+    "num_ctx": 3072,
+    "temperature": 0.3
+  },
+  "model": "qwen3-vl:8b",
+  "sleep": 0,
+  "last_run": "2026-12-18T19:19:14+00:00"
+}

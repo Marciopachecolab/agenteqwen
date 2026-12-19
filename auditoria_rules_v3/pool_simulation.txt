@@ -1,0 +1,22 @@
+== rules.csv (original) ==
+[kantā́rē]: 29 regras mantidas
+  mantidas: hiatus_y_w hiatus_accent prothese boulev_quant boulev_voc_e_o syncope_pen syncope_pret init_fermeture kg_preconson finale_proparox sonorisation palat_ka diph_fr_a bartsch_1 a_init_palat nasal_prefermeture amuis_fin affaib_fin groupe_3c t_final_apres_V nasal_a nasal_diph_1 init_centr init_ouverture t_final_apres_C r_final loi_position retab_fin r_uvulaire
+[bŏnĭtā́tĕ]: 31 regras mantidas
+  mantidas: hiatus_y_w hiatus_accent b_w_spirant prothese boulev_quant boulev_voc_e_o boulev_voc_i syncope_pen syncope_pret init_fermeture finale_proparox sonorisation b_v diph_fr_a bartsch_1 a_init_palat nasal_prefermeture amuis_fin affaib_fin assourd groupe_3c t_final_apres_V nasal_diph_1 init_centr consonif init_ouverture o_nasal t_final_apres_C hiatus_e loi_position retab_fin
+[pŭ́ṅnōs]: 26 regras mantidas
+  mantidas: hiatus_y_w hiatus_accent prothese boulev_quant boulev_voc_e_o boulev_voc_u boulev_voc_u_final u_long_palat syncope_pen syncope_pret init_fermeture palat_ngn finale_proparox sonorisation nasal_prefermeture amuis_fin affaib_fin gemin groupe_3c nasal_diph_1 consonif s_final s_preconson hiatus_e erasme retab_fin
+_patterns is None (7): hiatus_accent prothese boulev_quant affaib_fin groupe_3c nasal_diph_1 retab_fin
+
+== rules_v3.csv (corrigido) ==
+[kantā́rē]: 24 regras mantidas
+  mantidas: hiatus_y_w prothese boulev_quant boulev_voc_e_o syncope_pen syncope_pret init_fermeture finale_proparox palat_ka diph_fr_a bartsch_1 a_init_palat nasal_prefermeture amuis_fin affaib_fin t_final_apres_V nasal_a init_centr init_ouverture t_final_apres_C r_final loi_position retab_fin r_uvulaire
+[bŏnĭtā́tĕ]: 27 regras mantidas
+  mantidas: hiatus_y_w prothese boulev_quant boulev_voc_e_o boulev_voc_i syncope_pen syncope_pret init_fermeture finale_proparox sonorisation b_v diph_fr_a bartsch_1 a_init_palat nasal_prefermeture amuis_fin affaib_fin assourd t_final_apres_V init_centr consonif init_ouverture o_nasal t_final_apres_C hiatus_e loi_position retab_fin
+[pŭ́ṅnōs]: 23 regras mantidas
+  mantidas: hiatus_y_w prothese boulev_quant boulev_voc_e_o boulev_voc_u boulev_voc_u_final u_long_palat syncope_pen syncope_pret init_fermeture palat_ngn finale_proparox sonorisation nasal_prefermeture amuis_fin affaib_fin gemin consonif s_final s_preconson hiatus_e erasme retab_fin
+_patterns is None (2): prothese retab_fin
+
+== diferencas de pool (v3 - original / original - v3) ==
+[kantā́rē]: ganha [] | perde ['groupe_3c', 'hiatus_accent', 'kg_preconson', 'nasal_diph_1', 'sonorisation']
+[bŏnĭtā́tĕ]: ganha [] | perde ['b_w_spirant', 'groupe_3c', 'hiatus_accent', 'nasal_diph_1']
+[pŭ́ṅnōs]: ganha [] | perde ['groupe_3c', 'hiatus_accent', 'nasal_diph_1']

@@ -1,0 +1,354 @@
+"""Integration tests for the isolated V3 writer experiment."""
+
+import importlib
+import importlib.util
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from types import SimpleNamespace
+from unittest.mock import patch
+
+import src.agent_boost as agent_v1
+import src.agent_boost_v2 as agent_v2
+import src.run as runner
+from src.tools import rules_v3
+
+
+SPEC = importlib.util.find_spec("src.agent_boost_v3_writer")
+agent = importlib.import_module("src.agent_boost_v3_writer") if SPEC else None
+ROOT = Path(__file__).resolve().parents[1]
+CONFIG = ROOT / "configs" / "qwen8b_boost_v3_writer.json"
+
+
+class AvailabilityTests(unittest.TestCase):
+    def test_experimental_agent_exists(self):
+        self.assertIsNotNone(agent, "the isolated agent has not been implemented")
+
+    def test_experimental_config_exists(self):
+        self.assertTrue(CONFIG.is_file(), "the isolated config has not been implemented")
+
+
+@unittest.skipIf(agent is None, "experimental agent not implemented")
+class AgentTests(unittest.TestCase):
+    def test_invalid_classifier_schema_retries_instead_of_crashing(self):
+        responses = iter([
+            {"latin_form": "[kópĭta]", "accent_justification": "accent initial"},
+            {"rules": None},
+            {"rules": []},
+        ])
+
+        def fake_call(*args, **kwargs):
+            return {
+                "content": json.dumps(next(responses), ensure_ascii=False),
+                "reasoning": None,
+                "finish_reason": "stop",
+                "usage": {},
+            }
+
+        pool = [{"id": "syncope_pen", "change": "V > Ø", "conditions": "atone", "date": "Ier s."}]
+        with (
+            patch.object(agent, "latin_form", return_value=[]),
+            patch.object(agent, "centuries", return_value=[(0, 99)]),
+            patch.object(agent, "rules_for", return_value=pool),
+            patch.object(agent, "_call_raw_with_retry", side_effect=fake_call),
+        ):
+            result = agent.solve(
+                [{"role": "system", "content": "test"}],
+                "qwen3-vl:8b",
+                "http://localhost:11434",
+                "",
+                False,
+                {"num_ctx": 3072},
+                "synthetic > synthetic",
+            )
+        self.assertEqual(result["finish"], "completed")
+        self.assertEqual(result["diagnostics"]["classifier_invalid_responses"], 1)
+        self.assertEqual(len(result["trace"]), 3)
+
+    def test_exhausted_invalid_classifier_marks_prediction_incomplete(self):
+        responses = iter([
+            {"latin_form": "[kópĭta]", "accent_justification": "accent initial"},
+            {"rules": None},
+            {"rules": None},
+        ])
+
+        def fake_call(*args, **kwargs):
+            return {
+                "content": json.dumps(next(responses), ensure_ascii=False),
+                "reasoning": None,
+                "finish_reason": "stop",
+                "usage": {},
+            }
+
+        pool = [{"id": "syncope_pen", "change": "V > Ø", "conditions": "atone", "date": "Ier s."}]
+        with (
+            patch.object(agent, "latin_form", return_value=[]),
+            patch.object(agent, "centuries", return_value=[(0, 99), (100, 199)]),
+            patch.object(agent, "rules_for", return_value=pool),
+            patch.object(agent, "_call_raw_with_retry", side_effect=fake_call),
+        ):
+            result = agent.solve(
+                [{"role": "system", "content": "test"}],
+                "qwen3-vl:8b",
+                "http://localhost:11434",
+                "",
+                False,
+                {"num_ctx": 3072},
+                "synthetic > synthetic",
+            )
+        self.assertEqual(result["finish"], "incomplete")
+        self.assertEqual(result["diagnostics"]["classifier_invalid_responses"], 2)
+        self.assertEqual(result["diagnostics"]["classifier_failed_periods"], ["Ier s."])
+
+    def test_writer_flow_uses_no_unreviewed_examples_or_condition_gates(self):
+        prompts = []
+
+        def fake_call(*args, **kwargs):
+            prompts.append(kwargs["prompt"])
+            required = kwargs["schema"]["required"]
+            if "latin_form" in required:
+                answer = {"latin_form": "[kópĭta]", "accent_justification": "accent initial"}
+            elif "rules" in required:
+                answer = {"rules": [{"rule_id": "syncope_pen", "reason": "voyelle atone"}]}
+            else:
+                answer = {
+                    "possible": True,
+                    "new_form": "[kópta]",
+                    "explanation": "voyelle pénultième supprimée",
+                }
+            return {
+                "content": json.dumps(answer, ensure_ascii=False),
+                "reasoning": None,
+                "finish_reason": "stop",
+                "usage": {"prompt_tokens": 30, "completion_tokens": 10},
+            }
+
+        pool = [{
+            "id": "syncope_pen",
+            "change": "V > Ø",
+            "conditions": "voyelle pénultième atone",
+            "date": "Ier s.",
+            "example": "DO_NOT_SEND_UNREVIEWED_EXAMPLE",
+        }]
+        with (
+            patch.object(agent, "latin_form", return_value=[]),
+            patch.object(agent, "centuries", return_value=[(0, 99)]),
+            patch.object(agent, "rules_for", return_value=pool),
+            patch.object(agent, "_call_raw_with_retry", side_effect=fake_call),
+            patch("src.tools.conditions.can_change", side_effect=AssertionError("unsafe gate used")),
+            patch("src.tools.conditions.check_conditions", side_effect=AssertionError("unsafe gate used")),
+        ):
+            result = agent.solve(
+                [{"role": "system", "content": "test"}],
+                "qwen3-vl:8b",
+                "http://localhost:11434",
+                "",
+                False,
+                {"num_ctx": 3072},
+                "synthetic > synthetic",
+            )
+        self.assertEqual(result["prediction"]["final_form"], "[kópta]")
+        self.assertEqual(result["diagnostics"]["writer_outcomes"]["accepted"], 1)
+        self.assertEqual(result["diagnostics"]["rules_source"], "src/tools/rules_v3.csv")
+        self.assertEqual(len(prompts), 3)
+        self.assertTrue(all("DO_NOT_SEND_UNREVIEWED_EXAMPLE" not in p for p in prompts))
+        self.assertTrue(all("animam" not in p for p in prompts))
+
+    def test_unverified_filters_cannot_be_enabled(self):
+        with self.assertRaisesRegex(ValueError, "filter_rules"):
+            agent.solve(
+                [{"role": "system", "content": "test"}],
+                "qwen3-vl:8b",
+                "http://localhost:11434",
+                "",
+                False,
+                {"num_ctx": 3072},
+                "synthetic > synthetic",
+                filter_rules=True,
+            )
+
+    def test_fewshot_corpus_cannot_be_enabled(self):
+        with self.assertRaisesRegex(ValueError, "few-shot"):
+            agent.solve(
+                [{"role": "system", "content": "test"}],
+                "qwen3-vl:8b",
+                "http://localhost:11434",
+                "",
+                False,
+                {"num_ctx": 3072},
+                "synthetic > synthetic",
+                jury_corpus="data/dataset/phonetics/test.json",
+                jury_k=2,
+            )
+
+    def test_config_uses_isolated_agent_and_no_dataset_examples(self):
+        config = json.loads(CONFIG.read_text(encoding="utf-8"))
+        self.assertEqual(config["agent"], "boost_v3_writer")
+        self.assertEqual(config["model"], "qwen3-vl:8b")
+        self.assertEqual(config["extra"]["num_ctx"], 3072)
+        self.assertFalse(config["filter_rules"])
+        self.assertEqual(config["jury_k"], 0)
+        self.assertNotIn("jury_corpus", config)
+        self.assertEqual(config["best_of_n"], 1)
+
+    def test_run_dispatches_to_experimental_agent(self):
+        config = json.loads(CONFIG.read_text(encoding="utf-8"))
+        prediction = {"latin_form": "[kópĭta]", "steps": [], "final_form": "[kópĭta]"}
+        result = {"prediction": prediction, "trace": [], "diagnostics": {}}
+        args = SimpleNamespace(retries=1, retry_errors=False, workers=1)
+        with tempfile.TemporaryDirectory(prefix="agent-writer-test-") as directory:
+            root = Path(directory)
+            data = root / "data" / "dataset" / "phonetics"
+            data.mkdir(parents=True)
+            (data / "dev.json").write_text(
+                json.dumps([{"id": "synthetic", "etymon": "test", "text_form": "test"}]),
+                encoding="utf-8",
+            )
+            with (
+                patch.object(runner, "ROOT", root),
+                patch.object(runner, "RUNS", root / "runs"),
+                patch.object(runner, "build_messages", return_value=[{"content": "test"}]),
+                patch.object(runner, "evaluate_files") as legacy_evaluate,
+                patch("src.evaluation_v3.evaluate_files") as v3_evaluate,
+                patch("src.agent.solve", side_effect=AssertionError("generic agent must not run")),
+                patch.object(agent, "solve", return_value=result) as solve,
+            ):
+                runner.run_once(config, "dev", 1, args)
+            solve.assert_called_once()
+            legacy_evaluate.assert_not_called()
+            v3_evaluate.assert_called_once()
+            self.assertFalse(solve.call_args.kwargs["filter_rules"])
+            self.assertEqual(solve.call_args.kwargs["jury_k"], 0)
+
+    def test_run_does_not_evaluate_an_incomplete_v3_prediction(self):
+        config = json.loads(CONFIG.read_text(encoding="utf-8"))
+        config["convert_ipa"] = False
+        partial = {"latin_form": "[kópĭta]", "steps": [], "final_form": "[kópĭta]"}
+        result = {"prediction": partial, "trace": [], "diagnostics": {}, "finish": "incomplete"}
+        args = SimpleNamespace(retries=1, retry_errors=False, workers=1)
+        with tempfile.TemporaryDirectory(prefix="agent-writer-test-") as directory:
+            root = Path(directory)
+            data = root / "data" / "dataset" / "phonetics"
+            data.mkdir(parents=True)
+            (data / "dev.json").write_text(
+                json.dumps([{"id": "synthetic", "etymon": "test", "text_form": "test"}]),
+                encoding="utf-8",
+            )
+            with (
+                patch.object(runner, "ROOT", root),
+                patch.object(runner, "RUNS", root / "runs"),
+                patch.object(runner, "build_messages", return_value=[{"content": "test"}]),
+                patch.object(runner, "evaluate_files") as evaluate,
+                patch("src.evaluation_v3.evaluate_files") as v3_evaluate,
+                patch.object(agent, "solve", return_value=result),
+            ):
+                run_dir = runner.run_once(config, "dev", 1, args)
+            response_file = run_dir / "dev_responses.jsonl"
+            recorded = json.loads(response_file.read_text(encoding="utf-8"))
+            self.assertIsNone(recorded["prediction"])
+            self.assertEqual(recorded["partial_prediction"], partial)
+            self.assertTrue(recorded["error"])
+            evaluate.assert_not_called()
+            v3_evaluate.assert_not_called()
+
+    def test_each_v3_execution_gets_its_own_folder_and_manifest(self):
+        config = json.loads(CONFIG.read_text(encoding="utf-8"))
+        config["convert_ipa"] = False
+        prediction = {"latin_form": "[kópĭta]", "steps": [], "final_form": "[kópĭta]"}
+        result = {"prediction": prediction, "trace": [], "diagnostics": {}, "finish": "completed"}
+        args = SimpleNamespace(retries=1, retry_errors=False, workers=1)
+        with tempfile.TemporaryDirectory(prefix="agent-writer-test-") as directory:
+            root = Path(directory)
+            data = root / "data" / "dataset" / "phonetics"
+            data.mkdir(parents=True)
+            (data / "dev.json").write_text(
+                json.dumps([{"id": "synthetic", "etymon": "test", "text_form": "test"}]),
+                encoding="utf-8",
+            )
+            with (
+                patch.object(runner, "ROOT", root),
+                patch.object(runner, "RUNS", root / "runs"),
+                patch.object(runner, "build_messages", return_value=[{"content": "test"}]),
+                patch("src.evaluation_v3.evaluate_files") as v3_evaluate,
+                patch.object(agent, "solve", return_value=result),
+            ):
+                first = runner.run_once(config, "dev", 1, args)
+                second = runner.run_once(config, "dev", 1, args)
+            parent = root / "runs" / "agent" / config["name"]
+            self.assertNotEqual(first, second)
+            self.assertEqual(first.parent, parent)
+            self.assertEqual(second.parent, parent)
+            self.assertFalse((parent / "dev_responses.jsonl").exists())
+            for run_dir in (first, second):
+                manifest = json.loads((run_dir / "manifest.json").read_text(encoding="utf-8"))
+                self.assertEqual(manifest["rules_source"], "src/tools/rules_v3.csv")
+                self.assertEqual(manifest["rules_sha256"], rules_v3.SHA256)
+                self.assertEqual(manifest["split"], "dev")
+                self.assertEqual(manifest["config"]["agent"], "boost_v3_writer")
+                self.assertEqual(len(manifest["config_sha256"]), 64)
+                self.assertIn("src/agent_boost_v3_writer.py", manifest["code_sha256"])
+                self.assertTrue((run_dir / "dev_responses.jsonl").exists())
+            self.assertEqual(
+                [call.args[1].parent for call in v3_evaluate.call_args_list], [first, second]
+            )
+
+    def test_v3_repeats_share_one_folder_and_summary(self):
+        config_path = CONFIG
+        with tempfile.TemporaryDirectory(prefix="agent-writer-test-") as directory:
+            root = Path(directory)
+            calls = []
+
+            def fake_run_once(config, split, run, args, out_dir=None):
+                calls.append((run, out_dir))
+                return out_dir
+
+            with (
+                patch.object(runner, "ROOT", root),
+                patch.object(runner, "RUNS", root / "runs"),
+                patch.object(runner, "run_once", side_effect=fake_run_once),
+                patch.object(runner, "write_runs_summary") as summary,
+                patch("sys.argv", ["run", str(config_path), "--repeats", "2"]),
+            ):
+                runner.main()
+            self.assertEqual([run for run, _ in calls], [1, 2])
+            self.assertIsNotNone(calls[0][1])
+            self.assertEqual(calls[0][1], calls[1][1])
+            summary.assert_called_once_with(calls[0][1], "dev")
+            self.assertTrue((calls[0][1] / "manifest.json").exists())
+
+    def test_existing_v1_and_v2_dispatch_remains_unchanged(self):
+        prediction = {"latin_form": "[kópĭta]", "steps": [], "final_form": "[kópĭta]"}
+        result = {"prediction": prediction, "trace": [], "diagnostics": {}}
+        args = SimpleNamespace(retries=1, retry_errors=False, workers=1)
+        with tempfile.TemporaryDirectory(prefix="agent-writer-test-") as directory:
+            root = Path(directory)
+            data = root / "data" / "dataset" / "phonetics"
+            data.mkdir(parents=True)
+            (data / "dev.json").write_text(
+                json.dumps([{"id": "synthetic", "etymon": "test", "text_form": "test"}]),
+                encoding="utf-8",
+            )
+            for agent_id, module in (("boost", agent_v1), ("boost_v2", agent_v2)):
+                with self.subTest(agent=agent_id):
+                    config = {
+                        "name": agent_id,
+                        "agent": agent_id,
+                        "output": "agent",
+                        "provider": "ollama",
+                        "convert_ipa": False,
+                    }
+                    with (
+                        patch.object(runner, "ROOT", root),
+                        patch.object(runner, "RUNS", root / "runs"),
+                        patch.object(runner, "build_messages", return_value=[{"content": "test"}]),
+                        patch.object(runner, "evaluate_files"),
+                        patch("src.agent.solve", side_effect=AssertionError("generic agent must not run")),
+                        patch.object(module, "solve", return_value=result) as solve,
+                    ):
+                        runner.run_once(config, "dev", 1, args)
+                    solve.assert_called_once()
+
+
+if __name__ == "__main__":
+    unittest.main()

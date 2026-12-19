@@ -1,0 +1,6 @@
+{
+  "name": "gpt5",
+  "output": "baselines",
+  "provider": "azure",
+  "prompt": "v1"
+}
