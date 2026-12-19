@@ -47,6 +47,17 @@ class V3RuleSourceTests(unittest.TestCase):
         self.assertFalse(retired & offered)
         self.assertIn("sonorisation", offered)
 
+    def test_disputed_dates_are_offered_in_every_supported_century(self):
+        def offered(start, end):
+            return {rule["id"] for rule in rules_v3.rules_for(start, end, set())}
+
+        # palat_ry: IIe in the CORIUM fiche, IVe¹ in the Rappel
+        self.assertIn("palat_ry", offered(100, 199))
+        self.assertIn("palat_ry", offered(300, 349))
+        # boulev_voc_u: IVe¹ and generic IVe are both inside 300–399
+        self.assertIn("boulev_voc_u", offered(300, 349))
+        self.assertIn("boulev_voc_u", offered(350, 399))
+
     def test_every_classifier_pool_matches_v3_catalog(self):
         expected = v3_rules()
         for start, end in agent.centuries():

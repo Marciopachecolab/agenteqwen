@@ -193,3 +193,14 @@ Legenda: **OK** = mantida · **CORRIGIR** = aplicada na v3 (campo entre parênte
 - `python -m py_compile auditoria_rules_v3/audit_rules.py` OK. Ruff check OK. Mypy não executado: nenhum arquivo Python de produção foi tocado (só o script de auditoria, compilado e executado com sucesso).
 - Verificador independente reexecutou simulação e comparação de CSVs — **PASS exato** em estrutura, datas, DAG, pools, diff.
 - Correções pós-verificação aplicadas: `sonorisation` (removidos `pr/tr/kr` sem evidência IVe²), `beta_v`/`beta_amuis` (corrigido "Φ > β: IVe²", removidos itens sem evidência).
+
+## Decisões posteriores (consolidação da V3)
+
+Registadas depois da Fase F; o CSV é gerado por `CORRECTIONS`/`NEW_RULES` em `audit_rules.py`.
+
+- **`ei_oi`**: notação `ẹ́i̯ > ǫ́i̯` confirmada pelo Cap. 3 (XIIe¹). Sem pendência.
+- **`spir_d`**: adotada a síntese da p.108 (VIe s.), conforme a errata §7. A variante `δr` do Ve s. (p.111) fica registrada em `to_check`.
+- **`palat_ry`**: datas alargadas para 100–349, cobrindo a ficha *CORIUM* (IIe) e o "Rappel" (IVe¹).
+- **`boulev_voc_u`**: mantidas 300–399, que já cobrem IVe¹ e o IVe genérico.
+- **Etapas separadas por data**: `gemin_ll_long` (IVe²), `gemin_rr` (XVIIe) e `depal_n_impl` (XIIe) foram criadas; o catálogo passa de 113 para 116 regras.
+- **Regras sem fonte**: `lw_rw`, `gm`, `g_velaire_amuis` e `finale_proparox` permanecem no CSV, mas são retiradas dos pools (`rules_v3.RETIRED`).

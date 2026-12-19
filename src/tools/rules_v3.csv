@@ -31,7 +31,7 @@ palat_ty,palatalisation,t + y > t̮ > t͜s,"t devant yod en position forte, y co
 palat_ly,palatalisation,l + y > l̮,l devant yod; sans yod de transition (Francien); pas de dépalatalisation au VIIe s.,100,199,IIe s.,hiatus_y_w,,none,S; L p.141,Léonard: pas de yod de transition devant l̮ (contrairement à Zink)
 palat_ny,palatalisation,n + y > n̮,n devant yod,100,199,IIe s.,hiatus_y_w,cuneum: [kúnyŭ] > [kún̮ŭ],leonard,S; L p.132,
 palat_sy,palatalisation,s + y > s̮,"s simple devant yod (ss + y: pas de sonorisation, i̯s au VIIe s.)",100,199,IIe s.,hiatus_y_w,basiare: [basyáre] > [bas̮áre],leonard,"S; L p.150, p.52",
-palat_ry,palatalisation,r + y > r̮,r devant yod,250,349,fin IIIe-début IVe s.,hiatus_y_w,,none,S; L p.153 (non lu),à compléter avec L p.153
+palat_ry,palatalisation,r + y > r̮,r devant yod,100,349,IIe–IVe¹ s. (ficha CORIUM: IIe; Rappel: IVe¹),hiatus_y_w,,none,S; L p.153 (non lu),à compléter avec L p.153
 palat_ngn,assimilation,ṅn > n̮n̮,groupe ṅn (graphie gn): intervocalique [ɲ]; implosif i̯n̮ au VIIe s. (voir depal),200,299,IIIe s.,,,none,L p.137,
 yod_transition,yod de transition,V + C̮ > V y C̮,"consonne palatalisée intervocalique (k̮/t̮ de k + e,i et t + y, s̮, ss̮, r̮); jamais devant l̮, n̮ simples intervocaliques; n̮ implosif seulement au VIIe s.",100,399,au moment de la palatalisation,,basiare: [bas̮áre] > [bays̮áre],leonard,"L p.52, p.129, p.150",pas de yod de transition devant l̮ et n̮ selon Léonard (p.46)
 palat_ke,palatalisation,"k + e, i > k̮","k devant e ou i, en position forte (initiale ou après consonne)",200,299,IIIe s.,,caelum: [kíęlŭ] > [k̮íęlŭ],leonard,S (début IIIe); L p.121,
@@ -54,7 +54,7 @@ palat_ka,palatalisation,k + a > k̮,"k devant a, en position forte (initiale ou 
 dental_ka,dentalisation,k̮ > t̮,k̮ issu de k + a,400,499,Ve s.,palat_ka,,none,L p.124,
 assib_ka,assibilation,t̮ > t͜š,"t̮ issu de k + a (chuintante, pas sifflante)",400,499,Ve s.,dental_ka,,none,L p.124,
 palat_ga,palatalisation,g + a > d͜ž,"g devant a, en position forte; aussi k sonorisé (IVe²) suivi de syncope tardive (manger)",400,499,Ve s.,sonorisation,gamba: [gámba] > [d͜žámba],leonard,S; L p.126 (non lu),étapes intermédiaires à vérifier p.126
-spir_d,spirantisation,d > δ,d intervocalique (y compris issu de t sonorisé),500,599,VIe s.,sonorisation,laudare: [lǫdáęre] > [lǫδáęre] (p.24),leonard,L p.24,Léonard ch.8 §2 (p.107-111) non lu en entier
+spir_d,spirantisation,d > δ,d intervocalique (y compris issu de t sonorisé),500,599,VIe s.,sonorisation,laudare: [lǫdáęre] > [lǫδáęre] (p.24),leonard,L p.24,"δr Ve (p.111) écarté: suivre la synthèse VIe (p.108, errata Ref §7)"
 diph_fr_a,diphtongaison spontanée,á > áę,a tonique libre (non précédé de palatale),500,599,VIe s. (diphtongaison supposée),boulev_quant,laudare: [lǫdáre] > [lǫdáęre] (p.24),leonard,L p.41,
 diph_fr_e,diphtongaison spontanée,ẹ́ > ẹ́ẹ > ẹ́i̯,ẹ fermé tonique libre,500,599,VIe s.,boulev_quant,tela: [tẹ́la] > [tẹ́i̯la],leonard,L p.36,
 diph_fr_o,diphtongaison spontanée,ọ́ > ọ́u̯,ọ fermé tonique libre,500,599,VIe s.,boulev_quant,honorem: [onọ́re] > [onọ́ure],leonard,L p.39-40,

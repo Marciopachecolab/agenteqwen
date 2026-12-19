@@ -2,7 +2,7 @@
 
 Gerado por `auditoria_rules_v3/audit_rules.py`. Apenas correcoes decididas; nenhum id removido/adicionado; cabecalhos identicos.
 
-Regras alteradas: 69/113 (+3 novas)
+Regras alteradas: 71/113 (+3 novas)
 ## `amuis_n_s`
 - `change`
   - antes: `ns > s ; nf > f`
@@ -154,6 +154,14 @@ Regras alteradas: 69/113 (+3 novas)
   - antes: `s devant yod`
   - depois: `s simple devant yod (ss + y: pas de sonorisation, i̯s au VIIe s.)`
 
+## `palat_ry`
+- `date_start`
+  - antes: `250`
+  - depois: `100`
+- `date_label`
+  - antes: `fin IIIe-début IVe s.`
+  - depois: `IIe–IVe¹ s. (ficha CORIUM: IIe; Rappel: IVe¹)`
+
 ## `palat_ngn`
 - `change`
   - antes: `ṅn > n̮n̮ (+ yod de transition)`
@@ -262,6 +270,11 @@ Regras alteradas: 69/113 (+3 novas)
 - `after`
   - antes: ``
   - depois: `sonorisation`
+
+## `spir_d`
+- `to_check`
+  - antes: `Léonard ch.8 §2 (p.107-111) non lu en entier`
+  - depois: `δr Ve (p.111) écarté: suivre la synthèse VIe (p.108, errata Ref §7)`
 
 ## `diph_fr_a`
 - `change`

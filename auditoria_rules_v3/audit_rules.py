@@ -220,6 +220,14 @@ CORRECTIONS: dict[str, dict[str, str]] = {
     "yod_transition": {
         "conditions": "consonne palatalisée intervocalique (k̮/t̮ de k + e,i et t + y, s̮, ss̮, r̮); jamais devant l̮, n̮ simples intervocaliques; n̮ implosif seulement au VIIe s.",
     },
+    "spir_d": {
+        "to_check": "δr Ve (p.111) écarté: suivre la synthèse VIe (p.108, errata Ref §7)",
+    },
+    "palat_ry": {
+        "date_start": "100",
+        "date_end": "349",
+        "date_label": "IIe–IVe¹ s. (ficha CORIUM: IIe; Rappel: IVe¹)",
+    },
     "dental_ke": {
         "conditions": "k̮ issu de k + e, i (branche + y: voir palat_ky, IIe s.)",
     },
