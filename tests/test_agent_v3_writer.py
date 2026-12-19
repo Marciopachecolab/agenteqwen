@@ -155,8 +155,31 @@ class AgentTests(unittest.TestCase):
         self.assertTrue(all("DO_NOT_SEND_UNREVIEWED_EXAMPLE" not in p for p in prompts))
         self.assertTrue(all("animam" not in p for p in prompts))
 
-    def test_unverified_filters_cannot_be_enabled(self):
-        with self.assertRaisesRegex(ValueError, "filter_rules"):
+    def test_sound_filter_is_applied_to_the_classifier_pool(self):
+        schemas = []
+
+        def fake_call(*args, **kwargs):
+            schemas.append(kwargs["schema"])
+            required = kwargs["schema"]["required"]
+            if "latin_form" in required:
+                answer = {"latin_form": "[kópĭta]", "accent_justification": "accent initial"}
+            elif "rules" in required:
+                answer = {"rules": []}
+            else:
+                raise AssertionError("the writer must not run for an empty plan")
+            return {"content": json.dumps(answer, ensure_ascii=False), "reasoning": None,
+                    "finish_reason": "stop", "usage": {}}
+
+        pool = [
+            {"id": "syncope_pen", "change": "V > Ø", "conditions": "atone", "date": "Ier s."},
+            {"id": "palat_ky", "change": "k + y > k̮", "conditions": "k devant yod", "date": "IIe s."},
+        ]
+        with (
+            patch.object(agent, "latin_form", return_value=[]),
+            patch.object(agent, "centuries", return_value=[(0, 99)]),
+            patch.object(agent, "rules_for", return_value=pool),
+            patch.object(agent, "_call_raw_with_retry", side_effect=fake_call),
+        ):
             agent.solve(
                 [{"role": "system", "content": "test"}],
                 "qwen3-vl:8b",
@@ -167,6 +190,8 @@ class AgentTests(unittest.TestCase):
                 "synthetic > synthetic",
                 filter_rules=True,
             )
+        enum = schemas[1]["properties"]["rules"]["items"]["properties"]["rule_id"]["enum"]
+        self.assertEqual(enum, ["syncope_pen"])
 
     def test_fewshot_corpus_cannot_be_enabled(self):
         with self.assertRaisesRegex(ValueError, "few-shot"):
@@ -187,7 +212,7 @@ class AgentTests(unittest.TestCase):
         self.assertEqual(config["agent"], "boost_v3_writer")
         self.assertEqual(config["model"], "qwen3-vl:8b")
         self.assertEqual(config["extra"]["num_ctx"], 3072)
-        self.assertFalse(config["filter_rules"])
+        self.assertTrue(config["filter_rules"])
         self.assertEqual(config["jury_k"], 0)
         self.assertNotIn("jury_corpus", config)
         self.assertEqual(config["best_of_n"], 1)
@@ -218,7 +243,7 @@ class AgentTests(unittest.TestCase):
             solve.assert_called_once()
             legacy_evaluate.assert_not_called()
             v3_evaluate.assert_called_once()
-            self.assertFalse(solve.call_args.kwargs["filter_rules"])
+            self.assertTrue(solve.call_args.kwargs["filter_rules"])
             self.assertEqual(solve.call_args.kwargs["jury_k"], 0)
 
     def test_run_does_not_evaluate_an_incomplete_v3_prediction(self):

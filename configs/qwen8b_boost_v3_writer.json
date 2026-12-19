@@ -6,7 +6,7 @@
   "model": "qwen3-vl:8b",
   "prompt": "v4",
   "agent": "boost_v3_writer",
-  "filter_rules": false,
+  "filter_rules": true,
   "jury_k": 0,
   "best_of_n": 1,
   "turn_sleep": 0.3,

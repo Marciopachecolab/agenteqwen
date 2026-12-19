@@ -5,6 +5,9 @@ import hashlib
 import io
 from pathlib import Path
 
+from .check import _units
+from .rule_filter import _ends, _patterns
+
 
 PATH = Path(__file__).with_name("rules_v3.csv")
 _DATA = PATH.read_bytes()
@@ -17,6 +20,18 @@ if not RULES or len(BY_ID) != len(RULES) or "" in BY_ID:
 # No Léonard source: kept in the catalog for review, never offered to the model.
 # Source a page in Straka before reactivating one.
 RETIRED = frozenset({"lw_rw", "gm", "g_velaire_amuis", "finale_proparox"})
+
+
+def can_apply(rule_id: str, form: str) -> bool:
+    """Keep a rule unless its sounds are certainly absent from the form.
+
+    Unreadable changes are kept, so an unknown notation never hides a rule.
+    """
+    patterns = _patterns(BY_ID[rule_id]["change"])
+    if patterns is None:
+        return True
+    units = _units(form)
+    return any(_ends(units, index, pattern) for pattern in patterns for index in range(len(units)))
 
 
 def _year(value: str) -> int | None:

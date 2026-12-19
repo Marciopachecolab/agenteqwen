@@ -12,7 +12,7 @@ from .agent_steps import LATIN_SCHEMA, _year, brackets, century_label
 from .client import call_generate_raw
 from .tools.facts import word_facts
 from .tools.latin import latin_form
-from .tools.rules_v3 import BY_ID, SHA256, centuries, rules_for
+from .tools.rules_v3 import BY_ID, SHA256, can_apply, centuries, rules_for
 from .writer_experimental import write_rule
 
 
@@ -100,8 +100,6 @@ def solve(
     corpus examples are rejected rather than silently enabled; only one run is
     supported so that an experiment cannot accidentally launch best-of-N.
     """
-    if filter_rules:
-        raise ValueError("filter_rules is disabled until its false negatives are reviewed")
     if jury_corpus or jury_k:
         raise ValueError("few-shot corpus examples are disabled in this experiment")
     if best_of_n != 1:
@@ -230,6 +228,8 @@ def solve(
             {key: value for key, value in rule.items() if key != "example"}
             for rule in rules_for(start, end, used)
         ]
+        if filter_rules:
+            pool = [rule for rule in pool if can_apply(rule["id"], form)]
         if not pool:
             continue
         ids = [rule["id"] for rule in pool]
