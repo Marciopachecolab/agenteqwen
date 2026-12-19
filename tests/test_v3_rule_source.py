@@ -14,6 +14,8 @@ from src.tools import check_v3, rules_v3
 
 
 ROOT = Path(__file__).resolve().parents[1]
+# [pulíeta] > [pulyéta]: the writer names each changed sound by its number.
+HIATUS_EDITS = [{"son": 4, "ancien": "í", "nouveau": "y"}, {"son": 5, "ancien": "e", "nouveau": "é"}]
 
 
 def v3_rules():
@@ -91,7 +93,7 @@ class V3RuleSourceTests(unittest.TestCase):
 
         def ask(label, messages, **kwargs):
             content = json.dumps(
-                {"possible": True, "new_form": target, "explanation": "hiatus"},
+                {"possible": True, "edits": HIATUS_EDITS, "explanation": "hiatus"},
                 ensure_ascii=False,
             )
             trace.append({"node": label, "content": content})
@@ -113,7 +115,7 @@ class V3RuleSourceTests(unittest.TestCase):
             elif "rules" in required:
                 answer = {"rules": [{"rule_id": "hiatus_accent", "reason": "hiatus"}]}
             else:
-                answer = {"possible": True, "new_form": "[pulyéta]", "explanation": "hiatus"}
+                answer = {"possible": True, "edits": HIATUS_EDITS, "explanation": "hiatus"}
             return {
                 "content": json.dumps(answer, ensure_ascii=False),
                 "reasoning": None,

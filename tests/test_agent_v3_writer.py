@@ -123,7 +123,7 @@ class AgentTests(unittest.TestCase):
             else:
                 answer = {
                     "possible": True,
-                    "new_form": "[kópta]",
+                    "edits": [{"son": 4, "ancien": "ĭ", "nouveau": ""}],
                     "explanation": "voyelle pénultième supprimée",
                 }
             return {
@@ -288,7 +288,8 @@ class AgentTests(unittest.TestCase):
                                     {"rule_id": "hiatus_y_w", "reason": "ĭ"}]}
             else:
                 writer_calls.append(kwargs["prompt"])
-                answer = {"possible": True, "new_form": "[mĕ́dŭ]", "explanation": "ĭ supprimé"}
+                answer = {"possible": True, "edits": [{"son": 4, "ancien": "ĭ", "nouveau": ""}],
+                          "explanation": "ĭ supprimé"}
             return {"content": json.dumps(answer, ensure_ascii=False), "reasoning": None,
                     "finish_reason": "stop", "usage": {}}
 
@@ -355,9 +356,10 @@ class AgentTests(unittest.TestCase):
                 rule_id = kwargs["prompt"].split("Règle ", 1)[1].split(" ", 1)[0]
                 writer_rules.append(rule_id)
                 if rule_id == "hiatus_y_w":
-                    answer = {"possible": True, "new_form": "[mĕ́dyŭ]", "explanation": "ĭ > y"}
+                    answer = {"possible": True, "edits": [{"son": 4, "ancien": "ĭ", "nouveau": "y"}],
+                              "explanation": "ĭ > y"}
                 else:
-                    answer = {"possible": False, "new_form": "", "explanation": "non"}
+                    answer = {"possible": False, "edits": [], "explanation": "non"}
             return {"content": json.dumps(answer, ensure_ascii=False), "reasoning": None,
                     "finish_reason": "stop", "usage": {}}
 
