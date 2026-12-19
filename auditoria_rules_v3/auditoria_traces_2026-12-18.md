@@ -193,7 +193,42 @@ Uma derivação completa com o código final, rodada por script avulso; nenhuma 
 - **Entrada**: `latin_form` escreveu `ī` (o étimo é NĬGRUM).
 - **Conclusão**: o validador e o retorno funcionam. O gargalo agora é a capacidade do modelo de 8B de escrever uma única mudança e de escolher regras aplicáveis. A execução dev vai medir isso nas 8 palavras.
 
+## Correções de 19/12
+
+Esta rodada partiu da execução dev interrompida em `runs/agent/qwen8b_boost_v3_writer/20261219T030749281449Z_539aca2b`, que permanece intacta. Só CANTARE terminou, e errado: [kantā́rĕ] → [kãntā́r̮d͜ž], em 70 chamadas, com 1 `finish=length` e 28 `no_change`.
+
+### O que a execução mostrou e o que mudou
+
+| Commit | Achado | Correção |
+|---|---|---|
+| 804689e | `hiatus_y_w` aceito num ĕ final, sem hiato; `y_init` aceito em yy depois de vogal; `palat_ng_ei` aceito em ṅk + t, a; `retab_fin` sem verificação | posições verificadas: vogal seguida de vogal; y no início ou depois de consoante; n + k, g + e, i; uma consoante acrescentada no fim, nunca R depois de -er |
+| bf16896 | os desfechos de `vocal_l` e de `au̯` latino têm o mesmo `change` | 7 regras (`dental_ke`, `dental_ka`, `au_l_o`, `o_l_u`, `iu_l_i`, `eau_transition`, `au_u_coalesc`) só são oferecidas se a regra de origem (`after`) já foi usada; `au_u_coalesc` passa a vir depois de `au_monoph` |
+| 83cebf4 | o classificador escolhe regras cuja posição não existe na palavra, e a mesma regra é tentada de novo depois de a forma mudar | as regras sem posição possível são tiradas da lista, e cada regra escolhida é conferida de novo na forma atual antes do WRITER (`no_longer_applicable`) |
+| 5032030 | as regras de um século eram escritas na ordem do classificador | ordem de `date_start`, sem pôr uma regra antes da sua origem (`reordered_periods`) |
+| 5cc5409 | o retorno nomeava o alvo só depois do erro | o pedido ao WRITER já diz quais sons a regra pode mudar (ex.: "`m` (son 6)") |
+| 172fa1a | `latin_form` escrevia `nk` e `ku̯` | normalização do cap. 1: n + k, g > ṅ; ku̯, gu̯ > kw, gw (`latin_normalized`) |
+| 29095ba | o teste da regra ilegível dependia de uma regra que deixou de ser ilegível | usa uma regra sintética |
+| 8d438b4 | as sondas abaixo aceitaram `init_o_u` num ọ final, `consonif` numa vogal plena e `u_long_palat` num ŭ | posições verificadas: 1º núcleo átono antes da tônica; i, u ao lado de uma vogal; u que não é breve |
+
+### Sondas (palavras fora de dev/test, script avulso, sem pasta em `runs/`)
+
+| | NIGRUM antes | NIGRUM depois | MURUM depois |
+|---|---|---|---|
+| Chamadas | 45 | 34 | 30 |
+| `finish=length` | 0 | 0 | 0 |
+| Etapas aceitas | 2 | 4 | 3 |
+| Forma final | [nī́grŭm] | [nī́grw] | [mū́Rẅm] |
+
+- `amuis_m_final` passou a ser aceito em NIGRUM, com o alvo nomeado. Em MURUM, continuou `no_change`.
+- As etapas erradas aceitas nas sondas (`init_o_u`, `consonif`, `u_long_palat`) motivaram o 8d438b4. Agora são rejeitadas.
+- `latin_form` continua a escrever `ī` em NĬGRUM. A normalização não corrige quantidade.
+
+### Não implementado nesta rodada
+
+- Pular uma regra que já falhou na mesma forma, e a quantidade vocálica latina por pycollatinus: propostas, mas sem aprovação.
+- Continuam pendentes: as duas datas de `ae_oe`, o âmbito de `labiales_impl`, a notação dos ditongos (D1-A), o tratamento genérico das 24 regras com contexto (D4) e a arquitetura autônoma.
+
 ## Próximo passo
 
-1. Uma **nova** execução `python -m src.run configs/qwen8b_boost_v3_writer.json --split dev --repeats 3`, em pasta nova. O código mudou, então `--resume` recusaria a pasta antiga, que permanece intacta.
+1. A execução `python -m src.run configs/qwen8b_boost_v3_writer.json --split dev --repeats 3` com o código de 8d438b4 está na pasta nova `runs/agent/qwen8b_boost_v3_writer/20261219T033304791877Z_cc75a685`. As pastas antigas permanecem intactas.
 2. Não afirmar que a V3 supera a V2 antes de comparar as duas no mesmo split.
