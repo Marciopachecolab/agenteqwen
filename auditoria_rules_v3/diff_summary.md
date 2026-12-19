@@ -2,7 +2,7 @@
 
 Gerado por `auditoria_rules_v3/audit_rules.py`. Apenas correcoes decididas; nenhum id removido/adicionado; cabecalhos identicos.
 
-Regras alteradas: 85/113 (+10 novas)
+Regras alteradas: 110/113 (+35 novas)
 ## `amuis_n_s`
 - `change`
   - antes: `ns > s ; nf > f`
@@ -776,3 +776,320 @@ Regras alteradas: 85/113 (+10 novas)
 - `after`: `depal`
 - `example_source`: `none`
 - `source`: `L p.132`
+
+## `palat_ge_forte` (nouvelle règle)
+- `id`: `palat_ge_forte`
+- `name`: `palatalisation`
+- `change`: `g > g̮ > d̮ > d͜ž`
+- `conditions`: `g en position forte (initiale ou après consonne) devant e, i; intervocalique: spir_g_ei (fausse palatalisation)`
+- `date_start`: `200`
+- `date_end`: `299`
+- `date_label`: `IIIe s.`
+- `example`: `gentem: [gę́nte] > [d͜žę́nte] (p.123)`
+- `example_source`: `leonard`
+- `source`: `L p.123, p.125`
+
+## `kl_gl_interv` (nouvelle règle)
+- `id`: `kl_gl_interv`
+- `name`: `palatalisation`
+- `change`: `kl > χl > yl > l̮ ; gl > γl > yl > l̮`
+- `conditions`: `kl, gl intervocaliques (souvent secondaires après syncope); en position forte maintenus (oncle); skl > sl`
+- `date_start`: `200`
+- `date_end`: `299`
+- `date_label`: `IIIe s.`
+- `after`: `syncope_pen`
+- `example`: `maculam: [mákla] > [mál̮a] (p.144)`
+- `example_source`: `leonard`
+- `source`: `L p.144-146`
+
+## `au_l_o` (nouvelle règle)
+- `id`: `au_l_o`
+- `name`: `monophtongaison`
+- `change`: `au̯ > ọ`
+- `conditions`: `au̯ issu de a + ł vocalisé (XIe s.); le au̯ latin est traité par au_monoph (Ve s.)`
+- `date_start`: `1500`
+- `date_end`: `1599`
+- `date_label`: `XVIe s.`
+- `after`: `vocal_l`
+- `example`: `caballos: [še̥váu̯s] > [še̥vọ́s] (p.90-91)`
+- `example_source`: `leonard`
+- `source`: `L p.90-91`
+
+## `eau_transition` (nouvelle règle)
+- `id`: `eau_transition`
+- `name`: `voyelle de transition`
+- `change`: `ę́u̯ > ę́a̯u̯`
+- `conditions`: `ę́ suivi de u̯ issu de ł (XIe s.): voyelle de transition a`
+- `date_start`: `1000`
+- `date_end`: `1099`
+- `date_label`: `XIe s.`
+- `after`: `vocal_l`
+- `example`: `castellos: [tšastę́u̯s] > [tšastę́a̯u̯s] (p.94)`
+- `example_source`: `leonard`
+- `source`: `L p.94-95`
+
+## `eau_bascule` (nouvelle règle)
+- `id`: `eau_bascule`
+- `name`: `déplacement d'accent`
+- `change`: `ę́a̯u̯ > ẹ̯áu̯ > e̥̯áu̯`
+- `conditions`: `triphtongue ę́a̯u̯: l'accent passe sur a, ę se ferme; forme savante ẹ̯ > e̥̯ (XIIe s.²); forme populaire yáu̯ > yọ́ (castiaus)`
+- `date_start`: `1100`
+- `date_end`: `1199`
+- `date_label`: `XIIe s.`
+- `after`: `eau_transition`
+- `example`: `castellos: [tšatę́a̯u̯s] > [tšatẹ̯áu̯s] (p.94)`
+- `example_source`: `leonard`
+- `source`: `L p.94-95`
+
+## `eau_monoph` (nouvelle règle)
+- `id`: `eau_monoph`
+- `name`: `monophtongaison`
+- `change`: `e̥̯áu̯ > œ̯áu̯ > œ̯ọ́ > ọ́`
+- `conditions`: `forme savante (-eau): e̥̯ > œ̯ (XVe s.), áu̯ > ọ́ (XVe-XVIe s.), puis œ̯ s'amuït (XVIe-XVIIe s.)`
+- `date_start`: `1400`
+- `date_end`: `1699`
+- `date_label`: `XVe-XVIIe s.`
+- `after`: `eau_bascule`
+- `example`: `castellos: [šatœ̯áu̯z] > [šatœ̯ọ́z] (p.95)`
+- `example_source`: `leonard`
+- `source`: `L p.94-95`
+
+## `o_l_u` (nouvelle règle)
+- `id`: `o_l_u`
+- `name`: `monophtongaison`
+- `change`: `ǫ́u̯ > ọ́u̯ > úu̯ > ú ; ọ́u̯ > úu̯ > ú`
+- `conditions`: `ǫ́ ou ọ́ suivi de u̯ issu de ł (XIe s.); ǫ́u̯ de au̯ + u̯ (peu): au_u_coalesc`
+- `date_start`: `1100`
+- `date_end`: `1199`
+- `date_label`: `XIIe s.`
+- `after`: `vocal_l`
+- `example`: `folles: [fǫ́u̯s] > [fús] (p.96)`
+- `example_source`: `leonard`
+- `source`: `L p.96`
+
+## `iu_l_i` (nouvelle règle)
+- `id`: `iu_l_i`
+- `name`: `assimilation`
+- `change`: `iu̯ > i ; üu̯ > ü`
+- `conditions`: `i ou ü suivi de u̯ issu de ł (XIe s.); le picard conserve iu̯`
+- `date_start`: `1000`
+- `date_end`: `1099`
+- `date_label`: `XIe s.`
+- `after`: `vocal_l`
+- `example`: `gentiles: [džẹntíu̯s] > [džẹntís] (p.97)`
+- `example_source`: `leonard`
+- `source`: `L p.97`
+
+## `nasal_i_u` (nouvelle règle)
+- `id`: `nasal_i_u`
+- `name`: `nasalisation`
+- `change`: `i + n/m > ĩ ; ü + n/m > ü̃`
+- `conditions`: `i, ü devant consonne nasale: XIIIe s.² en syllabe entravée et en syllabe libre populaire; XVe s. en syllabe libre savante`
+- `date_start`: `1250`
+- `date_end`: `1299`
+- `date_label`: `XIIIe s.²`
+- `example`: `vinum: [vín] > [vĩ́n] (p.76)`
+- `example_source`: `leonard`
+- `source`: `L p.76-78`
+
+## `nasal_i_u_ouv` (nouvelle règle)
+- `id`: `nasal_i_u_ouv`
+- `name`: `ouverture des nasales`
+- `change`: `ĩ > ẹ̃ > ę̃ ; ü̃ > œ̣̃ > œ̨̃`
+- `conditions`: `ouverture de deux degrés des nasales populaires ou entravées; la forme savante (syllabe libre) garde ĩ, ü̃`
+- `date_start`: `1300`
+- `date_end`: `1399`
+- `date_label`: `XIVe s.`
+- `after`: `nasal_i_u`
+- `example`: `vinum: [vĩ́n] > [vę̃́n] (p.76)`
+- `example_source`: `leonard`
+- `source`: `L p.76-78`
+
+## `trit_ie_i` (nouvelle règle)
+- `id`: `trit_ie_i`
+- `name`: `coalescence`
+- `change`: `íę̯i̯ > íi̯i̯ > í ; íẹ̯i̯ > íi̯i̯ > í`
+- `conditions`: `triphtongue íę̯ + i̯: assimilation immédiate de l'élément médian (VIIe s. yod voyelle, IXe s. yod consonne)`
+- `date_start`: `600`
+- `date_end`: `899`
+- `date_label`: `VIIe-IXe s.`
+- `after`: `coalesc_y`
+- `example`: `medium: [míę̯i̯] > [mí] (p.47-48)`
+- `example_source`: `leonard`
+- `source`: `L p.47-48, p.55-63`
+
+## `trit_uo_i` (nouvelle règle)
+- `id`: `trit_uo_i`
+- `name`: `coalescence`
+- `change`: `úọ̯i̯ > úę̯i̯ > úi̯ > ǘi̯ ; úǫ̯i̯ > úę̯i̯ > úi̯ > ǘi̯`
+- `conditions`: `triphtongue úǫ̯ + i̯ (~Xe s.): i̯ antériorise ǫ > ę, assimile le médian, ú > ǘ; ensuite bascule et consonif (XIIe s.²: ẅí)`
+- `date_start`: `900`
+- `date_end`: `999`
+- `date_label`: `Xe s.`
+- `after`: `coalesc_y`
+- `example`: `postius: [púǫ̯i̯s] > [púę̯i̯s] (p.62-63)`
+- `example_source`: `leonard`
+- `source`: `L p.62-63`
+
+## `au_u_coalesc` (nouvelle règle)
+- `id`: `au_u_coalesc`
+- `name`: `coalescence`
+- `change`: `ǫ́u̯ > ọ́u̯ > ẹ́u̯`
+- `conditions`: `ǫ (< au̯) + u̯ final en hiatus (dès le Ve s.): francien ǫ́u̯ > ọ́u̯ > ẹ́u̯, puis eu_oeu et oeu_oe (peu); Ouest ọ́u̯ > u (pou)`
+- `date_start`: `1100`
+- `date_end`: `1199`
+- `date_label`: `XIIe s.`
+- `example`: `paucum: [pǫ́u̯] > [pọ́u̯] (p.64)`
+- `example_source`: `leonard`
+- `source`: `L p.64`
+
+## `trit_uo_u` (nouvelle règle)
+- `id`: `trit_uo_u`
+- `name`: `coalescence`
+- `change`: `úọ̯u̯ > úę̯u̯ > ǘę̯u̯ > ǘœ̣̯u̯`
+- `conditions`: `triphtongue úǫ̯ + u̯ (XIe s.): seconde différenciation ọ > ę, ú > ǘ, labialisation ę > œ̣`
+- `date_start`: `1000`
+- `date_end`: `1099`
+- `date_label`: `XIe s.`
+- `example`: `locum: [lúọ̯u̯] > [lúę̯u̯] (p.66-67)`
+- `example_source`: `leonard`
+- `source`: `L p.66-67`
+
+## `trit_uo_u_reduc` (nouvelle règle)
+- `id`: `trit_uo_u_reduc`
+- `name`: `dissimilation`
+- `change`: `ü̯œ̣́u̯ > i̯œ̣́u̯ > yœ̣́ ; ü̯œ̣́u̯ > œ̣́u̯ > œ̣́`
+- `conditions`: `après la bascule (ü̯œ̣́u̯, XIIe s.): dissimilation partielle ü̯ > i̯ (lieu, yeux); totale après f, v, k, g (feu, jeu)`
+- `date_start`: `1100`
+- `date_end`: `1199`
+- `date_label`: `XIIe s.²`
+- `after`: `trit_uo_u`
+- `example`: `locum: [lü̯œ̣́u̯] > [li̯œ̣́u̯] (p.66-67)`
+- `example_source`: `leonard`
+- `source`: `L p.66-67, p.100-101`
+
+## `trit_ie_u` (nouvelle règle)
+- `id`: `trit_ie_u`
+- `name`: `labialisation`
+- `change`: `íę̯u̯ > íœ̣̯u̯ ; íẹ̯u̯ > íœ̣̯u̯`
+- `conditions`: `íę̯ + u̯ (coalescence ou ł vocalisé): labialisation du médian; puis bascule (i̯œ̣́u̯), consonif (yœ̣́u̯) et oeu_oe (yœ̣́)`
+- `date_start`: `1100`
+- `date_end`: `1199`
+- `date_label`: `XIIe s.`
+- `example`: `deum: [díę̯u̯] > [díœ̣̯u̯] (p.65)`
+- `example_source`: `leonard`
+- `source`: `L p.63-66, p.98`
+
+## `labial_y` (nouvelle règle)
+- `id`: `labial_y`
+- `name`: `fausse palatalisation`
+- `change`: `p + y > p + t͜š ; b + y > b + d͜ž ; v + y > v + d͜ž ; m + y > n + d͜ž`
+- `conditions`: `labiale + y: les labiales ne se palatalisent pas; y se renforce en chuintante (yod sourd après p); m se dentalise en n; la labiale implosive tombe vers le IXe s. (labiales_impl)`
+- `date_start`: `200`
+- `date_end`: `399`
+- `date_label`: `IIIe-IVe s.`
+- `after`: `hiatus_y_w`
+- `example`: `sapiatis: [sapyátẹs] > [sapt͜šátẹs] (p.160)`
+- `example_source`: `leonard`
+- `source`: `L p.160-163`
+
+## `mny_mmy` (nouvelle règle)
+- `id`: `mny_mmy`
+- `name`: `assimilation`
+- `change`: `mny > mmy`
+- `conditions`: `mny s'assimile en mmy avant la palatalisation de ny (IIe s.); suit ensuite m + y > nd͜ž (labial_y)`
+- `date_start`: `0`
+- `date_end`: `99`
+- `date_label`: `avant le IIe s.`
+- `after`: `hiatus_y_w`
+- `example`: `calumniam: [kalŭ́mnya] > [kalŭ́mmya] (p.163)`
+- `example_source`: `leonard`
+- `source`: `L p.163-164`
+
+## `palat_ng_ei` (nouvelle règle)
+- `id`: `palat_ng_ei`
+- `name`: `palatalisation`
+- `change`: `ṅg > n̮d̮ > n̮n̮ ; ṅk > n̮t̮ > n̮n̮ ; ng > n̮d̮ > n̮n̮ ; nk > n̮t̮ > n̮n̮`
+- `conditions`: `ṅ + k, g devant e, i (n écrit pour ṅ admis); n̮n̮ entrave la tonique; implosif: i̯n̮ (VIIe s.) par depal`
+- `date_start`: `200`
+- `date_end`: `299`
+- `date_label`: `IIIe s.`
+- `example`: `pungit: [pŭ́ṅgẹt] > [pŭ́n̮n̮ẹt] (p.139)`
+- `example_source`: `leonard`
+- `source`: `L p.139`
+
+## `palat_ng_y` (nouvelle règle)
+- `id`: `palat_ng_y`
+- `name`: `palatalisation`
+- `change`: `ṅy > n̮ ; ny > n̮`
+- `conditions`: `ṅ devant le y issu de k implosif (ṅ + k + t, s; kg_preconson): ṅ > n̮; le yod de transition suit par yod_transition; y > i̯ au VIIe s.`
+- `date_start`: `300`
+- `date_end`: `349`
+- `date_label`: `IVe s.¹`
+- `after`: `kg_preconson`
+- `example`: `punctum: [pŭ́ṅyt̮ŭ] > [pŭ́n̮t̮ŭ] (p.87-88)`
+- `example_source`: `leonard`
+- `source`: `L p.87-88, p.137-138`
+
+## `kw_forte` (nouvelle règle)
+- `id`: `kw_forte`
+- `name`: `réduction`
+- `change`: `kw > k ; gw > g ; ku̯ > k ; gu̯ > g`
+- `conditions`: `labiovélaire en position forte (initiale ou après consonne); intervocalique: gw > γw > w (non traité)`
+- `date_start`: `1000`
+- `date_end`: `1099`
+- `date_label`: `XIe s.`
+- `example`: `linguam: [lẹ̃́ngwe̥] > [lẹ̃́nge̥] (p.176)`
+- `example_source`: `leonard`
+- `source`: `L p.176-177`
+
+## `w_germ` (nouvelle règle)
+- `id`: `w_germ`
+- `name`: `renforcement`
+- `change`: `w > gw`
+- `conditions`: `w initial germanique (le w latin est déjà v au IIIe s.: w_init_beta, beta_v)`
+- `date_start`: `400`
+- `date_end`: `499`
+- `date_label`: `Ve s.`
+- `example`: `werra: [wę́rra] > [gwę́rra] (p.176)`
+- `example_source`: `leonard`
+- `source`: `L p.176`
+
+## `gw_germ_g` (nouvelle règle)
+- `id`: `gw_germ_g`
+- `name`: `réduction`
+- `change`: `gw > g`
+- `conditions`: `gw issu du w germanique perd son appendice labial`
+- `date_start`: `1100`
+- `date_end`: `1199`
+- `date_label`: `XIIe s.`
+- `after`: `w_germ`
+- `example`: `werra: [gwę́rre̥] > [gę́rre̥] (p.176)`
+- `example_source`: `leonard`
+- `source`: `L p.176`
+
+## `palat_ssy` (nouvelle règle)
+- `id`: `palat_ssy`
+- `name`: `palatalisation`
+- `change`: `ssy > ss̮ > s̮s̮`
+- `conditions`: `ss + y (IIe s.): palatalisation de la géminée, puis yod de transition (yod_transition); pas de sonorisation; ss > s au VIIe s.`
+- `date_start`: `100`
+- `date_end`: `199`
+- `date_label`: `IIe s.`
+- `after`: `hiatus_y_w`
+- `example`: `*bassiare: [bassyáre] > [bas̮s̮áre] (p.152)`
+- `example_source`: `leonard`
+- `source`: `L p.152-153`
+
+## `yod_bry` (nouvelle règle)
+- `id`: `yod_bry`
+- `name`: `yod de transition`
+- `change`: `βry > yβr ; bry > ybr ; pry > ypr ; try > ytr`
+- `conditions`: `b, p, t + r + y intervocaliques: le yod de transition se place devant l'occlusive (IVe s.¹); i̯ au VIIe s.`
+- `date_start`: `300`
+- `date_end`: `349`
+- `date_label`: `IVe s.¹`
+- `after`: `hiatus_y_w`
+- `example`: `ebrium: [ẹ́βryu] > [ẹ́yβru] (p.154)`
+- `example_source`: `leonard`
+- `source`: `L p.154-155`

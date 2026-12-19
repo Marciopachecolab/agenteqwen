@@ -238,7 +238,37 @@ def _spir_g_ei(units: list, index: int) -> bool:
             and following is not None and following.base in "ei")
 
 
+def _palat_ge_forte(units: list, index: int) -> bool:
+    following = _after(units, index)
+    return (units[index].base == "g" and not _is_vowel(_before(units, index))
+            and following is not None and following.base in "ei")
+
+
+def _kl_gl_interv(units: list, index: int) -> bool:
+    following = _after(units, index)
+    return (units[index].base in "kg" and _is_vowel(_before(units, index))
+            and following is not None and following.base == "l")
+
+
+def _nasal_i_u(units: list, index: int) -> bool:
+    following = _after(units, index)
+    return (units[index].base in "iu" and following is not None
+            and following.base in ("n", "m"))
+
+
+def _kw_forte(units: list, index: int) -> bool:
+    # The labial appendix (w or u̯) is what disappears: kw > k, gw > g in strong position.
+    unit, velar = units[index], _before(units, index)
+    labial = unit.base == "w" or (unit.base == "u" and SEMI in unit.other_diacritics)
+    return (labial and velar is not None and velar.base in "kg"
+            and not _is_vowel(_before(units, index - 1)))
+
+
 _CONDITION_CHECKS = {
+    "palat_ge_forte": _palat_ge_forte,
+    "kl_gl_interv": _kl_gl_interv,
+    "nasal_i_u": _nasal_i_u,
+    "kw_forte": _kw_forte,
     "sonorisation": _sonorisation,
     "syncope_pen": _syncope_pen,
     "syncope_pret": _syncope_pret,
@@ -287,7 +317,12 @@ def _prothese_added(before: list, after: list) -> bool:
 
 
 # Rules judged on the whole step rather than on the changed sound.
-_FORM_CHECKS = {"bascule": _stress_moved, "prothese": _prothese_added}
+def _same_sounds(before: list, after: list) -> bool:
+    """For a transposition (yod_bry: bry > ybr): the same sounds, in another order."""
+    return sorted(_show(unit) for unit in before) == sorted(_show(unit) for unit in after)
+
+
+_FORM_CHECKS = {"bascule": _stress_moved, "prothese": _prothese_added, "yod_bry": _same_sounds}
 
 
 def _possible_targets(rule_id: str, units: list) -> str:
