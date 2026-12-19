@@ -102,6 +102,33 @@ V3_CODE = ("run.py", "agent_boost_v3_writer.py", "writer_experimental.py", "eval
            "tools/check_v3.py", "tools/rules_v3.py", "tools/check.py", "tools/facts.py")
 
 
+def _code_hashes() -> dict:
+    """Hashes of the V3 code files, to detect a resume with different code."""
+    src = Path(__file__).resolve().parent
+    return {f"src/{name}": hashlib.sha256((src / name).read_bytes()).hexdigest()
+            for name in V3_CODE}
+
+
+def verify_resume(folder: Path, config: dict, split: str) -> Path:
+    """Accept a run folder only if config, split, rules and code are unchanged."""
+    from .tools.rules_v3 import SHA256 as rules_sha256
+
+    manifest_path = folder / "manifest.json"
+    if not manifest_path.exists():
+        sys.exit(f"{folder} has no manifest.json: cannot resume")
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    canonical = json.dumps(config, ensure_ascii=False, sort_keys=True)
+    if manifest.get("config_sha256") != hashlib.sha256(canonical.encode("utf-8")).hexdigest():
+        sys.exit(f"{folder}: config changed since this folder was created: refusing to resume")
+    if manifest.get("split") != split:
+        sys.exit(f"{folder}: split changed ({manifest.get('split')} -> {split}): refusing to resume")
+    if manifest.get("rules_sha256") != rules_sha256:
+        sys.exit(f"{folder}: rules_v3.csv changed since this folder was created: refusing to resume")
+    if manifest.get("code_sha256") != _code_hashes():
+        sys.exit(f"{folder}: V3 code changed since this folder was created: refusing to resume")
+    return folder
+
+
 def new_v3_run_dir(config: dict, split: str) -> Path:
     """A fresh folder for one V3 execution, with a manifest of what produced it."""
     from .tools.rules_v3 import SHA256 as rules_sha256
@@ -116,7 +143,6 @@ def new_v3_run_dir(config: dict, split: str) -> Path:
             break
         except FileExistsError:
             continue
-    src = Path(__file__).resolve().parent
     canonical = json.dumps(config, ensure_ascii=False, sort_keys=True)
     manifest = {
         "created_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -125,8 +151,7 @@ def new_v3_run_dir(config: dict, split: str) -> Path:
         "config_sha256": hashlib.sha256(canonical.encode("utf-8")).hexdigest(),
         "rules_source": "src/tools/rules_v3.csv",
         "rules_sha256": rules_sha256,
-        "code_sha256": {f"src/{name}": hashlib.sha256((src / name).read_bytes()).hexdigest()
-                        for name in V3_CODE},
+        "code_sha256": _code_hashes(),
     }
     (run_dir / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2),
                                            encoding="utf-8")
@@ -306,11 +331,19 @@ def main():
     ap.add_argument("--retry-errors", action="store_true", help="redo words logged with an error")
     ap.add_argument("--workers", type=int, default=1,
                     help="words answered at the same time (default 1); for your own server, e.g. Kaggle")
+    ap.add_argument("--resume", help="V3 only: continue an existing run folder (same config, rules and code)")
     args = ap.parse_args()
+    if args.resume and len(args.configs) != 1:
+        sys.exit("--resume takes exactly one config")
 
     for path in args.configs:
         config = json.loads(Path(path).read_text(encoding="utf-8"))
-        run_dir = new_v3_run_dir(config, args.split) if config.get("agent") == "boost_v3_writer" else None
+        run_dir = None
+        if config.get("agent") == "boost_v3_writer":
+            run_dir = (verify_resume(Path(args.resume), config, args.split) if args.resume
+                       else new_v3_run_dir(config, args.split))
+        elif args.resume:
+            sys.exit("--resume is only supported for the V3 writer agent")
         for run in range(1, args.repeats + 1):
             run_once(config, args.split, run, args, out_dir=run_dir)
         write_runs_summary(run_dir or output_dir(config), args.split)

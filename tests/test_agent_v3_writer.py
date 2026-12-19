@@ -317,6 +317,73 @@ class AgentTests(unittest.TestCase):
             summary.assert_called_once_with(calls[0][1], "dev")
             self.assertTrue((calls[0][1] / "manifest.json").exists())
 
+    def test_resume_reuses_only_a_matching_run_folder(self):
+        config = json.loads(CONFIG.read_text(encoding="utf-8"))
+        with tempfile.TemporaryDirectory(prefix="agent-writer-test-") as directory:
+            root = Path(directory)
+            with patch.object(runner, "ROOT", root), patch.object(runner, "RUNS", root / "runs"):
+                folder = runner.new_v3_run_dir(config, "dev")
+                self.assertEqual(runner.verify_resume(folder, config, "dev"), folder)
+                changed = {**config, "extra": {**config["extra"], "temperature": 0.7}}
+                with self.assertRaises(SystemExit) as raised:
+                    runner.verify_resume(folder, changed, "dev")
+                self.assertIn("config", str(raised.exception))
+                with self.assertRaises(SystemExit) as raised:
+                    runner.verify_resume(folder, config, "test")
+                self.assertIn("split", str(raised.exception))
+                manifest = json.loads((folder / "manifest.json").read_text(encoding="utf-8"))
+                manifest["rules_sha256"] = "0" * 64
+                (folder / "manifest.json").write_text(json.dumps(manifest), encoding="utf-8")
+                with self.assertRaises(SystemExit) as raised:
+                    runner.verify_resume(folder, config, "dev")
+                self.assertIn("rules", str(raised.exception))
+
+    def test_resume_option_passes_the_existing_folder_to_run_once(self):
+        folder = Path("C:/fake/existing_run")
+        with (
+            patch.object(runner, "verify_resume", return_value=folder) as verify,
+            patch.object(runner, "run_once") as run,
+            patch.object(runner, "write_runs_summary"),
+            patch("sys.argv", ["run", str(CONFIG), "--resume", str(folder)]),
+        ):
+            runner.main()
+        verify.assert_called_once()
+        run.assert_called_once()
+        self.assertEqual(run.call_args.kwargs["out_dir"], folder)
+
+    def test_resumed_folder_does_not_ask_answered_words_again(self):
+        config = json.loads(CONFIG.read_text(encoding="utf-8"))
+        config["convert_ipa"] = False
+        prediction = {"latin_form": "[kópĭta]", "steps": [], "final_form": "[kópĭta]"}
+        result = {"prediction": prediction, "trace": [], "diagnostics": {}, "finish": "completed"}
+        args = SimpleNamespace(retries=1, retry_errors=False, workers=1)
+        with tempfile.TemporaryDirectory(prefix="agent-writer-test-") as directory:
+            root = Path(directory)
+            data = root / "data" / "dataset" / "phonetics"
+            data.mkdir(parents=True)
+            (data / "dev.json").write_text(
+                json.dumps([
+                    {"id": "done", "etymon": "test", "text_form": "test"},
+                    {"id": "pending", "etymon": "other", "text_form": "other"},
+                ]),
+                encoding="utf-8",
+            )
+            with patch.object(runner, "ROOT", root), patch.object(runner, "RUNS", root / "runs"):
+                folder = runner.new_v3_run_dir(config, "dev")
+            (folder / "dev_responses.jsonl").write_text(
+                json.dumps({"id": "done", "prediction": prediction}) + "\n", encoding="utf-8"
+            )
+            with (
+                patch.object(runner, "ROOT", root),
+                patch.object(runner, "RUNS", root / "runs"),
+                patch.object(runner, "build_messages", return_value=[{"content": "test"}]),
+                patch("src.evaluation_v3.evaluate_files"),
+                patch.object(agent, "solve", return_value=result) as solve,
+            ):
+                runner.run_once(config, "dev", 1, args, out_dir=folder)
+            solve.assert_called_once()
+            self.assertIn("other", solve.call_args.kwargs["word"])
+
     def test_existing_v1_and_v2_dispatch_remains_unchanged(self):
         prediction = {"latin_form": "[kópĭta]", "steps": [], "final_form": "[kópĭta]"}
         result = {"prediction": prediction, "trace": [], "diagnostics": {}}
