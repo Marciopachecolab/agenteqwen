@@ -12,7 +12,7 @@ from .agent_steps import LATIN_SCHEMA, _year, brackets, century_label
 from .client import call_generate_raw
 from .tools.facts import word_facts
 from .tools.latin import latin_form
-from .tools.rules_v3 import BY_ID, SHA256, can_apply, centuries, rules_for
+from .tools.rules_v3 import BY_ID, SHA256, can_apply, centuries, origin_applied, rules_for
 from .writer_experimental import write_rule
 
 
@@ -269,6 +269,11 @@ def solve(
             print(f"    === {label}: classifier picked {chosen}", flush=True)
         for rule_id in chosen:
             rule = BY_ID[rule_id]
+            if not origin_applied(rule_id, used):
+                outcomes = diagnostics["writer_outcomes"]
+                outcomes["origin_missing"] = outcomes.get("origin_missing", 0) + 1
+                print(f"        {rule_id} set aside ({rule['after']} has not made its sound)", flush=True)
+                continue
             written = write_rule(form, rule, ask, trace, diagnostics, system)
             if written is None:
                 status = trace[-1].get("writer_status", "unknown")

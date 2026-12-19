@@ -22,6 +22,16 @@ if not RULES or len(BY_ID) != len(RULES) or "" in BY_ID:
 RETIRED = frozenset({"lw_rw", "gm", "g_velaire_amuis", "finale_proparox"})
 
 
+# Rules with the same change (k̮ > t̮) that only the origin of the sound separates:
+# each one needs the rule named in its `after` column to have made that sound.
+NEEDS_ORIGIN = frozenset({"dental_ke", "dental_ka"})
+
+
+def origin_applied(rule_id: str, used: set[str]) -> bool:
+    """False only when a rule told apart by its origin comes before that origin."""
+    return rule_id not in NEEDS_ORIGIN or BY_ID[rule_id]["after"] in used
+
+
 def can_apply(rule_id: str, form: str) -> bool:
     """Keep a rule unless its sounds are certainly absent from the form.
 

@@ -21,6 +21,16 @@ class V3RuleFilterTests(unittest.TestCase):
     def test_rules_whose_sound_is_certainly_absent_are_removed(self):
         self.assertFalse(rules_v3.can_apply("palat_ky", "[ápa]"))
 
+    def test_identical_changes_are_told_apart_by_the_rule_they_follow(self):
+        # dental_ke and dental_ka both write k̮ > t̮: only the origin of k̮ separates them.
+        # Judged when the rule is applied: palat_ke and dental_ke share a century.
+        self.assertFalse(rules_v3.origin_applied("dental_ke", set()))
+        self.assertTrue(rules_v3.origin_applied("dental_ke", {"palat_ke"}))
+        self.assertFalse(rules_v3.origin_applied("dental_ka", {"palat_ke"}))
+        self.assertTrue(rules_v3.origin_applied("dental_ka", {"palat_ka"}))
+        # Rules with an `after` but no identical twin are not held back.
+        self.assertTrue(rules_v3.origin_applied("boulev_voc_u_final", set()))
+
     def test_unreadable_change_is_kept(self):
         self.assertTrue(rules_v3.can_apply("prothese", "[spáta]"))
 

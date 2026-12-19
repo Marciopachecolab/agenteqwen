@@ -202,6 +202,32 @@ class AgentTests(unittest.TestCase):
         enum = schemas[1]["properties"]["rules"]["items"]["properties"]["rule_id"]["enum"]
         self.assertEqual(enum, ["syncope_pen"])
 
+    def test_rule_is_not_written_before_the_rule_it_follows(self):
+        def fake_call(*args, **kwargs):
+            required = kwargs["schema"]["required"]
+            if "latin_form" in required:
+                answer = {"latin_form": "[k̮ẹ́ra]", "accent_justification": "accent"}
+            elif "rules" in required:
+                answer = {"rules": [{"rule_id": "dental_ka", "reason": "k̮"}]}
+            else:
+                raise AssertionError("dental_ka must not be written without palat_ka")
+            return {"content": json.dumps(answer, ensure_ascii=False), "reasoning": None,
+                    "finish_reason": "stop", "usage": {}}
+
+        pool = [{"id": "dental_ka", "change": "k̮ > t̮", "conditions": "k̮ issu de k + a", "date": "Ve s."}]
+        with (
+            patch.object(agent, "latin_form", return_value=[]),
+            patch.object(agent, "centuries", return_value=[(400, 499)]),
+            patch.object(agent, "rules_for", return_value=pool),
+            patch.object(agent, "_call_raw_with_retry", side_effect=fake_call),
+        ):
+            result = agent.solve(
+                [{"role": "system", "content": "test"}], "qwen3-vl:8b",
+                "http://localhost:11434", "", False, {"num_ctx": 3072}, "synthetic > synthetic",
+            )
+        self.assertEqual(result["prediction"]["final_form"], "[k̮ẹ́ra]")
+        self.assertEqual(result["diagnostics"]["writer_outcomes"].get("origin_missing"), 1)
+
     def test_fewshot_corpus_cannot_be_enabled(self):
         with self.assertRaisesRegex(ValueError, "few-shot"):
             agent.solve(
