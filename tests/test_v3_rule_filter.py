@@ -31,6 +31,16 @@ class V3RuleFilterTests(unittest.TestCase):
         # Rules with an `after` but no identical twin are not held back.
         self.assertTrue(rules_v3.origin_applied("boulev_voc_u_final", set()))
 
+    def test_sounds_of_vocalised_l_and_of_latin_au_are_told_apart(self):
+        # ǫ́u̯ > ú (fous) needs the u̯ of ł; ǫ́u̯ > ẹ́u̯ (peu) needs the ǫ of latin au̯.
+        for rule_id in ("au_l_o", "o_l_u", "iu_l_i", "eau_transition"):
+            with self.subTest(rule=rule_id):
+                self.assertFalse(rules_v3.origin_applied(rule_id, {"au_monoph"}))
+                self.assertTrue(rules_v3.origin_applied(rule_id, {"vocal_l"}))
+        self.assertFalse(rules_v3.origin_applied("au_u_coalesc", {"vocal_l"}))
+        self.assertTrue(rules_v3.origin_applied("au_u_coalesc", {"au_monoph"}))
+        self.assertEqual(rules_v3.BY_ID["au_u_coalesc"]["after"], "au_monoph")
+
     def test_unreadable_change_is_kept(self):
         self.assertTrue(rules_v3.can_apply("prothese", "[spáta]"))
 

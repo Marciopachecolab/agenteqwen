@@ -22,9 +22,14 @@ if not RULES or len(BY_ID) != len(RULES) or "" in BY_ID:
 RETIRED = frozenset({"lw_rw", "gm", "g_velaire_amuis", "finale_proparox"})
 
 
-# Rules with the same change (k̮ > t̮) that only the origin of the sound separates:
-# each one needs the rule named in its `after` column to have made that sound.
-NEEDS_ORIGIN = frozenset({"dental_ke", "dental_ka"})
+# Rules that only the origin of their sound separates from another rule: each one
+# needs the rule that made that sound, named in its `after` column, to have been applied.
+# - k̮ > t̮: dental_ke (k̮ < k + e, i) and dental_ka (k̮ < k + a);
+# - u̯ of vocalised ł (XIe s.) against ǫ of latin au̯ (Ve s.): ǫ́u̯ > ú (fous) or ẹ́u̯ (peu).
+NEEDS_ORIGIN = frozenset({
+    "dental_ke", "dental_ka",
+    "au_l_o", "o_l_u", "iu_l_i", "eau_transition", "au_u_coalesc",
+})
 
 
 def origin_applied(rule_id: str, used: set[str]) -> bool:

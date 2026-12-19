@@ -547,7 +547,7 @@ _NEW_RULES_2026_12_18 = [
       900, 999, "Xe s.", "coalesc_y", "postius: [púǫ̯i̯s] > [púę̯i̯s] (p.62-63)", "L p.62-63"),
     _rule("au_u_coalesc", "coalescence", "ǫ́u̯ > ọ́u̯ > ẹ́u̯",
       "ǫ (< au̯) + u̯ final en hiatus (dès le Ve s.): francien ǫ́u̯ > ọ́u̯ > ẹ́u̯, puis eu_oeu et oeu_oe (peu); Ouest ọ́u̯ > u (pou)",
-      1100, 1199, "XIIe s.", "", "paucum: [pǫ́u̯] > [pọ́u̯] (p.64)", "L p.64"),
+      1100, 1199, "XIIe s.", "au_monoph", "paucum: [pǫ́u̯] > [pọ́u̯] (p.64)", "L p.64"),
     _rule("trit_uo_u", "coalescence", "úọ̯u̯ > úę̯u̯ > ǘę̯u̯ > ǘœ̣̯u̯",
       "triphtongue úǫ̯ + u̯ (XIe s.): seconde différenciation ọ > ę, ú > ǘ, labialisation ę > œ̣",
       1000, 1099, "XIe s.", "", "locum: [lúọ̯u̯] > [lúę̯u̯] (p.66-67)", "L p.66-67"),

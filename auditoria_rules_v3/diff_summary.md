@@ -939,6 +939,7 @@ Regras alteradas: 110/113 (+35 novas)
 - `date_start`: `1100`
 - `date_end`: `1199`
 - `date_label`: `XIIe s.`
+- `after`: `au_monoph`
 - `example`: `paucum: [pǫ́u̯] > [pọ́u̯] (p.64)`
 - `example_source`: `leonard`
 - `source`: `L p.64`
