@@ -25,7 +25,7 @@ init_fermeture,fermeture de la voyelle initiale atone,ę > ẹ ; ǫ > ọ,voyell
 velar_l,vélarisation,l > ł,"l devant consonne (antéconsonantique), primaire ou secondaire après syncope/apocope",200,899,IIIe s. (primaire) ; secondaire dès le contact jusqu'au IXe s.,,alba: [álba] > [áłba] (IIIe s.),leonard,L p.89,
 diph_romane_e,diphtongaison spontanée,ę́ > ę́ę > íę,ę ouvert tonique libre,200,299,IIIe s.,boulev_quant,caelum: [kę́lŭ] > [kíęlŭ],leonard,S (début IIIe); L p.32,
 diph_romane_o,diphtongaison spontanée,ǫ́ > ǫ́ǫ > úǫ,ǫ ouvert tonique libre,300,399,IVe s.,boulev_quant,opera: [ǫ́pera] > [úǫpera],leonard,S (fin IIIe-début IVe); L p.34,
-diph_cond_e,diphtongaison conditionnée,ę́ > ę́ę̯ > íę̯,"ę ouvert tonique entravé par yod, l̮ ou n̮: + y tritongue íę̯ + i̯ > í (VIIe/IXe); + l̮/n̮ sans yod de transition, évolution romane régulière",350,399,seconde moitié du IVe s.,boulev_voc_e_o,medium: [mę́yyŭ] > [míęyyŭ],leonard,L p.47,diph_cond_o absente: règle ǫ́ + y/l̮/n̮ (IVe²) à créer — lacune V3
+diph_cond_e,diphtongaison conditionnée,ę́ > ę́ę̯ > íę̯,"ę ouvert tonique entravé par yod, l̮ ou n̮: + y tritongue íę̯ + i̯ > í (VIIe/IXe); + l̮/n̮ sans yod de transition, évolution romane régulière",350,399,seconde moitié du IVe s.,boulev_voc_e_o,medium: [mę́yyŭ] > [míęyyŭ],leonard,L p.47,
 palat_ky,palatalisation,k + y > k̮ > t̮ > t͜s,"k devant yod, toutes positions (après voyelle: géminée kky)",100,199,IIe s.,hiatus_y_w,dulcia: [dulkya] > [dult͜sa],leonard,S (fin Ier-IIe); L p.119,exemple condensé (3 étapes en une)
 palat_ty,palatalisation,t + y > t̮ > t͜s,"t devant yod en position forte, y compris kty > tty; intervocalique: + yod de transition et sonorisation",100,199,IIe s.,hiatus_y_w,corruptiatus: [korrŭptyátŭs] > [korrŭpt̮átŭs],leonard,S; L p.146,
 palat_ly,palatalisation,l + y > l̮,l devant yod; sans yod de transition (Francien); pas de dépalatalisation au VIIe s.,100,199,IIe s.,hiatus_y_w,,none,S; L p.141,Léonard: pas de yod de transition devant l̮ (contrairement à Zink)
@@ -67,7 +67,7 @@ diph_ie_rappr,assimilation,íę > íẹ,diphtongue issue de ę ouvert,600,699,VI
 diph_uo_rappr,assimilation,úǫ > úọ,diphtongue issue de ǫ ouvert,600,699,VIIe s.,diph_romane_o,opera: [úǫpera] > [úọpera] (VIIe s.),leonard,L p.34,
 amuis_fin,amuïssement de la voyelle finale,V > Ø,"voyelle finale atone autre que a. Exceptions (e̥ de soutien): après consonne + l/r; après syncope tardive de la pénultième; après les affriquées dž/tš; après ł + m/n, yy + r, mn; -nt 3e pers. plur.; hiatus précoce incorporé en diphtongue; emprunts germaniques et cultismes",600,699,VIIe s.,,honorem: [ọnọ́ure] > [ọnọ́ur] (p.40),leonard,L p.23,
 affaib_fin,affaiblissement de la voyelle finale,a > e̥ ; V > e̥,a final; voyelle finale maintenue comme soutien (voir amuis_fin),600,699,VIIe s.,,animam: [ánma] > [ánme̥] (p.71),leonard,L p.23,
-depal,dépalatalisation,t͜š > tš ; t͜s > ts ; d͜ž > dž ; d͜z > dz ; s̮ > s ; z̮ > z ; n̮ implosif > i̯n̮,"consonnes palatalisées (sauf l̮ et n̮ intervocalique); n̮ implosif: i̯n̮ au VIIe s., puis n̮ > n au XIIe s. (voir depal_n_impl)",600,699,VIIe s.,,basiare: [bayz̮íẹr] > [bayzíẹr] (p.52),leonard,"L p.119, p.124, p.132, p.150","n̮ implosif: i̯ de transition au VIIe, dépalatalisation complète au XIIe s. (L p.132) — à scinder ?"
+depal,dépalatalisation,t͜š > tš ; t͜s > ts ; d͜ž > dž ; d͜z > dz ; s̮ > s ; z̮ > z ; n̮ implosif > i̯n̮ ; r̮ > r,"consonnes palatalisées (sauf l̮ et n̮ intervocalique); n̮ implosif: i̯n̮ au VIIe s., puis n̮ > n au XIIe s. (voir depal_n_impl)",600,699,VIIe s.,,basiare: [bayz̮íẹr] > [bayzíẹr] (p.52),leonard,"L p.119, p.124, p.132, p.150","n̮ implosif: i̯ de transition au VIIe, dépalatalisation complète au XIIe s. (L p.132) — à scinder ?"
 gemin,réduction de la géminée,CC > C (yy > y),toutes les géminées sauf ll après voyelle longue (voir gemin_ll_long) et rr (voir gemin_rr),600,699,VIIe s.,,ustium: [úys̮s̮ọ] > [úys̮ọ] (p.60),leonard,L p.177,
 assourd,assourdissement,b > p ; d > t ; g > k ; δ > θ ; v > f ; z > s,consonne sonore devenue finale après l'amuïssement de la voyelle finale (l et r: pas de changement),600,699,VIIe s.,amuis_fin,,none,L p.116,
 epenth_t,consonne épenthétique,ns > nts ; n̮s > n̮ts,n/m + s final après apocope (m > n d'abord),600,699,VIIe s.,amuis_fin,,none,L p.137,
@@ -114,4 +114,11 @@ r_uvulaire,changement d’articulation de [r],r > R,r apical > R dorso-uvulaire,
 we_wa,ouverture,wę́ > wá,"wę (prononciation populaire parisienne dès le XIIIe s., généralisée après la Révolution)",1200,1799,XIIIe s. (populaire) – XVIIIe² (généralisé),we_ouv,voloir: [vulwę́r] > [vulwár] (p.75),leonard,L p.39,
 gemin_ll_long,réduction de la géminée,ll > l,ll après voyelle longue,350,399,fin IVe²,,,none,L p.177,
 gemin_rr,réduction de la géminée,rr > r,rr (simplification tardive),1600,1699,XVIIe s.,,,none,L p.177,
+diph_cond_o,diphtongaison conditionnée,ǫ́ > ǫ́ǫ̯ > úǫ̯,"ǫ ouvert tonique entravé par yod, l̮ ou n̮",350,399,seconde moitié du IVe s.,boulev_voc_e_o,,none,L p.47-50,
+delta_amuis,amuïssement,δ > Ø,δ intervocalique (issu de d),1000,1099,XIe s.,spir_d,,none,L ch.8,page exacte à préciser
+init_o_u,fermeture de la voyelle initiale,ọ > u,ọ initial atone,1100,1199,XIIe s.,init_fermeture,,none,L p.17,
+ue_oe,assimilation réciproque,úę > ǘœ̣ > œ̣́,diphtongue issue de ǫ ouvert,1150,1299,XIIe–XIIIe s.,uo_ue,,none,L p.34-35,étapes ü̯œ̣́ / ẅœ̣́ non détaillées
+e_ton_entr_ouv,ouverture,ẹ́ > ę́,ẹ fermé tonique en syllabe entravée,1100,1199,XIIe s.,diph_fr_e,,none,L p.28-32,
+o_ton_entr_u,fermeture,ọ́ > ú,ọ fermé tonique en syllabe entravée,1150,1199,XIIe²,diph_fr_o,,none,L p.28-32,
+kr_gr_yr,fausse palatalisation,kr > γr > yr ; gr > γr > yr,kr/gr intervocaliques (gr: IVe s. ; kr: IVe²–Ve s.),300,499,IVe s. (gr) ; IVe²–Ve s. (kr),,,none,L ch.11,page exacte à préciser
 depal_n_impl,dépalatalisation,n̮ > n,n̮ implosif après émission du yod (voir depal),1100,1199,XIIe s.,depal,,none,L p.132,

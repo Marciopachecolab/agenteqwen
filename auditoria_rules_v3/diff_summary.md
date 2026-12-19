@@ -2,7 +2,7 @@
 
 Gerado por `auditoria_rules_v3/audit_rules.py`. Apenas correcoes decididas; nenhum id removido/adicionado; cabecalhos identicos.
 
-Regras alteradas: 71/113 (+3 novas)
+Regras alteradas: 78/113 (+10 novas)
 ## `amuis_n_s`
 - `change`
   - antes: `ns > s ; nf > f`
@@ -137,7 +137,7 @@ Regras alteradas: 71/113 (+3 novas)
   - depois: `ę ouvert tonique entravé par yod, l̮ ou n̮: + y tritongue íę̯ + i̯ > í (VIIe/IXe); + l̮/n̮ sans yod de transition, évolution romane régulière`
 - `to_check`
   - antes: `idem pour ǫ (L p.48, non lu)`
-  - depois: `diph_cond_o absente: règle ǫ́ + y/l̮/n̮ (IVe²) à créer — lacune V3`
+  - depois: ``
 
 ## `palat_ty`
 - `conditions`
@@ -357,7 +357,7 @@ Regras alteradas: 71/113 (+3 novas)
 ## `depal`
 - `change`
   - antes: `t͜š > tš ; t͜s > ts ; d͜ž > dž ; s̮ > s ; n̮ implosif > i̯n`
-  - depois: `t͜š > tš ; t͜s > ts ; d͜ž > dž ; d͜z > dz ; s̮ > s ; z̮ > z ; n̮ implosif > i̯n̮`
+  - depois: `t͜š > tš ; t͜s > ts ; d͜ž > dž ; d͜z > dz ; s̮ > s ; z̮ > z ; n̮ implosif > i̯n̮ ; r̮ > r`
 - `conditions`
   - antes: `consonnes palatalisées (sauf l̮ et n̮ intervocalique, qui restent palatales)`
   - depois: `consonnes palatalisées (sauf l̮ et n̮ intervocalique); n̮ implosif: i̯n̮ au VIIe s., puis n̮ > n au XIIe s. (voir depal_n_impl)`
@@ -592,6 +592,92 @@ Regras alteradas: 71/113 (+3 novas)
 - `date_label`: `XVIIe s.`
 - `example_source`: `none`
 - `source`: `L p.177`
+
+## `diph_cond_o` (nouvelle règle)
+- `id`: `diph_cond_o`
+- `name`: `diphtongaison conditionnée`
+- `change`: `ǫ́ > ǫ́ǫ̯ > úǫ̯`
+- `conditions`: `ǫ ouvert tonique entravé par yod, l̮ ou n̮`
+- `date_start`: `350`
+- `date_end`: `399`
+- `date_label`: `seconde moitié du IVe s.`
+- `after`: `boulev_voc_e_o`
+- `example_source`: `none`
+- `source`: `L p.47-50`
+
+## `delta_amuis` (nouvelle règle)
+- `id`: `delta_amuis`
+- `name`: `amuïssement`
+- `change`: `δ > Ø`
+- `conditions`: `δ intervocalique (issu de d)`
+- `date_start`: `1000`
+- `date_end`: `1099`
+- `date_label`: `XIe s.`
+- `after`: `spir_d`
+- `example_source`: `none`
+- `source`: `L ch.8`
+- `to_check`: `page exacte à préciser`
+
+## `init_o_u` (nouvelle règle)
+- `id`: `init_o_u`
+- `name`: `fermeture de la voyelle initiale`
+- `change`: `ọ > u`
+- `conditions`: `ọ initial atone`
+- `date_start`: `1100`
+- `date_end`: `1199`
+- `date_label`: `XIIe s.`
+- `after`: `init_fermeture`
+- `example_source`: `none`
+- `source`: `L p.17`
+
+## `ue_oe` (nouvelle règle)
+- `id`: `ue_oe`
+- `name`: `assimilation réciproque`
+- `change`: `úę > ǘœ̣ > œ̣́`
+- `conditions`: `diphtongue issue de ǫ ouvert`
+- `date_start`: `1150`
+- `date_end`: `1299`
+- `date_label`: `XIIe–XIIIe s.`
+- `after`: `uo_ue`
+- `example_source`: `none`
+- `source`: `L p.34-35`
+- `to_check`: `étapes ü̯œ̣́ / ẅœ̣́ non détaillées`
+
+## `e_ton_entr_ouv` (nouvelle règle)
+- `id`: `e_ton_entr_ouv`
+- `name`: `ouverture`
+- `change`: `ẹ́ > ę́`
+- `conditions`: `ẹ fermé tonique en syllabe entravée`
+- `date_start`: `1100`
+- `date_end`: `1199`
+- `date_label`: `XIIe s.`
+- `after`: `diph_fr_e`
+- `example_source`: `none`
+- `source`: `L p.28-32`
+
+## `o_ton_entr_u` (nouvelle règle)
+- `id`: `o_ton_entr_u`
+- `name`: `fermeture`
+- `change`: `ọ́ > ú`
+- `conditions`: `ọ fermé tonique en syllabe entravée`
+- `date_start`: `1150`
+- `date_end`: `1199`
+- `date_label`: `XIIe²`
+- `after`: `diph_fr_o`
+- `example_source`: `none`
+- `source`: `L p.28-32`
+
+## `kr_gr_yr` (nouvelle règle)
+- `id`: `kr_gr_yr`
+- `name`: `fausse palatalisation`
+- `change`: `kr > γr > yr ; gr > γr > yr`
+- `conditions`: `kr/gr intervocaliques (gr: IVe s. ; kr: IVe²–Ve s.)`
+- `date_start`: `300`
+- `date_end`: `499`
+- `date_label`: `IVe s. (gr) ; IVe²–Ve s. (kr)`
+- `example_source`: `none`
+- `source`: `L ch.11`
+- `to_check`: `page exacte à préciser`
 
 ## `depal_n_impl` (nouvelle règle)
 - `id`: `depal_n_impl`

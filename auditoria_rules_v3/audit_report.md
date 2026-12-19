@@ -203,4 +203,5 @@ Registadas depois da Fase F; o CSV é gerado por `CORRECTIONS`/`NEW_RULES` em `a
 - **`palat_ry`**: datas alargadas para 100–349, cobrindo a ficha *CORIUM* (IIe) e o "Rappel" (IVe¹).
 - **`boulev_voc_u`**: mantidas 300–399, que já cobrem IVe¹ e o IVe genérico.
 - **Etapas separadas por data**: `gemin_ll_long` (IVe²), `gemin_rr` (XVIIe) e `depal_n_impl` (XIIe) foram criadas; o catálogo passa de 113 para 116 regras.
+- **Lacunas prioritárias preenchidas**: `diph_cond_o`, `delta_amuis`, `init_o_u`, `ue_oe`, `e_ton_entr_ouv`, `o_ton_entr_u` e `kr_gr_yr`; o ramo `r̮ > r` entrou em `depal`. O catálogo tem agora 123 regras.
 - **Regras sem fonte**: `lw_rw`, `gm`, `g_velaire_amuis` e `finale_proparox` permanecem no CSV, mas são retiradas dos pools (`rules_v3.RETIRED`).
