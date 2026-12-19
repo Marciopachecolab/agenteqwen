@@ -7,7 +7,8 @@ from src.tools import check_v3, rules_v3
 
 class CatalogFixTests(unittest.TestCase):
     def test_kt_ps_change_is_restricted_to_kty(self):
-        self.assertEqual(rules_v3.BY_ID["kt_ps"]["change"], "kty > tty ; ps > ss")
+        # ps > ss (Straka only) removed by the 2026-12-18 audit.
+        self.assertEqual(rules_v3.BY_ID["kt_ps"]["change"], "kty > tty")
 
     def test_nasal_e_ouv_condition_matches_its_change(self):
         rule = rules_v3.BY_ID["nasal_e_ouv"]

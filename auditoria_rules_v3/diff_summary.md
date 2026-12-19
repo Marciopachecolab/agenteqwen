@@ -2,7 +2,7 @@
 
 Gerado por `auditoria_rules_v3/audit_rules.py`. Apenas correcoes decididas; nenhum id removido/adicionado; cabecalhos identicos.
 
-Regras alteradas: 78/113 (+10 novas)
+Regras alteradas: 85/113 (+10 novas)
 ## `amuis_n_s`
 - `change`
   - antes: `ns > s ; nf > f`
@@ -47,6 +47,17 @@ Regras alteradas: 78/113 (+10 novas)
   - antes: `Straka: 'tend à passer'; pas d'exemple lu`
   - depois: `Straka: 'tend à passer'`
 
+## `prothese`
+- `change`
+  - antes: `Ø > ĭ (> ẹ) devant s + consonne`
+  - depois: `s + C > ĭs + C`
+- `conditions`
+  - antes: `mot commençant par s + consonne occlusive`
+  - depois: `mot commençant par s + consonne occlusive; ĭ > ẹ ensuite par boulev_voc_i`
+- `example`
+  - antes: `schola: [skóla] > [iskóla] > [ẹskóla]`
+  - depois: `schola: [skóla] > [ĭskóla]`
+
 ## `dy_gy`
 - `conditions`
   - antes: `d ou g devant yod`
@@ -55,10 +66,22 @@ Regras alteradas: 78/113 (+10 novas)
 ## `kt_ps`
 - `change`
   - antes: `kt > tt ; ps > ss`
-  - depois: `kty > tty ; ps > ss`
+  - depois: `kty > tty`
 - `conditions`
   - antes: `géminées: maintien, renouvellement, création (groupes consonantiques intérieurs)`
-  - depois: `kty > tty (voie forte, IIe s.); ps > ss sans source Léonard (Straka seul)`
+  - depois: `kty > tty (voie forte); ps > ss retiré: Straka seul, sans source Léonard`
+- `date_start`
+  - antes: `0`
+  - depois: `100`
+- `date_end`
+  - antes: `99`
+  - depois: `199`
+- `date_label`
+  - antes: `Ier s.`
+  - depois: `IIe s.`
+- `source`
+  - antes: `S`
+  - depois: `S; L p.148`
 
 ## `boulev_quant`
 - `change`
@@ -72,6 +95,11 @@ Regras alteradas: 78/113 (+10 novas)
 - `date_label`
   - antes: `IIe s.`
   - depois: `IIe s. ; ā, ă > a IIe–Ve s.`
+
+## `ae_oe`
+- `example`
+  - antes: `caelum: [káęlŭ] > [kę́lŭ]`
+  - depois: `caelum: [káelŭ] > [kę́lŭ]`
 
 ## `au_monoph`
 - `change`
@@ -139,6 +167,11 @@ Regras alteradas: 78/113 (+10 novas)
   - antes: `idem pour ǫ (L p.48, non lu)`
   - depois: ``
 
+## `palat_ky`
+- `example`
+  - antes: `dulcia: [dulkya] > [dult͜sa]`
+  - depois: `dulcia: [dúlkya] > [dúlt͜sa]`
+
 ## `palat_ty`
 - `conditions`
   - antes: `t devant yod en position forte; intervocalique: + yod de transition et sonorisation`
@@ -186,11 +219,23 @@ Regras alteradas: 78/113 (+10 novas)
   - depois: `IIe s. (y) ; IIIe s. (e,i)`
 
 ## `palat_ke_interv`
-- `after`
-  - antes: ``
-  - depois: `yod_transition`
+- `change`
+  - antes: `V + k + e, i > V y t͜s > (IVe²) V y d͜z`
+  - depois: `V + k + e, i > V + y + t͜s`
+- `conditions`
+  - antes: `k intervocalique devant e ou i: yod de transition puis sonorisation`
+  - depois: `k intervocalique devant e ou i: k > k̮ > t̮ > yt͜s avec yod de transition; yt͜s > yd͜z au IVe s.² par sonorisation`
+- `date_end`
+  - antes: `399`
+  - depois: `299`
+- `date_label`
+  - antes: `IIIe s.; sonorisation 2e moitié IVe s.`
+  - depois: `IIIe s.`
 
 ## `y_init`
+- `change`
+  - antes: `y(y) > ḑ > d͜ž`
+  - depois: `yy > d̮ > d͜ž ; y > d̮ > d͜ž`
 - `conditions`
   - antes: `yod initial (graphie i/j)`
   - depois: `yod initial (graphie i/j); aussi yy issu de dy fort (initial ou post-consonantique)`
@@ -201,9 +246,12 @@ Regras alteradas: 78/113 (+10 novas)
   - depois: `β devant voyelle palatale, en initiale, ou βr; exception -ávi > Ø; branche Φ > β: IVe².`
 
 ## `beta_amuis`
+- `change`
+  - antes: `β > Ø`
+  - depois: `β > Ø ; β + ŭ > u̯`
 - `conditions`
   - antes: `β au contact d'une voyelle vélaire (o, u)`
-  - depois: `β au contact d'une voyelle vélaire; branche Φ > β: IVe².`
+  - depois: `β au contact d'une voyelle vélaire; ŭ final: coalescence avec la voyelle précédente (á + ŭ > áu̯); branche Φ > β: IVe².`
 - `date_start`
   - antes: `250`
   - depois: `200`
@@ -249,11 +297,20 @@ Regras alteradas: 78/113 (+10 novas)
 - `conditions`
   - antes: `g issu de k intervocalique devant o, u`
   - depois: `g (< k) intervocalique devant o, u, ou après o, u devant a`
+- `date_start`
+  - antes: `350`
+  - depois: `400`
+- `date_end`
+  - antes: `449`
+  - depois: `499`
+- `date_label`
+  - antes: `fin IVe-début Ve s.`
+  - depois: `Ve s.`
 
 ## `g_a_y`
 - `change`
   - antes: `g (< k) > y`
-  - depois: `g > γ > y`
+  - depois: `g > γ > y > yy`
 - `conditions`
   - antes: `après a, e, i et devant a (k intervocalique sonorisé)`
   - depois: `après a, e, i et devant a (k intervocalique sonorisé); jamais après o, u (blocage vélaire, voir g_ou_amuis)`
@@ -305,6 +362,9 @@ Regras alteradas: 78/113 (+10 novas)
 - `after`
   - antes: `palat_ka`
   - depois: ``
+- `example`
+  - antes: `basiare: [bayz̮áre] > [bayz̮íẹre] (p.52)`
+  - depois: `basiare: [bayz̮áre] > [bayz̮íę̯re] (p.52)`
 
 ## `a_init_palat`
 - `change`
@@ -327,6 +387,14 @@ Regras alteradas: 78/113 (+10 novas)
 - `after`
   - antes: ``
   - depois: `boulev_voc_e_o`
+- `example`
+  - antes: `manum: [máęnu] > [mái̯n]`
+  - depois: `manum: [máęnu] > [mái̯nu] (p.69)`
+
+## `monoph_ae`
+- `example`
+  - antes: `laudare: [lǫδáęre] > [lǫδę́r] (p.24, avec l'amuïssement de la finale)`
+  - depois: `laudare: [lǫδáęre] > [lǫδę̄́re] (p.24)`
 
 ## `diph_ie_rappr`
 - `example`
@@ -394,6 +462,11 @@ Regras alteradas: 78/113 (+10 novas)
   - antes: `IXe s. (VIIe devant n̮ implosif)`
   - depois: `VIIe s. (yod voyelle) ; IXe s. (yod consonne)`
 
+## `labiales_impl`
+- `example`
+  - antes: `capus: [kápos] > [t͜šiéfs] > [t͜šiés]`
+  - depois: `capus: [t͜šiéfs] > [t͜šiés] (p.179)`
+
 ## `nasal_diph_2`
 - `change`
   - antes: `V i̯ + n > V ĩ`
@@ -404,6 +477,11 @@ Regras alteradas: 78/113 (+10 novas)
 - `after`
   - antes: ``
   - depois: `nasal_prefermeture`
+
+## `nasal_a`
+- `example`
+  - antes: `animam: [ámme̥] > [ãmme̥] (p.71)`
+  - depois: `animam: [ámme̥] > [ã́mme̥] (p.71)`
 
 ## `nasal_e`
 - `change`
@@ -511,6 +589,11 @@ Regras alteradas: 78/113 (+10 novas)
   - antes: `none`
   - depois: `leonard`
 
+## `s_final`
+- `example`
+  - antes: `insignias: [ãnsę́n̮e̥s] > [ãnsę́n̮e̥(z)] (p.141)`
+  - depois: `insignias: [ãnsę́n̮e̥s] > [ãnsę́n̮e̥] (p.141)`
+
 ## `s_preconson`
 - `date_label`
   - antes: `XIe s.¹ (devant sonore)`
@@ -554,6 +637,9 @@ Regras alteradas: 78/113 (+10 novas)
   - depois: `voyelle nasale + consonne nasale: explosive/intervocalique = voyelle oralisée, nasale maintenue (cultes in/ün); implosive/finale = nasale amuïe, voyelle nasale maintenue avec allongement`
 
 ## `retab_fin`
+- `change`
+  - antes: `Ø > R (et autres consonnes finales)`
+  - depois: `Ø > R ; Ø > C`
 - `conditions`
   - antes: `restitution savante, sauf infinitifs en -er`
   - depois: `restitution sélective: R en -ir, -oir, -eur et monosyllabes; autres consonnes finales en monosyllabes; jamais en infinitifs -er`

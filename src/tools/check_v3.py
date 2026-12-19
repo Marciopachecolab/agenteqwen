@@ -62,7 +62,6 @@ def _could_match_either_way(first: str, second: str) -> bool:
 CHAINS_MAY_START_LATER = frozenset({
     "labiales_impl",    # f from a devoiced final v (assourd) falls before a consonant
     "oe_final_amuis",   # final e̥ kept when e_central_oe was not applied
-    "palat_ke_interv",  # applied after yod_transition, so the word may hold y t͜s already
     "ue_oe",            # XIIe ǘœ̣ then XIIIe œ̣́ (L p.34-35): the later stage stays reachable
 })
 
@@ -189,9 +188,13 @@ def _is_vowel(unit) -> bool:
     return unit is not None and unit.base in VOWEL_BASES
 
 
+CHUINTANT_MARKS = {"̌", "̧"}  # š, ž and ç arrive decomposed: s/z/c + caron or cedilla
+
+
 def _is_palatal(unit) -> bool:
     return unit is not None and (
-        bool(PALATAL_MARKS & set(unit.other_diacritics)) or unit.base in "yšžç"
+        bool(PALATAL_MARKS & set(unit.other_diacritics)) or unit.base == "y"
+        or (unit.base in "szc" and bool(CHUINTANT_MARKS & set(unit.other_diacritics)))
         or (unit.base == "i" and SEMI in unit.other_diacritics)
     )
 
@@ -275,8 +278,16 @@ def _stress_moved(before: list, after: list) -> bool | None:
     return stressed[0] != stressed[1]
 
 
+def _prothese_added(before: list, after: list) -> bool:
+    """For prothese: only ĭ is added, at the start of a word beginning with s + consonant."""
+    starts_with_s_c = (len(before) >= 2 and before[0].base == "s"
+                       and not before[0].other_diacritics and not _is_vowel(before[1]))
+    return (starts_with_s_c and len(after) == len(before) + 1
+            and after[0].base == "i" and after[1:] == before)
+
+
 # Rules judged on the whole step rather than on the changed sound.
-_FORM_CHECKS = {"bascule": _stress_moved}
+_FORM_CHECKS = {"bascule": _stress_moved, "prothese": _prothese_added}
 
 
 def _possible_targets(rule_id: str, units: list) -> str:

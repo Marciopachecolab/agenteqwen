@@ -311,6 +311,51 @@ CORRECTIONS["amuis_fin"] = {
 for _k in ("amuisfin_placeholder", "amuisfin", "amuisfin2"):
     CORRECTIONS.pop(_k, None)
 
+# Auditoria 2026-12-18 (auditoria_traces_2026-12-18.md, secao F): erros do proprio catalogo
+# e exemplos que o check_step recusava. Fontes conferidas na skill de Leonard.
+_AUDIT_2026_12_18: dict[str, dict[str, str]] = {
+    "kt_ps": {  # ps > ss so em Straka (politica D5); kty > tty no IIe s. (L p.148)
+        "change": "kty > tty",
+        "conditions": "kty > tty (voie forte); ps > ss retiré: Straka seul, sans source Léonard",
+        "date_start": "100",
+        "date_end": "199",
+        "date_label": "IIe s.",
+        "source": "S; L p.148",
+    },
+    "prothese": {  # campo ilegivel: oferecida a toda palavra e 2o estagio nunca validado
+        "change": "s + C > ĭs + C",
+        "conditions": "mot commençant par s + consonne occlusive; ĭ > ẹ ensuite par boulev_voc_i",
+        "example": "schola: [skóla] > [ĭskóla]",
+    },
+    "retab_fin": {"change": "Ø > R ; Ø > C"},  # "autres consonnes" nunca validavam
+    "palat_ke_interv": {  # a sonorizacao yt͜s > yd͜z ja e de sonorisation (IVe²)
+        "change": "V + k + e, i > V + y + t͜s",
+        "conditions": "k intervocalique devant e ou i: k > k̮ > t̮ > yt͜s avec yod de transition; yt͜s > yd͜z au IVe s.² par sonorisation",
+        "date_end": "299",
+        "date_label": "IIIe s.",
+        "after": "",
+    },
+    "beta_amuis": {  # CLAVUM: absorcao de β e coalescencia á + ŭ > áu̯ no mesmo passo (L p.43)
+        "change": "β > Ø ; β + ŭ > u̯",
+        "conditions": "β au contact d'une voyelle vélaire; ŭ final: coalescence avec la voyelle précédente (á + ŭ > áu̯); branche Φ > β: IVe².",
+        "source": "S; L p.43, p.102",
+    },
+    "g_a_y": {"change": "g > γ > y > yy"},  # yy trava a tonica e dispara Bartsch (L cap. 11)
+    "g_ou_amuis": {"date_start": "400", "date_end": "499", "date_label": "Ve s."},  # k > g IVe², γ > Ø Ve
+    "y_init": {"change": "yy > d̮ > d͜ž ; y > d̮ > d͜ž"},  # notacao C̮ do catalogo em vez de ḑ
+    # exemplos: um passo por regra, com acento, na notacao das formas
+    "ae_oe": {"example": "caelum: [káelŭ] > [kę́lŭ]"},
+    "palat_ky": {"example": "dulcia: [dúlkya] > [dúlt͜sa]"},
+    "bartsch_1": {"example": "basiare: [bayz̮áre] > [bayz̮íę̯re] (p.52)"},
+    "nasal_prefermeture": {"example": "manum: [máęnu] > [mái̯nu] (p.69)"},
+    "monoph_ae": {"example": "laudare: [lǫδáęre] > [lǫδę̄́re] (p.24)"},
+    "labiales_impl": {"example": "capus: [t͜šiéfs] > [t͜šiés] (p.179)"},
+    "nasal_a": {"example": "animam: [ámme̥] > [ã́mme̥] (p.71)"},
+    "s_final": {"example": "insignias: [ãnsę́n̮e̥s] > [ãnsę́n̮e̥] (p.141)"},
+}
+for _id, _fields in _AUDIT_2026_12_18.items():
+    CORRECTIONS.setdefault(_id, {}).update(_fields)
+
 # Regras novas: etapas que uma linha antiga juntava com datas diferentes (Léonard)
 NEW_RULES: list[dict[str, str]] = [
     {
