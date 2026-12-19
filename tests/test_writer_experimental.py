@@ -36,6 +36,21 @@ class ApplyEditsTests(unittest.TestCase):
         self.assertEqual(writer.apply_edits("[múrum]", [edit(5, "m", "")]), ("[múru]", ""))
         self.assertEqual(writer.apply_edits("[pará]", [edit(4, "á", "áę")]), ("[paráę]", ""))
 
+    def test_stress_lost_in_nouveau_moves_to_its_first_vowel(self):
+        # Probe finding: the model wrote nouveau "ẹ" for a stressed "ḗ"; a form
+        # without stress is always refused, so the code keeps the stress.
+        self.assertEqual(writer.apply_edits("[tḗla]", [edit(2, "ḗ", "ẹ")]), ("[tẹ́la]", ""))
+        self.assertEqual(writer.apply_edits("[tẹ́la]", [edit(2, "ẹ́", "ẹi̯")]), ("[tẹ́i̯la]", ""))
+
+    def test_stress_is_not_moved_when_the_form_keeps_one(self):
+        # The other edit carries the stress: nothing is added.
+        built, _ = writer.apply_edits("[múru]", [edit(2, "ú", "u"), edit(4, "u", "ọ́")])
+        self.assertEqual(built, "[murọ́]")
+
+    def test_stress_is_not_moved_onto_a_sound_without_vowel(self):
+        built, _ = writer.apply_edits("[múru]", [edit(2, "ú", "w")])
+        self.assertEqual(built, "[mwru]")
+
     def test_several_edits_make_a_transposition(self):
         # yod_bry: bry > ybr, the same sounds in another order.
         built, _ = writer.apply_edits("[ẹ́βryu]", [edit(2, "β", "yβ"), edit(4, "y", "")])
@@ -43,7 +58,7 @@ class ApplyEditsTests(unittest.TestCase):
 
     def test_old_sound_is_compared_after_unicode_normalisation(self):
         old = unicodedata.normalize("NFD", "á")
-        self.assertEqual(writer.apply_edits("[ápata]", [edit(1, old, "a")])[0], "[apata]")
+        self.assertEqual(writer.apply_edits("[apáta]", [edit(3, old, "é")])[0], "[apéta]")
 
     def test_wrong_old_sound_names_the_real_one(self):
         built, problem = writer.apply_edits("[múrum]", [edit(4, "m", "")])

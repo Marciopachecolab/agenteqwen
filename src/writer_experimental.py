@@ -5,11 +5,12 @@ builds the new form. In the dev run cc75a685, asked to rewrite the whole form, t
 model copied it unchanged in 442 of 812 calls, even when told which sound to change.
 """
 
+import dataclasses
 import json
 import unicodedata
 from typing import Callable
 
-from .tools.check import _show, _units, diff_units
+from .tools.check import VOWEL_BASES, _show, _units, diff_units
 from .tools.check_v3 import check_notation, check_step, target_hint
 from .tools.facts import word_facts
 
@@ -115,6 +116,7 @@ def apply_edits(form: str, edits: list) -> tuple[str | None, str]:
     """Build the form after the edits; on a wrong edit, None and a French problem for the model."""
     sounds = [_show(unit) for unit in _units(form)]
     seen: set[int] = set()
+    stressed_edit = 0
     for item in edits:
         number = item["son"]
         old = unicodedata.normalize("NFC", item["ancien"].strip().strip("`"))
@@ -129,7 +131,27 @@ def apply_edits(form: str, edits: list) -> tuple[str | None, str]:
         if any(char in new for char in "[]().") or len(new.split()) > 1:
             return None, "nouveau doit être un son, sans crochets, points ni espace"
         sounds[number - 1] = new
-    return unicodedata.normalize("NFC", "[" + "".join(sounds) + "]"), ""
+        if "́" in unicodedata.normalize("NFD", old):
+            stressed_edit = number
+    built = "".join(sounds)
+    if stressed_edit and not any(unit.has_acute for unit in _units(built)):
+        sounds[stressed_edit - 1] = _with_stress(sounds[stressed_edit - 1])
+        built = "".join(sounds)
+    return unicodedata.normalize("NFC", "[" + built + "]"), ""
+
+
+def _with_stress(sound: str) -> str:
+    """Put back the acute the model dropped, on the first vowel of its new sound.
+
+    Only called when the built form has no stressed vowel, a form check_step
+    always refuses: keeping the stress cannot hide a wrong change.
+    """
+    units = _units(sound)
+    for index, unit in enumerate(units):
+        if unit.base in VOWEL_BASES:
+            units[index] = dataclasses.replace(unit, has_acute=True)
+            return "".join(_show(item) for item in units)
+    return sound
 
 
 def write_rule(
