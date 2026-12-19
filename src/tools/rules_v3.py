@@ -37,6 +37,22 @@ def origin_applied(rule_id: str, used: set[str]) -> bool:
     return rule_id not in NEEDS_ORIGIN or BY_ID[rule_id]["after"] in used
 
 
+def order_chosen(rule_ids: list[str]) -> list[str]:
+    """Order a century's chosen rules by start date, then after the rule each one follows.
+
+    Ties keep the classifier's order: a rule moves only behind an earlier date
+    or behind the chosen rule named in its `after` column.
+    """
+    remaining = sorted(rule_ids, key=lambda rule_id: _year(BY_ID[rule_id]["date_start"]) or 0)
+    ordered: list[str] = []
+    while remaining:
+        ready = next((rule_id for rule_id in remaining if BY_ID[rule_id]["after"] not in remaining),
+                     remaining[0])
+        ordered.append(ready)
+        remaining.remove(ready)
+    return ordered
+
+
 def can_apply(rule_id: str, form: str) -> bool:
     """Keep a rule unless its sounds are certainly absent from the form.
 

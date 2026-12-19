@@ -14,7 +14,7 @@ from .client import call_generate_raw
 from .tools.facts import word_facts
 from .tools.latin import latin_form
 from .tools.check_v3 import position_possible
-from .tools.rules_v3 import BY_ID, SHA256, can_apply, centuries, origin_applied, rules_for
+from .tools.rules_v3 import BY_ID, SHA256, can_apply, centuries, order_chosen, origin_applied, rules_for
 from .writer_experimental import write_rule
 
 
@@ -137,6 +137,7 @@ def solve(
         "writer_outcomes": {},
         "classifier_pool_sizes": [],
         "classifier_chosen_counts": [],
+        "reordered_periods": [],
         "classifier_invalid_responses": 0,
         "classifier_failed_periods": [],
         "tokens_by_node": {},
@@ -275,6 +276,10 @@ def solve(
             if isinstance(rule_id, str) and rule_id in ids and rule_id not in chosen:
                 chosen.append(rule_id)
         diagnostics["classifier_chosen_counts"].append({"century": label, "chosen": len(chosen)})
+        ordered = order_chosen(chosen)
+        if ordered != chosen:
+            diagnostics["reordered_periods"].append({"century": label, "from": chosen, "to": ordered})
+            chosen = ordered
         if chosen:
             print(f"    === {label}: classifier picked {chosen}", flush=True)
         for rule_id in chosen:

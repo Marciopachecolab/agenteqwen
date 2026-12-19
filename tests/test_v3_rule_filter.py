@@ -31,6 +31,14 @@ class V3RuleFilterTests(unittest.TestCase):
         # Rules with an `after` but no identical twin are not held back.
         self.assertTrue(rules_v3.origin_applied("boulev_voc_u_final", set()))
 
+    def test_chosen_rules_follow_their_dates_and_the_rules_they_follow(self):
+        # The run wrote bartsch_1 (450) before palat_ka (400), which makes its palatal.
+        self.assertEqual(rules_v3.order_chosen(["bartsch_1", "palat_ka"]), ["palat_ka", "bartsch_1"])
+        # Same date: the `after` column decides (dental_ke follows palat_ke).
+        self.assertEqual(rules_v3.order_chosen(["dental_ke", "palat_ke"]), ["palat_ke", "dental_ke"])
+        # Otherwise the classifier's order is kept.
+        self.assertEqual(rules_v3.order_chosen(["spir_g_ei", "palat_ke"]), ["spir_g_ei", "palat_ke"])
+
     def test_sounds_of_vocalised_l_and_of_latin_au_are_told_apart(self):
         # ǫ́u̯ > ú (fous) needs the u̯ of ł; ǫ́u̯ > ẹ́u̯ (peu) needs the ǫ of latin au̯.
         for rule_id in ("au_l_o", "o_l_u", "iu_l_i", "eau_transition"):
