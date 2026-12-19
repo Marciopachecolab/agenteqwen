@@ -169,6 +169,60 @@ def _nasal_a(units: list, index: int) -> bool:
             and following.base in ("n", "m"))
 
 
+PALATAL_MARKS = {"̮", "̦"}   # k̮, t̮, l̮, n̮… (Bourciez) and l̦, n̦ (Léonard)
+OCCLUSIVES = set("pbtdkg")
+
+
+def _is_vowel(unit) -> bool:
+    return unit is not None and unit.base in VOWEL_BASES
+
+
+def _is_palatal(unit) -> bool:
+    return unit is not None and (
+        bool(PALATAL_MARKS & set(unit.other_diacritics)) or unit.base in "yšžç"
+        or (unit.base == "i" and SEMI in unit.other_diacritics)
+    )
+
+
+def _assourd(units: list, index: int) -> bool:
+    # Final: no vowel follows (a final cluster such as -ds is still final).
+    return not _is_vowel(units[index]) and not any(_is_vowel(u) for u in units[index + 1:])
+
+
+def _s_preconson(units: list, index: int) -> bool:
+    following = _after(units, index)
+    return units[index].base == "s" and following is not None and not _is_vowel(following)
+
+
+def _t_final_apres_v(units: list, index: int) -> bool:
+    return (units[index].base in ("t", "θ") and index == len(units) - 1
+            and _is_vowel(_before(units, index)))
+
+
+def _a_init_palat(units: list, index: int) -> bool:
+    nuclei = _nuclei(units)
+    unit = units[index]
+    if unit.base != "a" or unit.has_acute or not nuclei or index != nuclei[0]:
+        return False
+    if not _is_palatal(_before(units, index)):
+        return False
+    first, second = _after(units, index), _after(units, index + 1)
+    entrave = (first is not None and second is not None and not _is_vowel(first)
+               and not _is_vowel(second)
+               and not (first.base in OCCLUSIVES and second.base in "rl"))
+    return not entrave
+
+
+def _tonic(units: list, index: int) -> bool:
+    return _is_vowel(units[index]) and units[index].has_acute
+
+
+def _spir_g_ei(units: list, index: int) -> bool:
+    following = _after(units, index)
+    return (units[index].base == "g" and _is_vowel(_before(units, index))
+            and following is not None and following.base in "ei")
+
+
 _CONDITION_CHECKS = {
     "sonorisation": _sonorisation,
     "syncope_pen": _syncope_pen,
@@ -176,15 +230,41 @@ _CONDITION_CHECKS = {
     "amuis_fin": _amuis_fin,
     "palat_ka": _palat_ka,
     "nasal_a": _nasal_a,
+    "assourd": _assourd,
+    "s_preconson": _s_preconson,
+    "t_final_apres_V": _t_final_apres_v,
+    "a_init_palat": _a_init_palat,
+    "loi_position": _tonic,
+    "diph_fr_a": _tonic,
+    "spir_g_ei": _spir_g_ei,
 }
+
+# Rules that add a sound after their target (á > áę): judge the unit before the insertion.
+_INSERT_AFTER_TARGET = {"diph_fr_a"}
 
 
 def _target_ok(rule_id: str, units: list, start: int, stop: int) -> bool | None:
     """True/False when the changed sound's position is certain, None when not judged."""
     checker = _CONDITION_CHECKS.get(rule_id)
-    if checker is None or start == stop:
+    if checker is None:
         return None
+    if start == stop:
+        if rule_id not in _INSERT_AFTER_TARGET or start == 0:
+            return None
+        start -= 1
     return True if any(checker(units, index) for index in range(start, stop)) else False
+
+
+def _stress_moved(before: list, after: list) -> bool | None:
+    """For a stress shift (bascule): False when the same unit keeps the stress."""
+    if len(before) != len(after):
+        return None
+    stressed = [[index for index, unit in enumerate(units) if unit.has_acute] for units in (before, after)]
+    return stressed[0] != stressed[1]
+
+
+# Rules judged on the whole step rather than on the changed sound.
+_FORM_CHECKS = {"bascule": _stress_moved}
 
 
 def check_step(previous_form: str, new_form: str, rule_id: str = "") -> dict:
@@ -214,6 +294,8 @@ def check_step(previous_form: str, new_form: str, rule_id: str = "") -> dict:
     condition_status = "unknown"
     if rule_id and places:
         statuses = [_target_ok(rule_id, before, start, stop) for start, stop in _indexed_places(before, after)]
+        if rule_id in _FORM_CHECKS:
+            statuses.append(_FORM_CHECKS[rule_id](before, after))
         if any(status is False for status in statuses):
             condition_status = "violated"
             problems.append(

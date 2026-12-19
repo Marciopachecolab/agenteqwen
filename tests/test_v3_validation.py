@@ -117,6 +117,45 @@ class V3ValidationTests(unittest.TestCase):
                 self.assertTrue(result["ok"], result["problems"])
                 self.assertEqual(result["condition_status"], "ok")
 
+    def test_more_position_conditions_block_certainly_wrong_changes(self):
+        # Synthetic forms: each wrong step was accepted before (see the 2026-12-18 audit).
+        cases = [
+            ("assourd", "[bánab]", "[pánab]"),            # initial b is not final
+            ("s_preconson", "[pástos]", "[pásto]"),       # final s is not before a consonant
+            ("t_final_apres_V", "[pátat]", "[páat]"),     # internal t is not final
+            ("t_final_apres_V", "[párt]", "[pár]"),       # t after a consonant
+            ("a_init_palat", "[k̮artáne]", "[k̮ẹrtáne]"),  # a entravé by r + t
+            ("a_init_palat", "[maróne]", "[mẹróne]"),     # a not after a palatal
+            ("loi_position", "[pẹtẹ́r]", "[pętẹ́r]"),      # pretonic, not tonic
+            ("diph_fr_a", "[parátu]", "[paęrátu]"),       # atonic a
+            ("spir_g_ei", "[légĕ]", "[légyy]"),           # the vowel after g is context
+            ("spir_g_ei", "[lḗga]", "[lḗyya]"),           # g before a, not before e, i
+            ("bascule", "[píę̯r]", "[píer]"),              # the stress did not move
+        ]
+        for rule_id, before, after in cases:
+            with self.subTest(rule=rule_id, before=before, after=after):
+                result = check_v3.check_step(before, after, rule_id)
+                self.assertFalse(result["ok"], result["problems"])
+                self.assertEqual(result["condition_status"], "violated")
+
+    def test_more_position_conditions_accept_certainly_valid_changes(self):
+        cases = [
+            ("assourd", "[bánab]", "[bánap]"),
+            ("s_preconson", "[pástos]", "[pátos]"),
+            ("t_final_apres_V", "[pátat]", "[páta]"),
+            ("a_init_palat", "[k̮aróne]", "[k̮ẹróne]"),
+            ("a_init_palat", "[k̮apróne]", "[k̮ẹpróne]"),  # occlusive + r leaves a free
+            ("loi_position", "[pẹtẹ́r]", "[pẹtę́r]"),
+            ("diph_fr_a", "[paráta]", "[paráęta]"),
+            ("spir_g_ei", "[légĕ]", "[léyyĕ]"),
+            ("bascule", "[píę̯r]", "[pię́r]"),
+        ]
+        for rule_id, before, after in cases:
+            with self.subTest(rule=rule_id, before=before, after=after):
+                result = check_v3.check_step(before, after, rule_id)
+                self.assertTrue(result["ok"], result["problems"])
+                self.assertEqual(result["condition_status"], "ok")
+
     def test_legitimate_insertions_and_deletions_remain_possible(self):
         examples = [
             ("diph_fr_a", "[pará]", "[paráę]"),
