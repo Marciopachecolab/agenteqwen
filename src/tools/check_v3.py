@@ -112,16 +112,18 @@ def check_step(previous_form: str, new_form: str, rule_id: str = "") -> dict:
     ) if places else "no change"
     if not places:
         problems.append("the form did not change: this is not a step")
-    elif len(places) > 2:
+    elif len(places) > 2 and not rule_id:
         problems.append(f"{len(places)} separate changes in one step: write one step per change")
-    elif len(places) == 2:
-        warnings.append("2 separate changes: fine only if the rule changes both places at once")
+    elif len(places) > 1:
+        warnings.append(f"{len(places)} separate changes: each one is checked against the rule")
     if rule_id and places:
-        removed = [unit for old, _ in places for unit in old]
-        added = [unit for _, new in places for unit in new]
-        problem = check_rule(rule_id, removed, added)
-        if problem:
-            problems.append(problem)
+        # A general rule (e.g. boulev_voc_e_o) may change several sounds at once:
+        # each place must follow the rule, not the concatenation of all places.
+        for number, (removed, added) in enumerate(places, 1):
+            problem = check_rule(rule_id, removed, added)
+            if problem:
+                where = "; ".join(describe_place(removed, added))
+                problems.append(problem if len(places) == 1 else f"change {number} ({where}): {problem}")
     condition_status = "unknown"
     initial_sonorisation = {"p": "b", "t": "d", "k": "g", "f": "β", "s": "z"}
     if (

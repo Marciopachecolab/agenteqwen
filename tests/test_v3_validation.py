@@ -65,6 +65,22 @@ class V3ValidationTests(unittest.TestCase):
     def test_evaluation_stays_strict_about_the_semivowel_mark(self):
         self.assertNotEqual(step_similarity("[míęyyŭ]", "[míę̯yyŭ]"), 1.0)
 
+    def test_multiple_changes_are_accepted_when_all_follow_the_rule(self):
+        result = check_v3.check_step("[b\u014fn\u0115t\u014d\u0301]", "[b\u01ebn\u0119t\u1ecd\u0301]",
+                                     "boulev_voc_e_o")
+        self.assertTrue(result["ok"], result["problems"])
+
+    def test_multiple_changes_are_rejected_when_one_does_not_follow_the_rule(self):
+        result = check_v3.check_step("[b\u014fn\u0115t\u014d\u0301]", "[b\u01ebn\u0119\u03b8\u1ecd\u0301]",
+                                     "boulev_voc_e_o")
+        self.assertFalse(result["ok"])
+        self.assertTrue(any("`t`" in problem and "does not change" in problem
+                            for problem in result["problems"]), result["problems"])
+
+    def test_many_changes_without_a_rule_are_still_rejected(self):
+        result = check_v3.check_step("[b\u014fn\u0115t\u014d\u0301]", "[b\u01ebn\u0119t\u1ecd\u0301]")
+        self.assertFalse(result["ok"])
+
     def test_unknown_conditions_do_not_block_a_possible_step(self):
         result = check_v3.check_step("[kópĭta]", "[kópta]", "syncope_pen")
         self.assertTrue(result["ok"])
