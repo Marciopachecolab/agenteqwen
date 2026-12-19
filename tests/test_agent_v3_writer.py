@@ -202,7 +202,78 @@ class AgentTests(unittest.TestCase):
             )
         enum = schemas[1]["properties"]["rules"]["items"]["properties"]["rule_id"]["enum"]
         self.assertEqual(enum, ["syncope_pen"])
-        self.assertEqual(result["diagnostics"]["rule_filters"], "sound_presence")
+        self.assertEqual(result["diagnostics"]["rule_filters"], "sound_presence+position")
+
+    def test_position_filter_drops_rules_whose_position_cannot_be_met(self):
+        schemas = []
+
+        def fake_call(*args, **kwargs):
+            schemas.append(kwargs["schema"])
+            required = kwargs["schema"]["required"]
+            if "latin_form" in required:
+                answer = {"latin_form": "[nígrŭ]", "accent_justification": "paroxyton"}
+            elif "rules" in required:
+                answer = {"rules": []}
+            else:
+                raise AssertionError("the writer must not run for an empty plan")
+            return {"content": json.dumps(answer, ensure_ascii=False), "reasoning": None,
+                    "finish_reason": "stop", "usage": {}}
+
+        # A paroxytone has no atonic penultimate vowel: syncope_pen can never apply.
+        pool = [
+            {"id": "syncope_pen", "change": "V > Ø", "conditions": "pénultième", "date": "Ier s."},
+            {"id": "amuis_fin", "change": "V > Ø", "conditions": "finale", "date": "VIIe s."},
+        ]
+        with (
+            patch.object(agent, "latin_form", return_value=[]),
+            patch.object(agent, "centuries", return_value=[(0, 99)]),
+            patch.object(agent, "rules_for", return_value=pool),
+            patch.object(agent, "_call_raw_with_retry", side_effect=fake_call),
+        ):
+            result = agent.solve(
+                [{"role": "system", "content": "test"}], "qwen3-vl:8b",
+                "http://localhost:11434", "", False, {"num_ctx": 3072}, "synthetic > synthetic",
+                filter_rules=True,
+            )
+        enum = schemas[1]["properties"]["rules"]["items"]["properties"]["rule_id"]["enum"]
+        self.assertEqual(enum, ["amuis_fin"])
+        self.assertEqual(result["diagnostics"]["rule_filters"], "sound_presence+position")
+
+    def test_chosen_rules_are_rechecked_on_the_form_after_each_step(self):
+        writer_calls = []
+
+        def fake_call(*args, **kwargs):
+            required = kwargs["schema"]["required"]
+            if "latin_form" in required:
+                answer = {"latin_form": "[mĕ́dĭŭ]", "accent_justification": "proparoxyton"}
+            elif "rules" in required:
+                answer = {"rules": [{"rule_id": "syncope_pen", "reason": "ĭ"},
+                                    {"rule_id": "hiatus_y_w", "reason": "ĭ"}]}
+            else:
+                writer_calls.append(kwargs["prompt"])
+                answer = {"possible": True, "new_form": "[mĕ́dŭ]", "explanation": "ĭ supprimé"}
+            return {"content": json.dumps(answer, ensure_ascii=False), "reasoning": None,
+                    "finish_reason": "stop", "usage": {}}
+
+        pool = [
+            {"id": "syncope_pen", "change": "V > Ø", "conditions": "pénultième", "date": "Ier s."},
+            {"id": "hiatus_y_w", "change": "ĭ, ĕ > y ; ŭ > w", "conditions": "hiatus", "date": "Ier s."},
+        ]
+        with (
+            patch.object(agent, "latin_form", return_value=[]),
+            patch.object(agent, "centuries", return_value=[(0, 99)]),
+            patch.object(agent, "rules_for", return_value=pool),
+            patch.object(agent, "_call_raw_with_retry", side_effect=fake_call),
+        ):
+            result = agent.solve(
+                [{"role": "system", "content": "test"}], "qwen3-vl:8b",
+                "http://localhost:11434", "", False, {"num_ctx": 3072}, "synthetic > synthetic",
+                filter_rules=True,
+            )
+        # After [mĕ́dĭŭ] > [mĕ́dŭ] no vowel is in hiatus: hiatus_y_w is not sent to the writer.
+        self.assertEqual(len(writer_calls), 1)
+        self.assertEqual(result["prediction"]["final_form"], "[mĕ́dŭ]")
+        self.assertEqual(result["diagnostics"]["writer_outcomes"].get("no_longer_applicable"), 1)
 
     def test_rule_is_not_written_before_the_rule_it_follows(self):
         def fake_call(*args, **kwargs):

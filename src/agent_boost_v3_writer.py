@@ -2,7 +2,7 @@
 
 The existing V1 and V2 agents are not modified. Unverified condition filters and
 jury-derived few-shot examples are intentionally disabled; the only optional
-filter is the conservative sound-presence filter.
+filters are certain ones: sound presence and the validator's own position checks.
 """
 
 import json
@@ -13,6 +13,7 @@ from .agent_steps import LATIN_SCHEMA, _year, brackets, century_label
 from .client import call_generate_raw
 from .tools.facts import word_facts
 from .tools.latin import latin_form
+from .tools.check_v3 import position_possible
 from .tools.rules_v3 import BY_ID, SHA256, can_apply, centuries, origin_applied, rules_for
 from .writer_experimental import write_rule
 
@@ -88,6 +89,11 @@ def _json(text: str) -> dict | None:
     return answer if isinstance(answer, dict) else None
 
 
+def applicable(rule_id: str, form: str) -> bool:
+    """Keep a rule unless its sounds are absent or its position check fails everywhere."""
+    return can_apply(rule_id, form) and position_possible(rule_id, form)
+
+
 def solve(
     messages: list,
     model: str,
@@ -107,7 +113,9 @@ def solve(
     """Run one derivation with the isolated writer and without unverified gates.
 
     The optional arguments match the existing boost dispatcher. filter_rules
-    enables only the conservative sound-presence filter (rules_v3.can_apply).
+    enables only certain filters: the rule's sounds are present (rules_v3.can_apply)
+    and its position check passes somewhere (check_v3.position_possible), judged
+    again on the current form before each rule is written.
     Corpus examples are rejected rather than silently enabled; only one run is
     supported so that an experiment cannot accidentally launch best-of-N.
     """
@@ -123,7 +131,7 @@ def solve(
     diagnostics: dict[str, Any] = {
         "rules_source": "src/tools/rules_v3.csv",
         "rules_sha256": SHA256,
-        "rule_filters": "sound_presence" if filter_rules else "disabled",
+        "rule_filters": "sound_presence+position" if filter_rules else "disabled",
         "fewshot": "disabled",
         "check_step_rejections_total": 0,
         "writer_outcomes": {},
@@ -240,7 +248,7 @@ def solve(
             for rule in rules_for(start, end, used)
         ]
         if filter_rules:
-            pool = [rule for rule in pool if can_apply(rule["id"], form)]
+            pool = [rule for rule in pool if applicable(rule["id"], form)]
         if not pool:
             continue
         ids = [rule["id"] for rule in pool]
@@ -271,6 +279,12 @@ def solve(
             print(f"    === {label}: classifier picked {chosen}", flush=True)
         for rule_id in chosen:
             rule = BY_ID[rule_id]
+            # An earlier step of this century may have removed the rule's sound or position.
+            if filter_rules and not applicable(rule_id, form):
+                outcomes = diagnostics["writer_outcomes"]
+                outcomes["no_longer_applicable"] = outcomes.get("no_longer_applicable", 0) + 1
+                print(f"        {rule_id} set aside (cannot apply to {form})", flush=True)
+                continue
             if not origin_applied(rule_id, used):
                 outcomes = diagnostics["writer_outcomes"]
                 outcomes["origin_missing"] = outcomes.get("origin_missing", 0) + 1

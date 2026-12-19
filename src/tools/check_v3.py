@@ -365,6 +365,19 @@ _FORM_CHECKS = {"bascule": _stress_moved, "prothese": _prothese_added, "yod_bry"
                 "retab_fin": _final_consonant_added}
 
 
+def position_possible(rule_id: str, form: str) -> bool:
+    """False only when the rule's position check fails on every sound of the form.
+
+    The same test that rejects a written step, so it never hides a rule that
+    check_step could accept; rules without a position check are always kept.
+    """
+    checker = _CONDITION_CHECKS.get(rule_id)
+    if checker is None:
+        return True
+    units = _units(form)
+    return any(checker(units, index) for index in range(len(units)))
+
+
 def _possible_targets(rule_id: str, units: list) -> str:
     """Name the sounds this rule may change in the word, so a retry can aim at them."""
     checker = _CONDITION_CHECKS.get(rule_id)
