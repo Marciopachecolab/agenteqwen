@@ -46,7 +46,8 @@ class V3ValidationTests(unittest.TestCase):
 
     def test_rules_with_prose_still_accept_their_real_changes(self):
         cases = [
-            ("ae_oe", "[k\u00e1el\u016dm]", "[k\u0119\u0301l\u016dm]"),
+            ("ae_ouv", "[k\u00e1el\u016dm]", "[k\u0119\u0301l\u016dm]"),
+            ("ae_oe", "[pr\u00e1eda]", "[pr\u1eb9\u0301da]"),
             ("prothese", "[sp\u00e1ta]", "[\u012dsp\u00e1ta]"),
             ("nasal_e_ouv", "[b\u1eb9\u0303\u0301n]", "[b\u0119\u0303\u0301n]"),
         ]

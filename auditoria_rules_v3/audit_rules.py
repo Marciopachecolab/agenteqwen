@@ -588,6 +588,30 @@ _NEW_RULES_2026_12_18 = [
 
 NEW_RULES += _NEW_RULES_2026_12_18
 
+# Decisoes humanas de 2026-12-19, so com Leonard (o docx nao foi usado).
+# D-3: L p.9-10 da oe > ẹ e ae > ẹ (PRAEDA) no Ier s., ae > ę (CAELUM) no IIe s.
+_AUDIT_2026_12_19: dict[str, dict[str, str]] = {
+    "ae_oe": {
+        "change": "oe > ẹ ; ae > ẹ",
+        "conditions": "diphtongues latines oe et ae (certains mots: praeda); les autres ae > ę au IIe s. (ae_ouv)",
+        "date_start": "0",
+        "date_end": "99",
+        "date_label": "Ier s.",
+        "example": "poena: [póena] > [pẹ́na] (p.10)",
+        "source": "L p.10",
+        "to_check": "",
+    },
+}
+for _id, _fields in _AUDIT_2026_12_19.items():
+    CORRECTIONS.setdefault(_id, {}).update(_fields)
+
+_NEW_RULES_2026_12_19 = [
+    _rule("ae_ouv", "monophtongaison", "ae > ę",
+      "diphtongue latine ae (cas général: caelum); les ae fermés en ẹ dès le Ier s. relèvent de ae_oe",
+      100, 199, "IIe s.", "", "caelum: [káelŭ] > [kę́lŭ] (p.10)", "L p.10"),
+]
+NEW_RULES += _NEW_RULES_2026_12_19
+
 
 def apply(rows: list[dict[str, str]]) -> list[dict[str, str]]:
     """Aplica CORRECTIONS linha a linha, preservando ordem e campos."""

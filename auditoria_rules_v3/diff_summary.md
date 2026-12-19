@@ -2,7 +2,7 @@
 
 Gerado por `auditoria_rules_v3/audit_rules.py`. Apenas correcoes decididas; nenhum id removido/adicionado; cabecalhos identicos.
 
-Regras alteradas: 110/113 (+35 novas)
+Regras alteradas: 111/113 (+36 novas)
 ## `amuis_n_s`
 - `change`
   - antes: `ns > s ; nf > f`
@@ -97,9 +97,27 @@ Regras alteradas: 110/113 (+35 novas)
   - depois: `IIe s. ; ā, ă > a IIe–Ve s.`
 
 ## `ae_oe`
+- `change`
+  - antes: `oe > ẹ (Ier s.) ; ae > ẹ ou ę (Ier-IIe s.)`
+  - depois: `oe > ẹ ; ae > ẹ`
+- `conditions`
+  - antes: `diphtongues latines ae, oe`
+  - depois: `diphtongues latines oe et ae (certains mots: praeda); les autres ae > ę au IIe s. (ae_ouv)`
+- `date_end`
+  - antes: `199`
+  - depois: `99`
+- `date_label`
+  - antes: `Ier s. (oe, certains ae) ; IIe s. (ae > ę)`
+  - depois: `Ier s.`
 - `example`
   - antes: `caelum: [káęlŭ] > [kę́lŭ]`
-  - depois: `caelum: [káelŭ] > [kę́lŭ]`
+  - depois: `poena: [póena] > [pẹ́na] (p.10)`
+- `source`
+  - antes: `L p.10, p.121`
+  - depois: `L p.10`
+- `to_check`
+  - antes: `deux dates selon les mots: à séparer en deux règles ?`
+  - depois: ``
 
 ## `au_monoph`
 - `change`
@@ -1094,3 +1112,15 @@ Regras alteradas: 110/113 (+35 novas)
 - `example`: `ebrium: [ẹ́βryu] > [ẹ́yβru] (p.154)`
 - `example_source`: `leonard`
 - `source`: `L p.154-155`
+
+## `ae_ouv` (nouvelle règle)
+- `id`: `ae_ouv`
+- `name`: `monophtongaison`
+- `change`: `ae > ę`
+- `conditions`: `diphtongue latine ae (cas général: caelum); les ae fermés en ẹ dès le Ier s. relèvent de ae_oe`
+- `date_start`: `100`
+- `date_end`: `199`
+- `date_label`: `IIe s.`
+- `example`: `caelum: [káelŭ] > [kę́lŭ] (p.10)`
+- `example_source`: `leonard`
+- `source`: `L p.10`

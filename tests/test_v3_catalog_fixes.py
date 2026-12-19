@@ -20,6 +20,17 @@ class CatalogFixTests(unittest.TestCase):
                 self.assertEqual(rule["change"], change)
                 self.assertNotIn("̯", rule["example"])
 
+    def test_latin_ae_oe_are_split_by_date(self):
+        # L p.9-10: oe > ẹ and ae > ẹ (PRAEDA) in the Ier s.; ae > ę (CAELUM) in the IIe s.
+        closed, open_ = rules_v3.BY_ID["ae_oe"], rules_v3.BY_ID["ae_ouv"]
+        self.assertEqual(closed["change"], "oe > ẹ ; ae > ẹ")
+        self.assertEqual((closed["date_start"], closed["date_end"]), ("0", "99"))
+        self.assertEqual(open_["change"], "ae > ę")
+        self.assertEqual((open_["date_start"], open_["date_end"]), ("100", "199"))
+        for rule in (closed, open_):
+            self.assertIn("L p.10", rule["source"])
+            self.assertEqual(rule["to_check"], "")
+
     def test_kt_ps_change_is_restricted_to_kty(self):
         # ps > ss (Straka only) removed by the 2026-12-18 audit.
         self.assertEqual(rules_v3.BY_ID["kt_ps"]["change"], "kty > tty")
