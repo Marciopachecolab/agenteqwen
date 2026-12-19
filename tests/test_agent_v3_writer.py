@@ -338,6 +338,56 @@ class AgentTests(unittest.TestCase):
         self.assertEqual(result["prediction"]["final_form"], "[k̮ẹ́ra]")
         self.assertEqual(result["diagnostics"]["writer_outcomes"].get("origin_missing"), 1)
 
+    @staticmethod
+    def _repeat_run(accept_hiatus: bool) -> tuple[list, dict]:
+        """Two centuries offering syncope_pen; the writer always declines it."""
+        writer_rules = []
+
+        def fake_call(*args, **kwargs):
+            required = kwargs["schema"]["required"]
+            if "latin_form" in required:
+                answer = {"latin_form": "[mĕ́dĭŭ]", "accent_justification": "proparoxyton"}
+            elif "rules" in required:
+                ids = kwargs["schema"]["properties"]["rules"]["items"]["properties"]["rule_id"]["enum"]
+                answer = {"rules": [{"rule_id": rule_id, "reason": "test"} for rule_id in ids
+                                    if accept_hiatus or rule_id == "syncope_pen"]}
+            else:
+                rule_id = kwargs["prompt"].split("Règle ", 1)[1].split(" ", 1)[0]
+                writer_rules.append(rule_id)
+                if rule_id == "hiatus_y_w":
+                    answer = {"possible": True, "new_form": "[mĕ́dyŭ]", "explanation": "ĭ > y"}
+                else:
+                    answer = {"possible": False, "new_form": "", "explanation": "non"}
+            return {"content": json.dumps(answer, ensure_ascii=False), "reasoning": None,
+                    "finish_reason": "stop", "usage": {}}
+
+        pool = [
+            {"id": "syncope_pen", "change": "V > Ø", "conditions": "pénultième", "date": "Ier s."},
+            {"id": "hiatus_y_w", "change": "ĭ, ĕ > y ; ŭ > w", "conditions": "hiatus", "date": "Ier s."},
+        ]
+        with (
+            patch.object(agent, "latin_form", return_value=[]),
+            patch.object(agent, "centuries", return_value=[(0, 99), (100, 199)]),
+            patch.object(agent, "rules_for", side_effect=lambda start, end, used: [
+                rule for rule in pool if rule["id"] not in used]),
+            patch.object(agent, "_call_raw_with_retry", side_effect=fake_call),
+        ):
+            result = agent.solve(
+                [{"role": "system", "content": "test"}], "qwen3-vl:8b",
+                "http://localhost:11434", "", False, {"num_ctx": 3072}, "synthetic > synthetic",
+            )
+        return writer_rules, result["diagnostics"]["writer_outcomes"]
+
+    def test_rule_that_failed_on_the_same_form_is_skipped(self):
+        writer_rules, outcomes = self._repeat_run(accept_hiatus=False)
+        self.assertEqual(writer_rules, ["syncope_pen"])
+        self.assertEqual(outcomes.get("skipped_repeat"), 1)
+
+    def test_rule_that_failed_is_tried_again_once_the_form_changes(self):
+        writer_rules, outcomes = self._repeat_run(accept_hiatus=True)
+        self.assertEqual(writer_rules.count("syncope_pen"), 2)
+        self.assertIsNone(outcomes.get("skipped_repeat"))
+
     def test_fewshot_corpus_cannot_be_enabled(self):
         with self.assertRaisesRegex(ValueError, "few-shot"):
             agent.solve(

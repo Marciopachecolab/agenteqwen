@@ -264,6 +264,9 @@ def solve(
     print(f"    Latin form: {form}", flush=True)
     steps: list[dict[str, Any]] = []
     used: set[str] = set()
+    # (rule, exact form) pairs the writer already failed on: in the dev run cc75a685,
+    # 65 repeats of such a pair never succeeded. A new form gives the rule a new chance.
+    failed: set[tuple[str, str]] = set()
 
     for start, end in centuries():
         label = century_label(start)
@@ -319,8 +322,14 @@ def solve(
                 outcomes["origin_missing"] = outcomes.get("origin_missing", 0) + 1
                 print(f"        {rule_id} set aside ({rule['after']} has not made its sound)", flush=True)
                 continue
+            if (rule_id, form) in failed:
+                outcomes = diagnostics["writer_outcomes"]
+                outcomes["skipped_repeat"] = outcomes.get("skipped_repeat", 0) + 1
+                print(f"        {rule_id} set aside (already failed on {form})", flush=True)
+                continue
             written = write_rule(form, rule, ask, trace, diagnostics, system)
             if written is None:
+                failed.add((rule_id, form))
                 status = trace[-1].get("writer_status", "unknown")
                 print(f"        {rule_id} set aside (writer: {status})", flush=True)
                 continue
