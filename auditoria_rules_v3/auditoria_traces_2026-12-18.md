@@ -228,7 +228,31 @@ Esta rodada partiu da execução dev interrompida em `runs/agent/qwen8b_boost_v3
 - Pular uma regra que já falhou na mesma forma, e a quantidade vocálica latina por pycollatinus: propostas, mas sem aprovação.
 - Continuam pendentes: as duas datas de `ae_oe`, o âmbito de `labiales_impl`, a notação dos ditongos (D1-A), o tratamento genérico das 24 regras com contexto (D4) e a arquitetura autônoma.
 
+## Execução dev de 19/12 (código 8d438b4)
+
+Pasta `runs/agent/qwen8b_boost_v3_writer/20261219T033304791877Z_cc75a685`: 8 palavras × 3 repetições, 1.143 chamadas, cerca de 43 minutos.
+
+| Métrica | Valor |
+|---|---|
+| `finish=length` | 3 de 1.143 (0,3%); antes, 73 de 367 (20%) |
+| Chamadas por nó | latin 24, classificador 307, WRITER 812 |
+| Resultados do WRITER | aceitas 80, `no_change` 444 (55% das chamadas), `check_rejected` 265, recusas 18, `invalid_form` 5, `origin_missing` 3, `no_longer_applicable` 2 |
+| Classificador | 0 séculos perdidos, 3 respostas inválidas, 30 séculos reordenados por data |
+| Forma latina certa | 5,3 de 8 (4–6) |
+| Forma final certa | 0 de 8 nas três repetições |
+| Recall / precisão das regras | 0,03 / 0,09 |
+| Ordem / datas | 1,00 / 0,94 |
+
+- **O truncamento está resolvido.** O gargalo agora é o WRITER, que devolve a forma sem mudança em mais da metade das chamadas.
+- Exemplo: BONITATE parou em [bŏnĭtā́t] nas três repetições. Nenhuma regra vocálica conseguiu tirar as quantidades latinas da forma.
+- **Etapas erradas ainda aceitas:**
+  - `boulev_quant`, que só tem curinga: [púṅnōs] → [púṅnās], o ō virou ā;
+  - `retab_fin`: [pekk̮ā́tō] → [pekk̮ā́tōr], restaurou um r que nunca existiu (o -s caiu);
+- O nó latin escreveu [Rḗgĕm], com R uvular já no latim, numa das três repetições de REGEM.
+- Não há termo de comparação com a V2 nesta execução. Nada aqui permite dizer que a V3 supera a V2.
+
 ## Próximo passo
 
-1. A execução `python -m src.run configs/qwen8b_boost_v3_writer.json --split dev --repeats 3` com o código de 8d438b4 está na pasta nova `runs/agent/qwen8b_boost_v3_writer/20261219T033304791877Z_cc75a685`. As pastas antigas permanecem intactas.
+1. Decidir as pendências D-1 a D-8: pular regra que já falhou, quantidade latina, `ae_oe`, `labiales_impl`, notação dos ditongos, regras com contexto, arquitetura autônoma e formato da resposta do WRITER.
+2. O alvo prioritário é o `no_change` do WRITER (55%).
 2. Não afirmar que a V3 supera a V2 antes de comparar as duas no mesmo split.
