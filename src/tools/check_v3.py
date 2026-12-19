@@ -288,7 +288,30 @@ def _palat_ng_ei(units: list, index: int) -> bool:
             and following is not None and following.base in "ei")
 
 
+def _init_o_u(units: list, index: int) -> bool:
+    nuclei = _nuclei(units)
+    unit = units[index]
+    return (unit.base == "o" and not unit.has_acute and bool(nuclei) and index == nuclei[0]
+            and any(units[later].has_acute for later in nuclei[1:]))
+
+
+def _consonif(units: list, index: int) -> bool:
+    # The changed i, u or ü is the atonic member of a diphthong: a vowel stands next to it.
+    unit = units[index]
+    return (unit.base in "iu" and not unit.has_acute
+            and (_is_vowel(_before(units, index)) or _is_vowel(_after(units, index))))
+
+
+def _u_long_palat(units: list, index: int) -> bool:
+    # ū (or u from ū); latin ŭ had already become ọ (IVe-Ve s.).
+    unit = units[index]
+    return unit.base == "u" and unit.quantity != "short" and SEMI not in unit.other_diacritics
+
+
 _CONDITION_CHECKS = {
+    "init_o_u": _init_o_u,
+    "consonif": _consonif,
+    "u_long_palat": _u_long_palat,
     "hiatus_y_w": _hiatus_y_w,
     "y_init": _y_init,
     "palat_ng_ei": _palat_ng_ei,
