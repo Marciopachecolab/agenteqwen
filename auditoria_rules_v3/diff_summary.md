@@ -159,10 +159,10 @@ Regras alteradas: 110/113 (+35 novas)
 ## `diph_cond_e`
 - `change`
   - antes: `ę́ + y, l̮, n̮ > ę́ę > íę`
-  - depois: `ę́ > ę́ę̯ > íę̯`
+  - depois: `ę́ > ę́ę > íę`
 - `conditions`
   - antes: `ę ouvert tonique entravé par yod, l̮ ou n̮`
-  - depois: `ę ouvert tonique entravé par yod, l̮ ou n̮: + y tritongue íę̯ + i̯ > í (VIIe/IXe); + l̮/n̮ sans yod de transition, évolution romane régulière`
+  - depois: `ę ouvert tonique entravé par yod, l̮ ou n̮: + y tritongue íę + i̯ > í (VIIe/IXe); + l̮/n̮ sans yod de transition, évolution romane régulière`
 - `to_check`
   - antes: `idem pour ǫ (L p.48, non lu)`
   - depois: ``
@@ -344,12 +344,12 @@ Regras alteradas: 110/113 (+35 novas)
 ## `diph_fr_o`
 - `change`
   - antes: `ọ́ > ọ́ọ > ọ́u̯`
-  - depois: `ọ́ > ọ́u̯`
+  - depois: `ọ́ > ọ́u`
 
 ## `bartsch_1`
 - `change`
   - antes: `á > ẹ́ > íẹ`
-  - depois: `á > ẹ́ > íę̯`
+  - depois: `á > ẹ́ > íę`
 - `conditions`
   - antes: `a tonique libre précédé d'une consonne palatale: fermeture de á en ẹ́ sous l'influence de la palatale, puis diphtongaison en íẹ (Léonard retient cette explication; autre explication: á > áę > íaę > íẹ)`
   - depois: `a tonique libre précédé d'une consonne palatale (entravé: maintenu); réduction yẹ́ > ẹ́ XIIIe s. après l̦, n̦, š, ž ou par analogie`
@@ -364,7 +364,7 @@ Regras alteradas: 110/113 (+35 novas)
   - depois: ``
 - `example`
   - antes: `basiare: [bayz̮áre] > [bayz̮íẹre] (p.52)`
-  - depois: `basiare: [bayz̮áre] > [bayz̮íę̯re] (p.52)`
+  - depois: `basiare: [bayz̮áre] > [bayz̮íęre] (p.52)`
 
 ## `a_init_palat`
 - `change`
@@ -682,7 +682,7 @@ Regras alteradas: 110/113 (+35 novas)
 ## `diph_cond_o` (nouvelle règle)
 - `id`: `diph_cond_o`
 - `name`: `diphtongaison conditionnée`
-- `change`: `ǫ́ > ǫ́ǫ̯ > úǫ̯`
+- `change`: `ǫ́ > ǫ́ǫ > úǫ`
 - `conditions`: `ǫ ouvert tonique entravé par yod, l̮ ou n̮`
 - `date_start`: `350`
 - `date_end`: `399`

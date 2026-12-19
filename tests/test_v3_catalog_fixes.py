@@ -6,6 +6,20 @@ from src.tools import check_v3, rules_v3
 
 
 class CatalogFixTests(unittest.TestCase):
+    def test_diphthongs_follow_the_jury_notation_without_semivowel_mark(self):
+        # The jury writes íę, íẹ, ọ́u (Bartsch, conditioned diphthong); ̯ only on glides.
+        expected = {
+            "bartsch_1": "á > ẹ́ > íę",
+            "diph_cond_e": "ę́ > ę́ę > íę",
+            "diph_cond_o": "ǫ́ > ǫ́ǫ > úǫ",
+            "diph_fr_o": "ọ́ > ọ́u",
+        }
+        for rule_id, change in expected.items():
+            with self.subTest(rule=rule_id):
+                rule = rules_v3.BY_ID[rule_id]
+                self.assertEqual(rule["change"], change)
+                self.assertNotIn("̯", rule["example"])
+
     def test_kt_ps_change_is_restricted_to_kty(self):
         # ps > ss (Straka only) removed by the 2026-12-18 audit.
         self.assertEqual(rules_v3.BY_ID["kt_ps"]["change"], "kty > tty")

@@ -92,7 +92,7 @@ CORRECTIONS: dict[str, dict[str, str]] = {
         "change": "á > áę",
         "date_label": "VIe s. (diphtongaison supposée)",
     },
-    "diph_fr_o": {"change": "ọ́ > ọ́u̯"},
+    "diph_fr_o": {"change": "ọ́ > ọ́u"},  # notacao do juri (D-5): ọ́u, sem ̯
     "loi_position": {
         "date_end": "1799",
         "date_label": "XVIe²–XVIIe¹ (œ̣) ; XVIIIe s. (ẹ < á)",
@@ -113,12 +113,12 @@ CORRECTIONS: dict[str, dict[str, str]] = {
         "date_label": "XIIIe s. (populaire) – XVIIIe² (généralisé)",
     },
     "diph_cond_e": {
-        "change": "ę́ > ę́ę̯ > íę̯",
-        "conditions": "ę ouvert tonique entravé par yod, l̮ ou n̮: + y tritongue íę̯ + i̯ > í (VIIe/IXe); + l̮/n̮ sans yod de transition, évolution romane régulière",
+        "change": "ę́ > ę́ę > íę",  # notacao do juri (D-5): íę, sem ̯
+        "conditions": "ę ouvert tonique entravé par yod, l̮ ou n̮: + y tritongue íę + i̯ > í (VIIe/IXe); + l̮/n̮ sans yod de transition, évolution romane régulière",
         "to_check": "",
     },
     "bartsch_1": {
-        "change": "á > ẹ́ > íę̯",
+        "change": "á > ẹ́ > íę",  # notacao do juri (D-5): íę, sem ̯
         "conditions": "a tonique libre précédé d'une consonne palatale (entravé: maintenu); réduction yẹ́ > ẹ́ XIIIe s. après l̦, n̦, š, ž ou par analogie",
         "date_start": "450",
         "date_end": "499",
@@ -346,7 +346,7 @@ _AUDIT_2026_12_18: dict[str, dict[str, str]] = {
     # exemplos: um passo por regra, com acento, na notacao das formas
     "ae_oe": {"example": "caelum: [káelŭ] > [kę́lŭ]"},
     "palat_ky": {"example": "dulcia: [dúlkya] > [dúlt͜sa]"},
-    "bartsch_1": {"example": "basiare: [bayz̮áre] > [bayz̮íę̯re] (p.52)"},
+    "bartsch_1": {"example": "basiare: [bayz̮áre] > [bayz̮íęre] (p.52)"},
     "nasal_prefermeture": {"example": "manum: [máęnu] > [mái̯nu] (p.69)"},
     "monoph_ae": {"example": "laudare: [lǫδáęre] > [lǫδę̄́re] (p.24)"},
     "labiales_impl": {"example": "capus: [t͜šiéfs] > [t͜šiés] (p.179)"},
@@ -389,7 +389,7 @@ NEW_RULES: list[dict[str, str]] = [
     {
         "id": "diph_cond_o",
         "name": "diphtongaison conditionnée",
-        "change": "ǫ́ > ǫ́ǫ̯ > úǫ̯",
+        "change": "ǫ́ > ǫ́ǫ > úǫ",  # notacao do juri (D-5): úǫ, sem ̯
         "conditions": "ǫ ouvert tonique entravé par yod, l̮ ou n̮",
         "date_start": "350",
         "date_end": "399",
