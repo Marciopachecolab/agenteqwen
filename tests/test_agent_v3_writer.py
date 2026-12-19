@@ -101,6 +101,15 @@ class AgentTests(unittest.TestCase):
         self.assertEqual(result["diagnostics"]["classifier_invalid_responses"], 2)
         self.assertEqual(result["diagnostics"]["classifier_failed_periods"], ["Ier s."])
 
+    def test_classifier_reasons_and_latin_justification_are_bounded(self):
+        import src.agent_steps as steps
+
+        reason = agent._classify_schema(["syncope_pen"])["properties"]["rules"]["items"]["properties"]["reason"]
+        self.assertGreater(reason["maxLength"], 0)
+        justification = agent.LATIN_SCHEMA_V3["properties"]["accent_justification"]
+        self.assertGreater(justification["maxLength"], 0)
+        self.assertNotIn("maxLength", steps.LATIN_SCHEMA["properties"]["accent_justification"])
+
     def test_writer_flow_uses_no_unreviewed_examples_or_condition_gates(self):
         prompts = []
 

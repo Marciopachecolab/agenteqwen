@@ -41,7 +41,7 @@ EXAMPLES = [
 ]
 
 WRITER = """Ton seul rôle : décider si UNE règle s'applique, puis écrire la forme entière du mot.
-Réponds seulement en JSON avec trois champs : possible (booléen), new_form (texte), explanation (texte).
+Réponds seulement en JSON avec trois champs : possible (booléen), new_form (texte), explanation (une phrase courte).
 Si la règle s'applique, possible=true et new_form est le mot entier entre crochets, modifié selon la règle.
 Recopie les autres sons et leurs signes. Garde exactement un accent tonique ; ne le déplace que si la règle l'exige.
 Si la règle ne s'applique pas ou si tu ne peux pas déterminer une transformation justifiée, réponds
@@ -58,12 +58,14 @@ Exemples artificiels : les conditions sont supposées satisfaites.
 Exemple de réponse : {"possible":true,"new_form":"[kópta]","explanation":"voyelle atone supprimée"}
 Si une réponse est refusée, relis le problème et corrige-la, ou signale que tu ne peux pas l'appliquer."""
 
+# The model fills fields in this order: the form comes before a bounded explanation,
+# otherwise a rambling explanation used up num_predict before new_form was written.
 WRITE_SCHEMA = {
     "type": "object",
     "properties": {
-        "explanation": {"type": "string"},
         "possible": {"type": "boolean"},
         "new_form": {"type": "string"},
+        "explanation": {"type": "string", "maxLength": 200},
     },
     "required": ["explanation", "possible", "new_form"],
     "additionalProperties": False,
@@ -189,10 +191,10 @@ def write_rule(
         record(status)
         print(f"        writer {status} ({attempt}/{WRITER_TRIES}): {feedback}", flush=True)
         if attempt < WRITER_TRIES:
-            messages.extend([
-                {"role": "assistant", "content": content},
-                {"role": "user", "content": feedback},
-            ])
+            # A truncated answer sent back is reproduced verbatim: send only the feedback.
+            if status != "invalid_json":
+                messages.append({"role": "assistant", "content": content})
+            messages.append({"role": "user", "content": feedback})
 
     outcomes["exhausted"] = outcomes.get("exhausted", 0) + 1
     return None

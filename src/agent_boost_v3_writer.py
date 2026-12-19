@@ -27,6 +27,15 @@ Les règles ne notent pas toujours la longueur : « á » dans une règle désig
 
 MAX_CLASSIFY_RETRY = 2
 
+# Bounded copy: an unbounded justification can use up num_predict (shared schema untouched).
+LATIN_SCHEMA_V3 = {
+    **LATIN_SCHEMA,
+    "properties": {
+        "latin_form": {"type": "string"},
+        "accent_justification": {"type": "string", "maxLength": 200},
+    },
+}
+
 
 def _messages_to_prompt(messages: list) -> str:
     """Flatten the messages for Ollama's raw generate endpoint."""
@@ -57,7 +66,7 @@ def _classify_schema(ids: list) -> dict:
                     "type": "object",
                     "properties": {
                         "rule_id": {"type": "string", "enum": ids},
-                        "reason": {"type": "string"},
+                        "reason": {"type": "string", "maxLength": 120},
                     },
                     "required": ["rule_id", "reason"],
                     "additionalProperties": False,
@@ -209,7 +218,7 @@ def solve(
         f"{json.dumps(analyses, ensure_ascii=False)}\n\n"
         "Choisis la bonne analyse et donne la forme latine en Bourciez, entre crochets, "
         "avec l'accent tonique (latin_form), et justifie l'accent (accent_justification).",
-        LATIN_SCHEMA,
+        LATIN_SCHEMA_V3,
     )
     if not latin or not latin.get("latin_form"):
         latin = {

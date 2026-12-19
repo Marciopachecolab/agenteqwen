@@ -99,6 +99,22 @@ class WriterTests(unittest.TestCase):
         self.assertEqual(self.diagnostics["writer_outcomes"]["invalid_json"], 1)
         self.assertEqual(self.trace[0]["writer_status"], "invalid_json")
 
+    def test_schema_asks_for_the_form_before_the_explanation(self):
+        # The model writes fields in schema order: an unbounded explanation first
+        # used up num_predict before new_form was ever written.
+        self.assertEqual(list(writer.WRITE_SCHEMA["properties"]), ["possible", "new_form", "explanation"])
+
+    def test_explanation_length_is_bounded(self):
+        self.assertGreater(writer.WRITE_SCHEMA["properties"]["explanation"]["maxLength"], 0)
+        self.assertIn("phrase courte", writer.WRITER)
+
+    def test_truncated_answer_is_not_sent_back_to_the_model(self):
+        truncated = '{"possible": true, "new_form": "[ába'
+        self.write([truncated, self.answer(True, "[ábata]")])
+        retry = json.dumps(self.messages[1], ensure_ascii=False)
+        self.assertNotIn(json.dumps(truncated, ensure_ascii=False)[1:-1], retry)
+        self.assertIn("JSON", self.messages[1][-1]["content"])
+
     def test_invalid_field_types_do_not_crash(self):
         bad = json.dumps({"possible": "true", "new_form": 4, "explanation": None})
         result = self.write([bad, self.answer(True, "[ábata]")])
