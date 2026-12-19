@@ -348,7 +348,16 @@ def _amuis_m_final(units: list, index: int) -> bool:
     return units[index].base == "m" and index == len(units) - 1 and len(_nuclei(units)) >= 2
 
 
+def _labiales_impl(units: list, index: int) -> bool:
+    # L §2.2.3: p, b, v (and the f they become) before s or t; m before any consonant.
+    unit, following = units[index], _after(units, index)
+    if following is None or _is_vowel(following):
+        return False
+    return unit.base in "pbvf" and following.base in "st" or unit.base == "m"
+
+
 _CONDITION_CHECKS = {
+    "labiales_impl": _labiales_impl,
     "loi_position": _loi_position,
     "boulev_quant": _boulev_quant,
     "velar_l": _velar_l,

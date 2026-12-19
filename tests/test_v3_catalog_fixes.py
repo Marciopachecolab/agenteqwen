@@ -31,6 +31,20 @@ class CatalogFixTests(unittest.TestCase):
             self.assertIn("L p.10", rule["source"])
             self.assertEqual(rule["to_check"], "")
 
+    def test_implosive_labials_fall_only_before_s_or_t(self):
+        # L §2.2.3 (p.179): p, b, v + s/t > f > Ø (~IXe s.); m + C > n, which stays.
+        rule = rules_v3.BY_ID["labiales_impl"]
+        self.assertEqual(rule["change"], "p, b, v + s, t > f > Ø ; m + C > n")
+        accepted = [("[nẹ́fs]", "[nẹ́s]"), ("[dẹ́bt]", "[dẹ́ft]"), ("[kómte]", "[kónte]")]
+        refused = [("[téfra]", "[téra]"), ("[kápla]", "[káfla]")]
+        for before, after in accepted:
+            with self.subTest(before=before):
+                result = check_v3.check_step(before, after, "labiales_impl")
+                self.assertTrue(result["ok"], result["problems"])
+        for before, after in refused:
+            with self.subTest(before=before):
+                self.assertFalse(check_v3.check_step(before, after, "labiales_impl")["ok"])
+
     def test_kt_ps_change_is_restricted_to_kty(self):
         # ps > ss (Straka only) removed by the 2026-12-18 audit.
         self.assertEqual(rules_v3.BY_ID["kt_ps"]["change"], "kty > tty")

@@ -601,6 +601,12 @@ _AUDIT_2026_12_19: dict[str, dict[str, str]] = {
         "source": "L p.10",
         "to_check": "",
     },
+    # D-4: L §2.2.3 (p.179) so da as labiais antes de s ou t; m + C > n permanece.
+    "labiales_impl": {
+        "change": "p, b, v + s, t > f > Ø ; m + C > n",
+        "conditions": "labiale implosive devant s ou t (p, b, v > f > Ø vers le IXe s.); m devant consonne se dentalise en n et reste",
+        "to_check": "",
+    },
 }
 for _id, _fields in _AUDIT_2026_12_19.items():
     CORRECTIONS.setdefault(_id, {}).update(_fields)

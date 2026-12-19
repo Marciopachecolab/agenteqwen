@@ -481,9 +481,18 @@ Regras alteradas: 111/113 (+36 novas)
   - depois: `VIIe s. (yod voyelle) ; IXe s. (yod consonne)`
 
 ## `labiales_impl`
+- `change`
+  - antes: `p, b, v + C > f > Ø ; m + C > n`
+  - depois: `p, b, v + s, t > f > Ø ; m + C > n`
+- `conditions`
+  - antes: `labiale implosive (surtout devant s ou t)`
+  - depois: `labiale implosive devant s ou t (p, b, v > f > Ø vers le IXe s.); m devant consonne se dentalise en n et reste`
 - `example`
   - antes: `capus: [kápos] > [t͜šiéfs] > [t͜šiés]`
   - depois: `capus: [t͜šiéfs] > [t͜šiés] (p.179)`
+- `to_check`
+  - antes: `exemple simplifié`
+  - depois: ``
 
 ## `nasal_diph_2`
 - `change`

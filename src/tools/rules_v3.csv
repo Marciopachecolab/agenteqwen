@@ -73,7 +73,7 @@ assourd,assourdissement,b > p ; d > t ; g > k ; δ > θ ; v > f ; z > s,consonne
 epenth_t,consonne épenthétique,ns > nts ; n̮s > n̮ts,n/m + s final après apocope (m > n d'abord),600,699,VIIe s.,amuis_fin,,none,L p.137,
 groupe_3c,simplification du groupe consonantique,CCC > CC ; ttš > tš,"groupe de trois consonnes (la médiane s'efface), sauf groupes avec s; géminée devant affriquée",600,699,VIIe s.,,,none,L p.179,
 coalesc_y,diphtongue par coalescence,V + y > V i̯,"yod vocalisé en i̯ devant consonne, en finale ou devant voyelle (tritongues íę̯ + i̯, úǫ̯ + i̯ inclus); date selon l'origine du yod",600,899,VIIe s. (yod voyelle) ; IXe s. (yod consonne),gemin,negare: [nẹyíẹr] > [nẹi̯íẹr] (p.57),leonard,"L p.55, p.165",
-labiales_impl,amuïssement,"p, b, v + C > f > Ø ; m + C > n",labiale implosive (surtout devant s ou t),800,899,IXe s.,,capus: [t͜šiéfs] > [t͜šiés] (p.179),leonard,L p.179,exemple simplifié
+labiales_impl,amuïssement,"p, b, v + s, t > f > Ø ; m + C > n","labiale implosive devant s ou t (p, b, v > f > Ø vers le IXe s.); m devant consonne se dentalise en n et reste",800,899,IXe s.,,capus: [t͜šiéfs] > [t͜šiés] (p.179),leonard,L p.179,
 t_final_apres_V,amuïssement de la consonne finale,t > Ø ; θ > Ø,t (ou θ) final après voyelle,800,1099,entre le IXe et le XIe s.,,,none,L p.115,
 nasal_diph_2,nasalisation,V i̯ > V ĩ,"second élément d'une diphtongue devant m, n ou n̦ (Xe s.)",900,999,Xe s.,nasal_prefermeture,,none,L p.69,
 nasal_a,nasalisation,a + n/m > ã,a devant consonne nasale (entravé: début XIe s.; libre: XIe s.),1000,1099,XIe s.,,animam: [ámme̥] > [ã́mme̥] (p.71),leonard,L p.71,
