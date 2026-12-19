@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-12-19T00:59:24+00:00",
+  "split": "dev",
+  "config": {
+    "name": "qwen8b_boost_v3_writer",
+    "change": "V3 isolada com rules_v3.csv; sem filtros não verificados ou few-shot do júri.",
+    "output": "agent",
+    "provider": "ollama",
+    "model": "qwen3-vl:8b",
+    "prompt": "v4",
+    "agent": "boost_v3_writer",
+    "filter_rules": false,
+    "jury_k": 0,
+    "best_of_n": 1,
+    "turn_sleep": 0.3,
+    "convert_ipa": true,
+    "extra": {
+      "num_predict": 512,
+      "num_ctx": 3072,
+      "temperature": 0.3
+    }
+  },
+  "config_sha256": "06697d5f613dfb5b29518b7bed52d67246431f308fbfe5cb04982e8d95fa366d",
+  "rules_source": "src/tools/rules_v3.csv",
+  "rules_sha256": "11c39d95f16c5d93fd9df0c8577126e0aec725467a59d193b1dedf170075ad30",
+  "code_sha256": {
+    "src/run.py": "ec7db2a1e5d5c18054a4b2dbf8dae18b35ba708c88cfeb80e81fa6e964beca03",
+    "src/agent_boost_v3_writer.py": "30e2546f981236e7d0ef5d414646f4255850255c53be8a05bbdd76cc5d910de6",
+    "src/writer_experimental.py": "a447254e03f7804656fbf5507c5415e0a459d3b31ff6a04accfa7240f1f3682d",
+    "src/evaluation_v3.py": "90be1ca99924963a66a748596a1f21146301f2a3ac0dd470bc5d1b205e11ffc3",
+    "src/tools/check_v3.py": "d16ce22ee0e39bdea0eb6651a6072f13694283719128a8ee3b04e24fc9b1ecc9",
+    "src/tools/rules_v3.py": "8c41d9b8b4778cad2bcdccce0f6a20f80eea2ef43c7c6cd965f4b3a65c8ac288",
+    "src/tools/check.py": "be482c413661e1e9c00aa4433fc05ba8982a101503bf1f68c3ff5ebf9eaf46c2",
+    "src/tools/facts.py": "f6f782ff5d9d203a4d5186fdfb4e4e5e63a912c235cc45454fa0fc252a09fd05"
+  }
+}

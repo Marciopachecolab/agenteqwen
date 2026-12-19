@@ -82,10 +82,40 @@ class V3ValidationTests(unittest.TestCase):
         self.assertFalse(result["ok"])
 
     def test_unknown_conditions_do_not_block_a_possible_step(self):
-        result = check_v3.check_step("[kópĭta]", "[kópta]", "syncope_pen")
+        result = check_v3.check_step("[mę́yyŭ]", "[míęyyŭ]", "diph_cond_e")
         self.assertTrue(result["ok"])
         self.assertEqual(result["condition_status"], "unknown")
         self.assertTrue(result["warnings"])
+
+    def test_position_conditions_block_certainly_wrong_changes(self):
+        cases = [
+            ("syncope_pen", "[kópĭta]", "[kópĭt]"),      # the final vowel is not penultimate
+            ("syncope_pen", "[kópĭta]", "[kóĭta]"),       # a consonant is not a syncopated vowel
+            ("syncope_pret", "[bŏnĭtā́tĕ]", "[bŏnĭtā́t]"),  # the final vowel is not pretonic
+            ("amuis_fin", "[ánma]", "[ánm]"),              # final a is kept
+            ("palat_ka", "[ámika]", "[ámik̮a]"),            # k intervocalic, not strong
+            ("nasal_a", "[ákra]", "[ã́kra]"),              # a is not before a nasal
+        ]
+        for rule_id, before, after in cases:
+            with self.subTest(rule=rule_id):
+                result = check_v3.check_step(before, after, rule_id)
+                self.assertFalse(result["ok"], result["problems"])
+                self.assertEqual(result["condition_status"], "violated")
+
+    def test_position_conditions_accept_certainly_valid_changes(self):
+        cases = [
+            ("sonorisation", "[ápata]", "[ábata]"),
+            ("syncope_pen", "[kópĭta]", "[kópta]"),
+            ("syncope_pret", "[bŏnĭtā́tĕ]", "[bŏntā́tĕ]"),
+            ("amuis_fin", "[ọnọ́ure]", "[ọnọ́ur]"),
+            ("palat_ka", "[kánta]", "[k̮ánta]"),
+            ("nasal_a", "[ánima]", "[ã́nima]"),
+        ]
+        for rule_id, before, after in cases:
+            with self.subTest(rule=rule_id):
+                result = check_v3.check_step(before, after, rule_id)
+                self.assertTrue(result["ok"], result["problems"])
+                self.assertEqual(result["condition_status"], "ok")
 
     def test_legitimate_insertions_and_deletions_remain_possible(self):
         examples = [

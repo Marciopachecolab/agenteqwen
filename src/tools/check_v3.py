@@ -10,9 +10,10 @@ from .check import (
     describe_place,
     diff_units,
 )
+import difflib
 import re
 
-from .check import VOWEL_BASES
+from .check import VOWEL_BASES, _show
 from .rule_filter import QUALIFIERS, SEMI, _patterns
 from .rules_v3 import BY_ID
 
@@ -100,6 +101,92 @@ def check_rule(rule_id: str, removed: list, added: list) -> str:
     )
 
 
+def _indexed_places(before: list, after: list) -> list[tuple[int, int]]:
+    """Start and stop indices in `before` of each changed place."""
+    matcher = difflib.SequenceMatcher(
+        a=[_show(unit) for unit in before], b=[_show(unit) for unit in after], autojunk=False
+    )
+    return [(first, stop) for op, first, stop, _, _ in matcher.get_opcodes() if op != "equal"]
+
+
+def _nuclei(units: list) -> list[int]:
+    return [index for index, unit in enumerate(units) if unit.base in VOWEL_BASES]
+
+
+def _before(units: list, index: int):
+    return units[index - 1] if index > 0 else None
+
+
+def _after(units: list, index: int):
+    return units[index + 1] if index + 1 < len(units) else None
+
+
+def _sonorisation(units: list, index: int) -> bool:
+    previous, following = _before(units, index), _after(units, index)
+    if previous is None:
+        return False
+    if previous.base in VOWEL_BASES and following is not None:
+        if following.base in VOWEL_BASES:
+            return True
+        after_r = _after(units, index + 1)
+        if following.base == "r" and after_r is not None and after_r.base in VOWEL_BASES:
+            return True
+    return previous.base == "y"  # affriquée après yod de transition
+
+
+def _syncope_pen(units: list, index: int) -> bool:
+    nuclei = _nuclei(units)
+    return (len(nuclei) >= 3 and units[index].base in VOWEL_BASES
+            and not units[index].has_acute and index == nuclei[-2])
+
+
+def _syncope_pret(units: list, index: int) -> bool:
+    nuclei = _nuclei(units)
+    tonic = [position for position in nuclei if units[position].has_acute]
+    if not tonic or units[index].base not in VOWEL_BASES or units[index].has_acute:
+        return False
+    return index in nuclei and nuclei.index(index) >= 1 and index < tonic[0]
+
+
+def _amuis_fin(units: list, index: int) -> bool:
+    nuclei = _nuclei(units)
+    return (bool(nuclei) and index == nuclei[-1] and units[index].base in VOWEL_BASES
+            and units[index].base != "a")
+
+
+def _palat_ka(units: list, index: int) -> bool:
+    if units[index].base != "k":
+        return False
+    following, previous = _after(units, index), _before(units, index)
+    if following is None or following.base != "a":
+        return False
+    return previous is None or previous.base not in VOWEL_BASES
+
+
+def _nasal_a(units: list, index: int) -> bool:
+    following = _after(units, index)
+    return (units[index].base == "a" and following is not None
+            and following.base in ("n", "m"))
+
+
+_CONDITION_CHECKS = {
+    "sonorisation": _sonorisation,
+    "syncope_pen": _syncope_pen,
+    "syncope_pret": _syncope_pret,
+    "amuis_fin": _amuis_fin,
+    "palat_ka": _palat_ka,
+    "nasal_a": _nasal_a,
+}
+
+
+def _target_ok(rule_id: str, units: list, start: int, stop: int) -> bool | None:
+    """True/False when the changed sound's position is certain, None when not judged."""
+    checker = _CONDITION_CHECKS.get(rule_id)
+    if checker is None or start == stop:
+        return None
+    return True if any(checker(units, index) for index in range(start, stop)) else False
+
+
 def check_step(previous_form: str, new_form: str, rule_id: str = "") -> dict:
     """Check notation and a single change using rules_v3.csv."""
     problems = check_notation(new_form)
@@ -125,18 +212,16 @@ def check_step(previous_form: str, new_form: str, rule_id: str = "") -> dict:
                 where = "; ".join(describe_place(removed, added))
                 problems.append(problem if len(places) == 1 else f"change {number} ({where}): {problem}")
     condition_status = "unknown"
-    initial_sonorisation = {"p": "b", "t": "d", "k": "g", "f": "β", "s": "z"}
-    if (
-        rule_id == "sonorisation"
-        and before and after
-        and len(before) == len(after)
-        and before[0].base in initial_sonorisation
-        and after[0].base == initial_sonorisation[before[0].base]
-        and before[1:] == after[1:]
-    ):
-        condition_status = "violated"
-        problems.append("rule sonorisation cannot voice a word-initial consonant")
-    elif rule_id:
+    if rule_id and places:
+        statuses = [_target_ok(rule_id, before, start, stop) for start, stop in _indexed_places(before, after)]
+        if any(status is False for status in statuses):
+            condition_status = "violated"
+            problems.append(
+                f"rule {rule_id} cannot apply to the changed sound in this position"
+            )
+        elif any(status is True for status in statuses):
+            condition_status = "ok"
+    if rule_id and condition_status == "unknown":
         warnings.append("phonological conditions have not been independently verified")
     return {
         "ok": not problems,
