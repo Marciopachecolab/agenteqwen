@@ -6,7 +6,9 @@ filters are certain ones: sound presence and the validator's own position checks
 """
 
 import json
+import re
 import time
+import unicodedata
 from typing import Any
 
 from .agent_steps import LATIN_SCHEMA, _year, brackets, century_label
@@ -87,6 +89,26 @@ def _json(text: str) -> dict | None:
     except (json.JSONDecodeError, TypeError):
         return None
     return answer if isinstance(answer, dict) else None
+
+
+# Léonard ch. 1 transcription: n before k, g is the velar [ṅ]; consonantal u after k, g
+# is w (QUATTUOR [kwáttuor], LINGUA [líṅgwa]). latin_form writes nk and ku̯ instead.
+_LATIN_FIXES = (
+    ("n > ṅ", re.compile(r"n(?=[kg])"), "n\u0307"),
+    ("ku̯ > kw", re.compile("ku\u032f"), "kw"),
+    ("gu̯ > gw", re.compile("gu\u032f"), "gw"),
+)
+
+
+def normalize_latin(form: str) -> tuple[str, list[str]]:
+    """Apply the chapter-1 transcription rules; return the form and the fixes applied."""
+    text = unicodedata.normalize("NFD", form)
+    applied = []
+    for name, pattern, replacement in _LATIN_FIXES:
+        text, count = pattern.subn(replacement, text)
+        if count:
+            applied.append(name)
+    return unicodedata.normalize("NFC", text), applied
 
 
 def applicable(rule_id: str, form: str) -> bool:
@@ -236,7 +258,9 @@ def solve(
             "latin_form": analyses[0]["latin_form"] if analyses else f"[{etymon}]",
             "accent_justification": "",
         }
-    form = latin["latin_form"] = brackets(latin["latin_form"])
+    form, fixes = normalize_latin(brackets(latin["latin_form"]))
+    latin["latin_form"] = form
+    diagnostics["latin_normalized"] = fixes
     print(f"    Latin form: {form}", flush=True)
     steps: list[dict[str, Any]] = []
     used: set[str] = set()

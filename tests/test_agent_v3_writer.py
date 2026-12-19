@@ -204,6 +204,43 @@ class AgentTests(unittest.TestCase):
         self.assertEqual(enum, ["syncope_pen"])
         self.assertEqual(result["diagnostics"]["rule_filters"], "sound_presence+position")
 
+    def test_latin_form_follows_the_transcription_rules_of_chapter_1(self):
+        # Léonard ch. 1: n before k, g is [ṅ]; qu, gu (consonantal u) are kw, gw.
+        cases = [
+            ("[sánktu]", "[sáṅktu]", ["n > ṅ"]),
+            ("[língu̯a]", "[líṅgwa]", ["n > ṅ", "gu̯ > gw"]),
+            ("[ku̯átro]", "[kwátro]", ["ku̯ > kw"]),
+            ("[kantā́rĕ]", "[kantā́rĕ]", []),
+            ("[pún̮ẹt]", "[pún̮ẹt]", []),
+        ]
+        for before, after, changes in cases:
+            with self.subTest(form=before):
+                self.assertEqual(agent.normalize_latin(before), (after, changes))
+
+    def test_latin_normalisation_is_recorded(self):
+        def fake_call(*args, **kwargs):
+            required = kwargs["schema"]["required"]
+            if "latin_form" in required:
+                answer = {"latin_form": "[sánktu]", "accent_justification": "accent"}
+            else:
+                answer = {"rules": []}
+            return {"content": json.dumps(answer, ensure_ascii=False), "reasoning": None,
+                    "finish_reason": "stop", "usage": {}}
+
+        with (
+            patch.object(agent, "latin_form", return_value=[]),
+            patch.object(agent, "centuries", return_value=[(0, 99)]),
+            patch.object(agent, "rules_for", return_value=[
+                {"id": "kg_preconson", "change": "kt > yt", "conditions": "k implosif", "date": "IIIe s."}]),
+            patch.object(agent, "_call_raw_with_retry", side_effect=fake_call),
+        ):
+            result = agent.solve(
+                [{"role": "system", "content": "test"}], "qwen3-vl:8b",
+                "http://localhost:11434", "", False, {"num_ctx": 3072}, "synthetic > synthetic",
+            )
+        self.assertEqual(result["prediction"]["latin_form"], "[sáṅktu]")
+        self.assertEqual(result["diagnostics"]["latin_normalized"], ["n > ṅ"])
+
     def test_position_filter_drops_rules_whose_position_cannot_be_met(self):
         schemas = []
 
