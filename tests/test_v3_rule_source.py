@@ -38,6 +38,15 @@ class V3RuleSourceTests(unittest.TestCase):
             hashlib.sha256((ROOT / "src" / "tools" / "rules_v3.csv").read_bytes()).hexdigest(),
         )
 
+    def test_sourceless_rules_are_kept_but_never_offered(self):
+        retired = {"lw_rw", "gm", "g_velaire_amuis", "finale_proparox"}
+        self.assertEqual(rules_v3.RETIRED, frozenset(retired))
+        self.assertLessEqual(retired, set(rules_v3.BY_ID), "retired rules must not be deleted")
+        offered = {rule["id"] for start, end in rules_v3.centuries()
+                   for rule in rules_v3.rules_for(start, end, set())}
+        self.assertFalse(retired & offered)
+        self.assertIn("sonorisation", offered)
+
     def test_every_classifier_pool_matches_v3_catalog(self):
         expected = v3_rules()
         for start, end in agent.centuries():

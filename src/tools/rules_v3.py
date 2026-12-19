@@ -14,6 +14,10 @@ BY_ID = {rule["id"]: rule for rule in RULES}
 if not RULES or len(BY_ID) != len(RULES) or "" in BY_ID:
     raise ValueError(f"Invalid or duplicate rule IDs in {PATH}")
 
+# No Léonard source: kept in the catalog for review, never offered to the model.
+# Source a page in Straka before reactivating one.
+RETIRED = frozenset({"lw_rw", "gm", "g_velaire_amuis", "finale_proparox"})
+
 
 def _year(value: str) -> int | None:
     """Parse a rule year, preserving missing dates as unknown."""
@@ -43,7 +47,7 @@ def rules_for(start: int, end: int, used: set[str]) -> list[dict[str, str]]:
     found = []
     for rule in RULES:
         first, last = _year(rule["date_start"]), _year(rule["date_end"])
-        if rule["id"] not in used and first is not None and last is not None:
+        if rule["id"] not in used and rule["id"] not in RETIRED and first is not None and last is not None:
             if first <= end and last >= start:
                 found.append(rule)
     found.sort(key=lambda rule: int(rule["date_start"]))
