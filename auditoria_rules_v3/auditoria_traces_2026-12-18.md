@@ -251,8 +251,60 @@ Pasta `runs/agent/qwen8b_boost_v3_writer/20261219T033304791877Z_cc75a685`: 8 pal
 - O nó latin escreveu [Rḗgĕm], com R uvular já no latim, numa das três repetições de REGEM.
 - Não há termo de comparação com a V2 nesta execução. Nada aqui permite dizer que a V3 supera a V2.
 
+## Decisões D-1 a D-8 e execução dev de 19–20/12
+
+### Decisões e commits
+
+| Item | Decisão | Commit |
+|---|---|---|
+| P1: regras oferecidas onde a posição não existe (100 de 278 `no_change` eram regras impossíveis) | verificar a posição de `loi_position`, `boulev_quant`, `velar_l`, `r_final`, `t_final_apres_C`, `amuis_m_final` | 896fbe2 |
+| D-1: 65 repetições de (regra, forma) que já falhou, 130 chamadas, 0 sucessos | pular e registrar (`skipped_repeat`) | 800df3b |
+| D-5: notação dos ditongos | alinhar ao gabarito: sem `̯` no 2º elemento em `bartsch_1`, `diph_cond_e`, `diph_cond_o`, `diph_fr_o` | 95c0a93 |
+| D-3: `ae_oe` | duas regras: `ae_oe` (oe e ae caso 1 > ẹ, Ier s.) e `ae_ouv` (ae > ę, IIe s.), L p.10 | bce9b8d |
+| D-4: `labiales_impl` | estrito: p, b, v + s, t > f > Ø; m + C > n | 8509e39 |
+| D-2: quantidade por posição tomada como quantidade da vogal (NIGRUM, GENTEM) | corrigir só na V3 (`src/tools/latin_v3.py`); nenhuma palavra de dev muda | cfddc9d |
+| D-8: o WRITER copiava a forma (444 de 812 chamadas) | edições por posição `{son, ancien, nouveau}`; o código monta a forma | 11244f0 |
+| D-7 e D-6 | pipeline fixo mantido, V4 depois; verificações por regra mantidas | b15cb33 (ADR 0001) |
+| Sonda pós-D-8: o modelo tirava o acento da tônica em `nouveau` (12 de 27 rejeições) | se a forma montada ficar sem tônica, o acento volta à 1ª vogal do `nouveau` | c7d3026 |
+| docx | não usado | — |
+
+Sondas fora de dev/test (nigrum, murum, tela, script avulso): `no_change` caiu de 55% para 8% das chamadas do WRITER com D-8; depois de c7d3026, as etapas aceitas subiram de 12 para 29. Prompt máximo: 1.080 tokens (+512 ≤ 3.072).
+
+### Antes e depois (dev, 8 palavras × 3 repetições, mesmas métricas)
+
+Antes: `20261219T033304791877Z_cc75a685` (código 8d438b4). Depois: `20261219T065632143102Z_1712db49` (código c7d3026). A 3ª repetição terminou só às 00:04 de 20/12: a máquina ficou suspensa no meio, então o tempo dela não vale como medida.
+
+| Métrica | Antes | Depois |
+|---|---|---|
+| Chamadas | 1.143 | 920 |
+| `finish=length` | 3 | 1 |
+| Chamadas do WRITER | 812 | 575 |
+| Etapas aceitas | 80 | 306 |
+| `no_change` | 444 (55%) | 30 (5%) |
+| `check_rejected` | 265 | 229 |
+| Recusas do WRITER (certas / total) | 13 / 18 | 8 / 8 |
+| Repetições de (regra, forma) que já falhou | 65 (130 chamadas) | 0 (26 puladas) |
+| Forma latina certa | 5,3 / 8 | 5,3 / 8 |
+| Forma final certa | 0 / 8 | 0 / 8 |
+| Recall / precisão das regras | 0,03 / 0,09 | 0,05 / 0,05 |
+| Ordem / datas | 1,00 / 0,94 | 1,00 / 0,97 |
+| Média do score por palavra | 0,0678 (0,055–0,093) | 0,0702 (0,053–0,098) |
+
+- **O WRITER deixou de ser o gargalo.** Ele escreve a mudança pedida, e as recusas ficaram todas certas.
+- **O score não mudou.** A diferença (0,0024) está dentro da variação entre repetições. A precisão caiu porque agora passam mais etapas, e a maioria não está no gabarito.
+- **O gargalo agora é o validador e a escolha das regras.** Brechas medidas em 1712db49:
+  - regra de vogal átona aceita mudando a tônica: 11 etapas (`init_centr` 9, `affaib_fin` 1, `init_fermeture` 1), o que produz `é̥`, um e central tônico impossível; em cc75a685 eram 0;
+  - ditongos com vogal inserida a mais aceitos (`ę́ę`, `ęę`): 14 formas;
+  - regras com contexto: das 26 etapas aceitas, pelo menos 2 estão erradas (`denasal` [kẹ̃́ẹ̃nd] → [kẹ̃ẹ́nd], que move o acento; `epenthese` [kẹ́nrę] → [kẹ́nndrę], que duplica o n). Conforme o ADR 0001, D-6 fica reaberta;
+  - das 38 etapas aceitas graças a c7d3026, 22 são `boulev_voc_*` na direção certa; só 1 pôs o acento num e̥ (`affaib_fin`).
+- Sondas (fora de dev): `nasal_diph_*` aceita sem consoante nasal depois da vogal, `g_ou_amuis` em `gr`, `hiatus_e` sem hiato e `ě` (caron) aceito pela notação.
+- Novas falhas mais frequentes do WRITER: `bascule` (30 rejeições, só diacrítico) e `retab_fin` (29 inserções erradas).
+- Não há comparação com a V2. Nada aqui permite dizer que a V3 supera a V2.
+
 ## Próximo passo
 
-1. Decidir as pendências D-1 a D-8: pular regra que já falhou, quantidade latina, `ae_oe`, `labiales_impl`, notação dos ditongos, regras com contexto, arquitetura autônoma e formato da resposta do WRITER.
-2. O alvo prioritário é o `no_change` do WRITER (55%).
-2. Não afirmar que a V3 supera a V2 antes de comparar as duas no mesmo split.
+1. Fechar as brechas do validador acima, bloqueando só violações certas: regra átona na tônica, e central tônico, vogal inserida a mais nos ditongos, nasalização sem consoante nasal, `ě` na notação.
+2. Reabrir D-6 com os dois casos medidos.
+3. Pendências de notação: `ou_eu`, `o_l_u`, `au_u_coalesc`, `trit_ie_i`, `trit_uo_i`, `trit_ie_u` ainda escrevem `̯`.
+4. Hipóteses registradas: a redação da condição de `syncope_pen`; os filtros de `init_centr` e `init_fermeture` casam com `ē`.
+5. Comparar V3 e V2 no mesmo split antes de qualquer afirmação; o split test continua reservado.
