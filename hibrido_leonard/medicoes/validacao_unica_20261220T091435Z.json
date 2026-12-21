@@ -1,0 +1,40 @@
+{
+ "motor": "qwen14/projeto_093a6d8/src/rule_engine.py (Loop 6, sem alteração)",
+ "latim": "fichas/latim.json, forma_motor",
+ "comparacao": "forma final, avaliacao.igual_final",
+ "selo_congelamento_sha256": "fdbb58a476822e3c2210f74b0c773240b6c41d577519e16b46978bab51fe5615",
+ "quando": "2026-12-20T09:14:35.525552+00:00",
+ "erros_do_motor": 0,
+ "totais": {
+  "geral": {
+   "medidas": 64,
+   "acertos": 4,
+   "taxa": 0.062
+  },
+  "limpas": {
+   "medidas": 22,
+   "acertos": 1,
+   "taxa": 0.045
+  },
+  "contaminadas": {
+   "medidas": 40,
+   "acertos": 3,
+   "taxa": 0.075
+  },
+  "refeitas": {
+   "medidas": 4,
+   "acertos": 0,
+   "taxa": 0.0
+  },
+  "com_asterisco": {
+   "medidas": 7,
+   "acertos": 1,
+   "taxa": 0.143
+  },
+  "com_incerto": {
+   "medidas": 40,
+   "acertos": 3,
+   "taxa": 0.075
+  }
+ }
+}

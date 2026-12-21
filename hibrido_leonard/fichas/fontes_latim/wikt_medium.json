@@ -1,0 +1,24 @@
+{
+ "titulo": "medium",
+ "link": "https://fr.wiktionary.org/wiki/medium",
+ "cabecas_la": [
+  "'''medium''' {{pron|ˈme.di.um|la}}"
+ ],
+ "definicoes_la": [
+  "# [[moitié|Moitié]].",
+  "# [[milieu|Milieu]] (par rapport au temps et au lieu), [[centre]], espace intermédiaire, intervalle.",
+  "# Lieu accessible à tous, lieu exposé aux regards de tous.",
+  "# ''{{nominatif|la}} neutre singulier de'' [[medius#la-adj|medius]]."
+ ],
+ "pron_la": [
+  "ˈme.di.um"
+ ],
+ "tabela_la": [
+  "medium",
+  "media",
+  "mediī",
+  "mediōrum",
+  "mediō",
+  "mediīs"
+ ]
+}

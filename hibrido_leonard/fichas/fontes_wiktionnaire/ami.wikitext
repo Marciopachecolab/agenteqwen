@@ -1,0 +1,594 @@
+{{voir/ami}}
+
+== {{langue|conv}} ==
+=== {{S|symbole|conv}} ===
+'''ami'''
+# {{lexique|linguistique|conv}} Code {{w|ISO 639-3}} de l’[[amis]].
+
+=== {{S|références}} ===
+* {{R:SIL|ami}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: ''([[#fr-nom-1|Nom 1]])'' {{siècle|lang=fr|X}} Du {{étyl|la|fr|mot=amicus|dif=amīcus}} de même sens, dérivé de ''[[amo#la|amare]]'' (« aimer »). Le féminin ''amie'' s’utilisait en ancien français avec les adjectifs possessifs ''[[ma]], [[ta]], [[sa]]'', qui subissaient alors normalement l’[[élision]] et l’on disait « m’amie », noté plus tard « ma [[mie]] ».
+: ''([[#fr-nom-2|Nom 2]])'' De l’{{étyl|en|fr|mot=Ami}}.
+
+=== {{S|adjectif|fr}} ===
+{{fr-accord-rég|a.mi}}
+'''ami''' {{pron|a.mi|fr}} {{m}}
+# Qui est [[bienveillant]], [[obligeant]], [[amical]].
+#* {{exemple | lang=fr | Il m’a montré un visage '''ami'''.}}
+#* {{exemple | lang=fr | Parler un langage '''ami'''.}}
+#* {{exemple | lang=fr | Un pays '''ami'''.}}
+# [[propice|Propice]], [[favorable]]. {{note}} Ce sens n’est guère usité qu’en [[poésie]].
+#* {{exemple | lang=fr | Les destins '''amis'''.}}
+#* {{exemple | lang=fr | La fortune '''amie'''.}}
+# {{spécialement}} Qualifie des [[couleur]]s qui vont bien [[ensemble]] et dont l’[[union]] produit un effet agréable.
+#* {{exemple|lang=fr}}
+
+==== {{S|antonymes}} ====
+* [[ennemi]]
+* [[inamical]]
+* [[hostile]]
+
+==== {{S|dérivés}} ====
+* [[feu ami]]
+* [[tir ami]]
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|en}} : {{trad+|en|friendly}}
+* {{T|hr}} : {{trad+|hr|prijateljski}}
+* {{T|eo}} : {{trad-|eo|amika}}
+* {{T|grc}} : {{trad|grc|φίλος}}
+* {{T|io}} : {{trad+|io|amiko}}
+* {{T|avk}} : {{trad|avk|naf}}
+* {{T|nl}} : {{trad+|nl|vriendelijk}}, {{trad+|nl|bevriend}}
+* {{T|pl}} : {{trad+|pl|Przyjaciel}}, {{trad+|pl|przyjaciel|n}}, {{trad+|pl|przyjaciel|n}}
+* {{T|cs}} : {{trad+|cs|přátelský}}
+{{trad-fin}}
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|amitié|média social|pique-nique|baiser|vie quotidienne}}
+
+=== {{S|nom|fr|num=1}} ===
+{{fr-rég|a.mi}}
+'''ami''' {{pron|a.mi|fr}} {{m}} {{équiv-pour|lang=fr|une femme|amie|2egenre=une personne non-binaire|2egenre1=amix|2egenre2=ami·e}}
+# Personne avec laquelle on est lié d’[[amitié]].
+#* {{exemple | lang=fr
+ | Quoique […] j’eusse économisé quelques sous sur mes omnibus et mes déjeuners, il me fallut, plusieurs fois, avoir recours à l’obligeance d’un '''ami''' afin de payer des termes en retard et les dettes criardes.
+ | source={{w|Octave Mirbeau}}, ''Contes cruels : La Tête coupée''}}
+#* {{exemple | lang=fr
+ | De son chef, il descendait à la cave, remontait litres et carafes, invitait les '''amis''' qui passaient, même le gros Zidore, et cela se terminait habituellement par une cuite générale, dans laquelle tous roulaient sous la table.
+ | source={{w|Louis Pergaud}}, ''{{ws|Un renseignement précis}}'', dans ''{{w|Les Rustiques, nouvelles villageoises}}'', 1921}}
+#* {{exemple | lang=fr
+ | L’'''ami''' véritable, c'est celui qui te demande seulement d'être toi-même. [...] Si tu trouves un '''ami''' sincère, regarde-le et chéris-le comme un frère offert par les ancêtres. Les faux '''amis''', ceux qui te flattent dans le succès et te conspuent dans la défaite, ceux qui te sourient dans le triomphe et te poignardent dans la souffrance, chasse-les de ta vie comme des animaux malfaisants.
+ | source={{w|Pierre Bordage}}, ''[[w:Wang (science-fiction)|Wang – I. Les portes d'Occident]]'', « J'ai Lu », 1997, page 187}}
+#* ''L’'''ami''' de la maison,'' celui qui fréquente le plus souvent une [[famille]] et qui vit dans l’[[intimité]] de ceux qui la composent.
+# [[amoureux|Amoureux]], [[ami de cœur]], généralement avec qui l’on n’habite pas.
+#* {{exemple | lang=fr | Venez donc avec votre '''amie''', dimanche prochain.}}
+#* {{exemple | lang=fr | Je ne pourrai pas te voir vendredi soir, car je vais au cinéma avec mon '''amie'''.}}
+#* {{exemple | lang=fr | Mon '''ami''' est parti à l’étranger pour trois mois, et je m’ennuie beaucoup.}}
+#* {{exemple|lang=fr|Je prévoyais bien qu’à l’heure du départ Bastien voudrait accompagner la plus jeune des Lafont, de l’Errain, qui était sa bonne '''amie''' de longue date.|source={{w|Émile Guillaumin}}, ''La vie d’un simple'', 1904, page 66}}
+#* {{note}} ''Bon '''ami''', bonne '''amie''''' se disaient familièrement autrefois pour ''[[amant]]'', ''[[maîtresse]]''.
+#* {{exemple | lang=fr | Elle a un bon '''ami'''. Il va voir sa bonne '''amie'''.}}
+# Celui qui a beaucoup d’[[attachement]] pour une chose, ou qui en a le [[goût]], la [[passion]].
+#* {{exemple | lang=fr | Cet homme est '''ami''' de la vérité, de la raison, de la justice.}}
+#* '''''Ami''' de la faveur, '''ami''' de la fortune,'' se dit de qui ne rend des [[soin]]s, qui ne s’attache qu’aux personnes en faveur ou dans l’[[opulence]].
+# [[allié|Allié]] ; [[personne]] ou chose qui est [[d’accord]].
+#* {{exemple | lang=fr | Bien, bien, ma cousine ! il y a deux façons de me servir : l’une en exterminant mes ennemis, l’autre en secourant mes '''amis'''. | source={{Citation/Alexandre Dumas/La Reine Margot/1886|I|XI}}}}
+#* {{exemple|lang=fr| Richomme a persisté à dire qu'il s’était séparé de ses '''amis''' avant qu'ils ne fissent le coup. Il a cependant été formellement reconnu par la demoiselle Sévegrand. |source= « Cours d'Assises : ''L'agression du [[w:Liste des ponts de Rennes|Pont-Bagoul]]'' », dans ''{{w|L'Ouest-Éclair}}'', 1{{re}} année, n° 97 du mardi 7 novembre 1899, p. 3}}
+# {{vieilli|fr}} {{familier|fr}} Terme de [[condescendance]] dont on se sert en parlant à des [[inférieur]]s.
+#* {{exemple | lang=fr | Travaillez, mes '''amis''', vous serez bien payés.}}
+#* {{exemple | lang=fr | Tiens, mon '''ami''', mon bon '''ami''', voilà pour ta peine.}}
+#* {{exemple | lang=fr | L’'''ami''', voudrais-tu me porter ce message ?}}
+# [[animal|Animal]] qui a de l’[[affection]] pour les [[homme]]s, ou pour qui l’homme a de l’affection.
+#* {{exemple | lang=fr | Le chien est le meilleur '''ami''' de l’homme.}}
+#* {{exemple | lang=fr | « Trente millions d’'''amis''' » était le titre d’une émission de télévision sur les animaux.}}
+#* {{exemple | lang=fr | Nos '''amies''' les bêtes.}}
+
+==== {{S|synonymes}} ====
+; ''Au sens de « compagnon de vie » ou d’« amoureux »'' :
+* [[achate]]
+* [[amant]], [[maîtresse]]
+* [[ami de cœur]]
+* [[chum]], [[blonde]] {{Québec|nocat=1}}
+* [[compagnon]]
+* [[concubin]] {{désuet|nocat=1}}
+* [[conjoint]]
+* [[conjoint de fait]] {{info lex|droit}}
+* [[copain]]
+* [[mari]], [[femme]]
+* [[petit ami]]
+
+==== {{S|antonymes}} ====
+* [[ennemi]]
+
+==== {{S|dérivés}} ====
+{{(|colonnes=4}}
+* [[ami-ami]]
+* [[ami de cœur]]
+* [[ami de la famille]]
+* [[ami Facebook]]
+* [[ami imaginaire]]
+* [[amiable]]
+* [[amical]]
+* [[amicale]]
+* [[amicalement]]
+* [[amitié]]
+* [[bon ami]], [[bonne amie]]
+* [[chambre d’ami]]
+* [[conseil d’ami]]
+* [[faux-ami]]
+* [[le meilleur ami de l’homme]]
+* [[les meilleurs amis du monde]]
+* [[petit ami]], [[petite amie]]
+* [[réami]]
+* [[se quitter bons amis]]
+{{)}}
+
+==== {{S|phrases}} ====
+* [[c’est dans le besoin que l’on reconnait ses amis]] {{ortho1990}}
+* [[c’est dans le besoin que l’on reconnaît ses amis]]
+* [[les amis de mes amis ne sont pas forcément mes amis]]
+* [[les amis de mes amis sont mes amis]]
+* [[les bons comptes font les bons amis]]
+* [[c’est pour un ami]]
+
+==== {{S|traductions}} ====
+{{trad-début|Personne avec laquelle on est lié d’amitié}}
+* {{T|af}} : {{trad-|af|vriend}}
+* {{T|agr}} : {{trad|agr|kumpag}}
+* {{T|nfl}} : {{trad|nfl|ibesi}}
+* {{T|sq}} : {{trad+|sq|mik}}, {{trad+|sq|shok}}
+* {{T|de}} : {{trad+|de|Freund|m}}
+* {{T|alt}} : {{trad|alt|најы}}
+* {{T|en}} : {{trad+|en|friend}}
+* {{T|ar}} : {{trad-|ar|صديق|m|tr=ṣadīq|dif=صَدِيق}}
+* {{T|hy}} : {{trad+|hy|ընկեր|tr=ənker}}
+* {{T|rup}} : {{trad|rup|amic}}
+* {{T|az}} : {{trad+|az|dost}}
+* {{T|ba}} : {{trad|ba|дуҫ|tr=duś}}
+* {{T|basco-algonquin}} : {{trad|basco-algonquin|adesquidex}}, {{trad|basco-algonquin|adesquidés}}
+* {{T|eu}} : {{trad+|eu|adiskide}}, {{trad+|eu|lagun}}
+* {{T|be}} : {{trad-|be|сябар|tr=sjábar}}, {{trad-|be|друг|tr=druh}}
+* {{T|bgb}} : {{trad|bgb|sangalu}}
+* {{T|br}} : {{trad+|br|mignon|m}}
+* {{T|bg}} : {{trad+|bg|приятел|m|tr=prijátel}}
+* {{T|ca}} : {{trad+|ca|amic|m}}, {{trad+|ca|amiga|f}}
+* {{T|champenois}} : {{trad|champenois|émé}}
+* {{T|shy}} : {{trad+|shy|ameddukel}}
+* {{T|zh}} : {{trad+|zh|朋友|tr=péngyou}}
+* {{T|shi}} : {{trad|shi|ⴰⵎⴷⴰⴽⴽⵯⵍ|m}}
+* {{T|cjs}} : {{trad|cjs|нанчы}}
+* {{T|cim}} : {{trad|cim|ksèl}}
+* {{T|ko}} : {{trad+|ko|친구|tr=chingu|tradi=親舊}}
+* {{T|gcf-mq}} : {{trad|gcf-mq|zanmi}}, {{trad|gcf-mq|konpè}}, {{trad|gcf-mq|padna}}
+* {{T|hr}} : {{trad+|hr|prijatelj}}
+* {{T|dlm}} : {{trad|dlm|amaic}}
+* {{T|da}} : {{trad+|da|ven}}
+* {{T|es}} : {{trad+|es|amigo|m}}
+* {{T|eo}} : {{trad+|eo|amiko}}, {{trad+|eo|samideano}}, {{trad-|eo|amikiĉo}}
+* {{T|et}} : {{trad+|et|sõber}}
+* {{T|fi}} : {{trad+|fi|ystävä}}
+* {{T|vls}} : {{trad|vls|moat}}
+* {{T|dgr}} : {{trad|dgr|àgı̨ą}}
+* {{T|fy}} : {{trad-|fy|freon}}
+* {{T|gd}} : {{trad-|gd|caraid}}
+* {{T|ga}} : {{trad-|ga|cara}}
+* {{T|gl}} : {{trad+|gl|amigo}}
+* {{T|gallo}} : {{trad|gallo|ami}}, {{trad|gallo|amin}}
+* {{T|cy}} : {{trad+|cy|ffrind}}
+* {{T|gaulois}} : {{trad|gaulois|ami-}}, {{trad|gaulois|amino-}}
+* {{T|ka}} : {{trad-|ka|მეგობარი|tr=megobari}}
+* {{T|el}} : {{trad+|el|φίλος|tr=fílos|m}}
+* {{T|grc}} : {{trad|grc|φίλος|tr=phílos}}
+* {{T|gu}} : {{trad-|gu|દોસ્ત|tr=dost}}
+* {{T|ha}} : {{trad+|ha|aboki}}
+* {{T|he}} : {{trad+|he|ידיד|tr=yadíd}}, {{trad+|he|חבר|tr=khavér}}
+* {{T|hi}} : {{trad+|hi|दोस्त|tr=dost}}, {{trad+|hi|मित्र|tr=mitra}}
+* {{T|hu}} : {{trad+|hu|barát}}
+* {{T|wya-hur}} : {{trad|wya-hur|-atenro-}}
+* {{T|sah}} : {{trad|sah|атас}}, {{trad|sah|доҕор}}
+* {{T|io}} : {{trad+|io|amiko}}
+* {{T|id}} : {{trad+|id|teman}}
+* {{T|iu}} : {{trad-|iu|ᐱᖃᑎ|tr=[[piqati]]}}
+* {{T|is}} : {{trad+|is|vinur}}
+* {{T|it}} : {{trad+|it|amico}}
+* {{T|ja}} : {{trad+|ja|友達|tr=tomodachi}}, {{trad+|ja|友|tr=tomo}}
+* {{T|krc}} : {{trad|krc|шох}}, {{trad|krc|тенг}}, {{trad|krc|шуёх|tr=balkar}}
+* {{T|kk}} : {{trad-|kk|дос|tr=dos}}
+* {{T|kjh}} : {{trad|kjh|нанӌы}}
+* {{T|km}} : {{trad+|km|មិត្ត|tr=mɨt}}
+* {{T|ky}} : {{trad+|ky|дос|tr=dos}}
+* {{T|avk}} : {{trad|avk|nik}}
+* {{T|kum}} : {{trad|kum|дост}}
+* {{T|xug}} : {{trad|xug|同士}}, {{trad|xug|どぅし}}, {{trad|xug|えーじゅー}}
+* {{T|ku}} : {{trad+|ku|heval}}, {{trad+|ku|dost}}, {{trad+|ku|yar}}
+* {{T|lac}} : {{trad|lac|yet xibir}}
+* {{T|la}} : {{trad+|la|amicus}}
+* {{T|lep}} : {{trad|lep|ᰊᰤᰩᰯ}}
+* {{T|lv}} : {{trad+|lv|draugs}}
+* {{T|lt}} : {{trad+|lt|draugas}}
+* {{T|jbo}} : {{trad+|jbo|pendo}}
+* {{T|lb}} : {{trad+|lb|Frënd}}
+* {{T|mk}} : {{trad+|mk|пријател|tr=prijatel}}
+* {{T|ms}} : {{trad+|ms|kawan}}
+* {{T|mt}} : {{trad-|mt|ħabib}}
+* {{T|gv}} : {{trad-|gv|carrey}}
+* {{T|mr}} : {{trad-|mr|बंधु|tr=bandhu}}, {{trad-|mr|मित्र|tr=mitra}}
+* {{T|crg}} : {{trad|crg|naamii}}
+* {{T|mn}} : {{trad+|mn|нөхөр|tr=nöhör}}
+* {{T|nl}} : {{trad+|nl|geestverwant}}, {{trad+|nl|medestander}}, {{trad+|nl|vriend}}, {{trad+|nl|amice}}
+* {{T|ne}} : {{trad-|ne|मित्र|tr=mitra}}, {{trad-|ne|साथी|tr=sāthī}}
+* {{T|nio}} : {{trad|nio|сөар}}
+* {{T|niv}} : {{trad|niv|ӈафӄ}}
+* {{T|nog}} : {{trad|nog|дос}}
+* {{T|normand}} : {{trad|normand|amin}}
+* {{T|nb}} : {{trad+|nb|venn}}
+* {{T|nn}} : {{trad+|no|venn}}, {{trad+|no|ven}}
+* {{T|ngh}} : {{trad|ngh|ǀâi}}
+* {{T|oc}} : {{trad+|oc|amic}}
+* {{T|okn}} : {{trad|okn|あぐ}}
+* {{T|or}} : {{trad+|or|ମିତ|tr=mitô}}
+* {{T|os}} : {{trad|os|хӕлар|tr=xælar}}
+* {{T|ur}} : {{trad-|ur|دوست|tr=dost}}, {{trad-|ur|متر|tr=mitra}}
+* {{T|uz}} : {{trad+|uz|doʻst}}
+* {{T|ps}} : {{trad+|ps|دوست|tr=dost}}
+* {{T|pln}} : {{trad|pln|kombilesa}}, {{trad|pln|amigo}}, {{trad|pln|amiga}}, {{trad|pln|kumbilesa}}
+* {{T|pa}} : {{trad-|pa|ਦੋਸਤ|tr=dost}}
+* {{T|fa}} : {{trad+|fa|دوست|tr=dust}}, {{trad+|fa|رفیق|tr=rafiq}}
+* {{T|pcd}} : {{trad|pcd|amisse}}, {{trad|pcd|anmi}}
+* {{T|myp}} : {{trad|myp|bagiái}}
+* {{T|pdt}} : {{trad|pdt|Frint|m}}
+* {{T|pl}} : {{trad+|pl|przyjaciel}}
+* {{T|pt}} : {{trad+|pt|amigo|m}}, {{trad-|pt|coidealista}}, {{trad+|pt|correligionário}}
+* {{T|ro}} : {{trad+|ro|prieten}}
+* {{T|ru}} : {{trad+|ru|друг|m|tr=droug}}
+* {{T|se}} : {{trad|se|olmmái}}
+* {{T|swb}} : {{trad|swb|mwandzani}}
+* {{T|zdj}} : {{trad|zdj|mwandzani}}
+* {{T|scn}} : {{trad+|scn|amicu|m}}
+* {{T|fsl}} : {{wikisign}}
+* {{T|mlv}} : {{trad|mlv|bulsal}}
+* {{T|svm}} : {{trad|svm|àmīk}}
+* {{T|sk}} : {{trad-|sk|priateľ}}
+* {{T|sl}} : {{trad+|sl|prijatelj}}
+* {{T|solrésol}} : {{trad|solrésol|m'idosi}}
+* {{T|sv}} : {{trad+|sv|vän}}, {{trad+|sv|kompis}}, {{trad+|sv|buss}} (''Vieilli'')
+* {{T|sw}} : {{trad+|sw|rafiki}}
+* {{T|tg}} : {{trad+|tg|дӯст|tr=düst}}
+* {{T|tl}} : {{trad-|tl|kaibígan}}
+* {{T|ta}} : {{trad+|ta|நண்பன்|tr=naṇpaṉ}}, {{trad+|ta|தோழன்|tr=tōḻaṉ}}, {{trad+|ta|சேக்காளி|tr=cēkkāḷi}}
+* {{T|crh}} : {{trad|crh|dost}}
+* {{T|tt}} : {{trad+|tt|дус}}
+* {{T|cs}} : {{trad+|cs|přítel}}
+* {{T|ce}} : {{trad|ce|доттагӏ|tr=dottaġ}}
+* {{T|cv}} : {{trad|cv|тус}}
+* {{T|th}} : {{trad+|th|เพื่อน|tr=pêuan}}
+* {{T|ti}} : {{trad-|ti|ዓርኪ|tr=ʿarki}}
+* {{T|kim}} : {{trad|kim|эш}}
+* {{T|tok}} : {{trad|tok|jan pona}}
+* {{T|tkn}} : {{trad|tkn|同士}}, {{trad|tkn|どぅし}}
+* {{T|tyv}} : {{trad|tyv|өң}}, {{trad|tyv|өңнүк}}
+* {{T|tr}} : {{trad+|tr|ahbap}}, {{trad+|tr|arkadaş}}
+* {{T|tk}} : {{trad-|tk|dost}}
+* {{T|uk}} : {{trad+|uk|друг|tr=druh}}
+* {{T|uum}} : {{trad|uum|айахташ}}
+* {{T|vi}} : {{trad+|vi|bạn}}
+* {{T|vot}} : {{trad|vot|sõbra}}
+* {{T|wrh}} : {{trad|wrh|malayarr}}
+* {{T|wo}} : {{trad+|wo|xarit}}
+* {{T|yi}} : {{trad+|yi|פֿרײַנד|tr=fraynd}}
+* {{T|yoi}} : {{trad|yoi|同士}}, {{trad|yoi|どぅち}}
+* {{T|yox}} : {{trad|yox|あぐ}}
+* {{T|yo}} : {{trad-|yo|orê}}
+{{trad-fin}}
+
+{{trad-début|À trier}}
+* {{T|agn}} : {{trad|agn|tangay}}
+* {{T|ang}} : {{trad-|ang|freond}}
+* {{T|bm}} : {{trad-|bm|teri}}
+* {{T|fo}} : {{trad-|fo|viðhaldsmaður}}, {{trad-|fo|partamaður}}, {{trad+|fo|vinur}}
+* {{T|got}}&nbsp;: {{trad|got|𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐍃|R=frijōnds|m}}
+* {{T|ha}} : {{trad+|ha|aboki}}
+* {{T|rw}} : {{trad-|rw|shuti}} (inshuti)
+* {{T|koy}} : {{trad|koy|-tlaanh}}
+* {{T|lzz}} : {{trad|lzz|მეგაბრე}}
+* {{T|ln}} : {{trad-|ln|moníngá}}
+* {{T|yua}} : {{trad|yua|amigoo}}
+* {{T|pln}} : {{trad|pln|kumbilesa}}
+* {{T|pap}} : {{trad|pap|amigu}}, {{trad|pap|gayo}}, {{trad|pap|kompai}}, {{trad|pap|sosio}}, {{trad|pap|tersio}}
+* {{T|se}} : {{trad|se|ustit}}
+* {{T|sc}} : {{trad-|sc|amigu|m}}
+* {{T|ses}} : {{trad|ses|yaahi}}, {{trad|ses|cara}},{{trad|ses|cere}}
+* {{T|srn}} : {{trad|srn|ba}}, {{trad|srn|mati}}, {{trad|srn|staman}}
+* {{T|tsolyáni}} : {{trad|tsolyáni|gáprukh}}, [[gáprukoi]] ({{f}} [[gáprurakh]], [[gáprurakoi]])
+* {{T|vec}} : {{trad+|vec|amigo}}
+* {{T|yok-yaw}} : {{trad|yok-yaw|noːc̣ʰi}}
+* {{T|zu}} : {{trad+|zu|umngane}}
+{{trad-fin}}
+
+=== {{S|nom|fr|num=2}} ===
+'''ami''' {{pron|a.mi|fr}} {{m}}, {{au singulier uniquement|fr}}
+# {{langues|fr}} Langue aborigène d’[[Australie]] parlée sur la côte d’Anson Bay au sud-ouest de [[Darwin]].
+#*{{exemple|lang=fr}}
+
+==== {{S|notes}} ====
+: {{note code langue}}
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|en}} : {{trad+|en|Ami}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{pron-rimes|a.mi|fr}}
+* {{écouter|lang=fr|France|ɛ̃n‿a.mi|titre=un ami|audio=Fr-ami.ogg}}
+* {{écouter|lang=fr|France (Lyon)|amiç|audio=LL-Q150 (fra)-Ltrlg-ami.wav}}
+* {{écouter|lang=fr|France (Vosges)|ami|audio=LL-Q150 (fra)-LoquaxFR-ami.wav}}
+* {{écouter|lang=fr|Belgique (Bruxelles)|ami|audio=Lang-fr-be ami.ogg}}
+* {{écouter|Québec (Canada)|ami|lang=fr|audio=LL-Q150 (fra)-Estrie-ami.wav}}
+* {{écouter|canton du Valais (Suisse)|ämi|lang=fr|audio=LL-Q150 (fra)-DSwissK-ami.wav}}
+* {{écouter|Cabestany (France)|a.mi|lang=fr|audio=LL-Q150 (fra)-Adem M. (BiblioCanet66)-ami.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-ami.wav}}
+
+==== {{S|homophones|fr}} ====
+* [[ammi]]
+* [[amict]]
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{WP}}
+* {{Le Dico des Ados}}
+* {{catégorie langue|spéc1=d’Australie}}
+
+=== {{S|références}} ===
+* {{R:DAF8}}
+{{Références}}
+
+== {{langue|fro}} ==
+=== {{S|étymologie}} ===
+: {{date|lang=fro|vers 980}} ''{{lien|amic|fro}}''. Du {{étyl|la|fro|amicus}}, même sens, dérivé de ''[[amo#la|amare]]'' (« [[aimer]] »). Le féminin ''amie'' subissait une [[aphérèse]] avec l’article possessif et l’on disait alors « ma [[mie]] ».
+
+=== {{S|nom|fro}} ===
+{{fro-nom-m}}
+'''ami''' {{m}}
+# [[ami#fr|Ami]].
+#* ''Que sont mi '''ami''' devenu<br />Que j’avoie si pres tenu<br />Et tant amé ?'' {{source|[[w:Rutebeuf|Rutebeuf]], ''La complainte Rutebeuf''}}
+# [[amant|Amant]].
+# [[parent|Parent]].
+
+==== {{S|variantes}} ====
+* {{lien|amic|fro}} ''(surtout avant 1100)''
+* {{lien|amin|fro}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fro}}
+
+=== {{S|références}} ===
+* {{R:Godefroy}}
+
+== {{langue|ego}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|ego}}
+
+=== {{S|nom|ego}} ===
+'''ami''' {{pron||ego}}
+# [[eau#fr|Eau]].
+
+=== {{S|références}} ===
+* Roger Blench, ''[//www.rogerblench.info/Language/Niger-Congo/BC/Plateau/South/Eggon%20Dictionary%20full.pdf A dictionary of Eggon]'', page 10, 2006
+
+== {{langue|eo}} ==
+=== {{S|étymologie}} ===
+: {{1e attestation|lang=eo|date=1887|titre={{w|Unua Libro}}|auteur={{w|Louis-Lazare Zamenhof}}}}. {{eo-étym|am/|-i}}.
+
+=== {{S|verbe|eo}} ===
+{{eo-verbe}}
+'''ami''' {{pron|ˈa.mi|eo}} {{t|eo}}
+# [[aimer#fr|Aimer]] (ressentir un fort sentiment d’attirance pour quelqu’un ou quelque chose).
+#* {{exemple|lang=eo
+ |Mi '''amas''' lin pli ol sia frato.
+ |Je l’aime plus que son frère.
+ |source=[[w:Gaston Moch|Gaston Moch]], ''[[s:La Question de la langue internationale et sa solution par l’espéranto|La Question de la langue internationale et sa solution par l’espéranto]]'', 1897}}
+
+==== {{S|dérivés}} ====
+{{liste dérivés racine|eo|am}}
+
+==== {{S|phrases}} ====
+* {{lien|mi amas vin|eo}}
+
+=== {{S|prononciation}} ===
+* {{écouter||ˈa.mi|lang=eo|audio=Eo-ami.ogg}}
+* {{écouter|lang=eo|Pays-Bas (partie continentale) (Wijchen)|audio=LL-Q143 (epo)-Robin van der Vliet-ami.wav}}
+* {{écouter|lang=eo|France (Toulouse)|audio=LL-Q143 (epo)-Lepticed7-ami.wav}}
+* {{écouter|Białystok (Pologne)||niveau=bon|lang=eo|audio=LL-Q143 (epo)-Wierzbowski-ami.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|eo}}
+
+=== {{S|voir aussi}} ===
+* {{WP|amo|lang=eo}}
+
+=== {{S|références}} ===
+==== {{S|bibliographie}} ====
+* {{R:PV}}
+* {{R:PIV}}
+* {{R:Retavort|rac=am}}
+* {{R:AkadUniVort|rac1="am-"|rac2="-i"|UVn1=155|cat=UV}}
+
+== {{langue|gallo}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|gallo}}
+
+=== {{S|nom|gallo}} ===
+{{gallo-accord-mixte|ms=ami|fs=amie}}
+'''ami''' {{pron|ami|gallo}} ''ou'' {{pron|amiː|gallo}} {{m}} {{gallo-graphie|ABCD}}
+# [[ami#fr|Ami]].
+# {{par extension}} [[adepte|Adepte]].
+# {{par extension}} [[adhérent|Adhérent]].
+# {{par extension}} [[copain|Copain]].
+
+==== {{S|dérivés}} ====
+* {{lien|bon ami|gallo}}
+
+==== {{S|variantes}} ====
+* {{lien|amin|gallo}}
+
+=== {{S|références}} ===
+* {{Ouvrage|prénom1=Régis|nom1=Auffray|titre=Le petit Matao|éditeur=Rue des Scribes|année=2007|isbn=978-2-906064-64-5|passage=83}}
+
+== {{langue|gallo-italique de Sicile}} ==
+=== {{S|nom|gallo-italique de Sicile}} ===
+'''ami''' {{phon||gallo-italique de Sicile}} {{m}}
+# ''Pluriel de'' {{lien|am|gallo-italique de Sicile}}.
+#* {{exemple|lang=gallo-italique de Sicile}}
+
+== {{langue|it}} ==
+=== {{S|verbe|it|flexion}} ===
+{{it-verbe-flexion|amare|ind.p.2s=oui|sub.p.1s=oui|sub.p.2s=oui|sub.p.3s=oui|imp.p.3s=oui}}
+'''ami''' {{pron|ˈa.mi|it}}
+# ''Deuxième personne du singulier de l’indicatif présent de'' {{lien|amare|it}}.
+# ''Première personne du singulier du subjonctif présent de'' {{lien|amare|it}}.
+# ''Deuxième personne du singulier du subjonctif présent de'' {{lien|amare|it}}.
+# ''Troisième personne du singulier du subjonctif présent de'' {{lien|amare|it}}.
+# ''Troisième personne du singulier de l’impératif présent de'' {{lien|amare|it}}.
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|it}}
+
+== {{langue|la}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|grc|la|mot=ἄμμι|tr=ámmi}}, {{lien|ἄμμιον|grc|tr=ámmion}}.
+
+=== {{S|nom|la}} ===
+'''ami''' {{pron||la}} {{n}} {{indéclinable|la}}
+# {{plantes|la}} [[ammi|Ammi]], [[ombellifère]] proche du cumin.
+#*{{exemple|lang=la|est cumino simillimum quod Graeei vocant '''ami'''.|source=Pline}}
+
+==== {{S|variantes}} ====
+* {{lien|ammi|la}}, {{lien|ammium|la}}
+
+==== {{S|dérivés autres langues}} ====
+* {{L|conv}} : {{lien|Ammi|conv}}
+
+=== {{S|références}} ===
+* {{R:Gaffiot}}
+* {{R:L&S|ammi}}
+{{Références}}
+
+== {{langue|mcw}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|mcw}}
+
+=== {{S|nom|mcw}} ===
+'''ami''' {{pron||mcw}}
+# [[eau#fr|Eau]].
+
+=== {{S|références}} ===
+* Noelle Hutchinson, Eric Johnson, authors. 2006. "''[//www.sil.org/silesr/2006/silesr2006-002.pdf A sociolinguistic survey of the Ubi language of Chad.]''" SIL Electronic Survey Reports 2006-002: 25, page 19
+
+== {{langue|pap}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|pap}}
+
+=== {{S|pronom personnel|pap}} ===
+'''ami''' {{pron||pap}}
+# Je, [[moi]].
+
+==== {{S|synonymes}} ====
+* [[mi]]
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|pap}}
+
+== {{langue|scn}} ==
+=== {{S|nom|scn|flexion}} ===
+'''ami''' {{pron||scn}} {{m}}
+# ''Pluriel de'' {{lien|amu|scn}}.
+
+=== {{S|verbe|scn|flexion}} ===
+'''ami''' {{pron|ˈa.mɪ|scn}}
+# ''Deuxième personne du singulier de l’indicatif présent de'' {{lien|amari|scn}}.
+
+=== {{S|prononciation}} ===
+* {{écouter|Gela (Italie)||lang=scn|audio=LL-Q33973 (scn)-XANA000-ami.wav}}
+
+== {{langue|sw}} ==
+=== {{S|étymologie}} ===
+: De l’{{étyl|ar|sw}} {{ar-cf|ar-*a**ũ|ar-3mm}} (« oncle paternel »).
+
+=== {{S|nom|sw}} ===
+{{sw-nom|9}}
+'''ami''' {{pron||sw}} {{cl|9|sw|nom=oui}} {{équiv-pour|une femme|shangazi|lang=sw}}
+# {{lexique|famille|sw}} [[oncle#fr|Oncle]] [[paternel]].
+#* {{exemple|lang=sw}}
+
+==== {{S|variantes}} ====
+* {{lien|amu|sw}}
+
+==== {{S|vocabulaire}} ====
+* {{lien|mjomba|sw}}
+* {{lien|mpwa|sw}}
+
+=== {{S|nom|sw|flexion}} ===
+{{sw-nom|10}}
+'''ami''' {{pron||sw}} {{cl|10|sw|nom=oui}}
+# ''Pluriel de'' [[#sw-nom|ami]].
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=sw|Kenya||sw|audio=Sw-ke-ami.flac}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|sw}}
+
+=== {{S|références}} ===
+* {{R:MobiTUKI}}
+
+== {{langue|tna}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|tna}}
+
+=== {{S|nom|tna}} ===
+'''ami''' {{pron||tna}}
+# {{lexique|anatomie|tna}} [[sang#fr|Sang]].
+
+== {{langue|wa}} ==
+=== {{S|étymologie}} ===
+: {{date|lang=wa}} {{ébauche-étym|wa}}
+
+=== {{S|nom|wa}} ===
+'''ami''' {{pron||wa}} {{m}}
+# {{Basse-Sambre|wa}} [[ami|Ami]], personne avec laquelle on entretient une relation d’[[amitié]].
+#* {{exemple|lang=wa}}
+
+=== {{S|prononciation}} ===
+{{ébauche-pron-audio|wa}}
+
+=== {{S|références}} ===
+==== {{S|bibliographie}} ====
+* {{R:Verhulst|42}}
+
+== {{langue|wba}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|wba}}
+
+=== {{S|nom|wba}} ===
+'''ami''' {{pron||wba}}
+# {{insectes|wba}} [[pou#fr|Pou]].
+
+== {{langue|yey}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|yey}}
+
+=== {{S|nom|yey}} ===
+'''ami''' {{pron||yey}}
+# [[eau#fr|Eau]].
+
+=== {{S|références}} ===
+* Frank Seidel, ''[//books.google.fr/books?ei=75pqUJWkDY3D0AWUz4CAAQ&hl=fr&id=EacaAQAAIAAJ&dq=Phonology+and+morphology+of+the+noun+in+Yeeyi&q=water+ami#search_anchor A grammar of Yeyi]'', 2008
+
+{{clé de tri|}}

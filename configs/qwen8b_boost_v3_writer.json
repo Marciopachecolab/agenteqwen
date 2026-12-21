@@ -3,7 +3,7 @@
   "change": "V3 isolada com rules_v3.csv; sem filtros não verificados ou few-shot do júri.",
   "output": "agent",
   "provider": "ollama",
-  "model": "qwen3-vl:8b",
+  "model": "qwen3:8b",
   "prompt": "v4",
   "agent": "boost_v3_writer",
   "filter_rules": true,

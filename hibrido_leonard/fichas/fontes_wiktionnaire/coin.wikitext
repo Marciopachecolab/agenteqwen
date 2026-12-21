@@ -1,0 +1,457 @@
+{{voir|COIN|Coín}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{laé|fr|nom|1}} {{siècle|lang=fr|XII}} Du {{étyl|la|fr}} ''[[cuneus]]'' (« coin à [[fendre]] le [[bois]] » ou « tout [[objet]] ayant la forme d’un coin ») qui a également donné en [[français]] le terme ''[[cunéiforme]]'' (« en forme de coin »).
+: {{laé|fr|nom|2}} → Voir l’étymologie de sa variante orthographique ''[[coing]]''.
+: {{laé|fr|onoma|1}} {{date|Attesté en 1836|lang=fr}} Par imitations sonores.
+
+==== {{S|attestations}} ====
+: {{laé|fr|onoma|1}}
+:: {{exemple|lang=fr|tête=:: 
+ | Gentille canne <br 
+/> Ainsi cancanne :<br 
+/> '''Coin''' ! '''coin''' ! '''coin''' !<br/>
+ | source={{w|Théophile Marion Dumersan}}, {{w|Gabriel de Lurieu}}, ''Le pensionnaire, ou Cent francs par mois'', Nobis, Paris, 1836, page 10.
+ | lien=https://gallica.bnf.fr/ark:/12148/bpt6k5819248h/f125.image.r=coin
+}}
+
+=== {{S|nom|fr|num=1}} ===
+{{fr-rég|kwɛ̃}}
+'''coin''' {{pron|kwɛ̃|fr}} {{m}}
+[[File:Wedge-1.jpg|thumb|Exemple de '''coin''' en métal. (1)]]
+[[Fichier:Day 123 Cy365 My Eyes (69227015) (cropped).jpeg|vignette|Le '''coin''' de l’œil. (12)]]
+[[Fichier:Coins-centre-echiquier.jpg|vignette|Les '''coins''' d’un jeu d’échecs. (18)]]
+# [[pièce|Pièce]] de [[fer]] ou de [[bois]] ou de toute autre matière [[dur]]e, de forme [[prismatique]], dont on se [[servir|sert]] principalement pour [[fendre]] du bois, des [[pierre]]s, en la faisant [[entrer]] [[de force]] avec un [[maillet]] ou un [[marteau]].
+#* {{exemple | lang=fr | Faire entrer le '''coin''', les '''coins''' dans une pièce de bois pour la fendre.}}
+#* {{exemple | lang=fr
+ | Et il me remit un '''coin''' pour l’aider à détacher un morceau de houille qu’il avait entamé par dessous ; car les ''piqueurs'' se font aider par les ''rouleurs''.
+ | source=Hector Malot, ''{{ws|Sans famille/Dentu, 1887/Texte entier|Sans famille}}'', 1878}}
+#* {{exemple|lang=fr|
+La foule était serrée. Je fis battre le tambour. Les premiers rangs s’ouvrirent, sans trop savoir pourquoi. Nous entrâmes comme un '''coin''', mais nous nous trouvions pris.
+|source={{w|Romain Rolland}}, ''Colas Breugnon'', 1919}}
+#* {{exemple | lang=fr
+ | Au milieu de la nuit, soudain, je m’éveillais, la poitrine ravagée par une toux violente qui déchirait ma gorge et ma trachée, semblant s’enfoncer de plus en plus profondément en moi, comme un '''coin''' ou une cognée.
+ | source={{w|Michel Leiris}}, ''L’âge d’homme'', 1939, réédition Folio, page 64}}
+#* {{exemple|lang=fr|– Le branchage a été fabriqué, mais je n’ai pas pu vendre les troncs qui sont tarés. Évidemment, ce n’est pas du chauffage de premier choix, mais si vous voulez les fabriquer, ils sont sciés de longueur, il n’y a plus qu’à les ouvrir à la masse et aux '''coins'''.|source={{w|Bernard Clavel}}, ''{{w|Les Fruits de l’hiver}}'', chapitre 70, Robert Laffont, 1968}}
+# {{par analogie|fr}} Pièce de bois, de [[métal]] ou de [[plastique]] pour [[serrer]] ou pour [[assujettir]] certaines choses.
+#* {{exemple | lang=fr
+ | On coinse aussi de la même manière, avec des '''coins''' de proportion, les mâts de hune & de perroquets dans leurs chouquets.
+ | source=''Encyclopédie méthodique : ou par ordre de matières'', volume 1, 1783, page 353}}
+#* {{exemple | lang=fr
+ | C’est entre les biseaux et les barres du châssis que se mettent encore d’autres pièces de bois beaucoup plus courtes, taillées aussi en biseau, nommées les '''coins''', qu’il chasse à coups de marteau, à l’aide d’un cognoir ou décognoir, qui est un véritable coin de bois.
+ | source=''Dictionnaire raisonné universel des arts et métiers'', tome 2, nouvelle édition, Lyon : chez Amable Leroy, 1801, page 497}}
+# {{figuré|de}} {{par analogie|fr}} [[entrave|Entrave]].
+#* {{exemple|À chaque progression militaire, Vladimir Poutine enfonce un '''coin''' dans la solidarité occidentale.|source=Raphaël Pirro, ''Voici 5 options de Poutine pour la suite des choses'', Le Journal de Montréal, 6 juillet 2022, page 13|lang=fr}}
+# [[poinçon|Poinçon]] qui sert à marquer de la [[vaisselle]], des [[bijou]]x d’or et d’[[argent]].
+#* {{exemple | lang=fr | De la vaisselle marquée au '''coin''' de Paris.}}
+# {{lexique|numismatique|fr}} [[morceau|Morceau]] d’[[acier]] [[graver|gravé]] en [[creux]] dont on se sert pour [[frapper]] de la [[monnaie]], des [[médaille]]s. {{cf|lang=fr|fleur de coin}}.
+#* {{exemple | lang=fr
+ | L’homme est un balancier qui frappe une monnaie à son '''coin'''.
+ | source={{w|Aloysius Bertrand}}, ''{{ws|Gaspard de la nuit}}'', 1842}}
+#* ''Cette médaille est à fleur de '''coin''''' : Elle est parfaitement conservée.
+# {{figuré|fr}} [[marque|Marque]].
+#* {{exemple | lang=fr | Cet ouvrage est frappé au '''coin''' du génie.}}
+#* {{exemple | lang=fr
+ | […] pas de recette miracle en contrepoint, mais une analyse frappée au '''coin''' du bon sens qui dézingue méthodiquement la plus grande supercherie du siècle
+ | source=Marine {de Tilly, ''Bonheur et boniments'', {{w|Le Point}} {{n°|2350}}, 21 septembre 2017}}
+# [[endroit|Endroit]], [[lieu]] où se trouve un [[angle]] [[saillant]] ou [[rentrant]].
+#* {{exemple|lang=fr|Sur la gauche est l’auberge du ''Veau qui tette'', renommée pour ses pieds de mouton à la poulette, et que les gastronomes ne confondent point avec celle du '''coin''' de la rue Saint-Denis, à l’enseigne du ''Veau qui mange''.
+| source=''Place du Grand Châtelet à Paris'', dans ''Nouveau voyage pittoresque de la France'', Paris : Ostervald l’aîné, 1817, volume 1 (note de bas de page, non paginé)}}
+#* {{exemple | lang=fr
+ | […] car il est une règle que les hiverneurs ne doivent point oublier : « faire la guerre aux '''coins''' ! » En effet, les '''coins''', les angles, sont autant de réceptacles à glaces ; les cloisons empêchent la ventilation de s’opérer convenablement, et l’humidité, bientôt transformée en neige, rend les chambres inhabitables, malsaines, […]
+ | source={{Citation/Jules Verne/Le Pays des fourrures/1873}}}}
+#* {{exemple | lang=fr
+ | J’avançai en rampant comme je pouvais vers un '''coin''' pour y appuyer mon dos et soulager mes épaules tordues par des crampes.
+ | source={{w|Henri Alleg}}, ''La Question'', 1957}}
+# {{lexique|éducation|fr}} Lieu isolé, dans la [[salle de classe]], où doit se tenir debout un élève puni; {{par métonymie|fr}} [[punition]] par laquelle un élève doit se tenir debout dans un lieu isolé de la classe, le dos tourné à ses camarades
+#* {{exemple | lang=fr
+ | Dans la classe enfantine, la toute jeune Mlle Berry poussa soudain un éclat de rire strident et fit faire dix minutes de '''coin''' à Bonbon pour lui apprendre à se coller sur la figure un faux nez rouge en forme de topinambour.
+ | source={{w|Paul Berna}}, ''Le cheval sans tête'', 1955, réédition Le Livre de Poche, 1980, page 138}}
+# {{par extension|fr}} Endroit qui n’est pas [[exposé]] à la [[vue]].
+#* ''— Cependant la nuit que tu viens de passer a dû te donner à réfléchir ?<br
+/>— Bien certainement, j’aimerais mieux un bon lit et le '''coin''' du feu.<br
+/>— Le veux-tu, le '''coin''' du feu et le bon lit, avec le travail bien entendu ?'' {{source|Hector Malot, ''{{ws|Sans famille/Dentu, 1887/Texte entier|Sans famille}}'', 1878}}
+#* {{exemple | lang=fr
+ | […] et l’on court se mettre en pantoufles et en robe de chambre pour popoter avec lui au '''coin''' du feu.
+ | source=Octave Uzanne, ''Les Zigzags d’un curieux'', Maison Quantin, 1888, page 218}}
+#* {{exemple | lang=fr
+ | La Moussotte allait de temps à autre jusqu’au seuil de la porte, interrogeant le '''coin''' du bois d’où la route s’échappait de la forêt, la main en abat-jour sur les yeux […]
+ | source={{w|Louis Pergaud}}, ''Le Retour'', dans ''{{w|Les Rustiques, nouvelles villageoises}}'', 1921}}
+#* {{exemple | lang=fr
+ | Longtemps, Bert resta assis, seul dans un '''coin''' de la cabine de Kurt, ne bougeant pas, ne s’aventurant même pas à ouvrir la porte […]
+ | source={{Citation/H. G. Wells/La Guerre dans les airs/1921|173}}}}
+#* {{exemple | lang=fr
+ | Dans un '''coin''', le sosie de Rossi di Palma écoute d’un air pénétré un type tout en lézard.
+ | source=Luc Arbona, ''Escualita : Trans Paris Express'', {{w|Les Inrockuptibles}}, 26 novembre 2014}}
+# {{par extension|fr}} Endroit [[retiré]] et peu [[fréquenter|fréquenté]].
+#* {{exemple | lang=fr
+ | Pendant ce temps nous bavardions avec les Norvégiens, et même dans ce '''coin''' perdu du monde, les potins marchaient grand train.
+ | source={{w|Jean-Baptiste Charcot}}, ''Dans la mer du Groenland'', 1928}}
+#* {{exemple | lang=fr
+ | On ne fait plus d’enfants, chez nous, sauf dans les '''coins''' pouilleux, dans les milieux de misère, certains samedi de paye, après stations devant les comptoirs des bistrots.
+ | source={{Citation/Victor Méric/Les Compagnons de l’Escopette/1930|75}}}}
+#* {{exemple | lang=fr
+ | Ce '''coin''' de campagne agricole était tombé au pouvoir d’une bande de malandrins que commandait un certain Bill Gore […]
+ | source={{Citation/H. G. Wells/La Guerre dans les airs/1921|428}}}}
+#* {{exemple | lang=fr
+ | Le capitaine annonça solennellement à Sarah qu’il lui enverrait sous peu le lieutenant Adam Ovambo, l’un de ses meilleurs éléments, un ancien de la criminelle du Cap, chargé depuis peu de ce '''coin''' perdu et brousseux d’Afrique du Sud.
+ | source=Jérôme Pierrat et Emmanuel Pierrat, ''Qui a tué Mathusalem ?'', Éditions Denoël, 2012, chapitre 2}}
+# {{ellipse|fr}} {{par métonymie|fr}} [[quartier|Quartier]].
+#* {{exemple | lang=fr
+ | Il ne répugne pas non plus accueillir les policiers qui, la nuit, patrouillent dans le quartier, et à leur signaler tel individu louche qu’il a vu zoner dans le '''coin'''.
+ | source={{w|Jean-Louis Debré}}, ''Meurtre à l'Assemblée'', Éditions Fayard, 2009, chapitre 17}}
+# {{par extension|fr}} [[lieu|Lieu]], [[région]].
+#* {{exemple|« Il y en a qui sont carrément pris dans le '''coin'''. Ils ne peuvent plus revenir avec leur marchandise. C’est un vrai bordel », affirme Francis Rouleau, directeur général de l’Association des routiers professionnels du Québec (ARPQ).|source=Francis Halin, ''Camionneurs coincés par les inondations en Colombie-Britannique: «C’est un vrai bordel»'', Le Journal de Québec, 19 novembre 2021|lang=fr}}
+#* {{exemple|lang=fr|Je sais qu’ils sont abonnés à ''L’Union agricole'', comme tous les gens de la terre, et au ''Journal de Criquetot'', qui leur donne les nouvelles du '''coin'''.|source=Robert Cottard, ''Les Calendriers'', Éditions de l’Olivier, Paris, 2019, ISBN 978-2-8236-1508-1, {{nobr|page 19}}}}
+# {{ellipse|fr}} {{par métonymie|fr}} [[partie|Partie]].
+#* {{exemple | lang=fr
+ | Départ à neuf heures, par un temps toujours indécis. Mais les nuages montent et se déchirent par places, laissant voir quelques '''coins''' de ciel bleu.
+ | source={{w|Frédéric Weisgerber}}, ''Trois mois de campagne au Maroc : étude géographique de la région parcourue'', Paris : Ernest Leroux, 1904, page 139}}
+# [[extrémité|Extrémité]].
+#* {{exemple | lang=fr | Les '''coins''' de la bouche.}}
+#* {{exemple | lang=fr | Le '''coin''' de l’œil.}}
+#* {{exemple|lang=fr
+|Pendant la convalescence, il se format un grand abcès au '''coin''' de l'œil droit  et il survint un peu de surdité
+|source=''Revue mensuelle de laryngologie, d'otologie et de rhinologie'', 1893, France: n.p.}}
+# [[parement|Parement]] [[décoratif]], souvent [[broder|brodé]], sur les côtés d'un [[bas]], généralement dans la partie [[inférieur]]e.
+#* {{exemple | lang=fr
+ | Un instant après, nous déroulions des bas de soie rose tendre à '''coins''' verts...
+ | source={{w|Gérard de Nerval}}, ''{{w|Les Filles du feu}}'', ''Sylvie'', 1854}}
+# [[morceau|Morceau]], [[portion]] de [[quelque chose]].
+#* {{exemple | lang=fr | Un petit '''coin''' de terre.}}
+# {{lexique|reliure|fr}} Pièces de [[parchemin]], de [[cuir]] ou de [[métal]] dont on [[garnir|garnit]] les [[angle]]s d’un [[livre]], d’un [[registre]].
+# {{lexique|militaire|fr}} {{vieilli|fr}} [[troupe|Troupe]] d’[[infanterie]] formant un [[bataillon]] [[triangulaire]] dont une [[pointe]] était tournée vers l’ennemi.
+# {{lexique|hippologie|fr}} [[incisive|Incisive]]s qui sont le plus près des [[croc]]s, de chaque [[côté]] de la [[bouche]] du [[cheval]].
+#* {{exemple | lang=fr
+ | Il y a lieu de remarquer que la béguité des '''coins''' est très prononcée, et extrêmement commune ; le plus souvent ces dents n’ont pas encore rasé à 10, 11 ans et même plus tard.
+ | source=''Journal de médecine vétérinaire et de zootechnie'', volume 67, A. Rey, 1921, page 745}}
+# {{lexique|échecs|fr}} Une des quatre cases du coin de l’échiquier (a8, a1, h1 ou h8).
+# {{familier|fr}} [[emplacement|Emplacement]], souvent [[secret]], de [[récolte]] de plantes, de champignons.
+#* {{exemple|lang=fr|A Villers-Semeuse, face au barrage de Romery, à l'orée d’un bras de Meuse non navigable, se trouvait le lieu idéal. […]. Ce qui n’était qu’un « '''coin''' à brochets » est devenu un endroit animé où s’ébattent grands et petits, sous la surveillance de maîtres-nageurs qui, pour être bénévoles n’en sont pas moins expérimentés. | source= « ''L‘A.S {{w|{{pc|Mohon}}}} a réalisé une belle œuvre en aménageant un bassin de natation à {{w|{{pc|Villers-Semeuse}}}}'' », dans [[w:L'Ardennais (journal)|L'Ardennais]], 9{{e}} année, n° 2378 du mardi 8 juillet 1952, p. 8}}
+
+==== {{S|synonymes}} ====
+'' Pièce pour fendre (1) :''
+* [[martyr]]
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[à fleur de coin]]
+* [[Arabe du coin]]
+* [[au coin]]
+* [[au coin d’un bois]]
+* [[au coin d’une borne]]
+* [[au coin de la rue]]
+* [[au coin des lèvres]]
+* [[au coin du feu]]
+* [[aux quatre coins]]
+* [[aux quatre coins de la Terre]]
+* [[avoir passé le coin du bois]]
+* [[bourré comme un coin]]
+* [[coin d’ombre]]
+* [[coin-de-feu]]
+* [[coin de frappe]]
+* [[coin de paradis]]
+* [[coin monétaire]]
+* [[coin sensitométrique]]
+* [[coup de pied de coin]]
+* [[couper les coins ronds]]
+* [[dans les coins]]
+* [[du coin]]
+* [[en coin]]
+* [[être marqué au coin de]]
+* [[fleur de coin]]
+* [[lever un coin du voile]]
+* [[maison corne en coin]]
+* [[mettre au coin]]
+* [[petit coin]]
+* [[petit coin de]]
+* [[quatre coins]]
+* [[soulever un coin du voile]]
+* [[tenir son coin]]
+* [[tomber sur le coin de la gueule]]
+* [[tous les coins et recoins]]
+* [[tout seul dans son coin]]
+{{)}}
+
+==== {{S|apparentés}} ====
+* [[cognée]]
+* [[cogner]]
+* [[coincer]]
+* [[encoignure]]
+* [[recoin]]
+* [[rencogner]]
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|livre|cuir|violon|poinçon|dent|astrologie|maçonnerie|jeu de cartes|échecs|instrument à cordes|triangle|puzzle}}
+
+==== {{S|traductions}} ====
+{{trad-début|Pièce servant à fendre le bois ou la pierre|1}}
+* {{T|de}} : {{trad+|de|Keil|m}}
+* {{T|en}} : {{trad+|en|wedge}}
+* {{T|ar}} : {{trad-|ar|إسفين|tr=isfiin}}
+* {{T|ba}} : {{trad|ba|шына}}
+* {{T|br}} : {{trad+|br|genn}}
+* {{T|ca}} : {{trad+|ca|tascó}}, {{trad+|ca|cuny}}
+* {{T|co}} : {{trad-|co|cozza|f}}, {{trad-|co|cugnolu|m}}
+* {{T|es}} : {{trad+|es|cuña}}
+* {{T|eo}} : {{trad+|eo|kojno}}
+* {{T|gag}} : {{trad|gag|kama}}
+* {{T|sah}} : {{trad|sah|ытаһа}}
+* {{T|it}} : {{trad+|it|cuneo|m}}
+* {{T|krc}} : {{trad|krc|чюй}}
+* {{T|kk}} : {{trad-|kk|сына}}
+* {{T|ky}} : {{trad+|ky|шынаа|tr=šynaa}}
+* {{T|avk}} : {{trad|avk|simba}}
+* {{T|kum}} : {{trad|kum|чюй}}
+* {{T|nl}} : {{trad+|nl|spie}}, {{trad+|nl|keg}}, {{trad+|nl|keil}}, {{trad+|nl|wig}}
+* {{T|nog}} : {{trad|nog|шуьй}}
+* {{T|nb}} : {{trad+|nb|kile|m}}, {{trad+|nb|blei|m}}
+* {{T|oc}} : {{trad+|oc|cunh}}
+* {{T|fa}} : {{trad+|fa|گوه|tr=Govē}}
+* {{T|pl}} : {{trad+|pl|klin|m}}
+* {{T|pt}} : {{trad+|pt|cunha|f}}
+* {{T|ro}} : {{trad+|ro|ic}}
+* {{T|ru}} : {{trad+|ru|кол|m|tr=kol}}, {{trad+|ru|клин|m|tr=klin}}
+* {{T|scn}} : {{trad+|scn|agnuni}}
+* {{T|sl}} : {{trad-|sl|zagozda|f}}
+* {{T|crh}} : {{trad|crh|şına}}
+* {{T|tt}} : {{trad+|tt|чөй}}
+* {{T|cs}} : {{trad+|cs|klín}}
+* {{T|cv}} : {{trad|cv|савăл}}
+* {{T|tk}} : {{trad-|tk|pahna}}
+{{trad-fin}}
+
+{{trad-début|(Numismatique) Morceau d’acier gravé en creux dont on se sert pour frapper de la monnaie, des médailles.|4}}
+* {{T|es}} : {{trad+|es|cuño}}, {{trad+|es|troquel}}
+* {{T|it}} : {{trad+|it|conio|m}}
+{{trad-fin}}
+
+{{trad-début|Endroit dans un angle|7}}
+* {{T|af}} : {{trad+|af|hoek}}
+* {{T|sq}} : {{trad+|sq|qoshe}}, {{trad+|sq|kënd}}
+* {{T|gsw}} : {{trad|gsw|Eck}}
+* {{T|de}} : {{trad+|de|Ecke|f}}, {{trad+|de|Eck|n}}, {{trad+|de|Winkel|m}}
+* {{T|en}} : {{trad+|en|corner}}, {{trad+|en|angle}}, {{trad+|en|chock}}, {{trad+|en|nook}}
+* {{T|ba}} : {{trad|ba|мөйөш}}
+* {{T|eu}} : {{trad-|eu|zoko}}, {{trad-|eu|xoko}}
+* {{T|bar}} : {{trad|bar|Egg|n}}
+* {{T|br}} : {{trad+|br|korn}}
+* {{T|bg}} : {{trad+|bg|ъгъл|tr=ǎgǎl}}
+* {{T|ca}} : {{trad+|ca|angle}}, {{trad+|ca|cantonada}}, {{trad+|ca|racó}}, {{trad+|ca|falca}}, {{trad+|ca|tascó}}
+* {{T|ko}} : {{trad+|ko|구석|tr=guseok}}
+* {{T|co}} : {{trad+|co|cantu}}, {{trad+|co|catagnu}}
+* {{T|da}} : {{trad-|da|hjørne}}
+* {{T|es}} : {{trad+|es|ángulo}}, {{trad+|es|rincón}}
+* {{T|eo}} : {{trad+|eo|angulo}}
+* {{T|et}} : {{trad+|et|nurk}}
+* {{T|fo}} : {{trad+|fo|horn}}, {{trad-|fo|kíli}}, {{trad-|fo|klípi}}
+* {{T|fi}} : {{trad+|fi|nurkka}}
+* {{T|fc}} : {{trad|fc|câre}}
+* {{T|fy}} : {{trad-|fy|hoeke}}
+* {{T|gd}} : {{trad-|gd|cùil}}
+* {{T|gag}} : {{trad|gag|köşä}}
+* {{T|el}} : {{trad+|el|γωνία|f|tr=gonía}}
+* {{T|grc}} : {{trad|grc|τέταρτον|n|tr=tétarton}}
+* {{T|sah}} : {{trad|sah|муннук}}
+* {{T|io}} : {{trad+|io|angulo}}, {{trad+|io|konio}}
+* {{T|it}} : {{trad+|it|angolo}}
+* {{T|ja}} : {{trad+|ja|隅|tr=sumi}}
+* {{T|krc}} : {{trad|krc|мюйюш}}
+* {{T|kk}} : {{trad-|kk|бұрыш|tr=burış}}
+* {{T|ky}} : {{trad+|ky|бурч|tr=burč}}
+* {{T|avk}} : {{trad|avk|alava}}
+* {{T|kum}} : {{trad|kum|мююш}}, {{trad|kum|буччакъ}}, {{trad|kum|бурунчакъ}}
+* {{T|la}} : {{trad-|la|angulus}}
+* {{T|lv}} : {{trad+|lv|stūris}}
+* {{T|lt}} : {{trad-|lt|kampas}}
+* {{T|lorrain}} : {{trad|lorrain|cognat|m}}, {{trad|lorrain|queugnot|m}}
+* {{T|lb}} : {{trad-|lb|Eck|m}}
+* {{T|cmn}} : {{trad+|zh|角落|tr=jiǎoluò}}
+* {{T|crg}} : {{trad|crg|kwayn}}
+* {{T|nl}} : {{trad+|nl|hoek}}
+* {{T|niv}} : {{trad|niv|тёньӽ}}
+* {{T|normand}} : {{trad|normand|carre}}
+* {{T|no}} : {{trad+|no|hjørne}}
+* {{T|oc}} : {{trad+|oc|caire}}, {{trad+|oc|canton}}
+* {{T|ryu}} : {{trad|ryu|十字まー}}, {{trad|ryu|あじまー|tr=ajimaa}}
+* {{T|fa}} : {{trad+|fa|گوشه|tr=Gūshē}}
+* {{T|pl}} : {{trad+|pl|róg}}, {{trad+|pl|kąt}}, {{trad+|pl|węgieł}}, {{trad+|pl|kant}}
+* {{T|pt}} : {{trad+|pt|ângulo}}, {{trad+|pt|canto}}
+* {{T|ro}} : {{trad+|ro|colț}}
+* {{T|ru}} : {{trad+|ru|угол|tr=ugol}}, {{trad+|ru|край|tr=kraj}}
+* {{T|se}} : {{trad|se|čiehka}}
+* {{T|scn}} : {{trad+|scn|agnuni}}
+* {{T|sk}} : {{trad-|sk|roh}}, {{trad-|sk|kut}}
+* {{T|sl}} : {{trad+|sl|vogal}}, {{trad+|sl|kot|m}}
+* {{T|ses}} : {{trad|ses|zol}}, {{trad|ses|azol}}, {{trad|ses|zola}}
+* {{T|sv}} : {{trad+|sv|hörn}}, {{trad+|sv|smyg}}, {{trad+|sv|vrå}}
+* {{T|sw}} : {{trad+|sw|kona}}
+* {{T|tl}} : {{trad-|tl|panulukan}}, {{trad-|tl|sulok}}
+* {{T|crh}} : {{trad|crh|köşe}}
+* {{T|tt}} : {{trad+|tt|почмак}}
+* {{T|cs}} : {{trad+|cs|roh}}, {{trad+|cs|kout}}, {{trad-|cs|koutek}}
+* {{T|cv}} : {{trad|cv|кĕтес}}
+* {{T|kim}} : {{trad|kim|булуӈ}}
+* {{T|tsolyáni}} : {{trad|tsolyáni|ssüngéhlikh}} ({{p}} {{trad|tsolyáni|ssüngéhlyal}}) (extérieur), {{trad|tsolyáni|bélukh}} ({{p}} {{trad|tsolyáni|béluyal}}) (intérieur)
+* {{T|tr}} : {{trad+|tr|açı}}
+* {{T|tk}} : {{trad+|tk|burç}}
+* {{T|uk}} : {{trad-|uk|кут|m}}, {{trad+|uk|ріг|m}} (de les rues)
+* {{T|zu}} : {{trad+|zu|ikhona}}, {{trad+|zu|ilikhona}}
+{{trad-fin}}
+
+{{trad-début|Morceau, portion|14}}
+* {{T|de}} : {{trad+|de|Stück|n}} (aussi: ''Stückchen'')
+* {{T|bar}} : {{trad|bar|Stiggi|n}}, {{trad|bar|Stiggal|n}}
+* {{T|ca}} : {{trad+|ca|tros}}
+* {{T|co}} : {{trad-|co|pezzu|m}}
+* {{T|es}} : {{trad+|es|esquina|mf}}
+* {{T|pt}} : {{trad+|pt|teco|m}}, {{trad-|pt|pedacinho}}
+* {{T|scn}} : {{trad-|scn|pizzuddu|m}}, {{trad+|scn|pizzu|m}}
+{{trad-fin}}
+
+=== {{S|nom|fr|num=2}} ===
+{{fr-rég|kwɛ̃}}
+'''coin''' {{pron|kwɛ̃|fr}} {{m}}
+# {{archaïsme|fr}} [[coing|Coing]].
+#* {{exemple|lang=fr|
+Aussitôt, aux deux coins de la place, les deux portes de la maison de ville et de l’église Saint-Martin toutes grandes s’ouvrirent ; et sur les deux perrons (on eût dit des bonshommes d’horloge qui défilent) sortirent, d’un côté, les surplis blancs des curés, de l’autre, jaunes et verts comme '''coins''', les échevins.
+|source={{w|Romain Rolland}}, ''Colas Breugnon'', 1919}}
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|scn}} : {{trad-|scn|cutugnu}}
+{{trad-fin}}
+
+=== {{S|onomatopée|fr}} ===
+'''coin''' {{pron|kwɛ̃|fr}}
+# [[onomatopée|Onomatopée]] généralement [[attribuée]] à la [[représentation]] [[écrite]] du [[cri]] d’un [[canard]].
+#* {{exemple|lang=fr
+ | Quand le canard nasille à mon oreille,<br 
+/> Extasié, je redis dans mon coin :<br 
+/>        '''Coin''' ! '''coin''' ! '''coin''' ! etc.<br/>
+ | source=Cabaret-Dupaty<!--wikidata:Q18197298 -->, ''Le concert des animaux, avec accompagnement de sons imitatifs'', dans recueil ''La Goguette ancienne et moderne'', {{2e|édition}}, Garnier Frères, Paris, 1856, page 54 
+ | lien=https://www.google.fr/books/edition/La_goguette_ancienne_et_moderne/5-TCyZRyOF0C?hl=fr&gbpv=1&dq=coin&pg=PA54&printsec=frontcover
+}}
+#* {{exemple|'''Coin'''.|source={{w|Michel Greg}}, ''Achille Talon et l’esprit d’Éloi'', éditions Dargaud, 1980, page 13|lang=fr}}
+# {{désuet|fr}} [[onomatopée|Onomatopée]] attribuée au [[bruit]] des [[trompes]] ([[klaxons]]) des [[premiers]] [[modèles]] d’[[automobile]] [[équipés]] d’[[icelles]].
+#* {{exemple|lang=fr}}
+
+==== {{S|dérivés}} ====
+* [[coin-coin]]
+
+==== {{S|traductions}} ====
+{{trad-début|Onomatopée du cri du canard|1}}
+* {{T|de}} : {{trad+|de|quak}}
+* {{T|en}} : {{trad+|en|quack}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{pron-rimes|kwɛ̃|fr}}
+* {{écouter|lang=fr|France <!-- précisez svp la ville ou la région -->|kwɛ̃|audio=Fr-coin.ogg}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-GrandCelinien-coin.wav}}
+* {{écouter|lang=fr|Suisse (canton du Valais)||audio=LL-Q150 (fra)-DSwissK-coin.wav}}
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-WikiLucas00-coin.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-LoquaxFR-coin.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-Poslovitch-coin.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-coin.wav}}
+
+==== {{S|homophones|fr}} ====
+* [[coing]]
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{WP|Coin (machine simple)}}
+
+=== {{S|références}} ===
+* {{R:DAF8}}
+
+[[Catégorie:Onomatopées de cris d’animaux en français]]
+
+== {{langue|fro}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|la|fro|mot=cuneus}}.
+
+=== {{S|nom|fro}} ===
+'''coin''' {{pron-recons||fro}} {{m}}
+# [[droit|Droit]] de [[frapper]] la [[monnaie]].
+
+=== {{S|références}} ===
+* {{R:Godefroy}}
+
+== {{langue|en}} ==
+=== {{S|étymologie}} ===
+: {{siècle|Première moitié du XIV}}{{R|MW}}{{R|Collins}} Du {{étyl|enm|en}}{{R|MW}}{{R|Collins}}{{R|Oxford}}, de l’{{étyl|fro|en|coing}}{{R|MW}}{{R|Etymonline}} ou {{l|coin|fro}}{{R|Oxford}}, du {{étyl|la|en|mot=cuneus}}{{R|MW}}{{R|Collins}}{{R|Oxford}}{{R|Etymonline}}.
+
+=== {{S|nom|en}} ===
+[[Image:ClemensXI.png|thumb|A '''coin'''. (sens 1)]]
+[[Image:Bitcoin.svg|thumb|Bitcoin is a digital '''coin'''. (« Le Bitcoin est un cyberjeton. ») (sens 3)]]
+'''coin''' {{pron|kɔɪn|en}}
+{{en-nom-rég|kɔɪn}}
+# [[pièce de monnaie|Pièce de monnaie]].
+#* {{exemple
+ | A '''coin''' is a piece of currency, usually metallic and in the shape of a disc, but sometimes polygonal, or with a hole in the middle.
+ | ''Coin'' désigne une pièce de monnaie, généralement métallique et ayant la forme d’un disque mais parfois aussi polygonale, ou avec un trou au milieu.
+ | lang = en
+}}
+#* {{exemple
+ | Create a program that determines whether or not it is possible to construct a particular total using a specific number of '''coins'''.
+ | Creez un programme qui détermine s’il est possible ou non de construire une somme particulière avec un nombre spécifique de pièces de monnaie.
+ | source = Ben Stephenson, ''The Python Workbook'' (2nde édition), [[w:Springer Science+Business Media|Springer]], 2019, page 136
+ | lang = en
+}}
+# [[jeton|Jeton]] (de casino, de téléphone…).
+#* {{exemple||lang=en}}
+# {{lexique|finance|Internet|cryptomonnaies|en}} [[cyberjeton#fr|Cyberjeton]].
+#* {{exemple
+ | A Grumpy Cat Coin memecoin emerged in May, with a website using illustrations of the late real-life Grumpy Cat to promote the '''coin'''.
+ | Un cyberjeton-mème Grumpy Cat Coin est apparu en mai, avec un site web faisant usage d’illustractions de feu le vrai Grumpy Cat pour promouvoir le cyberjeton.
+ | source = {{lien web|titre=Grumpy Cat trademark owner sends cease and desist via NFT over unauthorized "Grumpy Cat Coin"|auteur=Molly White|en ligne le=18 mai 2023|site=web3isgoinggreat.com|url=https://web3isgoinggreat.com/?id=grumpy-cat-trademark-owner-files-cease-and-desist-via-nft-over-unauthorized-grumpy-cat-coin}}
+ | lang = en
+}}
+
+==== {{S|dérivés}} ====
+* {{lien|coin-holder|en}} (porte-monnaie)
+* {{lien|memecoin|en}}
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|en|or}}
+
+=== {{S|verbe|en}} ===
+'''coin''' {{pron|kɔɪn|en}}
+{{en-conj-rég|inf.pron=kɔɪn|ppr.pron=ˈkɔɪ.nɪŋ}}
+# [[frapper|Frapper]] de la monnaie.
+#* {{exemple||lang=en}}
+# [[forger|Forger]] un mot.
+#* {{exemple
+ | Margaret Sanger '''coined''' the term "birth control" in 1914 in her monthly newsletter.
+ | Margaret Sanger a inventé le terme « birth control » en 1914 dans sa newsletter mensuelle.
+ | lang = en
+}}
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=en|États-Unis|ˈkʰɔjn|audio=En-us-coin.ogg}}
+* {{écouter|lang=en|Suisse (Genève)|ˈkʰɔjn̪|audio=LL-Q1860 (eng)-Nattes à chat-coin.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|en}}
+
+=== {{S|voir aussi}} ===
+* {{WP|coin|coin|en}}
+
+=== {{S|références}} === 
+{{Références}}
+
+== {{langue|champenois}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|champenois}}
+
+=== {{S|nom|champenois}} ===
+'''coin''' {{pron||champenois}}
+# {{Langrois|champenois}} [[carré#fr|Carré]].
+#* {{exemple|lang=champenois}}
+
+=== {{S|références}} ===
+* André Bailly, ''Le Patois du Sud Haut-Marnais'', Éditions Dominique Guéniot, Langres, 2010

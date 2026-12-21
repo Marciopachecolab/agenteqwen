@@ -1,0 +1,20 @@
+{
+  "name": "qwen8b_agent-period-write",
+  "based_on": "react/loop3/qwen8b_agent-period-ex",
+  "change": "new tool write_form(current_form, rule_id): two model calls without thinking (write the form from the rule's 'change' field in free text, then extract the form); steps with no rule are skipped and removed from the example (prompt react-period-write)",
+  "output": "react/loop4",
+  "provider": "kaggle",
+  "prompt": "react-period-write",
+  "agent": true,
+  "tools": [
+    "latin_form",
+    "rules_in_period",
+    "write_form"
+  ],
+  "max_turns": 15,
+  "convert_ipa": true,
+  "model": "qwen3:8b",
+  "sleep": 0,
+  "extra": {},
+  "last_run": "2026-12-18T12:47:15+00:00"
+}

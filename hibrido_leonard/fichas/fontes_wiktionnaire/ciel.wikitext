@@ -1,0 +1,591 @@
+{{voir/ciel}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{siècle|lang=fr|IX}}<!-- Séquence de sainte Eulalie--> Du {{étyl|la|fr|mot=caelum}}, de même sens.
+
+=== {{S|nom|fr|num=1}} ===
+{{fr-accord-mf| s=ciel| p=cieux| ps=sjɛl| pp=sjø}}
+[[Image:SI-Sky.JPG|vignette|Un '''ciel''' (2) presque sans nuage.]]
+'''ciel''' {{pron|sjɛl|fr}} {{m}}
+# [[espace|Espace]] [[immense]] dans [[lequel]] se [[mouvoir|meuvent]] tous les [[astre]]s.
+#* {{exemple | lang=fr
+ | Cicéron a dit que Socrate fit descendre la philosophie du '''ciel''', et la tradition rapporte que Confucius n’aimait pas à parler du '''ciel''' et de la nature.
+ | source={{w|Jean-Jacques Ampère}}, ''{{ws|La Chine et les travaux d’Abel Rémusat}}'', Revue des Deux Mondes, 1832, tome 8}}
+# {{en particulier}} {{courant|fr}} [[partie|Partie]] de l'[[univers]] qui apparaît comme une [[voûte]] en [[demi-sphère]] [[au-dessus]] de nos [[tête]]s.
+#* {{exemple | lang=fr
+ | Par la fenêtre entr’ouverte, l’air entrait, gonflant comme une voile les rideaux de mousseline, et j’apercevais un pan de '''ciel''' bleu […]
+ | source={{Citation/Octave Mirbeau/La Chambre close/1920}}}}
+#* {{exemple | lang=fr
+ | Le '''ciel''' était taché seulement d’une main nuageuse de fines dentelles amarante qui se tendait comme pour nous souhaiter la bienvenue.
+ | source={{w|Jean-Baptiste Charcot}}, ''Dans la mer du Groenland'', 1928}}
+#* {{exemple | lang=fr
+ | De nombreux arcs-en-ciel apparaissent, mais le '''ciel''' entre les nuages est d’un bleu trop pâle et je sais que ce n’est pas encore la fin du mauvais temps.
+ | source={{w|Alain Gerbault}}, ''À la poursuite du soleil'', tome 1 : ''De New-York à Tahiti'', 1929}}
+#* {{exemple | lang=fr
+ | Autour de lui la forêt frouait infiniment, à croire qu’un vol immense de ramiers très bas, occupait tout le '''ciel'''.
+ | source={{Citation/Jean Rogissart/Passantes d’Octobre/1958}}}}
+#* {{exemple|Elle est tombée du '''ciel''' ('''ciel''')<br>Oui, c’est une magicienne (’cienne)<br>Elle est tombée du '''ciel''' ('''ciel''')<br>Oh, oui|source={{W|Gims}}, « ''{{W|Ciel (chanson)|Ciel}}'' » dans ''{{W|Le Nord se souvient (album)|Le Nord se souvient}}'', 2024
+|lien=https://www.youtube.com/watch?v=QS0A-CjRdAE
+|lang=fr}}
+# {{archaïsme|fr}} Chacun des [[cercle]]s [[concentrique]]s à la terre où, [[suivant]] les [[ancien]]s, se mouvaient les [[planète]]s et les [[étoile]]s.
+#* {{exemple | lang=fr
+ | Pour concevoir plus facilement les raisons des apparences de Mars, de Jupiter & de Saturne, représentez-vous que le Corps A est la terre, laquelle est placée au Centre du Monde. Que B C D, est le '''Ciel''' du Soleil. Que 2,3,4. représente le '''Ciel''' de Mars qui envelope le '''Ciel''' du Soleil. Que s représente le corps du Soleil, que E F G est un Épicycle placé dans le '''Ciel''' de Mars, dans la surface duquel cette Planète est enchassée en H. Représentez vous enfin que I K L est le '''Ciel''' des Étoiles fixes.
+ | source=Pierre Silvain Regis, ''Cours entier de philosophie ou système général selon les principes de M. Descartes'', Huguetan, 1691, page 32}}
+# La [[partie]] visible de l'[[univers]] considérée selon les divers [[aspect]]s que lui [[donner|donnent]] les changements [[atmosphériques]].
+#* {{exemple | lang=fr
+ | Le '''ciel''' était sans un nuage ; la mer brillait sous le soleil, sans un frisson.
+ | source={{w|Octave Mirbeau}}, ''Les Eaux muettes''}}
+#* {{exemple | lang=fr
+ | Avant-hier il a plu toute la journée, mais le soir, malgré le '''ciel''' couvert, tout le monde guettait anxieusement l’apparition de la lune nouvelle.
+ | source={{w|Frédéric Weisgerber}}, ''Trois mois de campagne au Maroc : étude géographique de la région parcourue'', Paris : Ernest Leroux, 1904, page 131}}
+#* {{exemple | lang=fr
+ | Le '''ciel''' demeurait beau, mais le vent fraîchissait et le roulis de l’aéronat s’accentuait.
+ | source={{Citation/H. G. Wells/La Guerre dans les airs/1921|179}}}}
+#* {{exemple | lang=fr
+ | Le '''ciel''' est huit dixième couvert par cumulus et cumulo-nimbus, et un vent de S.-S.-E. à S.-E. de 60 kilomètres-heure augmente notre vitesse jusqu’à 240 kilomètres-heure.
+ | source={{w|Jean Mermoz}}, ''Mes vols'', Flammarion, 1937, page 91}}
+#* {{exemple | lang=fr
+ | […] sur toute l’Ardenne, le temps s’était levé. Le '''ciel''' était bleu éblouissant, la neige étincelait au soleil.
+ | source={{w|Georges Blond}}, ''L’Agonie de l’Allemagne 1944-1945'', Fayard, 1952, page 155}}
+#* ''Un '''ciel''' de plomb'' : un temps lourd et orageux.
+# {{par extension}} [[ambiance|Ambiance]].
+#* {{exemple | lang=fr
+ | Elle ne devint catastrophe que dans sa troisième phase, quand soudain, au milieu d’un '''ciel''' serein, la foudre du krach bancaire de New-York frappa l’édifice orgueilleux de la prospérité du capital américain.
+ | source=Carl Steuermann, ''La Crise mondiale'', traduit de l’allemand, Gallimard, 1932, page 65}}
+# {{par extension|fr}} [[climat|Climat]], [[pays]].
+#* {{exemple | lang=fr
+ | Il nous revient que le forban qui dirige la Banque Corland et C{{e|ie}} serait à la veille de mettre les clefs sous la porte et de filer vers des '''cieux''' plus hospitaliers.
+ | source={{Citation/Victor Méric/Les Compagnons de l’Escopette/1930|242}}}}
+#* {{exemple | lang=fr | Un '''ciel''' tempéré. — Un beau '''ciel'''. — Le '''ciel''' de l’Italie. — Changer de '''ciel'''. — Vivre sous un '''ciel''' étranger, sous un '''ciel''' inconnu.}}
+# {{lexique|religion|fr}} [[séjour|Séjour]] des [[bienheureux]], [[paradis]].
+#* {{exemple | lang=fr
+ | Que répondre à un homme qui vous dit qu’il aime mieux obéir à Dieu qu’aux hommes, et qui, en conséquence, est sûr de mériter le '''ciel''' en vous égorgeant ?
+ | source={{w|Voltaire}}, ''{{w|Dictionnaire philosophique}}'' : Fanatisme}}
+#* {{exemple | lang=fr
+ | Ce sont d’abord les saints ayant foi en la révélation qui, prochainement et du jour au lendemain, disparaîtront tous de ce monde pour être transportés au '''ciel''', sans laisser ici-bas aucune dépouille mortelle.
+ | source=''Une station sur les côtes d’Amérique — II. New-York et la société américaine'', dans {{w|La revue des deux mondes}}, 1862, page 197}}
+# {{par extension|fr}} [[divinité|Divinité]] ; [[providence]].
+#* {{exemple | lang=fr
+ | Voyant qu’il ne nous restait plus d’espoir sur la terre, mes compagnons et moi tournâmes nos regards vers le '''ciel''' et nous mîmes à supplier le Tout-Puissant d’avoir compassion de nos âmes pécheresses.
+ | source=Dillon, ''{{ws|Voyage dans la mer du sud}}'', Revue des Deux Mondes, 1830, tome 1}}
+#* {{exemple | lang=fr
+ | Le '''Ciel''', mon prince, reprit Ivanhoé, s’est chargé du châtiment de cet homme orgueilleux.
+ | source={{Citation/Walter Scott/Ivanhoé/1820}}}}
+#* {{exemple | lang=fr
+ | Quiconque mange bien peut défier le '''ciel'''. Ce sont les ascètes et les meurt-de-faim aux estomacs débilités qui ont inventé les dieux.
+ | source={{Citation/Victor Méric/Les Compagnons de l’Escopette/1930|191}}}}
+#* {{exemple | lang=fr
+ | Le '''ciel''' avait destiné M. Smallways à vivre dans un monde paisible, mais il avait oublié de créer un monde paisible pour M. Smallways.
+ | source={{Citation/H. G. Wells/La Guerre dans les airs/1921|6}}}}
+# {{lexique|industrie minière|fr}} [[voûte|Voûte]] de la [[galerie]] d’une [[mine]] ou d’une [[carrière]] souterraine.
+#* {{exemple | lang=fr
+ | On appelle les Feuillières d’une carrière, les veines de terre, qui en couvrent le '''ciel'''; & qui n’étant point soutenues, peuvent causer des fondis.
+ | source=''Dictionnaire universel de commerce'', tome 2 (C -K), ouvrage posthume de Jacques Savary des Brûlons, continué par Philémon-Louis Savary, nouvelle édition, Paris : chez la veuve Estienne & fils, 1748, page 1224}}
+#* {{exemple | lang=fr
+ | ART. VII. Les galeries qu'on formera dans les mines qu'on extraira, ne pourront être plus larges de huit pieds, quelque bonne que soit la consistance du charbon, et celle du '''ciel''' ou sol de ladite mine : seront lesdites galeries d'autant plus étroites, que le charbon, le '''ciel''' et le sol de la mine auront une consistance moins solide, […].
+ | source=« ''Arrêt du conseil-d'état du Roi portant règlement pour l'exploitation des mines de houille ou charbon de terre ''», du 14 janvier 1744, dans le ''Recueil des Lois et Actes du gouvernement, relatif aux mines, minières, usines, carrières, tourbières et salines'', inclus dans la ''Jurisprudence générale des mines, en Allemagne'', traduite de l'ouvrage de [[w:Franz Ludwig Cancrin|Franz Ludwig von Cancrin]], par [[w:Jean Blavier|M. Blavier]], tome 3, Paris : chez Adrien Égron et chez l’auteur, 1825, page 14}}
+
+==== {{S|notes}} ====
+: En poésie, on utilisera ''ciels'' comme pluriel.
+:*''Un soir, les deux amants étaient seuls, […] occupés à contempler une des plus belles phases du firmament, un de ces '''ciels''' purs dans lesquels les derniers rayons du soleil jettent de faibles teintes d’or et de pourpre.'' {{source|{{Citation/Honoré de Balzac/La Femme de trente ans/1855}}}}
+:* ''Tous les étangs gisent gelés,<br />Mon âme est noire ! où-vis-je ? où vais-je ?<br />Tous ses espoirs gisent gelés :<br />Je suis la nouvelle Norvège<br />D’où les blonds '''ciels''' s’en sont allés.'' {{source|Émile Nelligan, ''Soir d’hiver'' (poème), 1898}}
+
+==== {{S|synonymes}} ====
+* [[atmosphère]]
+* [[azur]]
+* [[cosmos]]
+* [[firmament]]
+* [[voûte]]
+* [[zénith]]
+
+==== {{S|antonymes}} ====
+* [[terre]]
+* [[sol]]
+
+==== {{S|dérivés}} ====
+{{(|colonnes=3}}
+* [[à ciel ouvert]]
+* [[arbre du ciel]]
+* [[arc-en-ciel]]
+* [[arrangement avec le ciel]]
+* [[bénir le ciel]]
+* [[bleu de ciel]]
+* [[cadeau du ciel]]
+* [[ciel bleu]]
+* [[ciel de pluie]]
+* [[ciel de traine]] {{ortho1990}}
+* [[ciel de traîne]]
+* [[ciel en culotte de gendarme]]
+* [[ciel et terre]] !
+* [[dieux du ciel]]
+* [[don du ciel]]
+* [[effet de ciel]]
+* [[entre ciel et terre]]
+* [[être au septième ciel]]
+* [[être éloigné comme le ciel et la terre]] ''(se dit de deux choses entre lesquelles il y a une très grande différence)''
+* [[fasse le ciel que]]
+* [[Fils du Ciel]]
+* [[foutre ciel]] !
+* [[gratte-ciel]]
+* [[les yeux au ciel]]
+* [[lever les bras au ciel]]
+* [[lever les yeux au ciel]]
+* [[menacer le ciel]]
+* [[par le ciel]] !
+* [[pour l’amour du ciel]]
+* [[remuer ciel et terre]]
+* [[rivière du ciel]]
+* [[septième ciel]]
+* [[tomber du ciel]]
+{{)}}
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|astronomie|fusée|phare (bâtiment)|ciel}}
+{{(}}
+* [[aéronef]]
+* [[astre]]
+* [[aurore polaire]]
+* [[avion]]
+* [[comète]]
+* [[coucher de soleil]]
+* [[éclipse]]
+* [[étoile]]
+* [[étoile filante]]
+* [[lever de soleil]]
+* [[lune]]
+* [[météo]]
+* [[météore]]
+* [[nuage]]
+* [[ovni]]
+* [[phénomène]]
+* [[photométéore]]
+* [[planète]]
+* [[soleil]]
+{{)}}
+
+==== {{S|apparentés}} ====
+* [[céleste]]
+
+==== {{S|phrases}} ====
+* [[aide-toi, le ciel t’aidera]]
+* [[au nom du ciel]]
+* [[coup de tonnerre dans un ciel serein]]
+* [[l’argent ne tombe pas du ciel]]
+* [[le ciel nous tombe sur la tête]]
+* [[le ciel s’assombrit]]
+* [[les arbres ne montent jamais jusqu’au ciel]]
+* [[les nuages assombrissent le ciel]]
+* [[si le ciel tombait, il y aurait bien des alouettes prises]]
+
+==== {{S|traductions}} ====
+{{trad-début|Partie de l’espace que nous voyons au-dessus de nos têtes|2}}
+* {{T|aa}} : {{trad|aa|qáran}}
+* {{T|af}} : {{trad-|af|hemel}}
+* {{T|nfl}} : {{trad|nfl|topaaluwa}}
+* {{T|sq}} : {{trad+|sq|qiell}}
+* {{T|de}} : {{trad+|de|Himmel|m}}
+* {{T|am}} : {{trad-|am|ሰማይ}}
+* {{T|en}} : {{trad+|en|sky}}
+* {{T|ar}} : {{trad+|ar|سماء|f|tr=samaa pour سماء}}
+* {{T|aae}} : {{trad|aae|qiell}}
+* {{T|hy}} : {{trad+|hy|երկինք|tr=erkinkʿ}}
+* {{T|rup}} : {{trad|rup|tser}}
+* {{T|az}} : {{trad+|az|göy}}, {{trad+|az|səma}}
+* {{T|ba}} : {{trad|ba|күк}}
+* {{T|bm}} : {{trad-|bm|Ála}}
+* {{T|eu}} : {{trad-|eu|zeru}}, {{trad-|eu|ortz}}
+* {{T|bar}} : {{trad|bar|Himmi|m}}
+* {{T|bn}} : {{trad+|bn|আকাশ|tr=akaś}}
+* {{T|bib}} : {{trad|bib|bɩdɛma}}
+* {{T|bdk}} : {{trad|bdk|зав|tr=zav}}
+* {{T|pcc}} : {{trad|pcc|mbenl}}
+* {{T|br}} : {{trad+|br|oabl|m}}
+* {{T|bg}} : {{trad+|bg|небе|tr=nebe}}
+* {{T|ca}} : {{trad+|ca|cel}}
+* {{T|ccc}} : {{trad|ccc|ikejta}}
+* {{T|shy}} : {{trad+|shy|ajenna}}
+* {{T|chr}} : {{trad-|chr|ᎦᎸᎶᎢ|tr=galvloi}}
+* {{T|zh}} : {{trad+|zh|天|tr=tiān}}, {{trad+|zh|天空|tr=tiānkōng}}
+* {{T|shi}} : {{trad|shi|ⵉⴳⵏⵏⴰ}}
+* {{T|cjs}} : {{trad|cjs|тегри}}
+* {{T|com}} : {{trad|com|tomoobi}}
+* {{T|ko}} : {{trad+|ko|하늘|tr=haneul}}
+* {{T|kw}} : {{trad-|kw|ebron}}
+* {{T|dmr}} : {{trad|dmr|liˈanti}}
+* {{T|da}} : {{trad+|da|himmel}}
+* {{T|dlg}} : {{trad|dlg|каллаан}}
+* {{T|es}} : {{trad+|es|cielo|m}}, {{trad+|es|firmamento|m}}
+* {{T|et}} : {{trad+|et|taevas}}
+* {{T|fi}} : {{trad+|fi|taivas}}
+* {{T|ga}} : {{trad+|ga|aer}}
+* {{T|gallo-italique de Sicile}} : {{trad|gallo-italique de Sicile|zzieu}}
+* {{T|cy}} : {{trad-|cy|wybr|f}}, {{trad+|cy|awyr|f}}, {{trad-|cy|wybren|f}}
+* {{T|ka}} : {{trad-|ka|ცა|tr=c’a}}
+* {{T|el}} : {{trad+|el|ουρανός|R=uranós|m}}
+* {{T|grc}} : {{trad|grc|οὐρανός|m|tr=ouranós}}
+* {{T|ha}} : {{trad+|ha|sama}}
+* {{T|he}} : {{trad+|he|שמיים|tr=shamayim}}
+* {{T|mww}} : {{trad|mww|ntuj}}
+* {{T|hoi}} : {{trad|hoi|yo}}
+* {{T|hu}} : {{trad+|hu|ég}}, {{trad+|hu|égbolt}}
+* {{T|sah}} : {{trad|sah|халлаан}}
+* {{T|idi}} : {{trad|idi|dhapal}}
+* {{T|id}} : {{trad+|id|langit}}
+* {{T|ia}} : {{trad-|ia|celo}}
+* {{T|is}} : {{trad+|is|himinn|m}}
+* {{T|ist}} : {{trad|ist|sil}}
+* {{T|ruo}} : {{trad|ruo|cer}}
+* {{T|it}} : {{trad+|it|cielo|m}}
+* {{T|ja}} : {{trad+|ja|空|tr=sora}}, {{trad+|ja|天空|tr=tenkū}}
+* {{T|juc}} : {{trad|juc|𘸐|tr=abha}}
+* {{T|kab}} : {{trad|kab|igenni|m}}, {{trad|kab|igenwan|mp}}
+* {{T|car}} : {{trad|car|kapu}}
+* {{T|kk}} : {{trad+|kk|аспан|tr=aspan}}, {{trad+|kk|көк|tr=kök}}
+* {{T|kvm}} : {{trad|kvm|ómbì}}, {{trad|kvm|lɛ́bǔ}}
+* {{T|kjh}} : {{trad|kjh|тигiр}}
+* {{T|ky}} : {{trad+|ky|асман|tr=asman}}, {{trad+|ky|көк|tr=kôk}}
+* {{T|kog}} : {{trad|kog|alnoba}}
+* {{T|avk}} : {{trad|avk|kelt}}
+* {{T|kum}} : {{trad|kum|кёк}}
+* {{T|jct}} : {{trad|jct|кӧк}}
+* {{T|lac}} : {{trad|lac|kaꞌananin}}
+* {{T|lo}} : {{trad-|lo|ຟ້າ}}
+* {{T|la}} : {{trad+|la|caelum|n}}
+* {{T|lep}} : {{trad|lep|ᰊᰜᰤᰦᰵ}}
+* {{T|lv}} : {{trad+|lv|debesis|fp}}
+* {{T|lt}} : {{trad+|lt|dangus}}
+* {{T|lorrain}} : {{trad|lorrain|cîl|m}}, {{trad|lorrain|çu|m}}, {{trad|lorrain|tô|m}}, {{trad|lorrain|ta|m}}
+* {{T|xmk}} : {{trad|xmk|ἀδῆ|tr=adê}}
+* {{T|ms}} : {{trad+|ms|langit}}
+* {{T|ml}} : {{trad+|ml|ആകാശം|tr=ākāśaṁ}}, {{trad+|ml|മാനം|tr=mānaṁ}}
+* {{T|mi}} : {{trad+|mi|rangi}}
+* {{T|mrs}} : {{trad|mrs|pekren}}
+* {{T|mas}} : {{trad|mas|ɛnk-áí}}, {{trad|mas|enkai}}
+* {{T|yua}} : {{trad|yua|kaʼan}}
+* {{T|crg}} : {{trad|crg|syel}}
+* {{T|mn}} : {{trad+|mn|тэнгэр|tr=tenger|tradi=ᠲᠩᠷᠢ}}
+* {{T|enm}} : {{trad|enm|welken}}, {{trad|enm|heven}}, {{trad|enm|lift}}, {{trad|enm|sky}}, {{trad|enm|skew}}
+* {{T|mlv}} : {{trad|mlv|mēlēg}}
+* {{T|mye}} : {{trad|mye|orowa}}
+* {{T|nl}} : {{trad+|nl|heelal}} (1), {{trad+|nl|hemel}} (1), {{trad+|nl|lucht}}, (4)
+* {{T|nio}} : {{trad|nio|бәнтуо}}
+* {{T|niv}} : {{trad|niv|тлы}}
+* {{T|nog}} : {{trad|nog|коьк}}
+* {{T|normand}} : {{trad|normand|cyil}}, {{trad|normand|ciel|m}}
+* {{T|no}} : {{trad+|no|himmel}}
+* {{T|ngh}} : {{trad|ngh|ǃaqa}}
+* {{T|oc}} : {{trad+|oc|cèl}}, {{trad+|oc|cèu}}, {{trad+|oc|ciau}}
+* {{T|oj}} : {{trad|oj|giizhig}}
+* {{T|udm}} : {{trad|udm|ин}}
+* {{T|uz}} : {{trad+|uz|osmon}}
+* {{T|pap}} : {{trad|pap|shelu}}
+* {{T|xpr}} : {{trad|xpr|assamän}}
+* {{T|fa}} : {{trad+|fa|آسمان}}
+* {{T|phn}} : {{trad|phn|𐤔𐤌𐤌|tr=šmm}}
+* {{T|ppl}} : {{trad|ppl|ilwikak}}, {{trad|ppl|ilhuicac}}
+* {{T|pl}} : {{trad+|pl|niebo|m}}, {{trad+|pl|firmament|m}}
+* {{T|pt}} : {{trad+|pt|céu|m}}
+* {{T|proto-taï du Sud-Ouest}} : {{recons}}''{{trad|proto-taï du Sud-Ouest|Reconstruction:proto-taï du Sud-Ouest/*vaːꟲ|dif=vaːꟲ}}''
+* {{T|qu}} : {{trad-|qu|hanaq pacha}}
+* {{T|ro}} : {{trad+|ro|cer}}
+* {{T|ru}} : {{trad+|ru|небо|tr=n’ébo|n}}
+* {{T|zdj}} : {{trad|zdj|ɓingu}}
+* {{T|sk}} : {{trad-|sk|nebo}}, {{trad-|sk|obloha}}
+* {{T|sl}} : {{trad+|sl|nebo}}
+* {{T|kyf}} : {{trad|kyf|yalɩ}}
+* {{T|solrésol}} : {{trad|solrésol|silala}}, {{trad|solrésol|s'ilala}}
+* {{T|sv}} : {{trad+|sv|himmel}}, {{trad+|sv|sky}}
+* {{T|sw}} : {{trad+|sw|anga}}
+* {{T|tab}} : {{trad|tab|зав|tr=zav}}
+* {{T|tl}} : {{trad-|tl|lángit}}
+* {{T|ty}} : {{trad|ty|ao}}
+* {{T|thv}} : {{trad|thv|ajina}}
+* {{T|ttq}} : {{trad|ttq|alhawa}}
+* {{T|taq}} : {{trad|taq|ichinawan}}
+* {{T|tt}} : {{trad+|tt|күк}}
+* {{T|cs}} : {{trad+|cs|nebe|n}}
+* {{T|ce}} : {{trad|ce|стигал|tr=stigal}}
+* {{T|cv}} : {{trad|cv|пĕлĕт}}, {{trad|cv|тӳпе}}
+* {{T|nod}} : {{trad|nod|ᨼ᩶ᩣ|tr=fā}}
+* {{T|kim}} : {{trad|kim|дээрі}}
+* {{T|tourangeau}} : {{trad|tourangeau|cial}}
+* {{T|tr}} : {{trad+|tr|gökyüzü}}, {{trad+|tr|gök}}
+* {{T|uk}} : {{trad+|uk|небо|R=nebo}}
+* {{T|uum}} : {{trad|uum|кӧк}}
+* {{T|ang}} : {{trad-|ang|heofon|m}}, {{trad-|ang|lyft|f}}, {{trad-|ang|hefon}}, {{trad-|ang|wolcen}}
+* {{T|vieil okinawaïen}} : {{trad+|vieil okinawaïen|甸尼}}, {{trad+|vieil okinawaïen|텬}}
+* {{T|prg}} : {{trad|prg|dangus}}
+* {{T|otk}} : {{trad|otk|𐰚𐰇𐰚|tr=kük}}, {{trad|otk|𐱅𐰭𐰼𐰃|tr=t²ŋr²i}}
+* {{T|msn}} : {{trad|msn|m̄aē}}, {{trad|msn|tōk}}, {{trad|msn|tōkmeren̄}}
+* {{T|wo}} : {{trad+|wo|asamaan}}
+* {{T|axx}} : {{trad|axx|nèxoa}}
+* {{T|xh}} : {{trad|xh|isibhakabhaka}}
+* {{T|iii}} : {{trad|iii|ꃅ|tr=mu}}
+* {{T|yi}} : {{trad-|yi|הימל|m|tr=himl}}
+* {{T|yo}} : {{trad|yo|ọ̀run}}, {{trad|yo|sánmà}}, {{trad|yo|ojú ọ̀run}}, {{trad|yo|ojú sánmà}}
+* {{T|zza}} : {{trad|zza|ezman}}
+* {{T|zu}} : {{trad-|zu|isibhakabhaka}}, {{trad-|zu|amafu}}, {{trad+|zu|izulu}}
+{{trad-fin}}
+
+{{trad-début|Chacun des cercles concentriques à la terre où se mouvaient les planètes et les étoiles|3}}
+* {{T|de}} : {{trad+|de|Himmel|m}}
+* {{T|en}} : {{trad+|en|heaven}}
+* {{T|mye}} : {{trad|mye|orowa}}
+* {{T|zdj}} : {{trad|zdj|uwingu}}
+{{trad-fin}}
+
+{{trad-début|Séjour des bienheureux, paradis|7}}
+* {{T|af}} : {{trad-|af|hemel}}
+* {{T|de}} : {{trad+|de|Himmel|m}}
+* {{T|en}} : {{trad+|en|heaven}}
+* {{T|ar}} : {{trad-|ar|سمآء|tr=samāʾ}}
+* {{T|rup}} : {{trad|rup|tser}}
+* {{T|br}} : {{trad+|br|neñv|m}}
+* {{T|ca}} : {{trad+|ca|cel}}
+* {{T|zh}} : {{trad+|zh|天堂|tr=tiāntáng}}, {{trad-|zh|乐园福地|tr=lèyuán fúdì|tradi=樂園福地}}, {{trad+|zh|乐园|tr=lèyuán|tradi=樂園}}, {{trad+|zh|福地|tr=fúdì}}
+* {{T|ko}} : {{trad+|ko|하늘나라|tr=haneulnara}}, {{trad+|ko|천국|tr=cheonguk}}
+* {{T|da}} : {{trad+|da|himmel}}, {{trad-|da|himmerig}}
+* {{T|es}} : {{trad+|es|cielos}} {{p}}
+* {{T|fi}} : {{trad+|fi|taivas}}
+* {{T|gaulois}} : {{trad|gaulois|alba}}, {{trad|gaulois|albos}}, {{trad|gaulois|albios}}, {{trad|gaulois|albanos}}
+* {{T|ka}} : {{trad-|ka|ცა|tr=c'a}}
+* {{T|he}} : {{trad+|he|שמיים|tr=shamayim}}
+* {{T|hu}} : {{trad+|hu|menny}}
+* {{T|id}} : {{trad+|id|kayangan}}, {{trad+|id|surgaloka}}
+* {{T|iu}} : {{trad+|iu|ᕿᓚᒃ|R=[[qilak]]}}
+* {{T|it}} : {{trad+|it|cielo|m}}, {{trad+|it|paradiso|m}}
+* {{T|ja}} : {{trad+|ja|天|tr=ten}}
+* {{T|car}} : {{trad|car|kapu}}
+* {{T|avk}} : {{trad|avk|fuda}}
+* {{T|lv}} : {{trad-|lv|dabesis}}
+* {{T|lt}} : {{trad+|lt|dangus}}
+* {{T|mg}} : {{trad+|mg|lanitra}}
+* {{T|crg}} : {{trad|crg|syel}}
+* {{T|mye}} : {{trad|mye|orowa}}
+* {{T|nl}} : {{trad+|nl|hemel}}, {{trad+|nl|firmament}}
+* {{T|no}} : {{trad+|no|himmel}}
+* {{T|ngh}} : {{trad|ngh|ǃaqa}}
+* {{T|oc}} : {{trad+|oc|cèl}}, {{trad+|oc|cèu}}
+* {{T|pl}} : {{trad+|pl|niebo|m}}
+* {{T|pt}} : {{trad+|pt|céu|m}}
+* {{T|ro}} : {{trad+|ro|cer}}
+* {{T|ru}} : {{trad+|ru|небо|tr=n’ébo|n}}
+* {{T|se}} : {{trad|se|albmi}}
+* {{T|swb}} : {{trad|swb|pev̄o|tr=pevo}}
+* {{T|zdj}} : {{trad|zdj|mbingu|p}}, {{trad|zdj|ɓingu|tr=bingu}}
+* {{T|sl}} : {{trad+|sl|nebesa}} {{p}}
+* {{T|sv}} : {{trad+|sv|himmel}}, {{trad+|sv|sky}}
+* {{T|sw}} : {{trad+|sw|mbingu}}
+* {{T|tl}} : {{trad-|tl|lángit}}
+* {{T|cs}} : {{trad+|cs|nebesa}} {{p}}
+* {{T|tr}} : {{trad+|tr|cennet}}
+* {{T|vieil okinawaïen}} : {{trad+|vieil okinawaïen|甸尼}}, {{trad+|vieil okinawaïen|텬}}
+* {{T|vi}} : {{trad+|vi|thiên đàng}}, {{trad+|vi|thiên đường}}
+{{trad-fin}}
+
+===== {{S|traductions à trier}} =====
+{{trad-début|Traductions à trier suivant le sens}}
+* {{T|af|trier}} : {{trad-|af|hemel}}
+* {{T|agr|trier}} : {{trad|agr|nayaim}}, {{trad|agr|nayaimpin}}
+* {{T|ale}} : {{trad|ale|inkax̂}}
+* {{T|ang|trier}} : {{trad-|ang|hefon}}, {{trad-|ang|heofon}}, {{trad-|ang|wolcen}}
+* {{T|ar|trier}} : {{trad-|ar|السماء}}
+* {{T|rup}} : {{trad|rup|tser}}
+* {{T|bm}} : {{trad-|bm|sankolo}}
+* {{T|kw|trier}} : {{trad-|kw|ebrenn}} (''météo''), {{trad-|kw|nef}} (''religieux'')
+* {{T|hr|trier}} : {{trad+|hr|nebo}}
+* {{T|eo|trier}} : {{trad+|eo|ĉielo}}
+* {{T|fo|trier}} : {{trad-|fo|himin}}, {{trad+|fo|himmal}}
+* {{T|fy|trier}} : {{trad+|fy|himel}}, {{trad-|fy|loft}}
+* {{T|fud|trier}} : {{trad|fud|lagi}}
+* {{T|gd|trier}} : {{trad-|gd|adhar}}, {{trad-|gd|iarmailt}}
+* {{T|cy|trier}} : {{trad-|cy|wybren}} (''météo''), {{trad+|cy|nef}} (''religieux'')
+* {{T|gaulois}} : {{trad|gaulois|nemo-}}, {{trad|gaulois|nemos}}
+* {{T|hbo|trier}} : {{trad|hbo|שמים|dif=שָׁמַיִם|m}}
+* {{T|io|trier}} : {{trad+|io|cielo}}
+* {{T|id|trier}} : {{trad+|id|angkasa}}
+* {{T|iu}} : {{trad+|iu|ᕿᓚᒃ|R=[[qilak]]}}
+* {{T|is|trier}} : {{trad+|is|himinn}}
+* {{T|kk}} : {{trad+|kk|аспан|tr=aspan}}, {{trad+|kk|көк|tr=kök}}
+* {{T|rw|trier}} : {{trad-|rw|juru}} (ijuru)
+* {{T|ku|trier}} : {{trad+|ku|ezman}}
+* {{T|la|trier}} : {{trad-|la|aether}}, {{trad-|la|aethra}}, {{trad+|la|axis}}, {{trad+|la|caelum}}
+* {{T|lua|trier}} : {{trad|lua|dyulu}}
+* {{T|mk}} : {{trad-|mk|небо|tr=nebo}}
+* {{T|mg|trier}} : {{trad+|mg|lanitra}}
+* {{T|yua|trier}} : {{trad|yua|kaʼan}}
+* {{T|normand}} : {{trad|normand|cyil}}
+* {{T|pap|trier}} : {{trad|pap|shelo}}, {{trad|pap|shelu}}
+* {{T|fa|trier}} : {{trad+|fa|آسمان|R=âsemân}}
+* {{T|pt|trier}} : {{trad+|pt|alturas}}, {{trad-|pt|olimpo}}
+* {{T|se}} : {{trad|se|albmi}}
+* {{T|sm|trier}} : {{trad+|sm|lagi}}
+* {{T|sr|trier}} : {{trad+|sr|небо}}
+* {{T|ses|trier}} : {{trad|ses|beene}}
+* {{T|ta|trier}} : {{trad+|ta|வானம்|R=vānam}}
+* {{T|tpw|trier}} : {{trad|tpw|ybaka}}
+* {{T|wls|trier}} : {{trad|wls|lagi}}
+* {{T|yo|trier}} : {{trad-|yo|ọrun}}
+* {{T|zu|trier}} : {{trad+|zu|ilizulu}}, {{trad+|zu|izulu}}
+{{trad-fin}}
+
+==== {{S|dérivés autres langues}} ====
+* [[ceiling]]
+
+=== {{S|nom|fr|num=2}} ===
+{{fr-rég|sjɛl}}
+[[Image:Bedstead of Marie Antoinette.jpg|thumb|'''Ciel''' de lit.]]
+'''ciel''' {{pron|sjɛl|fr}} {{m}}
+# {{par analogie|fr}} [[châssis|Châssis]] qu’on [[fixer|fixe]] au dessus d’un [[lit]] pour y [[suspendre]] les [[rideau]]x.
+#* {{exemple | lang=fr | Un [[ciel de lit|'''ciel''' de lit]].}}
+# {{par analogie|fr}} [[dais|Dais]], [[velum]].
+#* {{exemple | lang=fr
+ | Quatorze colonnes de bois, hautes de vingt-trois pieds, tendaient au-dessus de la salle un '''ciel''' d’étoffe écarlate.
+ | source={{w|Pierre Louÿs}}, ''Une fête à Alexandrie'', 1896, dans ''Archipel''}}
+# {{par extension|fr}} [[partie|Partie]] [[supérieur]]e, [[plafond]] d’une [[mine]], d’une [[carrière]].
+#* {{exemple | lang=fr
+ | Parfois, des sources filtrées par le '''ciel''' de la voûte s’abattaient en pluie.
+ | source={{Citation/Ludovic Naudeau/La France se regarde/1931}}}}
+# [[représentation|Représentation]] du ciel en [[peinture]].
+
+==== {{S|synonymes}} ====
+* [[ciel de lit]] ''(1)''
+* [[dais]]
+
+==== {{S|dérivés}} ====
+* [[à ciel ouvert]]
+* [[ciel de lit]] ''(1)''
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|ca}} : {{trad+|ca|cel}}
+* {{T|oc}} : {{trad+|oc|cèl}}
+{{trad-fin}}
+
+=== {{S|adjectif|fr}} ===
+'''ciel''' {{pluriel ?|fr}} {{m}}
+# Couleur [[bleu]] clair. {{couleur|#77B5FE}}
+#* ''Couleur bleu '''ciel''''' : couleur d’un bleu tendre.
+
+==== {{S|synonymes}} ====
+* [[bleu ciel]]
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|en}} : {{trad+|en|sky}}
+* {{T|ca}} : {{trad+|ca|cel}}
+* {{T|io}} : {{trad+|io|cielo}}
+* {{T|oc}} : {{trad+|oc|cèl}}
+* {{T|ru}} : {{trad+|ru|небо|tr=nebo}}
+{{trad-fin}}
+
+==== {{S|hyperonymes}} ====
+* [[bleu]]
+
+=== {{S|interjection|fr}} ===
+'''ciel''' {{pron|sjɛl|fr}}
+# Pour [[marquer]] la [[surprise]], l’[[étonnement]].
+#* {{exemple | lang=fr | '''Ciel''', mon mari !}}
+
+==== {{S|dérivés}} ====
+* [[juste ciel]]
+
+=== {{S|prononciation}} ===
+* {{pron-rimes|sjɛl|fr}}
+* {{écouter|lang=fr|France <!-- précisez svp la ville ou la région -->|sjɛl|audio=Fr-ciel.ogg}}
+* {{écouter|Paris (France)|sjɛl|lang=fr|audio=Fr-Paris--ciel.ogg}}
+* {{écouter|lang=fr|France (Saint-Étienne)|audio=LL-Q150 (fra)-0x010C-ciel.wav}}
+* {{écouter|lang=fr|France|audio=LL-Q150 (fra)-Roll-Morton-ciel.wav}}
+* {{écouter|lang=fr|France (Massy)|audio=LL-Q150 (fra)-X-Javier-ciel.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-GrandCelinien-ciel.wav}}
+* {{écouter|lang=fr|France (Toulouse)|audio=LL-Q150 (fra)-Lepticed7-ciel.wav}}
+* {{écouter|lang=fr|France (Grenoble)|audio=LL-Q150 (fra)-GAllegre-ciel.wav}}
+* {{écouter|lang=fr|France (Vosges)|audio=LL-Q150 (fra)-Penegal-ciel.wav}}
+* {{écouter|lang=fr|France (Saint-Maurice-de-Beynost)|audio=LL-Q150 (fra)-Benoît Prieur-ciel.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines1-ciel.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines2-ciel.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines3-ciel.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines5-ciel.wav}}
+* {{écouter|lang=fr||audio=LL-Q150 (fra)-Aemines4-ciel.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines6-ciel.wav}}
+* {{écouter|lang=fr|France (Vosges)|audio=LL-Q150 (fra)-Poslovitch-ciel.wav}}
+* {{écouter|lang=fr|France (Paris)||audio=LL-Q150 (fra)-Ash Crow-ciel.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Madehub-ciel.wav}}
+* {{écouter|lang=fr|France (Hérault)||audio=LL-Q150 (fra)-T. Le Berre-ciel.wav}}
+* {{écouter|lang=fr|Suisse (canton du Valais)||audio=LL-Q150 (fra)-DSwissK-ciel.wav}}
+* {{écouter|lang=fr|Suisse (Lausanne)||audio=LL-Q150 (fra)-Eihel-ciel.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Kaderousse-ciel.wav}}
+* {{écouter|lang=fr|France (Metz)||audio=LL-Q150 (fra)-val (Eavq)-ciel.wav}}
+* {{écouter|lang=fr|France (Cesseras)||audio=LL-Q150 (fra)-Guilhelma-ciel.wav}}
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-WikiLucas00-ciel.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-ClasseNoes-ciel.wav}}
+* {{écouter|lang=fr|France||audio=LL-Q150 (fra)-Mecanautes-ciel.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Fabe56-ciel.wav}}
+* {{écouter|Mulhouse (France)||lang=fr|audio=LL-Q150 (fra)-Mathieu Kappler-ciel.wav}}
+* {{écouter|||lang=fr|audio=LL-Q150 (fra)-Sagnamadr-ciel.wav}}
+* {{écouter|Grenoble (France)||lang=fr|audio=LL-Q150 (fra)-Opsylac-ciel.wav}}
+* {{écouter|Vosges (France)||lang=fr|audio=LL-Q150 (fra)-LoquaxFR-ciel.wav}}
+* {{écouter|Somain (France)||lang=fr|audio=LL-Q150 (fra)-Jérémy-Günther-Heinz Jähnick-ciel.wav}}
+* {{écouter|Courmayeur (Italie)||niveau=moyen|lang=fr|audio=LL-Q150 (fra)-XANA000-ciel.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-ciel.wav}}
+* {{écouter|Québec (Canada)||lang=fr|audio=LL-Q150 (fra)-Mendiaktaitsasoa-ciel.wav}}
+==== {{S|homophones|fr}} ====
+* [[Ciel]]
+* [[Cielle]]
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{WP}}
+* {{Le Dico des Ados}}
+* {{Wikiquote}}
+
+=== {{S|références}} ===
+* {{Import:DAF8}}
+
+[[Catégorie:Lexique en français de l’astronomie]]
+[[Catégorie:Lexique en français de la mort]]
+[[Catégorie:Couleurs bleues en français]]
+[[Catégorie:Interjections en français basées sur la religion catholique]]
+
+== {{langue|fro}} ==
+=== {{S|étymologie}} ===
+: {{date|lang=fro|881}} Du {{étyl|la|fro|caelum}}.
+
+=== {{S|nom|fro}} ===
+{{fro-nom-m|ss=ciex|rp=ciex}}
+'''ciel''' {{pron-recons||fro}} {{m}}
+# [[ciel#fr|Ciel]].
+#* {{exemple | lang=fro
+ | In figure de colomb volat a '''ciel'''.
+ | En forme de pigeon, elle vola au ciel
+ | source=''[[:s:Séquence de sainte Eulalie|La Séquence de sainte Eulalie]]'', vers 25, circa 881}}
+
+==== {{S|variantes}} ====
+* {{lien|cel|fro}} ''(forme normano-picarde)''
+
+==== {{S|dérivés autres langues}} ====
+* {{L|fr}} : {{lien|ciel|fr}}
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fro|ciel}}
+
+=== {{S|adjectif|fro}} ===
+'''ciel''' {{pron-recons||fro}} {{m}}
+# {{variante de|cil|fro}}.
+#* {{exemple | lang=fro
+ | in '''ciel''' monstier
+ | Dans ce monastère.
+ | source=''[[:s:Vie de saint Léger|La Vie de saint Léger]]'', édition de J. Linskill}}
+
+=== {{S|pronom|fro}} ===
+'''ciel''' {{pron-recons||fro}} {{m}}
+# {{variante de|cil|fro}}.
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fro}}
+
+=== {{S|références}} ===
+* {{R:DÉCT}}

@@ -1,0 +1,414 @@
+{{voir|jambé}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: De l’{{étyl|fro|fr|jambe}}, ''{{lien|gambe|fro}}'', du {{étyl|la|fr|mot=gamba|sens=jarret (des quadrupèdes)}}, du {{étyl|grc|fr|mot=καμπή|tr=kampế|sens=courbure, flexion, articulation d’un membre}}, dont sont aussi issus « [[gambe]] » qui ne s’utilise plus que dans la locution « [[viole de gambe]] », et que dans les dérivés « [[gambiller]] », « [[ingambe]] » ou « [[gambette]] ».
+
+=== {{S|nom|fr}} ===
+{{fr-rég|ʒɑ̃b}}
+'''jambe''' {{pron|ʒɑ̃b|fr}} {{f}}
+[[Fichier:Leg flexor spf.png|vignette|120px|Anatomie d’une '''jambe''' ''(sens 1)'']]
+[[Fichier:Legs.jpg|vignette|Des '''jambes''' ''(sens 2)'']]
+[[Fichier:Ardre Odin Sleipnir B w.jpg|vignette|{{w|Sleipnir}}, le cheval fabuleux à huit '''jambes''' de la mythologie scandinave. ''(sens 3)'']]
+[[Fichier:Trousers (AM 1982.16-7).jpg|vignette|Les deux '''jambes''' d’un pantalon d’uniforme. ''(sens 4)'']]
+[[Fichier:Blason de Jean Cossa.svg|vignette|120px|Armoiries avec une '''jambe''' ''(sens héraldique)'']]
+# {{lexique|anatomie|fr}} Partie de chacun des deux [[membre]]s [[inférieur]]s de l’[[être humain]], entre le [[genou]] et le [[pied]].
+#* {{exemple | lang=fr
+ | Le Tors fit une belle résistance en décochant de toutes ses forces au digne fonctionnaire des coups de pied dans les '''jambes''', […].
+ | source={{w|Louis Pergaud}}, ''[[s:Une revanche|Une revanche]]'', dans ''{{w|Les Rustiques, nouvelles villageoises}}'', 1921}}
+#* {{exemple | lang=fr
+ | Il allongeait sa '''jambe''', sèche comme un échalas, qui flottait dans une molletière trop large et sans couleur, pour montrer fièrement sa chaussure.
+ | source={{w|François Barberousse}}, ''L'Homme sec'', Paris : Gallimard, 1935 & Romorantin : Marivole Éditions, 2013, chap. 7}}
+#* {{exemple | lang=fr
+ | La barbe de l'homme pointait, la bouche ouverte découvrait des dents gâtées, il s'était étalé, la tunique déboutonnée, et avait posé une de ses '''jambes''', revêtue d'une molletière en cuir, sur le siège en face de lui, […].
+ | source={{w|Sándor Márai}}, ''Les Étrangers'', traduit du hongrois par Catherine Fay, Albin Michel, Paris, 2014, livre 1, chapitre 1}}
+# {{par extension}} Le membre inférieur tout entier, y compris la [[cuisse]].
+#* {{exemple | lang=fr
+ | Il choisit avec un soin méticuleux son plus beau caillou, qu’il plaça dans le cuir du lance-pierres, puis, une '''jambe''' en avant, l’autre en arrière, le buste cambré, il tendit les élastiques.
+ | source={{w|Louis Pergaud}}, ''{{ws|Un sauvetage}}'', dans ''{{w|Les Rustiques, nouvelles villageoises}}'', 1921}}
+#* {{exemple | lang=fr
+ | À l’en croire, c’était lui qui dansait, qui levait la '''jambe''', qui se dandinait, tellement il se donnait de mal pour communiquer à ces merveilleuses mais stupides créatures un peu du feu sacré dont il les prétendait dépourvues.
+ | source={{Citation/Francis Carco/L’Homme de minuit/1938}}}}
+#* ''Il se carre d’aplomb, les pieds à l’équerre, les '''jambes''' mi-fléchies et bien ouvertes. D’un coup d’un seul, il s’agit d’égobeler ce hêtre, […]. {{source|{{Citation/Jean Rogissart/Passantes d’Octobre/1958}}}}
+# {{par analogie|fr}} [[patte|Patte]] de [[certain]]s animaux qui permettent la [[locomotion]] et qui correspondent à la '''jambe''' chez l’être humain.
+#* {{exemple | lang=fr | Le cheval n’a pas des pattes mais des '''jambes'''.'' ''Les '''jambes''' d’une autruche.'' ''Les '''jambes''' de devant, les jambes de derrière d’un bœuf.}}
+#* {{exemple | lang=fr
+ | Au premier coup d'éperon, il secoua sa fine tête indignée ; au deuxième coup, il ramena sous lui les '''jambes''' de derrière et s'immobilisa.
+ | source={{Citation/Michel Zévaco/Le Capitan/1907}}}}
+#* {{exemple | lang=fr
+ | La chèvre blanche, à moitié soûle, se vautrait là dedans les '''jambes''' en l’air et roulait le long des talus, pêle-mêle avec les feuilles tombées et les châtaignes…
+ | source={{w|Alphonse Daudet}}, ''[//fr.wikisource.org/wiki/La_Ch%C3%A8vre_de_monsieur_Seguin Lettres de mon moulin, La chèvre de monsieur Seguin]''}}
+#* {{exemple | lang=fr | '''Jambe''' de cerf'', la partie du pied d’un cerf comprise entre le talon et les ergots qu’on appelle les os.}}
+# {{par métonymie|fr}} Chacune des deux parties d’un [[pantalon]], couvrant chacune une jambe.
+#* {{exemple | lang=fr
+ | Alvaro coinça le flingue dans sa ceinture, il délaça les chaussures de son complice, tira sur les '''jambes''' du bénouze.
+ | source=Jean-Luc Blanchet, ''Marée blanche en Atlantique'', Geste éditions, 2010, chapitre 7}}
+#* {{exemple | lang=fr
+ | « Mani portait un pantalon flottant à '''jambes''' teintes de jaune rouille et de vert poireau », rapporte une chronique fort ancienne.
+ | source={{w|Amin Maalouf}}, ''{{w|Les Jardins de lumière}}'', 1991, Le Livre de Poche, page 69}}
+# {{par analogie|fr}} {{familier|fr}} À propos d’un [[compas]], chacune des deux [[branche]]s.
+#* ''Il doit y avoir un espace de cinq centimètres entre les deux '''jambes''' de ton compas.
+# {{par analogie|fr}} [[pied|Pied]] de [[champignon]].
+#* {{exemple | lang=fr | Cèpes : '''Jambes''' et morceaux.}}
+# {{lexique|œnologie|fr}} '''Jambes''', ou [[larme|larmes]] : caractéristique d’un [[vin]] visualisée par les [[trainée|trainées]] qu’il laisse le long d’un verre, d'autant plus abondantes que sa teneur en alcool est élevée.
+# {{lexique|maçonnerie|fr}} [[pilier|Pilier]] que l'on [[intercaler|intercale]] dans un mur pour le [[renforcer]], notamment sous les [[poutre]]s.
+#* {{exemple | lang=fr | '''Jambe '''étrière, '''jambe '''boutisse, '''jambe''' sous-poutre,...}}
+# {{lexique|marine|fr}} [[nœud|Nœud]] servant à [[raccourcir]] un [[cordage]] dont les deux [[bout]]s sont [[inaccessible]]s.
+#* ''j'ai fais une '''jambe''' de chien sur ce cordage''.
+# {{lexique|pêche|fr}} Fil qui forme l'un des côtés d'une [[maille]] de filet de pêche.
+# {{meubles héraldiques|fr}} [[meuble|Meuble]] représentant une jambe humaine dans les [[armoiries]]. Elle est généralement représentée avec le genou fléchi, de la cuisse jusqu’au pied. Elle est rarement utilisée seule mais plutôt sous la forme d’un [[triskèle]].
+#* ''D’argent, à trois bandes de sinople ; au chef de gueules chargé d’une cuisse et '''jambe''' humaines d’or ; l’écu entouré d’une bordure engrêlée de même, qui est de Jean Cossa'' {{cf|lang=fr}} illustration « armoiries avec une jambe »
+# {{figuré|fr}} Division d’une entreprise ou d’une administration.
+#* {{exemple|Au lendemain de sa reconduction à Beauvau, le ministre de l’intérieur – qui a acté une droitisation de la société – se montrait clairement désireux d’incarner la '''jambe''' régalienne du gouvernement et celui qui, décomplexé, dit ''« la vérité »'' aux Français, sans hésiter à se montrer clivant|source={{Lien web |auteur=Solenn de Royer |url=https://www.lemonde.fr/politique/article/2022/11/16/docteur-gerald-et-mister-darmanin_6150112_823448.html |titre=Immigration : après une offensive droitière cet été, « c’est un tout autre Darmanin que l’on retrouve à l’approche de l’hiver » |éditeur=''Le Monde'' |en ligne le=16 novembre 2022}}|lang=fr}}
+
+==== {{S|dérivés}} ====
+{{(|colonnes=3}}
+* [[à toutes jambes]]
+* [[court sur jambes]]
+* [[croc-en-jambe]]
+* [[droit de jambage]]
+* [[enjambement]]
+* [[enjamber]]
+* [[entrejambe]]
+* [[avoir de bonnes jambes]] ''(être en état de bien marcher, de marcher longtemps)''
+* [[avoir des fourmis dans les jambes]] ''(ne pas tenir en place)''
+* [[avoir des jambes de coq]]
+* [[avoir des jambes de laine]]
+* [[avoir les jambes coupées]]
+* [[avoir les jambes en cannelle]]
+* [[avoir les jambes en compote]]
+* [[avoir les jambes en coton]]
+* [[avoir les jambes en flanelle]]
+* [[avoir les jambes en guenille]]
+* [[avoir les jambes en guimauve]]
+* [[avoir les jambes en manche de veste]]
+* [[avoir les jambes en marshmallow]]
+* [[avoir les jambes en pâté de foie]]
+* [[avoir les jambes en parenthèses]]
+* [[avoir les jambes molles]]
+* [[avoir une tête et des jambes]]
+* [[couper bras et jambes]]
+* [[demi-jambe]]
+* [[donner des fourmis dans les jambes]]
+* [[donner des jambes]]
+* [[élastique de jambe]]
+* [[en avoir plein les jambes]]
+* [[être dans les jambes]] (importuner)
+* [[faire des ronds de jambe]]
+* [[faire une belle jambe]]
+* [[faire une partie de jambes en l’air]]
+* [[gaine de jambe]]
+* [[jambage]]
+* [[jambé#fr-adj|jambé]]
+* [[jambe d’appui]]
+* [[jambe d’un contrat d’échange]]
+* [[jambe de bois]]
+* [[jambe de force]] (pièce de bois qui, posée sur les extrémités de la poutre du dernier étage d’un bâtiment, se joint dans le poinçon pour former le comble)
+* [[jambe de terre]]
+* [[jambe libre]]
+* [[jambe sous poutre]] (chaîne de pierre de taille mise dans un mur pour porter la poutre)
+* [[jambelet]]
+* [[jamber]]
+* [[jambes arquées]]
+* [[jambes de coton]]
+* [[jambe en bois]]
+* [[jambes en coton]]
+* [[jambette]] ou [[gambette]]
+* [[jambier]], [[jambière]]
+* [[jambisation]]
+* [[jambiser]]
+* [[jambon]]
+* [[jambonneau]]
+* [[jeu de jambe]]
+* [[jouer des jambes]]
+* [[la queue entre les jambes]]
+* [[les jambes en l’air]]
+* [[mi-jambe]]
+* [[mise en jambes]] (une préparation, un échauffement)
+* [[muscles jumeaux de la jambe]]
+* [[ne plus avoir de jambes]]
+* [[nu-jambes]]
+* [[par-dessus la jambe]]
+* [[partie de jambes en l’air]]
+* [[passement de jambe]]
+* [[pedibus cum jambis]]
+* [[pedibus jambus]]
+* [[prendre ses jambes à son cou]]
+* [[rond de jambe]]
+* [[s’exciter le poil des jambes]]
+* [[se mettre en jambes]]
+* [[syndrome des jambes sans repos]]
+* [[tenir la jambe]] à quelqu’un (le retenir par de longs discours, l'importuner par des propos oiseux)
+* [[tenir sur ses jambes]]
+* [[tirer la jambe]]
+* [[trainer la jambe]] {{ortho1990}}
+* [[traîner la jambe]]
+{{)}}
+
+==== {{S|synonymes}} ====
+* [[canne]] {{familier|nocat=1}}
+* [[fourche]] {{Lyonnais|nocat=1}}
+* [[gambette]]
+* [[guitare]] {{argot|nocat=1}}
+* [[patte]] {{familier|nocat=1}}
+* [[guibole]] {{familier|nocat=1}}
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|anatomie humaine|vêtement|corps humain|squelette|héraldique|épilation|locomotion|sanglier|anatomie équine|verre (récipient)}}
+
+==== {{S|phrases}} ====
+*  [[quand on n’a pas de tête, il faut avoir des jambes]] 
+*  [[quand on n’a pas de tête, on a des jambes]] 
+
+==== {{S|traductions}} ====
+{{trad-début|Membre inférieur}}
+* {{T|aas}} : {{trad|aas|muggurá}}
+* {{T|af}} : {{trad+|af|been}}, {{trad-|af|poot}}
+* {{T|sq}} : {{trad+|sq|këmbë}}
+* {{T|de}} : {{trad+|de|Bein|n}}, {{trad+|de|Pfote|f}}, {{trad+|de|Unterschenkel|m}}
+* {{T|ems}} : {{trad|ems|iruq}}
+* {{T|en}} : {{trad+|en|leg}}, {{trad+|en|shank}}
+* {{T|ang}} : {{trad-|ang|scanca|m}}
+* {{T|ar}} : {{trad+|ar|رجل|tr=riǧl|f}}, {{trad-|ar|ساق|tr=sāq|f}}, {{trad-|ar|سَاق}} (1), {{trad-|ar|رِجْل}} (2)
+* {{T|hy}} : {{trad+|hy|ոտք|tr=votk'}}
+* {{T|atj}} : {{trad|atj|oskat}}
+* {{T|auh}} : {{trad|auh|ukuulu}}
+* {{T|scn}} : {{trad+|scn|jamma|f}}
+* {{T|dsb}} : {{trad|dsb|noga|f}}
+* {{T|bgb}} : {{trad|bgb|tengker}}
+* {{T|bs}} : {{trad-|bs|noga|f}}
+* {{T|br}} : {{trad+|br|gar|f}}
+* {{T|ca}} : {{trad+|ca|cama}}, {{trad+|ca|petge}}, {{trad+|ca|pota}}
+* {{T|chy}} : {{trad|chy|mȧhtseˀko}}
+* {{T|zh}} : {{trad+|zh|腿|tr=tuǐ}}
+* {{T|ko}} : {{trad+|ko|다리|tr=dari}}
+* {{T|co}} : {{trad+|co|ghjamba}}, {{trad+|co|anca}}
+* {{T|kea}} : {{trad|kea|kanéla}}
+* {{T|ht}} : {{trad|ht|janm}}, {{trad|ht|janb}}
+* {{T|hr}} : {{trad+|hr|noga}}
+* {{T|da}} : {{trad+|da|ben}}
+* {{T|did}} : {{trad|did|ʼthooc}}
+* {{T|myv}} : {{trad|myv|пильге|tr=pil’ge}}
+* {{T|es}} : {{trad+|es|pierna|f}}, {{trad+|es|pata|f}} ''(animal)''
+* {{T|eo}} : {{trad+|eo|kruro}}
+* {{T|et}} : {{trad+|et|jalg}}
+* {{T|fo}} : {{trad+|fo|bein}}, {{trad-|fo|langleggur}}
+* {{T|fi}} : {{trad+|fi|jalka}}, {{trad+|fi|sääri}}
+* {{T|fy}} : {{trad+|fy|skonk}}, {{trad-|fy|foet}}
+* {{T|gd}} : {{trad-|gd|cas|f}}
+* {{T|ga}} : {{trad-|ga|cos|f}}
+* {{T|gallo}} : {{trad|gallo|jaunb}}
+* {{T|cy}} : {{trad+|cy|coes|mf}}
+* {{T|ka}} : {{trad+|ka|ფეხი|tr=p'exi}}
+* {{T|el}} : {{trad+|el|κνήμη|tr=kními|f}}
+* {{T|grc}} : {{trad|grc|σκέλος|tr=skélos}}
+* {{T|gn}} : {{trad-|gn|kupy}}, {{trad-|gn|etyma}} (t-)
+* {{T|hsb}} : {{trad-|hsb|noha}}
+* {{T|haw}} : {{trad|haw|wawae}}
+* {{T|he}} : {{trad+|he|רגל|tr=regel|f}}
+* {{T|hi}} : {{trad-|hi|पांव|tr=pāṇv}}, {{trad+|hi|पैर|tr=pér}}, {{trad+|hi|पाया|tr=pāyā}}
+* {{T|hu}} : {{trad+|hu|lábszár}}, {{trad+|hu|láb}}
+* {{T|idi}} : {{trad|idi|nyéngg}}
+* {{T|io}} : {{trad+|io|gambo}}
+* {{T|id}} : {{trad+|id|kaki}}
+* {{T|ia}} : {{trad-|ia|gamba}}
+* {{T|iu}} : {{trad-|iu|ᓂᐅ|tr=[[niu]]}}
+* {{T|is}} : {{trad+|is|fótur|m}}, {{trad+|is|fótleggur|m}}, {{trad+|is|leggur|m}}
+* {{T|it}} : {{trad+|it|gamba|f}} (personne), {{trad+|it|zampa|f}} (animal), {{trad+|it|coscia|f}} (poulet)
+* {{T|ja}} : {{trad+|ja|脚|tr=ashi}}, {{trad+|ja|下肢|tr=kashi}}
+* {{T|kk}} : {{trad+|kk|сирақ|tr=siraq}}
+* {{T|kvm}} : {{trad|kvm|ənyanə}}, {{trad|kvm|ɛ́nám}}
+* {{T|km}} : {{trad|km|ជើង}}
+* {{T|ki}} : {{trad|ki|kũgũrũ}}
+* {{T|rw}} : {{trad-|rw|guru|tr=ukuguru}}
+* {{T|avk}} : {{trad|avk|nimat}}
+* {{T|ku}} : {{trad+|ku|لاق}}
+* {{T|lo}} : {{trad+|lo|ຂາ}}
+* {{T|la}} : {{trad-|la|crus|n}}
+* {{T|lep}} : {{trad|lep|ᰣᰦᰋᰨᰵ}}, {{trad|lep|ᰣᰦᰌᰤᰦᰵ}}
+* {{T|lv}} : {{trad+|lv|kāja|f}}
+* {{T|li}} : {{trad+|li|bein|n}}
+* {{T|lt}} : {{trad+|lt|koja}}, {{trad+|lt|blauzda}}
+* {{T|lorrain}} : {{trad|lorrain|djambe}}
+* {{T|ms}} : {{trad+|ms|kaki}}
+* {{T|ml}} : {{trad-|ml|കാല്‍|tr=kāl}}
+* {{T|mg}} : {{trad+|mg|ranjo}}
+* {{T|mt}} : {{trad-|mt|sieq}}
+* {{T|mi}} : {{trad-|mi|waewae}}
+* {{T|mr}} : {{trad+|mr|पाय|tr=pāy}}
+* {{T|mrr}} : {{trad|mrr|kaːl}}
+* {{T|mas}} : {{trad|mas|ɛn-kɛjʉ́}}
+* {{T|vmz}} : {{trad|vmz|ngasu}}
+* {{T|crg}} : {{trad|crg|jaamb}}
+* {{T|moh}} : {{trad|moh|ohsí:na}}
+* {{T|mye}} : {{trad|mye|ompende}}
+* {{T|nl}} : {{trad+|nl|been|n}}
+* {{T|niv}} : {{trad|niv|ӈатьх}}
+* {{T|normand}} : {{trad|normand|gaumbe}}, {{trad|normand|tralle}}
+* {{T|no}} : {{trad+|no|ben}}
+* {{T|oc}} : {{trad+|oc|camba}}
+* {{T|okn}} : {{trad|okn|骭}}, {{trad|okn|脛}}, {{trad|okn|はじ}}
+* {{T|ryu}} : {{trad|ryu|足}}, {{trad|ryu|脚}}, {{trad|ryu|あし|tr=ashi}}
+* {{T|ur}} : {{trad-|ur|ٹانگ|tr=ṭāṅg}}
+* {{T|paw}} : {{trad|paw|kiísuʼ}}
+* {{T|fa}} : {{trad+|fa|پا|tr=pâ}}
+* {{T|pcd}} : {{trad|pcd|ganpe}}, {{trad|pcd|ganme}}
+* {{T|myp}} : {{trad|myp|xaípoí}}
+* {{T|plodarisch}} : {{trad|plodarisch|vuiss|m}}, {{trad|plodarisch|schtutze|m}}
+* {{T|pl}} : {{trad+|pl|noga|f}}
+* {{T|pt}} : {{trad+|pt|perna|f}}
+* {{T|proto-bahnarique}} : {{trad+|proto-bahnarique|Reconstruction:proto-bahnarique/*ɟəːŋ|dif=*ɟəːŋ}}
+* {{T|proto-katuique}} : {{trad+|proto-katuique|Reconstruction:proto-katuique/*ʄɨɨŋ|dif=*ʄɨɨŋ}}
+* {{T|proto-mônique}} : {{trad+|proto-mônique|Reconstruction:proto-mônique/*c ̤aɨ̯ŋ|dif=*c ̤aɨ̯ŋ}}
+* {{T|proto-palaungique}} : {{trad+|proto-palaungique|Reconstruction:proto-palaungique/*ɟəəŋ|dif=*ɟəəŋ}}
+* {{T|proto-viétique}} : {{trad+|proto-viétique|Reconstruction:proto-viétique/*ɟiːŋ|dif=*ɟiːŋ}}
+* {{T|rap}} : {{trad|rap|horeko va’e}}
+* {{T|ro}} : {{trad+|ro|picior|n}}
+* {{T|ru}} : {{trad+|ru|нога|tr=nogá|f}}, {{trad+|ru|ножка|tr=nožka}}
+* {{T|se}} : {{trad|se|juolgi}}
+* {{T|sng}} : {{trad|tap|kuuulu}}
+* {{T|sa}} : {{trad+|sa|पाद|tr=pāda}}
+* {{T|szw}} : {{trad|szw|sɔ-o}}
+* {{T|sr}} : {{trad+|sr|нога|tr=noga|f}}
+* {{T|zdj}} : {{trad|zdj|mndu}}
+* {{T|sk}} : {{trad+|sk|noha}}
+* {{T|sl}} : {{trad+|sl|noga|f}}
+* {{T|solrésol}} : {{trad|solrésol|d'omidofa}}
+* {{T|srn}} : {{trad|srn|futu}}
+* {{T|sv}} : {{trad+|sv|ben|n}}
+* {{T|sw}} : {{trad+|sw|mguu}}
+* {{T|tl}} : {{trad-|tl|bintî}}
+* {{T|cs}} : {{trad+|cs|noha|f}}
+* {{T|te}} : {{trad+|te|కాలు|tr=kālu}}
+* {{T|twf}} : {{trad|twf|xų́nemą}}
+* {{T|tsolyáni}} : {{trad|tsolyáni|ráinikh}}
+* {{T|tvu}} : {{trad|tvu|mokɔlɔ}}
+* {{T|tpn}} : {{trad|tpn|kupy}}, {{trad|tpn|etymã}}
+* {{T|tr}} : {{trad+|tr|bacak}}, {{trad+|tr|bacak}}
+* {{T|uk}} : {{trad+|uk|нога|tr=noha|f}}
+* {{T|non}} : {{trad|non|bein}}
+* {{T|wa}} : {{trad+|wa|djambe}}
+* {{T|yoi}} : {{trad|yoi|骭}}, {{trad|yoi|脛}}, {{trad|yoi|はん}}
+* {{T|yo}} : {{trad|yo|ẹsẹ̀}}
+* {{T|esu}} : {{trad|esu|iruq}}
+* {{T|zu}} : {{trad+|zu|umlenze}}
+{{trad-fin}}
+
+{{trad-début|Partie du pantalon qui couvre la jambe}}
+* {{T|de}} : {{trad+|de|Hosenbein}}
+* {{T|en}} : {{trad+|en|leg}}
+* {{T|br}} : {{trad+|br|pav}}
+* {{T|ca}} : {{trad+|ca|camal|m}}, {{trad+|ca|cuixot|m}}
+* {{T|da}} : {{trad+|da|ben}}, {{trad-|da|bukseben}}
+* {{T|myv}} : {{trad|myv|понкс пильге|tr=ponks pilge}}
+* {{T|fi}} : {{trad+|fi|lahje}}, {{trad+|fi|puntti}} ''(colloquial)''
+* {{T|cy}} : {{trad+|cy|coes|mf}}
+* {{T|haw}} : {{trad|haw|wawae}}
+* {{T|is}} : {{trad-|is|buxnaskálm|f}}, {{trad-|is|skálm|f}}
+* {{T|avk}} : {{trad|avk|nimatak}}
+* {{T|mye}} : {{trad|mye|ogolo}}
+* {{T|nl}} : {{trad+|nl|broekspijp}}, {{trad+|nl|pijp}}
+* {{T|normand}} : {{trad|normand|canoun}}
+* {{T|pcd}} : {{trad|pcd|ganpe}}, {{trad|pcd|ganme}}, {{trad|pcd|can·non}}
+* {{T|pl}} : {{trad+|pl|nogawka|f}}, {{trad+|pl|nogawica}}
+* {{T|pt}} : {{trad+|pt|calça}}
+* {{T|ru}} : {{trad+|ru|штанина|tr=chtanina|f}}
+* {{T|sv}} : {{trad+|sv|ben|n}}
+* {{T|cs}} : {{trad+|cs|nohavice}}
+* {{T|te}} : {{trad+|te|కాలు|tr=kālu}}
+{{trad-fin}}
+
+==== {{S|holonymes}} ====
+* [[membre caudal]]
+
+==== {{S|méronymes}} ====
+{{(}}
+* [[cou-de-pied]]
+* [[cheville]]
+* [[genou]]
+* [[mollet]]
+{{)}}
+
+=== {{S|verbe|fr|flexion}} ===
+{{fr-verbe-flexion|jamber|ind.p.1s=oui|ind.p.3s=oui|sub.p.1s=oui|sub.p.3s=oui|imp.p.2s=oui}}
+'''jambe''' {{pron|ʒɑ̃b|fr}}
+# ''Première personne du singulier de l’indicatif présent de'' [[jamber]].
+# ''Troisième personne du singulier de l’indicatif présent de'' [[jamber]].
+# ''Première personne du singulier du subjonctif présent de'' [[jamber]].
+# ''Troisième personne du singulier du subjonctif présent de'' [[jamber]].
+# ''Deuxième personne du singulier de l’impératif présent de'' [[jamber]].
+
+=== {{S|prononciation}} ===
+* {{pron-rimes|ʒɑ̃b|fr}}
+* {{pron|ʒɑ̃b|fr}}
+** {{écouter|lang=fr|France (Paris)|yn ʒɑ̃b|audio=Fr-jambe.ogg}}
+** {{écouter|lang=fr|France (Paris)|ʒɑ̃b|audio=LL-Q150 (fra)-GrandCelinien-jambe.wav}}
+** {{écouter|lang=fr|France (Paris)|ʒɑ̃b|audio=LL-Q150 (fra)-Exilexi-jambe.wav}}
+* Canada : {{pron|ʒãb|fr}}
+* Français méridional : {{pron|ˈʒãm.bə|fr}}
+** {{écouter|lang=fr|Cesseras|ˈʒãm.bə|audio=LL-Q150 (fra)-Guilhelma-jambe.wav}}
+** {{écouter|lang=fr|Toulouse|ˈʒãm.bø|audio=LL-Q150 (fra)-Lepticed7-jambe.wav}}
+* {{écouter|lang=fr|France|audio=LL-Q150 (fra)-Roll-Morton-jambe.wav}}
+* {{écouter|lang=fr|France (Massy)|audio=LL-Q150 (fra)-X-Javier-jambe.wav}}
+* {{écouter|lang=fr|Suisse (Genève)|audio=LL-Q150 (fra)-Nattes à chat-jambe.wav}}
+* {{écouter|lang=fr|France (Muntzenheim)|audio=LL-Q150 (fra)-0x010C-jambe.wav}}
+* {{écouter|lang=fr|France (Vosges)|audio=LL-Q150 (fra)-Penegal-jambe.wav}}
+* {{écouter|lang=fr|France (Quimper)|audio=LL-Q150 (fra)-Vaulque-jambe.wav}}
+* {{écouter|lang=fr|Suisse (canton du Valais)|audio=LL-Q150 (fra)-DSwissK-jambe.wav}}
+* {{écouter|lang=fr|France (Vosges)|audio=LL-Q150 (fra)-Poslovitch-jambe.wav}}
+* {{écouter|lang=fr|France (Paris)||audio=LL-Q150 (fra)-Ash Crow-jambe.wav}}
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-WikiLucas00-jambe.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-LoquaxFR-jambe.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Madehub-jambe.wav}}
+* {{écouter|lang=fr|France (Hérault)||audio=LL-Q150 (fra)-T. Le Berre-jambe.wav}}
+* {{écouter|lang=fr|Suisse (Lausanne)||audio=LL-Q150 (fra)-Eihel-jambe.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Kaderousse-jambe.wav}}
+* {{écouter|lang=fr|France (Metz)||audio=LL-Q150 (fra)-val (Eavq)-jambe.wav}}
+* {{écouter|lang=fr|France||audio=LL-Q150 (fra)-Mecanautes-jambe.wav}}
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-Loizbec-jambe.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Fabe56-jambe.wav}}
+* {{écouter|Mulhouse (France)||lang=fr|audio=LL-Q150 (fra)-Mathieu Kappler-jambe.wav}}
+* {{écouter|||lang=fr|audio=LL-Q150 (fra)-Sagnamadr-jambe.wav}}
+* {{écouter|Grenoble (France)||lang=fr|audio=LL-Q150 (fra)-Opsylac-jambe.wav}}
+* {{écouter|Courmayeur (Italie)||niveau=moyen|lang=fr|audio=LL-Q150 (fra)-XANA000-jambe.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-jambe.wav}}
+
+=== {{S|voir aussi}} ===
+* {{WP}}
+* {{Le Dico des Ados}}
+* [[bras]]
+* [[patte]]
+
+=== {{S|références}} ===
+* {{R:TLFi}}
+* {{R:Littré}}
+* {{R:DAF8}}
+* {{WP|Œnologie}}
+
+== {{langue|fro}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|la|fro|mot=gamba}}.
+
+=== {{S|nom|fro}} ===
+{{fro-nom-f}}
+'''jambe''' {{pron-recons||fro}} {{f}}
+# {{lexique|anatomie|fro}} [[jambe#fr|Jambe]].
+# [[jambon|Jambon]].
+
+==== {{S|variantes}} ====
+* {{lien|gambe|fro}}
+* {{lien|ganbe|fro}}
+
+==== {{S|dérivés}} ====
+* {{lien|jambart|fro}}
+
+==== {{S|dérivés autres langues}} ====
+* {{L|fr}} : {{lien|jambe|fr}}
+
+=== {{S|références}} ===
+* {{R:Godefroy}}
+
+== {{langue|sl}} ==
+=== {{S|nom|sl|flexion}} ===
+'''jambe''' {{pron||sl}} {{m|i}}
+# ''Accusatif pluriel de'' [[jamb#sl|jamb]].

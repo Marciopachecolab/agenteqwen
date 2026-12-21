@@ -1,0 +1,27 @@
+{
+ "titulo": "caelum",
+ "link": "https://fr.wiktionary.org/wiki/caelum",
+ "cabecas_la": [
+  "'''caelum''' {{pron|ˈkae̯.lum|la}} <small>ou</small> {{pron|ˈt͡ʃe.lum|la}} ''(latin ecclésiastique)'' {{n}} ou {{m}}",
+  "'''caelum''' {{pron|ˈkae̯.lum|la}}, {{pron|ˈt͡ʃe.lum|la}} {{n}}"
+ ],
+ "definicoes_la": [
+  "# {{lexique|astronomie|la}} [[ciel|Ciel]], voûte des cieux.",
+  "# {{lexique|religion|la}} [[ciel|Ciel]], demeure des dieux.",
+  "# [[ciel|Ciel]], climat, espace, air, atmosphère.",
+  "# [[septième ciel|Septième ciel]], les nues, le comble du bonheur, le faîte de la gloire."
+ ],
+ "pron_la": [
+  "ˈkae̯.lum",
+  "ˈt͡ʃe.lum",
+  "ˈkae̯.lum"
+ ],
+ "tabela_la": [
+  "caelum",
+  "caela",
+  "caelī",
+  "caelōrum",
+  "caelō",
+  "caelīs"
+ ]
+}

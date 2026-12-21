@@ -1,0 +1,330 @@
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{date|lang=fr}} Du {{étyl|la|fr|mot=paco}}.
+
+=== {{S|verbe|fr}} ===
+'''payer''' {{pron|pe.je|fr}} ou {{pron|pɛ.je|fr}} {{t|fr}} {{conj|grp=1|fr}} {{lien pronominal}}
+# [[donner|Donner]] de l’[[argent]] [[pour]] un [[bien]] [[ou]] un [[service]].
+#* {{exemple | lang=fr | Les ouvriers occupés à la fouille et à l'extraction des ''coquins bruts'', travaillent à la tâche ; on les '''paye''' à raison de 33 centimes le mètre cube de minerai extrait. Les bons ouvriers gagnent 3 fr 50 par jour. | source={{w|Jean-Augustin Barral}}, ''Phosphate de chaux des Ardennes'', dans le ''Journal d'agriculture pratique'', 27{{e}} année, 1863, tome 2, 29 octobre, page 422}}
+#* {{exemple | lang=fr | Quand je '''payai''' au chef de train le prix du voyage à partir de Moresby, je lui glissai un pourboire d’une demi- couronne, et il me gratifia d'un sourire. |source= Nigel Worth, ''L'Homme du Coffre'', traduit par {{w|Louis Postif}}, dans ''{{w|Journal des voyages}}, n° 54 (nouvelle série) du 13 mai 1926, p. 966}}
+#* {{exemple | lang=fr | Et pourtant les figuiers s'obstinent à pousser spontanément parmi les gravats et je me gorge, sans rien '''payer''', de leurs fruits cramoisis. | source={{Citation/Ludovic Naudeau/La France se regarde/1931}}}}
+#* {{exemple | lang=fr | Comme il '''avait payé''' son emplette avec une pièce de monnaie à l'effigie du duc Raymond de Toulouse, le doyen de Beaucaire le fit incarcérer, sous prétexte qu'il avait contrevenu à un édit royal interdisant l'emploi d'une monnaie autre que celle de Nimes. | source={{w|Léon Berman}}, ''Histoire des Juifs de France des origines à nos jours'', 1937}}
+#* {{exemple | lang=fr | Si, d’aventure, il restait sur place, attendant une vacance à l'usine, il travaillait à la mine et '''était payé''' par ''pipe de minerai'' extraite. |source= Maurice Lecerf, ''Le Fer dans le monde'', Payot, 1942}}
+#* {{exemple | lang=fr | Ça '''payait''' l’essence et les sandwichs triangles. | source= journal ''Sud-Ouest'', édition ''Charente-Maritime / Charente'', 20 août 2022, page 20a}}
+# [[régler|Régler]] un [[impôt]] ou un [[droit]].
+#* {{exemple | lang=fr | […], vous voudriez, naïfs législateurs, que, comme de simples mortels, des personnages aussi puissants que nous '''payassent''' leurs impôts ? Mais, voyons, vous n'y songez pas! |source= « ''Coutances'' », dans ''Le Socialiste de la Manche'', 2{{e}} année, n° 22 du 1{{er}} juin 1895, p. 4}}
+#* {{exemple | lang=fr | On les a exploités : c’étaient les Dupont et les Durand. qui '''payaient''' la gabelle — pour ça ils avaient la taille requise comme disait Necker — ils '''ont payé''' l’impôt foncier et sont encore propriétaires d’un tas de chalets appelés « Mon rêve », « Ça me suffit », […]. |source= {{w|Pierre Humbourg}}, « ''Les Durand n'ont pas d'aïeux'' », dans ''{{w|Le Hérisson}}'', n° 503 du 1{{er}} décembre 1955, p. 14}}
+# [[acquitter|Acquitter]] une [[dette]].
+#* {{exemple | lang=fr | […], et si monsieur Guignol ne me '''paye''' pas aujourd’hui même les cinq termes qu’il me doit je fais vendre ses meubles sur la place publique, […]. | source={{w|Laurent Mourguet}}, ''[[s:Le Déménagement de Guignol|Le Déménagement de Guignol]]'', Elardin, 1876}}
+#* {{exemple | lang=fr | Le Foirond a été refait et comment. J’'''ai payé''' les trois premières traites et j'ai laissé protester les autres, sous prétexte que le pinard tournait. Aujourd'hui je n’'''ai''' pas encore '''payé''' et je ne '''payerai''' point. | source={{Citation/Victor Méric/Les Compagnons de l’Escopette/1930|15}}}}
+# Satisfaire à quelque chose que l’on compare à une dette à l’égard d'autrui.
+#* {{exemple | lang=fr | L’amiral Tyler était venu '''payer''' ses respects, me dit-il, à l’Empereur ; mais on venait de lui répondre qu’il était malade. |source= {{w|Emmanuel_de_Las_Cases|Emmanuel de Las Cases}}, ''Mémorial de Sainte-Hélène'', 2{{e}} année, « Jeudi 11 janvier 1816 » ; Édito Service S.A., Genève, s.d., volume II, page 321}}
+# [[apaiser|Apaiser]], satisfaire avec de l'[[argent]].
+#* {{exemple | lang=fr |[…] : on ne se doutait de rien ; ces deux demoiselles sont sorties bien emmitouflées, la portière prétend ne pas les avoir reconnues; et je suis assurée qu’on lui '''a payé''' son silence. |source= {{w|Étienne-Léon de Lamothe-Langon}}, ''Le diable'', tome 3, chap. 19, Paris :  chez Lachapelle, chez Lecointe & Pougin, chez Masson et Ionnet, etc., 1832, p. 27}}
+#* {{exemple | lang=fr |Et aussitôt, il prit sa maîtresse par les poignets.<br>— Tu es une misérable, une mouche disait-il. Tu n'es pas revenue pour nous trahir, sans doute... Combien t’'''a'''-t-on '''payé''' pour cela ? |source= « A l'assaut des bandits : ''La tragédie de Choisy-le-Roi recommence à [[w:Bande à Bonnot#La fin de la bande|Nogent-sur-Marne]] où la police traque dans un pavillon [[w:Octave Garnier|Garnier]] et [[w:René Valet|Valet]]'' », dans [[w:Le Matin (France)|''Le Matin'']], 29{{e}} année, n° 10305 du 15 mai 1912 , p. 1}}
+# {{familier|fr}} [[offrir|Offrir]].
+#* {{exemple | lang=fr | — Oui. Ils criaient à haute voix, exigèrent que je leur '''payasse''' à boire et comme je refusais ils me jetèrent à la porte. |source=  Xavier de Pontillac, ''{{w|Geneviève de Brabant}}'', chap. 103 : ''A la Ferme'', Anvers : Librairie L. Opdebeek, 1912, p. 923}}
+#* {{exemple | lang=fr | Nous '''nous payâmes''', en signe de réjouissance une bouteille de bordeaux Saint-Julien qui nous coûta cinq piastres. |source=  {{w|Alexandre Dumas}}, ''Un Gil Blas en Californie'', chap. 9 : ''Les Américains'', Paris : chez  Michel Lévy frères, 1861, p. 172}}
+# {{figuré|fr}} [[récompenser|Récompenser]] ; [[faire preuve]] de [[reconnaissance]].
+#* {{exemple | lang=fr | […], ils obtenaient les profits moraux et maté­riels que procure la célébrité à tous les virtuoses, dans une société qui est habituée à '''payer''' cher ce qui l'amuse. | source={{w|Georges Sorel}}, ''Réflexions sur la violence'', chapitre VII, ''La morale des producteurs'', 1908, page 328}}
+#* {{exemple|lang=fr|On affirmait dans la famille : « Le fard abîme le teint. » Mais nous nous disions souvent ma sœur et moi en voyant la peau chagrinée de nos tantes que leur prudence '''payait''' mal.|source={{w|Simone de Beauvoir}}, {{w|Mémoires d’une jeune fille rangée}}, 1958, réédition Le Livre de Poche, page 228}}
+#* {{exemple | lang=fr | Le grand maître et ministre parut gêné.<br>— Je reconnais que rien ne peut '''payer''' le privilège de vous entendre chanter, ''Fräulein''. Cependant, à votre âge, étrangère au pays et sans parenté, il n'est pas sage de mépriser les avantages matériels. |source= {{w|Michel Davet}}, ''Les fiancés de Bayreuth'', chap. 6, Paris : chez Plon, 1963, p. 122}}
+#* {{exemple | lang=fr | L’amitié ne se '''paie''' que par l’amitié.}}
+# {{figuré|fr}} [[dédommager|Dédommager]].
+#* {{exemple | lang=fr | L’État '''a payé''' les victimes des émeutes d’Aigues-Mortes et de Lyon ; on '''a payé''' aussi les victimes des troubles qui suivirent l’assassinat du président Carnot et à Paris ; on n'indemniserait pas les contribuables ? En 1892, n’a-t-on pas remboursé les dommages causés par les explosions anarchiques ? |source= « ''Interpellation de [[w:Georges Berry (homme politique)|Georges Berry]], à la [[Chambre]]'', le lundi 18 février 1895 », rapportée dans le ''Mémorial de la Loire et de la Haute-Loire'', [[Saint-Étienne]], 51{{e}} année, n° 50 du 19 février 1895, p. 1}}
+#* {{exemple | lang=fr | […]; naturellement, c’est la liberté, là-bas dans la colonie, mais une liberté qui '''se paye''' dûrement, avec des privations terribles et une promiscuité abominable. |source= Benjamin Monteux, « ''Que va-t-on faire des bagnards'' », dans ''L'Union des gauches : journal lozérien'', 2e année, n° 93 du 19 octobre 1924, p. 1 }}
+# {{figuré|fr}} [[punir|Punir]].
+#* {{exemple |lang=fr | Voilà, dit-il, ce que fera Néron pendant trois ans et demi, temps fixé d’avance, — et une mortelle vengeance '''payera''' ses forfaits: sa ville et son peuple seront livrés, et l'empire qu'il a gouverné injustement lui sera ôté.| source= « ''Essai d'interprétation d'un fragment du ''Carmen Apologeticum'' de {{w|Commodien}}'' », par M. B. Aube, dans la ''{{w|Revue archéologique}}'', 3{{e}} série, tome 2 (juil.-déc. 1883), Paris : chez Joseph Baer, 1883, p. 251}}
+#* {{exemple | lang=fr | — Eh bien, je crois que tu ne le rencontreras plus sur ton chemin. <br> — Pourquoi ?<br> — Parce qu'il va '''être payé''' de ses crimes. |source= {{w|Charles Mérouvel}}, « ''Le Roman d'une Étoile'', part. 3 :'' Un drame du divorce'', chap. 19 : ''Un jet de lumière'' »,  dans ''{{w|Le Petit Parisien}}'', 33{{e}} année, n° 13.420 du 27 juillet 1913, p. 5}}
+# {{figuré|fr}} [[expier|Expier]].
+#* {{exemple |lang=fr | Cinq années de ma vie se sont écoulées dans l’un de ces bureaux... Sur le tabouret voisin du mien, travaillait ce fameux Lacenaire qui '''a payé''' de sa tête les nombreux forfaits par lui commis.... |source= ''Histoire de la ville de Pont-Audemer'',  par Alfred Canel, tome 2, chap. 29, [[Pont-Audemer]] : Impr. administrative, 1885, p. 465 }}
+#* {{exemple|lang=fr | – T’avais honte ? Honte de toi, honte de n’avoir rien eu pour me prouver ta bonne conduite et ton travail… Tu me le '''payeras''' ! |source={{w|Yves Gibeau}}, ''Allons z’enfants'', 1952}}
+# {{figuré|fr}} [[obtenir|Obtenir]], [[acquérir]] quelque chose par un [[sacrifice]].
+#* {{exemple | lang=fr
+ | Et c’est de nouveau un intellectuel, attaché, par son métier et par ses convictions, à défendre la diversité d’opinion et de religion, qui le '''paie''' de sa vie.
+ | source={{Lien web |auteur=''Le Monde'' |url=https://www.lemonde.fr/idees/article/2020/10/17/enseignant-decapite-a-conflans-sainte-honorine-face-a-la-terreur-defendre-la-liberte-d-expression_6056399_3232.html |titre=Enseignant décapité à Conflans-Sainte-Honorine : face à la terreur, défendre la liberté d’expression |éditeur=''Le Monde'' |en ligne le=17 octobre 2020}}}}
+#* {{exemple | lang=fr | Deux étaient morts en charge, […]. Enfin le dernier, entré jeune dans la mêlée, '''avait payé''' de sa liberté et d’une partie de sa fortune son dévouement au drapeau national ! |source= {{w|Frédéric Mireur}}, ''Les rues de Draguignan et leurs maisons historiques'', tome 2 : ''Place du Marché'', n° 27-29 : ''Maison Reynier et Cabasson'', [[Draguignan]] : Impr. du Var, Negro père et fils, 1922, p. 215}}
+
+==== {{S|synonymes}} ====
+{{(}}
+* [[allonger]]
+* [[banquer]]
+* [[casquer]]
+* [[cracher au bassinet]]
+* [[mettre la main à la poche]]
+* [[mettre la main au portefeuille]]
+* [[raquer]]
+{{)}}
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[bien payé]] ''(pour lequel on a donné sa valeur ou même davantage)''
+* [[carte à payer]]
+* [[entre-payer]]
+* [[impayé]]
+* [[ne pas être payé]] ''(valoir plus que proposé)''
+* [[ne pas payer de mine]]
+* [[ne pas pouvoir se payer]] ''(être excellent dans son genre, très agréable ou très curieux)''
+* [[paie]]
+* [[paiement]], [[payement]]
+* [[payable]]
+* [[payant]]
+* [[payé]]
+* [[paye]]
+* [[payer au chapeau]]
+* [[payer au lance-pierre]]
+* [[payer avec un lance-pierre]]
+* [[payer bouteille]] ''(offrir à boire)''
+* [[payer cher]]
+* [[payer chopine]] ''(offrir à boire)''
+* [[payer d’audace]] ''(faire si bonne contenance, montrer tant de décision, que par là on arrête, on intimide l’adversaire)''
+* [[payer de belles paroles]] ''(ne donner satisfaction qu’en paroles)''
+* [[payer de la même monnaie]] ''(rendre la pareille)''
+* [[payer de retour]] ''(reconnaître des procédés ou des sentiments par des procédés ou des sentiments analogues)''
+* [[payer de sa personne]]
+* [[payer de sa poche]]
+* [[payer d’effronterie]] ''(soutenir effrontément un mensonge, se tirer d’un mauvais pas par effronterie)''
+* [[payer dix cennes au curé]] {{Québec|nocat=1}}
+* [[payer d’ingratitude]] ''(manquer de reconnaissance pour un bienfait reçu)''
+* [[payer en gambades]]
+* [[payer en même monnaie]] ''(rendre la pareille)''
+* [[payer en monnaie de singe]]
+* [[payer en nature]]
+* [[payer l’addition]]
+* [[payer l’endosse]]
+* [[payer la camuse]]
+* [[payer la tournée]] ''(offrir à boire)''
+* [[payer le prix]]
+* [[payer le prix fort]]
+* [[payer le tribut à la faiblesse humaine]] ''(avoir quelqu’une des imperfections, commettre quelqu’une des fautes auxquelles l’espèce humaine est sujette)''
+* [[payer le tribut à la nature]] ''(mourir)''
+* [[payer les pots cassés]]
+* [[payer les violons]], [[payer les violons du bal]]
+* [[payer pour les autres]] ''(être seul puni d’une faute commune à plusieurs)''
+* [[payer sa dette à la nature]]
+* [[payer tribut]] ''(être victime de)''
+* [[payer un verre]]
+* [[payeur]], [[payeuse]]
+* [[prépayer]]
+* [[repayer]]
+* [[s’en payer une bonne tranche]]
+* [[s’entrepayer]], [[s’entre-payer]]
+* [[se faire payer]] ''(vendre ses services, tirer un profit de fonctions qui doivent être gratuites)''
+* [[se payer]]
+* [[se payer de mots]]
+* [[se payer la bobine]]
+* [[se payer la tête]]
+* [[se payer le luxe]]
+* [[se payer par ses mains]]
+* [[se payer une bosse de rire]]
+* [[sous-payer]]
+* [[trop-payé]]
+{{)}}
+
+==== {{S|phrases}} ====
+{{(}}
+* [[c’est à la fin du bal qu’on paie les musiciens]]
+* [[cent heures de chagrin ne payent pas un sou de dettes]]
+* [[cent livres de chagrin ne payent pas un sou de dettes]]
+* [[dix francs de larmes ne paient pas dix centimes de dettes]]
+* [[il le paiera]], [[il me le paiera]], [[il me le paiera au double]] ''(pour exprimer qu’on trouvera moyen de se venger du déplaisir, de l’injure qu’on a reçue de quelqu’un)''
+* [[je suis payé pour cela]] ''(j’ai fait à mes dépens l’expérience de ce que cela a de dangereux, de nuisible, de désagréable)''
+* [[la qualité se paie]]
+* [[les battus paient l’amende]] ''(souvent ceux qui auraient droit à une réparation, sont réprimandés, condamnés, maltraités de nouveau)''
+* [[qui paie ses dettes s’enrichit]]
+* [[qui répond paie]] ''(on est obligé de payer pour celui dont on s’est rendu caution)''
+{{)}}
+
+==== {{S|hyponymes}} ====
+{{(}}
+* [[acheter]]
+* [[appointer]]
+* [[corrompre]]
+* [[financer]]
+* [[sponsoriser]]
+* [[rembourser]]
+* [[rémunérer]]
+* [[rétribuer]]
+* [[soudoyer]]
+{{)}}
+
+==== {{S|traductions}} ====
+{{trad-début|Donner de l’argent pour un bien ou un service|1}}
+* {{T|af}} : {{trad+|af|betaal}}
+* {{T|sq}} : {{trad+|sq|paguaj}}
+* {{T|de}} : {{trad+|de|kaufen}}, {{trad+|de|zahlen}}, {{trad+|de|abzahlen}}, {{trad+|de|auszahlen}}, {{trad+|de|bezahlen}}, {{trad+|de|einzahlen}}, {{trad+|de|entrichten}}
+* {{T|en}} : to {{trad+|en|pay}}, to {{trad+|en|ante up}}
+* {{T|hy}} : {{trad+|hy|վճարել|tr=včarel}}
+* {{T|ba}} : {{trad|ba|түләү|tr=tüləw}}
+* {{T|bm}} : {{trad-|bm|sara}}
+* {{T|eu}} : {{trad-|eu|ordaindu}}
+* {{T|be}} : {{trad+|be|плаціць|tr=placícʹ}}, {{trad-|be|заплаціць|tr=zaplacícʹ}}
+* {{T|my}} : {{trad+|my|ချေ|tr=hkye}}
+* {{T|br}} : {{trad+|br|paeañ}}
+* {{T|bg}} : {{trad+|bg|плащам|tr=pláštam}}, {{trad-|bg|платя|tr=platjá}}
+* {{T|ca}} : {{trad+|ca|pagar}}
+* {{T|zh}} : {{trad+|zh|缴|tr=jiǎo|tradi=繳}}, {{trad+|zh|买单|tr=mǎidān|tradi=買單}}, {{trad+|zh|付款|tr=fùkuǎn}}, {{trad+|zh|付钱|tr=fùqián|tradi=付錢}}, {{trad+|zh|支付|tr=zhīfù}}, {{trad+|zh|结帐|tr=jiézhàng|tradi=結帳}}
+* {{T|ko}} : {{trad+|ko|내다|tr=naeda}}, {{trad+|ko|지불하다|tr=jibulhada|tradi=支拂하다}}, {{trad+|ko|계산하다|tr=gyesanhada|tradi=計算하다}}
+* {{T|ht}} : {{trad|ht|peye}}
+* {{T|dlm}} : {{trad|dlm|pacur}}
+* {{T|da}} : {{trad+|da|betale}}
+* {{T|es}} : {{trad+|es|pagar}}
+* {{T|eo}} : {{trad+|eo|pagi}}
+* {{T|et}} : {{trad+|et|maksma}}
+* {{T|fo}} : {{trad-|fo|gjalda}}, {{trad-|fo|rinda}}
+* {{T|fi}} : {{trad+|fi|maksaa}}
+* {{T|vls}} : {{trad|vls|lammeren}}
+* {{T|fur}} : {{trad|fur|paiâ}}, {{trad|fur|pajâ}}
+* {{T|fy}} : {{trad+|fy|betelje}}
+* {{T|ga}} : {{trad-|ga|íoc}}
+* {{T|gl}} : {{trad+|gl|pagar}}
+* {{T|cy}} : {{trad+|cy|talu}}
+* {{T|ka}} : {{trad-|ka|გადახდა|tr=gadaxda}}
+* {{T|el}} : {{trad+|el|πληρώνω|R=pliróno}}
+* {{T|griko}} : {{trad|griko|ekkutèo}}
+* {{T|hbo}} : {{trad|hbo|שלם|dif=שׁלם|m}}
+* {{T|mww}} : {{trad|mww|theem}}
+* {{T|hu}} : {{trad+|hu|fizet}}
+* {{T|sah}} : {{trad|sah|төлөө}}
+* {{T|io}} : {{trad+|io|pagar}}
+* {{T|id}} : {{trad+|id|bayar}}, {{trad+|id|membayar}}
+* {{T|izh}} : {{trad|izh|maksaa}}
+* {{T|ia}} : {{trad-|ia|pagar}}
+* {{T|it}} : {{trad+|it|pagare}}, {{trad-|it|ripagare (un service)}}
+* {{T|ja}} : {{trad+|ja|払う|tr=はらう, harau}}, {{trad+|ja|支払う|tr=しはらう, shiharau}}
+* {{T|krc}} : {{trad|krc|тёлерге}}
+* {{T|kk}} : {{trad-|kk|төлеу|tr=tölew}}
+* {{T|kjh}} : {{trad|kjh|тӧлирге}}
+* {{T|ky}} : {{trad+|ky|төлөө|tr=tôlôô}}
+* {{T|avk}} : {{trad|avk|dodé}}
+* {{T|kum}} : {{trad|kum|тёлемек}}
+* {{T|lo}} : {{trad-|lo|ຈ່າຍ|tr=chāi|tradi=ຈ່າຽ}}
+* {{T|ltg}} : {{trad|ltg|moksuot}}
+* {{T|lv}} : {{trad+|lv|maksāt}}
+* {{T|lt}} : {{trad+|lt|mokėti}}, {{trad+|lt|sumokėti}}
+* {{T|ms}} : {{trad+|ms|bayar}}, {{trad-|ms|membayar}}
+* {{T|yua}} : {{trad|yua|bo’otik}}
+* {{T|mn}} : {{trad+|mn|төлөх|tr=tölöx}}
+* {{T|nl}} : {{trad+|nl|betalen}}, {{trad+|nl|dokken}}, {{trad+|nl|storten}}, {{trad+|nl|uitbetalen}}, {{trad+|nl|uitkeren}}, {{trad+|nl|voldoen}}
+* {{T|no}} : {{trad+|no|betale}}
+* {{T|oc}} : {{trad+|oc|pagar}}
+* {{T|ryu}} : {{trad|ryu|合いん}}, {{trad|ryu|あーいん|tr=aain}}
+* {{T|pln}} : {{trad|pln|pagá}}
+* {{T|pap}} : {{trad|pap|paga}}
+* {{T|pcd}} : {{trad|pcd|raquer}}
+* {{T|pms}} : {{trad|pms|paghé}}
+* {{T|myp}} : {{trad|myp|xihiabaí}}
+* {{T|plodarisch}} : {{trad|plodarisch|zohln}}
+* {{T|pl}} : {{trad+|pl|płacić}}
+* {{T|pt}} : {{trad+|pt|pagar}}
+* {{T|qu}} : {{trad-|qu|kañiy}}
+* {{T|ro}} : {{trad+|ro|plăti}}
+* {{T|ru}} : {{trad+|ru|платить|tr=platitʹ}}, {{trad+|ru|заплатить|tr=zaplatitʹ}}
+* {{T|se}} : {{trad|se|máksit}}, {{trad|se|koasttidit}}
+* {{T|sr}} : {{trad+|sr|платити}}, {{trad+|sr|исплатити}}
+* {{T|zdj}} : {{trad|zdj|-lipva|dif=ulipva}}
+* {{T|sk}} : {{trad-|sk|platiť}}, {{trad-|sk|zaplatiť}}
+* {{T|solrésol}} : {{trad|solrésol|laresifa}}
+* {{T|srn}} : {{trad|srn|pay}}
+* {{T|sv}} : {{trad+|sv|betala}}, {{trad+|sv|erlägga}}, {{trad+|sv|avlöna}}
+* {{T|tg}} : {{trad-|tg|пардохтан|tr=pardoxtan}}
+* {{T|tt}} : {{trad-|tt|түләү}}
+* {{T|cs}} : {{trad+|cs|platit}}
+* {{T|cv}} : {{trad|cv|тӳле}}
+* {{T|th}} : {{trad+|th|จ่าย|tr=jàai}}
+* {{T|tyv}} : {{trad|tyv|төлээр}}
+* {{T|tr}} : {{trad+|tr|ödemek}}
+* {{T|tk}} : {{trad-|tk|tölemek}}
+* {{T|uk}} : {{trad-|uk|платити}}, {{trad-|uk|заплатити}}
+* {{T|vo}} : {{trad+|vo|pelön}}
+* {{T|wa}} : {{trad+|wa|payî}}
+* {{T|zza}} : {{trad|zza|dayen}}, {{trad|zza|herinen}}
+* {{T|zu}} : {{trad-|zu|-khokha}}
+{{trad-fin}}
+
+{{trad-début|Régler un impôt ou un droit|2}}
+* {{T|de}} : {{trad+|de|zahlen}}, {{trad+|de|bezahlen}}
+* {{T|ht}} : {{trad|ht|peye}}
+* {{T|avk}} : {{trad|avk|dodé}}
+* {{T|pt}} : {{trad+|pt|pagar}}
+* {{T|zdj}} : {{trad|zdj|-toozwa|dif=utoozwa}}, {{trad|zdj|-toa|dif=utoa}}
+* {{T|solrésol}} : {{trad|solrésol|laresifa}}
+* {{T|wa}} : {{trad+|wa|payî}}
+{{trad-fin}}
+
+{{trad-début|Acquitter une dette|3}}
+* {{T|en}} : to {{trad+|en|pay}}
+* {{T|es}} : {{trad+|es|abonarse}}
+* {{T|avk}} : {{trad|avk|artbozá}}
+* {{T|pt}} : {{trad+|pt|pagar}}
+* {{T|cs}} : {{trad+|cs|splatit}}
+* {{T|uk}} : {{trad-|uk|сплатити|tr=splatyty}}
+* {{T|wa}} : {{trad+|wa|ripayî}}
+{{trad-fin}}
+
+{{trad-début|Offrir|4}}
+* {{T|wa}} : {{trad+|wa|payî}}
+{{trad-fin}}
+
+{{trad-début|Dédommager|8}}
+* {{T|pt}} : {{trad+|pt|compensar}}
+{{trad-fin}}
+
+{{trad-début|Punir|9}}
+* {{T|pt}} : {{trad-|pt|dar a paga}}, {{trad-|pt|receber a paga}}
+{{trad-fin}}
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|rémunération|café (établissement)|impôt|incitation|travail}}
+
+=== {{S|prononciation}} ===
+* {{pron|pe.je|fr}}
+** {{écouter|lang=fr|France <!-- précisez svp la ville ou la région -->|pe.je|audio=Fr-payer.ogg}}
+* {{pron|pɛ.je|fr}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-Poslovitch-payer.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-LoquaxFR-payer.wav}}
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-WikiLucas00-payer.wav}}
+* {{écouter|Somain (France)||lang=fr|audio=LL-Q150 (fra)-Jérémy-Günther-Heinz Jähnick-payer.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-payer.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+{{Autres projets|w=Payer}}
+
+=== {{S|références}} ===
+* {{R:DAF8}}
+
+[[Catégorie:Lexique en français de l’argent]]
+
+== {{langue|fro}} ==
+=== {{S|verbe|fro}} ===
+'''payer''' {{pron-recons||fro}} {{t|fro}} {{conjugaison|fro}}
+# {{variante de|paier|fro}}.
+#* {{exemple | lang=fro
+ | De quel respouns le duc ne fust my '''payé'''
+ | source=''Anonimalle Chronicle'', 1333-81, édition de V.H. Galbraith}}
+
+==== {{S|dérivés}} ====
+* [[payer sur le ungle]]
+
+=== {{S|références}} ===
+* {{R:Godefroy}}
+
+== {{langue|en}} ==
+=== {{S|étymologie}} ===
+: {{date|lang=en}} De ''[[pay#en-verb|pay]]'' avec le suffixe ''[[-er#en|-er]]''.
+
+=== {{S|nom|en}} ===
+{{en-nom-rég|pe.ɪə(r)}}
+'''payer''' {{pron|pe.ɪə(r)|en}}
+# [[payeur|Payeur]] ; celui qui paie quelque chose.
+
+=== {{S|prononciation}} ===
+* {{écouter|{{US|nocat=1}}||lang=en|audio=En-us-payer.ogg}}
+
+=== {{S|anagrammes}} ===
+* [[repay]]
+
+[[Catégorie:Lexique en anglais de l’argent]]

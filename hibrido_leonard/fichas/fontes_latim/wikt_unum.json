@@ -1,0 +1,24 @@
+{
+ "titulo": "unum",
+ "link": "https://fr.wiktionary.org/wiki/unum",
+ "cabecas_la": [
+  "'''unum''' {{pron|ˈu.num|la}}"
+ ],
+ "definicoes_la": [
+  "# Une seule chose, l'un parmi.",
+  "# ''{{nominatif|la}} neutre singulier de'' {{lien|unus|la|adj}}.",
+  "# ''{{vocatif|la}} neutre singulier de'' {{lien|unus|la|adj}}.",
+  "# ''{{accusatif|la}} masculin et neutre singulier de'' {{lien|unus|la|adj}}."
+ ],
+ "pron_la": [
+  "ˈu.num"
+ ],
+ "tabela_la": [
+  "unum",
+  "una",
+  "unī",
+  "unōrum",
+  "unō",
+  "unīs"
+ ]
+}

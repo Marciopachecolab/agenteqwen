@@ -1,0 +1,217 @@
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|la|fr|gaudia}}, pluriel de ''{{lien|gaudium|la}}'', pris pour un féminin singulier en latin populaire. {{date|lang=fr|vers 1050}} ''{{lien|goie|fro}}''.
+
+=== {{S|nom|fr}} ===
+{{fr-rég|ʒwa}}
+[[File:Burst of Joy.jpg|thumb|« Burst of Joy » (« Éclat de '''joie''' »). Le prisonnier de guerre et Lieutenant Colonel Robert L. Stirm est accueilli par sa famille à son retour de la guerre du Vietnam. (sens 3)]]
+'''joie''' {{pron|ʒwa|fr}} {{f}}
+# [[sentiment|Sentiment]] de [[bonheur]], de [[satisfaction]] vive et intense qui vient du [[plaisir]] que l'on a à agir, à accomplir non pas une tâche [[répétitif|répétitive]], mais de contribuer à un certain [[progrès]] qui est empreint d'un caractère spirituel philosophique, scientifique, religieux ou esthétique.
+#* {{exemple | lang=fr
+ | Sa '''joie''' ne vient pas de ce ménage sans reproche mais de sa progéniture. Elle compte lentement, pointant du doigt ses enfants: Mamadou, Ali, Awa … «plus ceux qui sont dehors ou à l'école». Neuf en tout. Un chiffre qui au Niger n'a rien d'exceptionnel. On frise même la norme. Le pays affiche le plus haut taux de fertilité de la planète, 7,6 enfants par femme, selon les Nations unies.
+ | source = Tanguy Berthemet, ''Le Niger, un pays pauvre champion du monde de la fécondité'', Le Figaro, 19 février 2016}}
+#* {{exemple | lang=fr
+ | L'heureux père, qui se sentait inondé de '''joie''' par la '''joie''' de sa fille, se tourna pour mieux la voir ; dans ce mouvement les rênes lui glissèrent des mains.
+ | source=''L'Esprit des oiseaux'', par {{w|Samuel-Henri Berthoud}}, illustration par {{w|Yan' Dargent}}, Tours : chez Alfred Mame, 1867, page 149}}
+#* {{exemple | lang=fr
+ | Le visage de Félicité s’empourpra d’une '''joie''' chaude. Elle se mit sur son séant, frappant comme une enfant dans ses mains sèches de petite vieille.
+ | source=Émile Zola, ''La Fortune des Rougon'', {{nobr|G. Charpentier}}, Paris, 1871, {{nobr|ch. III}} ; réédition 1879, {{nobr|p. 102}}}}
+#* {{exemple | lang=fr
+ | Gaspard vit avec '''joie''' la femme poser une soupière fumante sur la table de la cuisine.
+ | source={{w|André Dhôtel}}, ''Le Pays où l'on n'arrive jamais'', 1955}}
+#* {{exemple | lang=fr
+ | Les bourreaux doivent savourer la même omnipotence, se livrer à pareille furie, goûter une égale '''joie''' de meurtrir sans remords.
+ | source={{Citation/Jean Rogissart/Passantes d’Octobre/1958}}}}
+#* {{exemple | lang=fr
+ | j’éprouve… mais quoi ? quel mot peut s’en saisir ? pas le mot à tout dire : « bonheur », qui se présente le premier, non, pas lui… « félicité », exaltation, sont trop laids, qu’ils n’y touchent pas… et « extase »… comme devant ce mot ce qui est là se rétracte… « '''Joie''' », oui, peut-être… ce petit mot modeste, tout simple, peut effleurer sans grand danger…
+ | source={{w|Nathalie Sarraute}}, ''{{w|Enfance}}'', Gallimard, 1983, collection Folio, page 67}}
+#* {{exemple | lang=fr
+ | Si je pensais que le souverain bien fût la '''joie''', je ne douterais point qu'on ne dût tâcher de se rendre joyeux, à quelque prix que ce pût être, et j'approuverais la brutalité de ceux qui noient leurs déplaisirs dans le vin, ou les étourdissent avec du pétun.
+ | source={{w|René Descartes}}, « ''Lettre à Élisabeth Egmond, du 6 octobre 1645'' », dans ''Correspondance avec Élisabeth'', Presses électroniques de France, 2013}}
+# {{au pluriel}} [[plaisir|Plaisir]]s ; [[jouissance]]s.
+#* {{exemple | lang=fr
+ | Il fut aussitôt rendu chez sa mère qui lui fit, naturellement, toutes les '''joies''' du monde.
+ | source={{w|Anatole Le Braz}}, ''Les Saints bretons d'après la tradition populaire en Cornouaille'', Les Annales de Bretagne, 1893-1894, Paris : Calmann-Lévy, 1937, page 15}}
+# [[gaieté|Gaieté]] ; [[humeur]] [[gai]]e.
+#* {{exemple | lang=fr
+ | Gasbieha se précipita dans la chambre de sa sœur de lait avec des transports de '''joie'''.
+ | source={{w|Out-el-Kouloub}}, ''Zaheira'', dans "Trois contes de l'Amour et de la Mort", 1940}}
+
+==== {{S|synonymes}} ====
+* [[gaieté]]
+* [[allégresse]]
+* [[entrain]]
+* [[enjouement]]
+* [[jovialité]]
+* [[jubilation]]
+
+==== {{S|antonymes}} ====
+* [[peine]]
+* [[tristesse]]
+* [[chagrin]]
+* [[mélancolie]]
+* [[ennui]]
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[cacher sa joie]]
+* [[calme ta joie]]
+* [[dans la joie et la bonne humeur]]
+* [[éclater de joie]]
+* [[exploser de joie]]
+* [[fausse joie]]
+* [[feu de joie]]
+* [[fille de joie]]
+* [[hymne à la joie]]
+* [[joie de vivre]]
+* [[joie mauvaise]]
+* [[joie militante]]
+* [[joyeuseté]]
+* [[joyeux]]
+* [[jubilation]]
+* [[jubiler]]
+* [[maison de joie]]
+* [[mettre en joie]]
+* [[ne pas se posséder de joie]]
+* [[rabat-joie]]
+* [[s’en donner à cœur joie]]
+* [[vive-la-joie]] {{vieilli|nocat=1}}
+{{)}}
+
+==== {{S|phrases}} ====
+* [[qui voit Groix voit sa joie]]
+
+==== {{S|traductions}} ====
+{{trad-début|}}
+* {{T|af}} : {{trad+|af|vreugde}}
+* {{T|sq}} : {{trad+|sq|gëzim}}
+* {{T|de}} : {{trad+|de|Freude}}
+* {{T|hr}} : {{trad+|hr|radost}}, {{trad-|hr|srieća}}, {{trad-|hr|čest}}
+* {{T|fro}} : {{trad|fro|liece}}, {{trad|fro|esleecement}}, {{trad|fro|esleçance}}, {{trad|fro|ahait}}, {{trad|fro|hait}}, {{trad|fro|baldé}}, {{trad|fro|debaut}}, {{trad|fro|deportement}}, {{trad|fro|goie}}, {{trad|fro|joie}}, {{trad|fro|alegrance}}, {{trad|fro|alegranceté}}, {{trad|fro|baldoire|f}}, {{trad|fro|baudoire|f}}
+* {{T|en}} : {{trad+|en|happiness}}, {{trad+|en|gladness}}, {{trad+|en|joy}}, {{trad+|en|delight}}, {{trad+|en|joyfulness}}
+* {{T|ang}} : {{trad+|ang|bliss}}, {{trad-|ang|gefea}}, {{trad-|ang|gleo}}, {{trad-|ang|wynn}}
+* {{T|ar}} : {{trad+|ar|فرح|m|tr=farah}}
+* {{T|bm}} : {{trad|bm|nisɔndiya}}
+* {{T|eu}} : {{trad-|eu|poz}}, {{trad-|eu|alaitasun}}, {{trad-|eu|poztasun}}
+* {{T|bar}} : {{trad|bar|Freid|f}}, {{trad|bar|Gaudi|f}}
+* {{T|br}} : {{trad+|br|laouenidigezh|f}}
+* {{T|ca}} : {{trad+|ca|alegria}}, {{trad+|ca|joia}}, {{trad+|ca|goig}}
+* {{T|shy}} : {{trad|shy|tumert}}
+* {{T|gcf}} : {{trad|gcf|jwa}}
+* {{T|da}} : {{trad-|da|glæde}}
+* {{T|es}} : {{trad+|es|alegría}}, {{trad+|es|gozo}}
+* {{T|eo}} : {{trad-|eo|ĝojo}}
+* {{T|fo}} : {{trad-|fo|gleði}}, {{trad-|fo|frøi}}
+* {{T|fi}} : {{trad+|fi|ilo}}
+* {{T|gl}} : {{trad-|gl|gozo|m}}, {{trad+|gl|ledicia|f}}
+* {{T|ka}} : {{trad-|ka|სიხარული|tr=sixaruli}}
+* {{T|el}} : {{trad+|el|χαρά|R=khará|f}}
+* {{T|grc}} : {{trad|grc|χάρμα|tr=khárma}}
+* {{T|ha}} : {{trad-|ha|murna}}
+* {{T|hbo}} : {{trad|hbo|שמחה|dif=שִׂמְחָה|f}}
+* {{T|hu}} : {{trad+|hu|boldogság}}, {{trad+|hu|öröm}}
+* {{T|io}} : {{trad+|io|joyo}}
+* {{T|it}} : {{trad+|it|allegria}}, {{trad+|it|gioia}}
+* {{T|kk}} : {{trad-|kk|қуаныш|tr=quwanış (1)}}, {{trad-|kk|шаттық|tr=şattıq}}
+* {{T|avk}} : {{trad|avk|daava}}
+* {{T|lep}} : {{trad|lep|ᰣᰦᰃᰩ}}
+* {{T|ln}} : {{trad-|ln|esengo}}
+* {{T|lb}} : {{trad-|lb|Freed|f}}
+* {{T|mg}} : {{trad+|mg|fifaliana}}
+* {{T|mas}} : {{trad|mas|en-kuenîâ}}
+* {{T|crg}} : {{trad|crg|zhway}}
+* {{T|nl}} : {{trad+|nl|vrolijkheid}}, {{trad+|nl|geluk}}, {{trad+|nl|blijdschap}}, {{trad+|nl|blijheid}}, {{trad+|nl|verheugenis}}, {{trad-|nl|verheuging}}, {{trad+|nl|vreugde}}
+* {{T|oc}} : {{trad+|oc|jòia}}, {{trad+|oc|gaug}}, {{trad-|oc|alegria}}, {{trad-|oc|baudor}}, {{trad+|oc|gaujor}}, {{trad-|oc|jai}}
+* {{T|pap}} : {{trad|pap|alegría}}
+* {{T|fa}} : {{trad+|fa|شادی}}, {{trad+|fa|سرور}}, {{trad+|fa|طرب}}
+* {{T|pl}} : {{trad+|pl|radość}}
+* {{T|pt}} : {{trad+|pt|alegria}}, {{trad+|pt|gozo}}
+* {{T|qya}} : {{trad|qya|alassë}}
+* {{T|ro}} : {{trad+|ro|bucurie}}
+* {{T|ru}} : {{trad+|ru|радость|tr=radostʹ|f}}
+* {{T|se}} : {{trad|se|illu}}, {{trad|se|ávvu}}
+* {{T|sg}} : {{trad-|sg|ngîâ}}
+* {{T|zdj}} : {{trad|zdj|furaha}}
+* {{T|scn}} : {{trad+|scn|gioja|f}}
+* {{T|cu}} : {{trad|cu|радость|f|tr=radostĭ}}
+* {{T|sk}} : {{trad-|sk|radosť|f}}
+* {{T|solrésol}} : {{trad|solrésol|s'olsire}}
+* {{T|ses}} : {{trad|ses|binekaanay}}
+* {{T|sv}} : {{trad+|sv|fröjd}}
+* {{T|sw}} : {{trad+|sw|furaha}}
+* {{T|tzm}} : {{trad|tzm|amdaz}}
+* {{T|ta}} : {{trad+|ta|மகிழ்ச்சி|tr=makiḻtchi}}, {{trad+|ta|சந்தோஷம்|tr=santōcham}}
+* {{T|cs}} : {{trad+|cs|radost}}
+* {{T|tr}} : {{trad+|tr|lezzet}}
+* {{T|uk}} : {{trad-|uk|радість}}
+* {{T|ybb}} : {{trad|ybb|lekāk}}
+* {{T|yo}} : {{trad|yo|ayọ̀}}
+{{trad-fin}}
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|bonheur|barbecue|gaieté}}
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=fr|France|ʒwa|audio=Fr-joie.ogg}}
+* {{écouter|lang=fr|Gaspésie|ʒwɛ|audio=FR-Joie (Gaspésie).ogg}}
+* {{écouter|lang=fr|France (Muntzenheim)|audio=LL-Q150 (fra)-0x010C-joie.wav}}
+* {{écouter|lang=fr|Suisse (canton du Valais)|audio=LL-Q150 (fra)-DSwissK-joie.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-LoquaxFR-joie.wav}}
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-WikiLucas00-joie.wav}}
+* {{écouter|lang=fr|France (Fontainebleau)||audio=LL-Q150 (fra)-Baidax-joie.wav}}
+* {{écouter|France||lang=fr|audio=LL-Q150 (fra)-ClemDanseYoga-joie.wav}}
+* {{écouter|Cornimont (France)||lang=fr|audio=LL-Q150 (fra)-Poslovitch-joie.wav}}
+
+==== {{S|homophones|fr}} ====
+* [[joua]], [[jouas]], [[jouât]] ''(formes du verbe ''[[jouer]]'')''
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{Le Dico des Ados}}
+* {{Wikiquote}}
+
+=== {{S|références}} ===
+* {{R:TLFi}}
+* {{R:DAF8}}
+* {{R:Littré}}
+
+[[Catégorie:Sentiments en français]]
+[[Catégorie:Sentiments en ancien français]]
+
+== {{langue|fro}} ==
+=== {{S|étymologie}} ===
+: {{term|nom 1}} Du {{étyl|la|fro|mot=gaudia}} {{cf|gaudel|lang=fro}}.
+: {{term|nom 2}} Du {{étyl|la|fro|mot=jocus}} {{cf|joiel|lang=fro}}.
+
+=== {{S|nom|fro|num=1}} ===
+'''joie''' {{mf ?|fro}}
+# [[joie#fr|Joie]], [[jouissance]], [[réjouissance]].
+# Fête.
+
+==== {{S|variantes}} ====
+* {{lien|joye|fro}}
+
+==== {{S|apparentés}} ====
+* {{lien|joier|fro}}
+* [[esjoir|esjoïr]]
+* [[resjoir|resjoïr]]
+
+==== {{S|dérivés}} ====
+* {{lien|joiaument|fro}} ''(joyeusement)''
+* {{lien|joiel|fro}} ''(joyeux)''
+
+=== {{S|nom|fro|num=2}} ===
+'''joie''' {{f}}
+# [[joyau#fr|Joyau]], [[bijou]].
+
+==== {{S|dérivés}} ====
+* {{lien|joiel|fro}} ''(joyau)''
+
+==== {{S|dérivés autres langues}} ====
+* {{L|ca}} : {{lien|joia|ca}}
+* {{L|es}} : {{lien|joya|es}}
+
+=== {{S|références}} ===
+* {{R:Godefroy}}

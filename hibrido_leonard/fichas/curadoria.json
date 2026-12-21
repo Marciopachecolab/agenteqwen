@@ -1,0 +1,285 @@
+{
+ "_sobre": "Escolhas manuais sobre os exemplos trabalhados da skill. Tudo o mais é feito por código em gerar_construcao.py. Cada exclusão e cada alvo corrigido traz o motivo.",
+ "palavras": [
+  {
+   "id": "SACRAMENTUM",
+   "frances": "serment",
+   "capitulo": "ch02-voyelles-atones.md",
+   "inicio": "**1. Prétonica",
+   "fim": "**2. Redução de hiato"
+  },
+  {
+   "id": "VIDERE",
+   "frances": "voir",
+   "capitulo": "ch02-voyelles-atones.md",
+   "inicio": "**2. Redução de hiato",
+   "fim": null,
+   "excluir": [
+    {
+     "literal": "[wa]",
+     "motivo": "som citado no comentário do XIVᵉ s., não é forma da palavra"
+    },
+    {
+     "literal": "[w]",
+     "motivo": "som citado no comentário do XIVᵉ s., não é forma da palavra"
+    }
+   ]
+  },
+  {
+   "id": "PROBAM",
+   "frances": "preuve",
+   "capitulo": "ch03-voyelles-toniques-simples.md",
+   "inicio": "**1. Ditongação romana",
+   "fim": "**2. Ditongação francesa"
+  },
+  {
+   "id": "VOLERE",
+   "frances": "vouloir",
+   "capitulo": "ch03-voyelles-toniques-simples.md",
+   "inicio": "**2. Ditongação francesa",
+   "fim": null,
+   "excluir": [
+    {
+     "literal": "[o]",
+     "motivo": "sons citados no comentário da reforma erasmiana, não são formas da palavra"
+    },
+    {
+     "literal": "[u]",
+     "motivo": "sons citados no comentário da reforma erasmiana, não são formas da palavra"
+    }
+   ]
+  },
+  {
+   "id": "NOCTEM",
+   "frances": "nuit",
+   "capitulo": "ch04-evolutions-conditionnees-yod-palatales.md",
+   "inicio": "**1. Tritongo",
+   "fim": "**2. Fechamento"
+  },
+  {
+   "id": "PLACERE",
+   "frances": "plaisir",
+   "capitulo": "ch04-evolutions-conditionnees-yod-palatales.md",
+   "inicio": "**2. Fechamento",
+   "fim": null
+  },
+  {
+   "id": "POSTIUS",
+   "frances": "puis",
+   "capitulo": "ch05-diphtongues-triphtongues-coalescence.md",
+   "inicio": "**1. Tritongo",
+   "fim": "**2. Tritongo"
+  },
+  {
+   "id": "LOCUM",
+   "frances": "lieu",
+   "capitulo": "ch05-diphtongues-triphtongues-coalescence.md",
+   "inicio": "**2. Tritongo",
+   "fim": "**3. Síntese",
+   "excluir": [
+    {
+     "literal": "[lœ̣́u̯]",
+     "motivo": "ramo do AF leu (dissimilação total), não chega ao francês moderno lieu"
+    },
+    {
+     "literal": "[lœ̣́]",
+     "motivo": "ramo do AF leu (dissimilação total), não chega ao francês moderno lieu"
+    }
+   ]
+  },
+  {
+   "id": "INFANTEM",
+   "frances": "enfant",
+   "capitulo": "ch06-nasalisation.md",
+   "inicio": "**1. Fusão",
+   "fim": "**2. Ditongo nasal",
+   "alvo": [
+    {
+     "literal": "[ĭ́nfántem]",
+     "alvo": "[ĭnfántem]",
+     "motivo": "grafia com dois acentos; tônica em á, decisão do usuário (D-7, Fase 2)"
+    },
+    {
+     "literal": "[ĭ́nfánte]",
+     "alvo": "[ĭnfánte]",
+     "motivo": "mesma grafia com dois acentos da forma latina; tônica em á confirmada pelo usuário (D-7, Fase 2 revisada, item 3)"
+    }
+   ]
+  },
+  {
+   "id": "AMANT",
+   "frances": "aiment",
+   "capitulo": "ch06-nasalisation.md",
+   "inicio": "**2. Ditongo nasal",
+   "fim": "**3. Nasal velar"
+  },
+  {
+   "id": "PUNCTUM",
+   "frances": "point",
+   "capitulo": "ch06-nasalisation.md",
+   "inicio": "**3. Nasal velar",
+   "fim": null
+  },
+  {
+   "id": "CASTELLOS",
+   "frances": "châteaux",
+   "capitulo": "ch07-vocalisation-l-anteconsonantique.md",
+   "inicio": "**1. Bifurcação",
+   "fim": "**2. Tritongo",
+   "excluir": [
+    {
+     "literal": "[tšatyáu̯s]",
+     "motivo": "ramo popular (castiaus); o francês moderno vem do ramo culto"
+    },
+    {
+     "literal": "[šatyáu̯(z)]",
+     "motivo": "ramo popular (castiaus); o francês moderno vem do ramo culto"
+    },
+    {
+     "literal": "[šatyọ́(z)]",
+     "motivo": "ramo popular (castiaus); o francês moderno vem do ramo culto"
+    }
+   ]
+  },
+  {
+   "id": "OCULOS",
+   "frances": "yeux",
+   "capitulo": "ch07-vocalisation-l-anteconsonantique.md",
+   "inicio": "**2. Tritongo",
+   "fim": null
+  },
+  {
+   "id": "MANDUCARE",
+   "frances": "manger",
+   "capitulo": "ch08-consonnes-intervocaliques.md",
+   "inicio": "**1. Síncope",
+   "fim": "**2. Cadeia",
+   "fora_da_medida": [
+    {
+     "literal": "[mandži̯ę́re]",
+     "motivo": "fora da medida até o usuário conferir o livro (Fase 2 revisada, item 2); efeito de Bartsch escrito com glide antes da tônica; em VIGILARE (p. 145) o mesmo efeito é [vẹl̦íę̯re] (D-5)"
+    },
+    {
+     "literal": "[mandžị́ęr]",
+     "motivo": "fora da medida até o usuário conferir o livro (Fase 2 revisada, item 2); ị́ com ponto e ę sem glide; o paralelo de VIGILARE (p. 145) é [vẹl̦íẹ̯r] (D-5)"
+    },
+    {
+     "literal": "[mãndžị́ęr]",
+     "motivo": "fora da medida até o usuário conferir o livro (Fase 2 revisada, item 2); forma do XIᵉ s. com o mesmo ị́ e ę sem glide de [mandžị́ęr]"
+    }
+   ]
+  },
+  {
+   "id": "NEPOTEM",
+   "frances": "neveu",
+   "capitulo": "ch08-consonnes-intervocaliques.md",
+   "inicio": "**2. Cadeia",
+   "fim": null
+  },
+  {
+   "id": "AMATUM",
+   "etimo_skill": "AMÁTU",
+   "frances": "amé (AF; aimé é refeito por analogia)",
+   "capitulo": "ch09-consonnes-finales.md",
+   "inicio": "- **`AMÁTU",
+   "fim": "- **`PÓTET",
+   "sem_forma_final": "a derivação para no IXᵉ–XIᵉ s.; só as intermediárias contam e a forma final é medida sobre 23 palavras (D-6, Fase 2)"
+  },
+  {
+   "id": "POTET",
+   "frances": "peut",
+   "capitulo": "ch09-consonnes-finales.md",
+   "inicio": "- **`PÓTET",
+   "fim": "**2. Restauração"
+  },
+  {
+   "id": "AUCELLOS",
+   "frances": "oiseaux",
+   "capitulo": "ch10-vraies-palatalisations.md",
+   "inicio": "**1. Palatalização",
+   "fim": "**2. `g + l`",
+   "excluir": [
+    {
+     "literal": "[wẹdzyáu̯s]",
+     "motivo": "ramo popular (oisiaus); o francês moderno vem do ramo culto"
+    },
+    {
+     "literal": "[wazyáu̯(z)]",
+     "motivo": "ramo popular (oisiaus); o francês moderno vem do ramo culto"
+    },
+    {
+     "literal": "[wazyọ́z]",
+     "motivo": "ramo popular (oisiaus); o francês moderno vem do ramo culto"
+    },
+    {
+     "literal": "[wa]",
+     "motivo": "som citado no comentário, não é forma da palavra"
+    }
+   ]
+  },
+  {
+   "id": "VIGILARE",
+   "frances": "veiller",
+   "capitulo": "ch10-vraies-palatalisations.md",
+   "inicio": "**2. `g + l`",
+   "fim": "*(Veja também"
+  },
+  {
+   "id": "SAPIATIS",
+   "frances": "sachez",
+   "capitulo": "ch11-fausses-palatalisations.md",
+   "inicio": "**1. Labial",
+   "fim": "**2. Falsa"
+  },
+  {
+   "id": "COXAS",
+   "frances": "cuisses",
+   "capitulo": "ch11-fausses-palatalisations.md",
+   "inicio": "**2. Falsa",
+   "fim": null
+  },
+  {
+   "id": "NUMERUM",
+   "frances": "nombre",
+   "capitulo": "ch12-phenomenes-consonantiques-divers.md",
+   "inicio": "**Epêntese",
+   "fim": null
+  },
+  {
+   "id": "CIVITATEM",
+   "frances": "cité",
+   "capitulo": "ch13-exercices-de-synthese.md",
+   "inicio": "### 1. Síntese",
+   "fim": "### 2. Síntese",
+   "alvo": [
+    {
+     "literal": "[kiβẹ́táte]",
+     "alvo": "[kiβẹtáte]",
+     "motivo": "grafia com dois acentos; tônica em á, decisão do usuário (D-7, Fase 2)"
+    },
+    {
+     "literal": "[kivẹ́táte]",
+     "alvo": "[kivẹtáte]",
+     "motivo": "grafia com dois acentos; tônica em á, decisão do usuário (D-7, Fase 2)"
+    }
+   ],
+   "fora_da_medida": [
+    {
+     "literal": "[țsiftáęδə]",
+     "motivo": "fora da medida até o usuário conferir o livro (Fase 2 revisada, item 2); ə final no VIᵉ s.; o cap. 2 (tabela, l. 91) faz -e final cair no VIIᵉ s. sem passar por ə; NEPOTEM tem [nẹvọ́δe] no VIᵉ s."
+    },
+    {
+     "literal": "[țsiftę̄́δə]",
+     "motivo": "fora da medida até o usuário conferir o livro (Fase 2 revisada, item 2); mesmo ə antes da queda de -e no VIIᵉ s.; o cap. 2 (l. 91) dá -e > Ø direto"
+    }
+   ]
+  },
+  {
+   "id": "CONSILIUM",
+   "frances": "conseil",
+   "capitulo": "ch13-exercices-de-synthese.md",
+   "inicio": "### 2. Síntese",
+   "fim": null
+  }
+ ]
+}

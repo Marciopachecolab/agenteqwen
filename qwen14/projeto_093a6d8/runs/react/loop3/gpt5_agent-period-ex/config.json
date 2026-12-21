@@ -1,0 +1,19 @@
+{
+  "name": "gpt5_agent-period-ex",
+  "based_on": "react/loop3/qwen14b_agent-latin-rules-ex",
+  "change": "GPT-5 (Azure) instead of qwen3:14b; search_rules and get_rule removed, from the tools and the prompt (react-period-ex)",
+  "output": "react/loop3",
+  "provider": "azure",
+  "model": "gpt-5",
+  "prompt": "react-period-ex",
+  "agent": true,
+  "tools": [
+    "latin_form",
+    "rules_in_period"
+  ],
+  "max_turns": 15,
+  "convert_ipa": true,
+  "sleep": 1,
+  "extra": {},
+  "last_run": "2026-12-19T14:50:00+00:00"
+}

@@ -1,0 +1,276 @@
+{{voir|Gent}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: ([[#Nom commun|Nom]]) {{circa|lang=fr|980}} Du {{étyl|la|fr|mot=gens}} (génitif : ''gentis'').
+: ([[#Adjectif|Adjectif]]) {{circa|lang=fr|1100}} Du {{étyl|la|fr|mot=genitus}} (« né, bien né, noble, gracieux »).
+
+=== {{S|nom|fr}} ===
+{{fr-rég|p=gens|ʒɑ̃}}
+'''gent''' {{pron|ʒɑ̃|fr}} ou {{pron|ʒɑ̃t|fr}} {{f}}
+# {{vieilli|fr}} [[peuple|Peuple]], [[ethnie]], groupe caractérisé par un trait particulier.
+#* ''La '''gent''' qui portait le turban'' : Les anciens Turcs, la nation des Turcs.
+#* ''Longtemps entre nos Coqs le combat se maintint<br
+/>Le bruit s’en répandit par tout le voisinage ;<br
+/>La '''gent''' qui porte crête au spectacle accourut.'' {{source|{{w|Jean de La Fontaine}}, ''Les Deux Coqs''}}
+#* {{exemple | lang=fr
+ | […] du sein des comptoirs et des grandes officines où il se laisse mettre en barres, l’or, sous forme de dots ou de successions, amené par la main des jeunes filles ou par les mains ossues du vieillard, jaillit vers la '''gent''' aristocratique où il va reluire, s’étaler, ruisseler.
+ | source={{w|Honoré de Balzac}}, ''La Fille aux yeux d’or'', chapitre 1}}
+# [[compagnie|Compagnie]], ceux qui accompagnent.
+#* {{exemple | lang=fr
+ | […] adonc chevaucha la Pucelle vers Paris avec bien trois mille hommes d’armes, et commença à donner l’assaut avec sa '''gent'''.
+ | source=Eberhard Windecke, Germain Lefèvre-Pontalis, ''Les Sources allemandes de l’histoire de Jeanne d’Arc'', 1903, page 121}}
+
+==== {{S|notes}} ====
+: {{attention}} Prononcer ''la [[gente]]'' {{pron|ʒɑ̃t|fr}} (par exemple ''la gente féminine'') au lieu de ''la '''gent''''' {{pron|ʒɑ̃|fr}} est une forme jugée fautive par l'Académie française<ref>[https://www.academie-francaise.fr/la-gente-pour-la-gent « La gente » pour « La gent » | Académie française]</ref> fréquemment rencontrée à l’époque contemporaine, sans doute à cause d'une confusion avec l’adjectif ''[[#fr-adj|gent/gente]]'' ''([[#fr-adj|cf infra]]).'' On trouve aussi une forme « inclusive » du mot ''gens'' qui est ''[[gente]](s)'', bien que ''gens'' soit toujours pluriel, masculin et féminin.
+: {{exemple|lang=fr|
+La comtesse ne nourrissait absolument pas de prévention particulière à ‘égard de la '''gente''' helvétique, mais elle ne voyait vraiment pas pourquoi elle sacrifierait tous les plaisirs qu’on lui promettait à seule fin de garder en vie un homme qu’elle ne connaissait pas quinze jours plus tôt.
+|source={{w|Charles Exbrayat}}, ''{{w|Le temps se gâte à Zakopane}}'', 1986, page 86}}
+
+==== {{S|dérivés}} ====
+* [[gent ailée]] : Les oiseaux
+* [[gent canine]] : Les chiens
+* [[gent féline]] : Les chats
+* [[gent féminine]] : Les femmes
+* [[gent masculine]] : Les hommes
+* [[gent marécageuse]] : Les amphibiens
+* [[gent mercantile]] : Les juifs ou les commerçants
+* [[gent moutonnière]] : Les suiveurs
+* [[gent trotte-menu]] : Les rongeurs
+* [[gent volaille]] : La volaille
+
+=== {{S|adjectif|fr}} ===
+{{fr-accord-cons|ʒɑ̃|t}}
+'''gent''' {{pron|ʒɑ̃|fr}}
+# {{désuet|fr}} ou {{par plaisanterie|fr}} [[gentil|Gentil]], [[joli]], [[plaisant]] ou [[noble]], en parlant d’une personne ou d’une chose.
+#* {{exemple | lang=fr
+ | Ceux qui ont appartenu aux grands personnages, aux bibliophiles illustres, aux '''gentes''' dames bibliophiles, gardent aussi quelque chose de cette saveur délicieuse.
+ | source=François Buloz, ''La Revue des deux mondes'', 1982, page 337}}
+#* {{exemple | lang=fr
+ | Héloïse portait un tablier court si coquet, brodé de coton rouge […] qu’Arsène André ne pouvait la quitter des yeux, tant elle avait l’air « '''gent''' », une façon de demoiselle bien éduquée.
+ | source={{Citation/Jean Rogissart/Passantes d’Octobre/1958}}}}
+
+==== {{S|notes}} ====
+: Cet adjectif ne se rencontre qu’exceptionnellement au masculin.
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|nl}} : {{trad+|nl|gezelschap|n}}
+* {{T|oc}} : {{trad+|oc|gent}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{pron-rimes|ʒɑ̃|fr}}
+* {{pron|ʒɑ̃|fr}}
+* {{écouter|lang=fr|France (Toulouse)||audio=LL-Q150 (fra)-Lepticed7-gent.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-LoquaxFR-gent.wav}}
+
+==== {{S|homophones|fr}} ====
+* [[gens]]
+* [[jan]]
+* [[Jean]]
+
+=== {{S|voir aussi}} ===
+* {{WP}}
+
+=== {{S|références}} ===
+* {{R:TLFi}}
+
+== {{langue|fro}} ==
+=== {{S|étymologie}} ===
+: {{term|adjectif, adverbe}} Du {{étyl|la|fro|mot=genitus}}.
+: {{term|nom commun}} Du {{étyl|la|fro|mot=gens}}.
+
+=== {{S|adjectif|fro}} ===
+{{fro-adj|mss=genz|mrp=genz|fs=gent|fp=genz}}
+'''gent''' {{pron-recons||fro}} ({{comparatif}} : [[gensor#fro|gensor]])
+# D'origine noble, de bonne famille, bien né.
+# Parfait, excellent par sa condition sociale.
+# Joli, beau, gracieux (dimension esthétique, contrairement à ''gentil'', plutôt morale)
+#* {{exemple | lang=fro
+ | Le bel enfant od la '''gente''' façun?
+ | source=''La Chanson de Guillaume'', édition de Stearns Tyler, [http://gallica.bnf.fr/ark:/12148/bpt6k6553393d/f122.item.r=gente vers numéro 2361]}}
+
+==== {{S|notes}} ====
+* Comme la plupart des adjectifs qui terminent par ''-nt'', le féminin est ''gent'' ou ''{{lien|gente|fro}}''.
+
+==== {{S|variantes}} ====
+* [[gient#fro|gient]], [[jent#fro|jent]]
+
+==== {{S|dérivés}} ====
+* [[genser#fro|genser]], [[agancier#fro|agancier]], [[engencier#fro|engencier]]
+
+==== {{S|dérivés autres langues}} ====
+* {{L|fr}} : [[gent#fr-adj|gent]], qui sera remplacé par "joli" ou "beau".
+
+=== {{S|adverbe|fro}} ===
+'''gent''' {{pron-recons||fro}}
+# [[gentiment|Gentiment]], [[aimablement]].
+
+=== {{S|nom|fro}} ===
+'''gent''' {{pron-recons||fro}} {{f}}
+# [[race|Race]], extraction.
+# [[peuple|Peuple]], [[nation]].
+#* {{exemple
+| lang = fro|Par la franceise '''gent'''|Au nom du '''peuple''' français
+| source = ''La Chanson de Roland'', édition de L. Gautier, [[:s:La Chanson de Roland/Léon Gautier/Édition critique/Laisse 30|laisse 30]]
+}}
+#* {{exemple | lang=fro
+ | Des .xii. Pers e de la franceise '''gent'''
+ | source=idem, [[:s:La Chanson de Roland/Léon Gautier/Édition critique/Laisse 185|laisse 185]]}}
+# [[homme|Homme]], [[personne]].
+
+==== {{S|variantes}} ====
+* [[gant#fro|gant]], [[jant#fro|jant]]
+
+==== {{S|synonymes}} ====
+* [[enge#fro|enge]]
+
+==== {{S|dérivés}} ====
+* [[gentaille#fro|gentaille]]
+
+==== {{S|dérivés autres langues}} ====
+* {{L|fr}} : [[gent#fr-nom|gent]]
+
+=== {{S|références}} ===
+* {{R:Godefroy}}
+
+== {{langue|en}} ==
+=== {{S|étymologie}} ===
+: {{apocope|m=1|en}} de ''[[gentleman]]''.
+
+=== {{S|nom|en}} ===
+{{en-nom-rég|dʒɛnt|s=s}}
+'''gent''' {{pron|dʒɛnt|en}}
+# [[gentleman|Gentleman]], [[monsieur]].
+# {{au pluriel}} [[toilettes|Toilettes]] pour hommes.
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=en|Royaume-Uni (Sud de l'Angleterre)||audio=LL-Q1860 (eng)-Vealhurl-gent.wav}}
+
+== {{langue|ca}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|la|ca|mot=gens}} (génitif ''[[gentis]]'').
+
+=== {{S|nom|ca}} ===
+'''gent''' {{pron|ˈʒen|ca}} (oriental), {{pron|ˈd͡ʒent|ca}} (valencien) {{f}} {{s}}
+# [[peuple|Peuple]], [[gens]].
+
+==== {{S|synonymes}} ====
+* [[poble]]
+
+==== {{S|dérivés}} ====
+* [[matagent]]
+
+=== {{S|prononciation}} ===
+* {{écouter|Barcelone (Espagne)||lang=ca|audio=LL-Q7026 (cat)-Marvives-gent.wav}}
+
+== {{langue|nl}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|nl}}
+
+=== {{S|nom|nl}} ===
+'''gent''' {{pron||nl}} {{genre|nl}}
+# [[canard|Canard]] [[mâle]], [[malard]].
+
+==== {{S|synonymes}} ====
+* [[mannetjeseend]]
+* [[woerd]]
+
+=== {{S|prononciation}} ===
+* {{écouter|||lang=nl|audio=Nl-gent.ogg}}
+
+== {{langue|pro}} ==
+{{ébauche|pro}}
+
+=== {{S|étymologie}} ===
+: Du {{étyl|la|pro|gentem}}, accusatif de ''{{lien|gens|la}}''.
+
+=== {{S|nom|pro}} ===
+'''gent''' {{f}}
+# [[gent#fr|Gent]], nation, famille.
+# [[personne|Personne]], homme.
+
+==== {{S|variantes}} ====
+* [[gen]]
+
+=== {{S|adjectif|pro}} ===
+'''gent''' {{m}}
+# [[gent#fr|Gent]], gentil, joli, agréable, gracieux.
+
+==== {{S|dérivés}} ====
+* [[gentament]]
+* [[gentet]]
+
+=== {{S|références}} ===
+* {{R:Raynouard}}
+
+== {{langue|oc}} ==
+{{ébauche|oc}}
+
+=== {{S|étymologie}} ===
+: Du {{étyl|la|oc|gentem}}, accusatif de ''{{lien|gens|la}}''.
+
+=== {{S|nom|oc}} ===
+{{oc-rég|s=gent|ˈd͡ʒen}}
+'''gent''' {{pron|ˈd͡ʒen|oc}} {{oc-norme classique}} {{f}}
+# [[gent#fr|Gent]], [[nation]], famille.
+# [[personne|Personne]], homme.
+#* {{exemple
+| lang = oc|Las '''gents'''|Les '''gens'''
+}}
+#* {{exemple
+| lang = oc|Las bravas '''gents'''|Les braves '''gens'''
+}}
+#* {{exemple
+| lang = oc|Las '''gents''' onèstas|Les honnêtes '''gens'''
+}}
+#* {{exemple
+| lang = oc|Las '''gents''' de mar|Les '''gens''' de mer
+}}
+
+==== {{S|dérivés}} ====
+* [[gentalha]]
+* [[gentassa]]
+
+=== {{S|adjectif|oc}} ===
+{{oc-accord-mixte|ms=gent|pms=ˈd͡ʒen|mp=gents|pmp=ˈd͡ʒens|fs=genta|pfs=ˈd͡ʒento̞|pfp=ˈd͡ʒento̞s}}
+'''gent''' {{pron|ˈd͡ʒen|oc}} {{oc-norme classique}}
+# [[gentil#fr|Gentil]], [[charmant]], [[distingué]], gracieux.
+
+==== {{S|dérivés}} ====
+* [[gentament]]
+* [[gentet#oc|gentet]]
+* [[gentor]]
+
+==== {{S|synonymes}} ====
+* [[graciós]]
+* [[polit]]
+
+=== {{S|prononciation}} ===
+* {{écouter|Béarn (Occitanie)|ˈd͡ʒen|audio=LL-Q942602-Davidgrosclaude-gent.wav|titre=gent|lang=oc}}
+
+=== {{S|références}} ===
+* {{R:Lo Congrès}}
+* {{R:Cantalausa}}
+* {{R:Laux-dict-oc-fr}}
+* {{R:Ubaud}}
+
+== {{langue|wo}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|wo}}
+
+=== {{S|nom|wo}} ===
+'''gent''' {{pron||wo}}
+# [[rêve|Rêve]].
+
+=== {{S|prononciation}} ===
+* {{écouter|||lang=wo|audio=Wo-gent.ogg}}
+
+=== {{S|références}} ===
+{{Références}}
+
+[[Catégorie:Lexique en occitan de la famille]]
+[[Catégorie:Lexique en ancien occitan de la famille]]
+[[Catégorie:Termes mélioratifs en ancien français]]
+[[Catégorie:Lexique en catalan de la politique]]

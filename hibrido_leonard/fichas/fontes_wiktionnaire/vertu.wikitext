@@ -1,0 +1,189 @@
+{{voir|vertú}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|la|fr|mot=virtus}} qui désigne l’énergie morale, la force ; venant du nom {{étyl|la|fr|mot=vir}}, il était possible qu’elle désignât la qualité virile par excellence ; le mot a pris un sens moral dans un contexte chrétien, et il est devenu le symbole de la notion de recherche du bien dans toute chose. Mais le mot a gardé une valeur proche de son sens originel dans quelques expressions (par exemple : « la vertu des plantes médicinales » = l’efficacité des dites plantes ; {{cf|lang=fr|infra}}).
+
+=== {{S|nom|fr}} ===
+{{fr-rég|vɛʁ.ty}}
+'''vertu''' {{pron|vɛʁ.ty|fr}} {{f}}
+# {{au singulier}} [[disposition|Disposition]] [[ferme]], [[constant]]e de l’[[âme]], qui [[porter|porte]] à [[faire]] le [[bien]] et à [[fuir]] le [[mal]].
+#* {{exemple|lang=fr|
+Ô '''vertu''' ! science sublime des âmes simples, faut-il donc tant de peines et d'appareil pour te connaître ? Tes principes ne sont-ils pas gravés dans tous les cœurs ?
+ | source={{w|Jean-Jacques Rousseau}}, ''{{w|Discours sur les sciences et les arts}}'', 1749}}
+#* {{exemple | lang=fr
+ | La '''vertu''' est un effort fait sur nous-mêmes pour le bien d'autrui, dans l'intention de plaire à Dieu seul.
+ | source={{w|Jacques-Henri Bernardin de Saint-Pierre}}, ''{{w|Paul et Virginie}}'', 1788}}
+#* {{exemple | lang=fr
+ | Supposez maintenant un demi-criminel, comme Lucien qui, sauvé d’un premier naufrage de sa '''vertu''', pourrait s’amender et devenir utile à son pays, il périra dans les traquenards de l’instruction.
+ | source=Honoré de Balzac, ''Splendeurs et misères des courtisanes'', 1838-1847, troisième partie}}
+#* {{exemple | lang=fr
+ | Qu’est-ce que la '''vertu''' ? Au sens où l’entend son restaurateur, c’est sans doute la probité et le désintéressement, c’est ce genre d’intégrité qui rend un fonctionnaire ou un mandataire inaccessible à toutes les tentations, à toutes les corruptions […].
+ | source=Anatole Claveau, « La Vertu », dans ''Sermons laïques'', Paris : Paul Ollendorff, 1898, {{3e|édition}}, page 43}}
+#* {{exemple | lang=fr
+ | Oscar Wilde n’inspire plus de colère, même aux sectaires de la '''vertu'''. Tous n’ont plus, pour lui et pour son martyre, que de la pitié douloureuse.
+ | source={{w|Octave Mirbeau}}, ''[[s:La Mort de Balzac|La Mort de Balzac]]'', 1907}}
+#* {{exemple | lang=fr
+ | Le texte exact de Platon est : « Dans l’ordre des '''vertus''', la sagesse est la première; la tempérance vient ensuite; le courage occupe la dernière place. » Platon entend ici par courage […] l’aptitude de l’homme à affronter la mort.
+ | source={{w|Julien Benda}}, ''{{w|La trahison des clercs}}'', 1927, édition revue et augmentée, Grasset, 1946, page 205, note 1}}
+#* {{exemple | lang=fr
+ | Privé de tout accommodement, de ses fards, de ses sourires et de ses ruses, le vice a peu de chance de séduire la '''vertu''' la plus chancelante.
+ | source={{Citation/Francis Carco/Images cachées/1929|préface}}}}
+# {{par extension|fr}} [[personne|Personne]] [[vertueuse]].
+#* {{exemple | lang=fr
+ | Les '''vertus''' farouches n’aiment pas les demi-périls.
+ | source=Léon Frapié, ''La Boîte aux gosses'', 1907, page 63}}
+#* {{exemple|lang=fr|— Les qualités morales, n’est-ce pas ? Est-ce que c’est par là que M. de Sainte-Austreberthe brille ? Je vous demande pardon de n’avoir pas pensé à cela, mais je ne me doutais pas que M. de Sainte-Austreberthe avait de légitimes prétentions au prix de '''vertu'''.|source={{w|Hector Malot}}, ''La Belle Madame Donis'', 1873}}
+#* {{exemple|lang=fr
+ | De loin, il avait positivement l’air de distribuer des décorations, des bureaux de tabac et des prix de '''vertu'''.
+|source={{w|Octave Mirbeau}}, ''{{w|Le Calvaire}}'', 1887}}
+# [[disposition|Dispositions]] [[particulier|particulières]] [[propre]]s à [[telle ou telle]] [[sorte]] de [[devoir]]s ou de [[bon]]nes [[action]]s.
+#* {{exemple | lang=fr
+ | J’avais fixé à huit heures le moment du départ. Mais si l’exactitude est la politesse des rois, elle n’est pas assurément une '''vertu''' des caravaniers marocains.
+ | source={{w|Frédéric Weisgerber}}, ''Trois mois de campagne au Maroc : étude géographique de la région parcourue'', Paris : Ernest Leroux, 1904, page 26}}
+#* {{exemple | lang=fr
+ | La patience est la principale '''vertu''' réclamée à l’explorateur polaire, dit Nansen, mais la prévoyance est la seconde.
+ | source={{w|Jean-Baptiste Charcot}}, ''Dans la mer du Groenland'', 1928}}
+#* {{exemple | lang=fr
+ | M. Fabre représentait l’Honneur, la Loyauté, la Probité, la vie régulière et laborieuse, le livret de Caisse d’Épargne, le pain gagné à la sueur d’un front d’exploité, — bref tout ce que les bourgeois proclament des lèvres comme des '''vertus''' civiques.
+ | source={{w|Émile Armand}}, ''La revanche des « bandits tragiques »'', dans ''Les réfractaires'', {{n°|2}}, février-mars 1914}}
+#* {{exemple | lang=fr
+ | Les '''vertus''' peuvent être trafiquées, les dépravations, elles, sont réelles.
+ | source={{w|Klaus Kinski}}}}
+#* {{exemple | lang=fr
+ | Cette trahison se colore de grands mots. Aimer son pays c’est toujours, selon l’opinion régnante, aimer la gloire, la richesse, et le pouvoir. Cette '''vertu''' est un peu trop facile.
+ | source={{w|Alain (philosophe)|Alain}}, ''Souvenirs de guerre'', Hartmann, 1937, page 236}}
+# [[chasteté|Chasteté]], [[pudicité]], surtout en parlant des [[femme]]s.
+#* {{exemple | lang=fr | Au milieu d’un monde corrupteur, cette femme a su conserver sa '''vertu'''.}}
+#* {{exemple|lang=fr|{{smcp|Lorenzo}}. – De grâce, seigneur, ayez quelque pitié pour elle ; dites quand vous voulez la recevoir, et à quelle heure il lui sera loisible de vous sacrifier le peu de '''vertu''' qu’elle a.|source={{w|Alfred de Musset}}, ''{{w|Lorenzaccio}}'', 1834, acte IV, scène 1}}
+#* {{exemple|lang=fr|Comme il affectait un profond mépris pour la '''vertu''' des femmes, il ne voulait point se persuader qu’aucune pût lui résister.|source={{w|George Sand}}, ''{{w|Jeanne (roman)|Jeanne}}'', 1844}}
+#* {{exemple|lang=fr|J’accepte Hélène. Je la rendrai à Ménélas. Je possède beaucoup plus d’éloquence qu’il n’en faut pour faire croire un mari à la '''vertu''' de sa femme.|source={{w|Jean Giraudoux}}, ''{{w|La guerre de Troie n'aura pas lieu|La guerre de Troie n’aura pas lieu}}'', II, 13, Bernard Grasset, Paris, 1935}}
+# [[pouvoir|Pouvoir]] de [[produire]] un certain [[effet]].
+#* {{exemple | lang=fr
+ | Il est de fait que le mercure sur lequel on fait bouillir de l’eau, communique à ce liquide la '''vertu''' la plus vermifuge ; […].
+ | source=Jean Antoine Chaptal, ''Élémens de chimie'', volume 2, Deterville à Paris, {{2e|édition}}, an III (1794 ou 1795), page 373}}
+#* {{exemple | lang=fr
+ | Puis nous passons à l’histoire naturelle et étudions les mœurs des abeilles, des fourmis, des sauterelles et les '''vertus''' de certaines plantes médicinales.
+ | source={{w|Frédéric Weisgerber}}, ''Trois mois de campagne au Maroc : étude géographique de la région parcourue'', Paris : Ernest Leroux, 1904, page 123}}
+#* {{exemple | lang=fr
+ | Ces messieurs étaient attablés autour de vichy-fraise et de vittel-cassis, innocents breuvages qui, […], jouissent d’une rassurante '''vertu''', laissant le cerveau lucide quand on se voit obligé de boire souvent et qu’on ne veut pas courir le risque de s’enivrer.
+ | source={{Citation/Francis Carco/Messieurs les vrais de vrai/1927}}}}
+#* {{exemple | lang=fr
+ | L’usage du cresson de fontaine est bien vieux, et de tout temps cette crucifère à goût poivré a passé pour avoir des '''vertus''' spéciales, dépuratives et antiscorbutiques, […].
+ | source=''Cultivez le cresson de fontaine : la santé du corps'', dans ''Almanach de l’Agriculteur français - 1932'', éditions ''La Terre nationale'', page 28}}
+# {{lexique|religion|fr}} Un des [[chœur]]s de la [[hiérarchie]] des [[ange]]s.
+#* ''Je sais que vous gardez une place au Poète<br
+/>Dans les rangs bienheureux des saintes Légions,<br
+/>Et que vous l'invitez à l'éternelle fête,<br
+/>Des Trônes, des '''Vertus''', des Dominations.'' {{source|{{w|Charles Baudelaire}}, ''{{w|Les Fleurs du mal}}'', 1857, extrait du poème ''Bénédiction''}}
+
+==== {{S|synonymes}} ====
+* [[qualité]]
+* [[mérite]]
+* [[morale]]
+* [[effet]]
+* [[efficacité]]
+* [[faculté]]
+* [[pouvoir]]
+* [[propriété]]
+* [[valeur]]
+* [[courage]]
+
+==== {{S|antonymes}} ====
+* [[défaut]]
+* [[vice]]
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[croitre en vertu]] {{ortho1990}}
+* [[croître en vertu]]
+* [[demi-vertu]]
+* [[en vertu de]]
+* [[faire de nécessité vertu]] ''(se résoudre à faire avec courage et de bonne grâce une chose qui est désagréable, pénible, mais qu’on ne peut pas se dispenser de faire)''
+* [[femme de petite vertu]]
+* [[paille des vertus]] ''(variété d'oignon)''
+* [[s’évertuer]]
+* [[vertu cardinale]]
+* [[vertu théologale]] ''(qui au nombre de trois sont la foi, l’espérance et la charité)''
+* [[vertueux]]
+{{)}}
+
+==== {{S|phrases}} ====
+* [[vous avez bien de la vertu]] ''(se dit à quelqu’un que l’on voit s’imposer une obligation que l’on n’accepterait pas volontiers soi-même)''
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|bestiaire médiéval|probité}}
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|af}} : {{trad+|af|aalmoes}}
+* {{T|de}} : {{trad+|de|Tugend}}
+* {{T|en}} : {{trad+|en|righteousness}}, {{trad+|en|virtue}}
+* {{T|ar}} : {{trad-|ar|فَضِيلَة|f|tr=faḍīla}}, {{trad-|ar|عِفَّة|f|tr=ʕiffa}}, {{trad-|ar|طَهَارَة|f|tr=ṭahāra}}
+* {{T|br}} : {{trad-|br|vertuz|f}}
+* {{T|ca}} : {{trad+|ca|virtut}}
+* {{T|es}} : {{trad+|es|virtud}}
+* {{T|eo}} : {{trad+|eo|virto}}
+* {{T|fo}} : {{trad-|fo|dygd}}
+* {{T|fi}} : {{trad+|fi|avu}}
+* {{T|el}} : {{trad+|el|αρετή|R=aretí}}
+* {{T|io}} : {{trad+|io|vertuo}}
+* {{T|it}} : {{trad+|it|virtù}}, {{trad-|it|vertute|m}}
+* {{T|la}} : {{trad+|la|virtus}}
+* {{T|nl}} : {{trad+|nl|deugd}}
+* {{T|pl}} : {{trad+|pl|cnota}}, {{trad+|pl|własność}}
+* {{T|pt}} : {{trad+|pt|virtude}}
+* {{T|ro}} : {{trad+|ro|virtute}}
+* {{T|ru}} : {{trad+|ru|добродетель|tr=dobrodetel’}}
+* {{T|scn}} : {{trad-|scn|virtù|m}}, {{trad-|scn|virtuti|m}}, {{trad-|scn|virtuni|m}}, {{trad-|scn|virtò|m}}
+* {{T|cs}} : {{trad+|cs|ctnost}}
+* {{T|tr}} : {{trad+|tr|erdem}}
+* {{T|non}} : {{trad|non|dugnaðr}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=fr|France <!-- précisez svp la ville ou la région -->|vɛʁ.ty|audio=Fr-vertu.ogg}}
+* {{écouter|lang=fr|Suisse (canton du Valais)|audio=LL-Q150 (fra)-DSwissK-vertu.wav}}
+* {{écouter|Mulhouse (France)||lang=fr|audio=LL-Q150 (fra)-Mathieu Kappler-vertu.wav}}
+* {{écouter|Cornimont (France)||lang=fr|audio=LL-Q150 (fra)-Poslovitch-vertu.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-vertu.wav}}
+
+=== {{S|voir aussi}} ===
+* {{Annexe|Glossaire de l’Église catholique en français}}
+* {{WP}}
+* {{Le Dico des Ados}}
+* {{Wikiquote}}
+
+=== {{S|références}} ===
+* {{Import:DAF8}}
+
+== {{langue|fro}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|fro}}
+
+=== {{S|nom|fro}} ===
+'''vertu''' {{pron-recons||fro}} {{f}}
+# [[vertu#fr|Vertu]].
+
+== {{langue|enm}} ==
+=== {{S|étymologie}} ===
+: De l’{{étyl|fro|en}} et de l’{{étyl|xno|en}}.
+
+=== {{S|nom|enm}} ===
+'''vertu''' {{pron-recons||enm}}
+# [[vertu#fr|Vertu]].
+
+==== {{S|dérivés autres langues}} ====
+* {{L|en}} : {{lien|virtue|en}}
+
+== {{langue|frm}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|frm}}
+
+=== {{S|nom|frm}} ===
+'''vertu''' {{pron-recons||frm}} {{f}}
+# [[vertu#fr|Vertu]].
+
+==== {{S|variantes}} ====
+* {{lien|vertue|frm}}
+* {{lien|virtu|frm}}

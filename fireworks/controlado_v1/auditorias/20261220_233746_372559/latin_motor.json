@@ -1,0 +1,308 @@
+[
+  {
+    "id": "2016_externe_phon_a",
+    "etymon": "cantare",
+    "jury_latin": "[kantáre]",
+    "jury_final": "[šãtẹ́]",
+    "readings": [
+      {
+        "lemma": "canto",
+        "morph": "infinitif présent actif",
+        "latin_form": "[kantā́rĕ]",
+        "notes": [
+          "hidden quantity of 'a' in syllable 1 unknown"
+        ]
+      }
+    ],
+    "exact_jury_latin_available": false,
+    "engine_scenarios": [
+      {
+        "scenario": "jury_start_diagnostic_only",
+        "latin_form": "[kantáre]",
+        "final_form": "[šãtẹ́]",
+        "steps": 13,
+        "final_matches_reference": true
+      },
+      {
+        "scenario": "tool_reading_0",
+        "latin_form": "[kantā́rĕ]",
+        "final_form": "[šãtẹ́]",
+        "steps": 13,
+        "final_matches_reference": true
+      }
+    ]
+  },
+  {
+    "id": "2017_externe_phon_a",
+    "etymon": "bonitate",
+    "jury_latin": "[bŏnĭtā́tĕ]",
+    "jury_final": "[bǫ̃tẹ́]",
+    "readings": [
+      {
+        "lemma": "bonitas",
+        "morph": "ablatif singulier",
+        "latin_form": "[bŏnĭtā́tĕ]",
+        "notes": []
+      }
+    ],
+    "exact_jury_latin_available": true,
+    "engine_scenarios": [
+      {
+        "scenario": "jury_start_diagnostic_only",
+        "latin_form": "[bŏnĭtā́tĕ]",
+        "final_form": "[bǫ̃tẹ́]",
+        "steps": 15,
+        "final_matches_reference": true
+      },
+      {
+        "scenario": "tool_reading_0",
+        "latin_form": "[bŏnĭtā́tĕ]",
+        "final_form": "[bǫ̃tẹ́]",
+        "steps": 15,
+        "final_matches_reference": true
+      }
+    ]
+  },
+  {
+    "id": "2018_externe_phon_a",
+    "etymon": "pugnos",
+    "jury_latin": "[pŭ́ṅnōs]",
+    "jury_final": "[pwę̃́]",
+    "readings": [
+      {
+        "lemma": "pugnus",
+        "morph": "accusatif pluriel",
+        "latin_form": "[púṅnōs]",
+        "notes": [
+          "hidden quantity of 'u' in syllable 1 unknown"
+        ]
+      }
+    ],
+    "exact_jury_latin_available": false,
+    "engine_scenarios": [
+      {
+        "scenario": "jury_start_diagnostic_only",
+        "latin_form": "[pŭ́ṅnōs]",
+        "final_form": "[pǫ̃́ĩ]",
+        "steps": 10,
+        "final_matches_reference": false
+      },
+      {
+        "scenario": "tool_reading_0",
+        "latin_form": "[púṅnōs]",
+        "final_form": "[pǫ̃́ĩ]",
+        "steps": 10,
+        "final_matches_reference": false
+      }
+    ]
+  },
+  {
+    "id": "2019_externe_phon_a",
+    "etymon": "regem",
+    "jury_latin": "[rḗgem]",
+    "jury_final": "[Rwá]",
+    "readings": [
+      {
+        "lemma": "rex",
+        "morph": "accusatif singulier",
+        "latin_form": "[rḗgĕm]",
+        "notes": []
+      },
+      {
+        "lemma": "Rex",
+        "morph": "accusatif singulier",
+        "latin_form": "[Rḗgĕm]",
+        "notes": []
+      }
+    ],
+    "exact_jury_latin_available": false,
+    "engine_scenarios": [
+      {
+        "scenario": "jury_start_diagnostic_only",
+        "latin_form": "[rḗgem]",
+        "final_form": "[Rwá]",
+        "steps": 13,
+        "final_matches_reference": true
+      },
+      {
+        "scenario": "tool_reading_0",
+        "latin_form": "[rḗgĕm]",
+        "final_form": "[Rwá]",
+        "steps": 13,
+        "final_matches_reference": true
+      },
+      {
+        "scenario": "tool_reading_1",
+        "latin_form": "[Rḗgĕm]",
+        "final_form": "[Rwá]",
+        "steps": 12,
+        "final_matches_reference": true
+      }
+    ]
+  },
+  {
+    "id": "2020_externe_phon_a",
+    "etymon": "peccatos",
+    "jury_latin": "[pekkā́tos]",
+    "jury_final": "[pẹšẹ́]",
+    "readings": [
+      {
+        "lemma": "pecco",
+        "morph": "accusatif masculin pluriel participe parfait passif",
+        "latin_form": "[pekkā́tōs]",
+        "notes": [
+          "hidden quantity of 'e' in syllable 1 unknown"
+        ]
+      }
+    ],
+    "exact_jury_latin_available": false,
+    "engine_scenarios": [
+      {
+        "scenario": "jury_start_diagnostic_only",
+        "latin_form": "[pekkā́tos]",
+        "final_form": "[pęšę́θ]",
+        "steps": 20,
+        "final_matches_reference": false
+      },
+      {
+        "scenario": "tool_reading_0",
+        "latin_form": "[pekkā́tōs]",
+        "final_form": "[pęšę́θ]",
+        "steps": 20,
+        "final_matches_reference": false
+      }
+    ]
+  },
+  {
+    "id": "2021_externe_phon_a",
+    "etymon": "cinerem",
+    "jury_latin": "[kĭ́nĕre(m)]",
+    "jury_final": "[sã́dR]",
+    "readings": [
+      {
+        "lemma": "cinis",
+        "morph": "accusatif singulier",
+        "latin_form": "[kĭ́nĕrĕm]",
+        "notes": []
+      },
+      {
+        "lemma": "ciner",
+        "morph": "accusatif singulier",
+        "latin_form": "[kĭ́nĕrĕm]",
+        "notes": []
+      }
+    ],
+    "exact_jury_latin_available": false,
+    "engine_scenarios": [
+      {
+        "scenario": "jury_start_diagnostic_only",
+        "latin_form": "[kĭ́nĕre(m)]",
+        "final_form": "[sã́dR]",
+        "steps": 17,
+        "final_matches_reference": true
+      },
+      {
+        "scenario": "tool_reading_0",
+        "latin_form": "[kĭ́nĕrĕm]",
+        "final_form": "[sã́dR]",
+        "steps": 17,
+        "final_matches_reference": true
+      },
+      {
+        "scenario": "tool_reading_1",
+        "latin_form": "[kĭ́nĕrĕm]",
+        "final_form": "[sã́dR]",
+        "steps": 17,
+        "final_matches_reference": true
+      }
+    ]
+  },
+  {
+    "id": "2022_externe_phon_a",
+    "etymon": "meliorem",
+    "jury_latin": "[melĭṓre(m)]",
+    "jury_final": "[męyœ̨́R]",
+    "readings": [
+      {
+        "lemma": "bonus",
+        "morph": "accusatif masculin singulier comparatif",
+        "latin_form": "[mĕlĭṓrĕm]",
+        "notes": []
+      }
+    ],
+    "exact_jury_latin_available": false,
+    "engine_scenarios": [
+      {
+        "scenario": "jury_start_diagnostic_only",
+        "latin_form": "[melĭṓre(m)]",
+        "final_form": "[mœyœ̣́R]",
+        "steps": 16,
+        "final_matches_reference": false
+      },
+      {
+        "scenario": "tool_reading_0",
+        "latin_form": "[mĕlĭṓrĕm]",
+        "final_form": "[mœyœ̣́R]",
+        "steps": 16,
+        "final_matches_reference": false
+      }
+    ]
+  },
+  {
+    "id": "2023_externe_phon_a",
+    "etymon": "calidum",
+    "jury_latin": "[kálĭdŭm]",
+    "jury_final": "[šọ́]",
+    "readings": [
+      {
+        "lemma": "calidus",
+        "morph": "accusatif masculin singulier",
+        "latin_form": "[kắlĭdŭm]",
+        "notes": []
+      },
+      {
+        "lemma": "calidum",
+        "morph": "nominatif singulier",
+        "latin_form": "[kālī́dŭm]",
+        "notes": []
+      },
+      {
+        "lemma": "Calidus",
+        "morph": "accusatif singulier",
+        "latin_form": "[Cālī́dŭm]",
+        "notes": []
+      }
+    ],
+    "exact_jury_latin_available": false,
+    "engine_scenarios": [
+      {
+        "scenario": "jury_start_diagnostic_only",
+        "latin_form": "[kálĭdŭm]",
+        "final_form": "[šáu̯]",
+        "steps": 13,
+        "final_matches_reference": false
+      },
+      {
+        "scenario": "tool_reading_0",
+        "latin_form": "[kắlĭdŭm]",
+        "final_form": "[šáu̯]",
+        "steps": 13,
+        "final_matches_reference": false
+      },
+      {
+        "scenario": "tool_reading_1",
+        "latin_form": "[kālī́dŭm]",
+        "final_form": "[šœlí]",
+        "steps": 14,
+        "final_matches_reference": false
+      },
+      {
+        "scenario": "tool_reading_2",
+        "latin_form": "[Cālī́dŭm]",
+        "final_form": "[calí]",
+        "steps": 6,
+        "final_matches_reference": false
+      }
+    ]
+  }
+]

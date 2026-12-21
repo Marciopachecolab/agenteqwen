@@ -1,0 +1,155 @@
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{date|lang=fr}} Du latin vulgaire ''[[propeanus|propeānus]]'', du latin ''[[prope]]'' ("près").
+
+=== {{S|adjectif|fr}} ===
+{{fr-accord-ain|pʁɔ.ʃ}}
+'''prochain''' {{pron|pʁɔ.ʃɛ̃|fr}}
+# [[voisin|Voisin]] immédiat ; [[suivant]] ; qui est le premier à se présenter dans l’espace ou le temps.
+#* {{exemple | lang=fr | Pour lui, il n’y avait plus qu’un moyen de salut, le radeau; mais fallait-il s’y embarquer dès maintenant, […], et chercher à gagner la côte la plus '''prochaine'''. | source={{Citation/Jules Verne/Le Pays des fourrures/1873}}}}
+#* {{exemple|lang=fr| Ce furent les moines de Montfaucon qui défrichèrent ce sol et enseignèrent à nos aïeux l'art de cultiver la terre. Ça et là, les vignes s'étalaient sur le flanc des collines '''prochaines'''. |source= D{{e|r}} Albert Bernard, ''Histoire de [[Landres]]'', [[Châlons-sur-Marne]] : chez A. Rohat, 1911, p. 17}}
+#* {{exemple|lang=fr| Les jeunes gens entrés dans leur vingt et unième année seront appelés pour six mois au centre de garnison le plus '''prochain''', à une école de recrues, où ils apprendront les manœuvres du soldat et les manœuvres de compagnie, d’escadron ou de batterie. |source={{w|Jean Jaurès}}, ''L'armée nouvelle'', ''Proposition de loi, art. 6'', Paris : chez Jules Rouff & Cie, 1911, p. 677}}
+#* {{exemple|lang=fr|Toute la frontière de Picardie depuis la Champagne jusqu'à Calais est désolée, délaissée des habitants retirés dans les villes, s'ils ont de quoi ; ou dans les forêts '''prochaines''', où ils bâtissent des toits de terre et de rameaux. |source=Adolphe-Louis Leroy, ''[[Noirval]], un défilé célèbre mal connu : la vallée de La Fournelle, [[Quatre-Champs]] : étude de géographie, de toponymie et d'histoire'', [[Largentière]] : Imprimerie Elie Mazel, 1924, p. 180}}
+# [[futur|Futur]].
+#* {{exemple | lang=fr
+ | Les immenses succès obtenus par la civilisation matérielle ont fait croire que le bonheur se produirait tout seul, pour tout le monde, dans un avenir tout '''prochain'''.
+ | source={{w|Georges Sorel}}, ''Lettre à Daniel Halévy'', 15 juillet 1907, dans ''Réflexions sur la violence'', 1908}}
+#* {{exemple | lang=fr
+ | La vitesse de circulation de la monnaie croissait ainsi de jour en jour et sa répudiation définitive semblait devoir être '''prochaine'''.
+ | source={{w|Wilfrid Baumgartner}}, ''Le Rentenmark (15 octobre 1923 - 11 octobre 1924)'', Les Presses Universitaires de France, 1925 (réimpr. {{2e|éd.}} revue), p. 93}}
+# {{populaire|fr}} Détermine le jour le plus proche à venir.
+#* {{exemple | lang=fr | Nadia va à la plage le lundi 21 juillet. Elle a oublié son parasol. La plage ouvre seulement mardi '''prochain''' donc le 22 (pas le 29. Pour indiquer le 29 il faudra dire mardi en huit).}}
+# {{lexique|théologie|fr}} Qui peut [[porter]] [[facilement]] au [[péché]].
+#* {{exemple | lang=fr
+ | Ce seroit seulement, mon père, d’obliger les pécheurs à quitter les occasions '''prochaines''' : […]. Et comme il y a peu d’âmes qui veuillent quitter les occasions '''prochaines''', on a été obligé de définir ce que c’est qu’occasion '''prochaine''' ; […].
+ | source={{w|Blaise Pascal}}, ''Les Provinciales''}}
+#* {{exemple | lang=fr
+ | L’occasion '''prochaine''' se divise en occasion '''prochaine''' ''per se'', et en occasion '''prochaine''' ''per accidens''. La première est celle qui, vu la fragilité humaine, entraîne, pour tous les hommes, un danger probable de pécher.
+ | source=Jacques Valentin, ''Le Prêtre juge et médecin au tribunal de la pénitence, ou Méthode pour bien diriger les âmes'', Bruxelles : M. Vanderborght, 1845, page 46}}
+
+==== {{S|dérivés}} ====
+{{(|colonnes=3}}
+* [[amour du prochain]]
+* [[la suite au prochain numéro]]
+* [[pouvoir prochain]] ''(pouvoir immédiat de faire le bien par l’action de la grâce efficace)''
+* [[pro]]
+* [[prochainement]]
+* [[prochaineté]]
+{{)}}
+
+==== {{S|apparentés}} ====
+* [[proche]]
+
+==== {{S|traductions}} ====
+{{trad-début|Voisin, suivant|1}}
+* {{T|af}} : {{trad-|af|aanstaande}}, {{trad+|af|volgende}}
+* {{T|sq}} : {{trad+|sq|ardhshëm}}
+* {{T|de}} : {{trad+|de|kommend}}, {{trad+|de|nächster}}, {{trad+|de|nächst}}
+* {{T|angevin}} : {{trad|angevin|procheun}}
+* {{T|en}} : {{trad+|en|next}}, {{trad+|en|ahead}}, {{trad+|en|forthcoming}}, {{trad+|en|future}}, {{trad+|en|coming}}, {{trad+|en|upcoming}}, {{trad+|en|following}}, {{trad+|en|subsequent}}, {{trad+|en|speedy}}
+* {{T|eu}} : {{trad-|eu|daugin}}
+* {{T|bs}} : {{trad-|bs|narednog}}
+* {{T|ca}} : {{trad+|ca|pròxim}}
+* {{T|zh}} : {{trad-|zh|下一個}}
+* {{T|da}} : {{trad+|da|hurtig}}
+* {{T|es}} : {{trad+|es|entrante}}, {{trad+|es|próximo}}
+* {{T|eo}} : {{trad-|eo|venonta}}, {{trad-|eo|sekvonta}}, {{trad-|eo|baldaŭa}}
+* {{T|fo}} : {{trad-|fo|komandi}}, {{trad-|fo|næstur}}
+* {{T|fi}} : {{trad+|fi|seuraava}}
+* {{T|fy}} : {{trad-|fy|oankomme}}, {{trad-|fy|takomme}}
+* {{T|gd}} : {{trad-|gd|ath}}
+* {{T|el}} : {{trad+|el|ακόλουθος}}, {{trad+|el|ακόλουθος}}
+* {{T|hu}} : {{trad+|hu|jövő}}
+* {{T|io}} : {{trad+|io|proxima}}
+* {{T|id}} : {{trad+|id|depan}}
+* {{T|it}} : {{trad+|it|seguente}}, {{trad+|it|venturo}}
+* {{T|ja}} : {{trad-|ja|次の}}, {{trad-|ja|今度の}}
+* {{T|avk}} : {{trad|avk|debayaf}}
+* {{T|leq}} : {{trad|leq|netepa}}
+* {{T|nl}} : {{trad+|nl|komend}}, {{trad+|nl|aankomend}}, {{trad+|nl|aanstaand}}, {{trad+|nl|volgend}}, {{trad+|nl|spoedig}}
+* {{T|oc}} : {{trad-|oc|venent|m}}, {{trad-|oc|seguent|m}}, {{trad+|oc|propdan}}
+* {{T|pdt}} : {{trad|pdt|näakjst}}
+* {{T|pl}} : {{trad+|pl|następny}}, {{trad+|pl|przyszły}}
+* {{T|pt}} : {{trad+|pt|próximo}}, {{trad+|pt|seguinte}}, {{trad+|pt|breve}}, {{trad+|pt|iminente}}
+* {{T|ru}} : {{trad+|ru|будущий|tr=buduŝij}}, {{trad+|ru|следующий|tr=sleduûŝij}}, {{trad+|ru|ближайший|tr=bližajšij}}, {{trad+|ru|ближний|tr=bližnij}}
+* {{T|se}} : {{trad|se|čuovvovaš}}
+* {{T|sv}} : {{trad+|sv|närbelägen}}, {{trad-|sv|grann-}}
+* {{T|cs}} : {{trad+|cs|příští}}
+* {{T|vi}} : {{trad+|vi|sau}}
+* {{T|zu}} : {{trad+|zu|-landelayo}}
+{{trad-fin}}
+
+{{trad-début|Futur|2}}
+* {{T|de}} : {{trad+|de|nahe}}
+* {{T|bs}} : {{trad-|bs|narednog}}
+* {{T|avk}} : {{trad|avk|furef}}
+* {{T|nl}} : {{trad+|nl|nabij}}
+* {{T|se}} : {{trad|se|boahtti}}, {{trad|se|boahtte}}
+* {{T|sv}} : {{trad+|sv|närmaste}}, {{trad+|sv|nästa}}, {{trad-|sv|instudande}}, {{trad+|sv|förestående}}
+{{trad-fin}}
+
+{{trad-début|Jour de la semaine suivante|3}}
+* {{T|en}} : {{trad+|en|next}}
+* {{T|kk}} : {{trad+|kk|келесі|tr=kelesi}}
+* {{T|nl}} : {{trad+|nl|komend}}, {{trad+|nl|aanstaand}}, {{trad+|nl|volgend}}
+* {{T|nb}} : {{trad+|nb|neste}}
+* {{T|oc}} : {{trad-|oc|que ven}}
+* {{T|ru}} : {{trad+|ru|следующий|tr=sleduûŝij}}
+* {{T|wa}} : {{trad+|wa|ki vént}}
+{{trad-fin}}
+
+=== {{S|nom|fr}} ===
+{{fr-rég|pʁɔ.ʃɛ̃}}
+'''prochain''' {{pron|pʁɔ.ʃɛ̃|fr}} {{m}} {{équiv-pour|lang=fr|une femme|prochaine}}
+# {{lexique|religion|fr}} Tout [[être humain]] avec qui chacun est appelé à avoir une [[interrelation]].
+#* {{exemple|lang=fr|Certes, autour de moi, on prônait le dévouement, mais on lui assignait pour limite le cercle familial ; hors de là, autrui n’était pas un '''prochain'''.|source={{w|Simone de Beauvoir}}, {{w|Mémoires d’une jeune fille rangée}}, 1958, réédition Le Livre de Poche, page 252}}
+#* {{exemple | lang=fr
+ | On ne s’improvise pas usurier, il faut parvenir d’abord à une méritoire insertion dans la mafia des gens bien placés pour exploiter leur '''prochain'''.
+ | source=Jean-Paul Desaive, ''Délits sexuels et archives judiciaires (1690-1750)'', Communications, 1987, volume 46, {{numéro|46}}, page 121}}
+#* {{exemple | lang=fr
+ | À l'école, on nous apprenait à aimer notre '''prochain'''. Mais les inconnus, c'était autre chose. Donc, bien entendu, nous cherchâmes noise à Guido. Primo, parce que c'était un intrus, venu se greffer sur notre classe à la rentrée de septembre, l'année de notre passage en neuvième, […].
+ | source=Curt Leviant, ''Journal d'une femme adultère'', traduit de l'anglais par Béatrice Vigne, Éd. Anatolia, 2007, Pocket, 2009}}
+
+==== {{S|dérivés}} ====
+* [[amour du prochain]]
+
+==== {{S|traductions}} ====
+{{trad-début|Chaque homme en particulier|1}}
+* {{T|de}} : {{trad-|de|Nächste|m}}
+* {{T|en}} : {{trad+|en|fellow man}}, {{trad+|en|fellowman}}, {{trad+|en|neighbour}}
+* {{T|br}} : {{trad+|br|nesañ}}
+* {{T|es}} : {{trad+|es|prójimo|m}}, {{trad-|es|prójima|f}}
+* {{T|eo}} : {{trad-|eo|proksimulo}}
+* {{T|hbo}} : {{trad|hbo|רע|dif=רֵעַ|m}}
+* {{T|nl}} : {{trad+|nl|naaste}}
+* {{T|oc}} : {{trad-|oc|propdan|m}}
+* {{T|pdt}} : {{trad|pdt|Noba|m}}
+* {{T|pl}} : {{trad+|pl|bliźni|m}}
+* {{T|ro}} : {{trad+|ro|aproape|m}}
+* {{T|ru}} : {{trad+|ru|ближний|tr=bližniï}}
+* {{T|zdj}} : {{trad|zdj|djirani}}, {{trad|zdj|mdjama}}
+* {{T|solrésol}} : {{trad|solrésol|dola}}
+* {{T|sw}} : {{trad+|sw|jirani}}
+* {{T|cs}} : {{trad+|cs|bližní}}
+* {{T|wa}} : {{trad+|wa|soçon}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{pron-rimes|pʁɔ.ʃɛ̃|fr}}
+* {{pron|pʁɔ.ʃɛ̃|fr}}
+** {{écouter|lang=fr|France (Paris)|pʁɔ.ʃɛ̃|audio=Fr-prochain.ogg}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-Poslovitch-prochain.wav}}
+: {{note-dénasalisation}}
+* {{écouter|Mulhouse (France)||lang=fr|audio=LL-Q150 (fra)-Mathieu Kappler-prochain.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-prochain.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|références}} ===
+* {{R:TLFi}}
+* {{R:Littré}}
+* {{R:DAF8}}
+{{Références}}
+[[Catégorie:Mots en français comportant un /ʒ/ ou un /ʃ/ provenant d’un /j/ précédé d’une consonne labiale]]
+[[Catégorie:Mots masculins en français pouvant désigner des femmes ou des filles]]

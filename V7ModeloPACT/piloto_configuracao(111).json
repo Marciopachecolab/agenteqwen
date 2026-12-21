@@ -1,0 +1,73 @@
+{
+  "config": {
+    "model": "qwen3:8b",
+    "auditor_model": null,
+    "base_url": "http://localhost:11434",
+    "temperature": 0.2,
+    "num_ctx": 8192,
+    "auditor_num_ctx": 8192,
+    "num_predict": 768,
+    "enable_thinking": false,
+    "timeout_sec": 120,
+    "seed": null,
+    "top_p": null,
+    "top_k": null
+  },
+  "max_turns": 28,
+  "use_auditor": true,
+  "runs": 1,
+  "suite": [
+    {
+      "block": "A_dev",
+      "latin": "[bonitáte]",
+      "target": "bonté",
+      "focus": "syncope_pret vs sonorisation"
+    },
+    {
+      "block": "A_dev",
+      "latin": "[púṅnos]",
+      "target": "poings",
+      "focus": "palatal_nasal + nasal_oi"
+    },
+    {
+      "block": "A_dev",
+      "latin": "[kálĭdu]",
+      "target": "chaud",
+      "focus": "early_syncope + l_vocalization"
+    },
+    {
+      "block": "A_dev",
+      "latin": "[rége]",
+      "target": "roi",
+      "focus": "false_palatalization + oi_coalescence"
+    }
+  ],
+  "code_sha256": {
+    "piloto_v7.py": "6ea28028a952a98cae7de2f8919796d89380ffa44c6ce671f130172856e15163",
+    "pact_panphon_agent.py": "ccf537053c9b89d7a41c6a47ef2d9c18a9c5154a639149db7f9e6b99832ad287",
+    "run_suite_v2.py": "148cd6899b1c0069091e119e42d9702b278fd48d1c126f4ed82e213de244c96c",
+    "evaluate_suite_v2.py": "27abda378c140f2746b5f8575d1b44ce9d7f6dbe4ae9d0afc92909bc9187f7c1"
+  },
+  "ollama": {
+    "version": "0.40.16",
+    "models": [
+      {
+        "name": "qwen3:8b",
+        "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "8.2B",
+          "quantization_level": "Q4_K_M",
+          "context_length": 40960,
+          "embedding_length": 4096,
+          "runner": "ggml"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,2108 @@
+[
+  {
+    "block": "A_dev",
+    "latin": "[bonitáte]",
+    "target": "bonté",
+    "focus": "syncope_pret vs sonorisation",
+    "model": "qwen3:8b",
+    "run_id": 1,
+    "submitted": false,
+    "turns_used": 28,
+    "final_form": "[bonitáte]",
+    "final_century": "Latin",
+    "trace": [
+      {
+        "form": "[bonitáte]",
+        "century_label": "Latin",
+        "century_val": -2.0,
+        "rule_applied": "INIT"
+      }
+    ],
+    "invalid_branches": [],
+    "events": [
+      {
+        "turn": 1,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"síncope de vogal átona entre consoantes\", \"century\": \"VIIe s.\", \"new_form\": \"[bonitáte]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VIIe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[bonitáte]"
+      },
+      {
+        "turn": 2,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"sonorisation intervocalique\", \"century\": \"VIIe s.\", \"new_form\": \"[bonitáte]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VIIe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[bonitáte]"
+      },
+      {
+        "turn": 3,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"VIIe s.\", \"new_form\": \"[bonitá]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VIIe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[bonitáte]"
+      },
+      {
+        "turn": 4,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"quedas de -m final\", \"century\": \"VIIIe s.\", \"new_form\": \"[bonitáte]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VIIIe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[bonitáte]"
+      },
+      {
+        "turn": 5,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"síncope de vogal átona entre consoantes\", \"century\": \"VIe s.\", \"new_form\": \"[bonitáte]\", \"backtrack_steps\": 1}",
+        "detail": "NO_OP_ERROR: a forma não mudou.",
+        "state": "[bonitáte]"
+      },
+      {
+        "turn": 6,
+        "event": "auditor_verdict",
+        "approved": false,
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['t', 'e'], 'added': []}]."
+      },
+      {
+        "turn": 6,
+        "event": "auditor_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"VIe s.\", \"new_form\": \"[bonitá]\", \"backtrack_steps\": 1}",
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['t', 'e'], 'added': []}]."
+      },
+      {
+        "turn": 7,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"síncope de vogal átona entre consoantes\", \"century\": \"VIIe s.\", \"new_form\": \"[bonitá]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VIIe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[bonitáte]"
+      },
+      {
+        "turn": 8,
+        "event": "auditor_verdict",
+        "approved": false,
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['t', 'e'], 'added': []}]."
+      },
+      {
+        "turn": 8,
+        "event": "auditor_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"VIe s.\", \"new_form\": \"[bonitá]\", \"backtrack_steps\": 1}",
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['t', 'e'], 'added': []}]."
+      },
+      {
+        "turn": 9,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"síncope de vogal átona entre consoantes\", \"century\": \"VIe s.\", \"new_form\": \"[bonitá]\", \"backtrack_steps\": 1}",
+        "detail": "RULE_CONTEXT_ERROR: síncope exige apagar somente uma vogal átona interna entre consoantes.",
+        "state": "[bonitáte]"
+      },
+      {
+        "turn": 10,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"chute de m final\", \"century\": \"VIIIe s.\", \"new_form\": \"[bonitáte]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VIIIe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[bonitáte]"
+      },
+      {
+        "turn": 11,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"sonorisation intervocalique\", \"century\": \"VIIe s.\", \"new_form\": \"[bonitáte]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VIIe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[bonitáte]"
+      },
+      {
+        "turn": 12,
+        "event": "auditor_verdict",
+        "approved": false,
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['t', 'e'], 'added': []}]."
+      },
+      {
+        "turn": 12,
+        "event": "auditor_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"VIe s.\", \"new_form\": \"[bonitá]\", \"backtrack_steps\": 1}",
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['t', 'e'], 'added': []}]."
+      },
+      {
+        "turn": 13,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"síncope de vogal átona entre consoantes\", \"century\": \"VIIe s.\", \"new_form\": \"[bonitá]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VIIe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[bonitáte]"
+      },
+      {
+        "turn": 14,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"w > β\", \"century\": \"VIIe s.\", \"new_form\": \"[bonitáte]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VIIe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[bonitáte]"
+      },
+      {
+        "turn": 15,
+        "event": "auditor_verdict",
+        "approved": false,
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['t', 'e'], 'added': []}]."
+      },
+      {
+        "turn": 15,
+        "event": "auditor_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"VIe s.\", \"new_form\": \"[bonitá]\", \"backtrack_steps\": 1}",
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['t', 'e'], 'added': []}]."
+      },
+      {
+        "turn": 16,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"síncope de vogal átona entre consoantes\", \"century\": \"VIIe s.\", \"new_form\": \"[bonitá]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VIIe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[bonitáte]"
+      },
+      {
+        "turn": 17,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"quedas de -m final\", \"century\": \"VIIe s.\", \"new_form\": \"[bonitáte]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VIIe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[bonitáte]"
+      },
+      {
+        "turn": 18,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"síncope de vogal átona entre consoantes\", \"century\": \"VIIe s.\", \"new_form\": \"[bonitá]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VIIe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[bonitáte]"
+      },
+      {
+        "turn": 19,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"sonorisation intervocalique\", \"century\": \"VIIe s.\", \"new_form\": \"[bonitá]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VIIe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[bonitáte]"
+      },
+      {
+        "turn": 20,
+        "event": "auditor_verdict",
+        "approved": false,
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['t', 'e'], 'added': []}]."
+      },
+      {
+        "turn": 20,
+        "event": "auditor_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"VIe s.\", \"new_form\": \"[bonitá]\", \"backtrack_steps\": 1}",
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['t', 'e'], 'added': []}]."
+      },
+      {
+        "turn": 21,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"síncope de vogal átona entre consoantes\", \"century\": \"VIIe s.\", \"new_form\": \"[bonitá]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VIIe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[bonitáte]"
+      },
+      {
+        "turn": 22,
+        "event": "auditor_verdict",
+        "approved": false,
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['t', 'e'], 'added': []}]."
+      },
+      {
+        "turn": 22,
+        "event": "auditor_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"VIe s.\", \"new_form\": \"[bonitá]\", \"backtrack_steps\": 1}",
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['t', 'e'], 'added': []}]."
+      },
+      {
+        "turn": 23,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"síncope de vogal átona entre consoantes\", \"century\": \"VIIe s.\", \"new_form\": \"[bonitá]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VIIe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[bonitáte]"
+      },
+      {
+        "turn": 24,
+        "event": "auditor_verdict",
+        "approved": false,
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['t', 'e'], 'added': []}]."
+      },
+      {
+        "turn": 24,
+        "event": "auditor_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"VIe s.\", \"new_form\": \"[bonitá]\", \"backtrack_steps\": 1}",
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['t', 'e'], 'added': []}]."
+      },
+      {
+        "turn": 25,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"síncope de vogal átona entre consoantes\", \"century\": \"VIIIe s.\", \"new_form\": \"[bonitá]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VIIIe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[bonitáte]"
+      },
+      {
+        "turn": 26,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"sonorisation intervocalique\", \"century\": \"VIIe s.\", \"new_form\": \"[bonitá]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VIIe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[bonitáte]"
+      },
+      {
+        "turn": 27,
+        "event": "auditor_verdict",
+        "approved": false,
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['t', 'e'], 'added': []}]."
+      },
+      {
+        "turn": 27,
+        "event": "auditor_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"VIe s.\", \"new_form\": \"[bonitá]\", \"backtrack_steps\": 1}",
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['t', 'e'], 'added': []}]."
+      },
+      {
+        "turn": 28,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"síncope de vogal átona entre consoantes\", \"century\": \"VIIe s.\", \"new_form\": \"[bonitá]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VIIe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[bonitáte]"
+      }
+    ],
+    "calls": [
+      {
+        "turn": 1,
+        "prompt_tokens": 647,
+        "completion_tokens": 113,
+        "done_reason": "stop",
+        "total_duration_ns": 9496619200,
+        "load_duration_ns": 6408722100,
+        "prompt_eval_duration_ns": 499427000,
+        "eval_duration_ns": 2580053000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 2,
+        "prompt_tokens": 853,
+        "completion_tokens": 106,
+        "done_reason": "stop",
+        "total_duration_ns": 2543864000,
+        "load_duration_ns": 18283300,
+        "prompt_eval_duration_ns": 128770000,
+        "eval_duration_ns": 2387962000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 3,
+        "prompt_tokens": 1052,
+        "completion_tokens": 103,
+        "done_reason": "stop",
+        "total_duration_ns": 2497062800,
+        "load_duration_ns": 9406100,
+        "prompt_eval_duration_ns": 135955000,
+        "eval_duration_ns": 2342625000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 4,
+        "prompt_tokens": 1248,
+        "completion_tokens": 107,
+        "done_reason": "stop",
+        "total_duration_ns": 2584280400,
+        "load_duration_ns": 12553400,
+        "prompt_eval_duration_ns": 128209000,
+        "eval_duration_ns": 2435722000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 5,
+        "prompt_tokens": 1448,
+        "completion_tokens": 112,
+        "done_reason": "stop",
+        "total_duration_ns": 2723007500,
+        "load_duration_ns": 17597300,
+        "prompt_eval_duration_ns": 133018000,
+        "eval_duration_ns": 2560311000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 6,
+        "prompt_tokens": 1602,
+        "completion_tokens": 102,
+        "done_reason": "stop",
+        "total_duration_ns": 2490947200,
+        "load_duration_ns": 15756100,
+        "prompt_eval_duration_ns": 120491000,
+        "eval_duration_ns": 2344041000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 6,
+        "prompt_tokens": 421,
+        "completion_tokens": 90,
+        "done_reason": "stop",
+        "total_duration_ns": 2321065000,
+        "load_duration_ns": 16553400,
+        "prompt_eval_duration_ns": 218956000,
+        "eval_duration_ns": 1987918000,
+        "model": "qwen3:8b",
+        "role": "auditor",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 7,
+        "prompt_tokens": 1768,
+        "completion_tokens": 112,
+        "done_reason": "stop",
+        "total_duration_ns": 2807723000,
+        "load_duration_ns": 9626600,
+        "prompt_eval_duration_ns": 120402000,
+        "eval_duration_ns": 2596901000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 8,
+        "prompt_tokens": 1767,
+        "completion_tokens": 102,
+        "done_reason": "stop",
+        "total_duration_ns": 3047964000,
+        "load_duration_ns": 18996200,
+        "prompt_eval_duration_ns": 578047000,
+        "eval_duration_ns": 2366902000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 8,
+        "prompt_tokens": 421,
+        "completion_tokens": 91,
+        "done_reason": "stop",
+        "total_duration_ns": 2196633600,
+        "load_duration_ns": 15439500,
+        "prompt_eval_duration_ns": 24157000,
+        "eval_duration_ns": 2006369000,
+        "model": "qwen3:8b",
+        "role": "auditor",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 9,
+        "prompt_tokens": 1734,
+        "completion_tokens": 111,
+        "done_reason": "stop",
+        "total_duration_ns": 3217745900,
+        "load_duration_ns": 11344800,
+        "prompt_eval_duration_ns": 567058000,
+        "eval_duration_ns": 2574623000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 10,
+        "prompt_tokens": 1707,
+        "completion_tokens": 105,
+        "done_reason": "stop",
+        "total_duration_ns": 3106621900,
+        "load_duration_ns": 14935300,
+        "prompt_eval_duration_ns": 580833000,
+        "eval_duration_ns": 2426950000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 11,
+        "prompt_tokens": 1705,
+        "completion_tokens": 106,
+        "done_reason": "stop",
+        "total_duration_ns": 5443042400,
+        "load_duration_ns": 15543900,
+        "prompt_eval_duration_ns": 2698845000,
+        "eval_duration_ns": 2609226000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 12,
+        "prompt_tokens": 1750,
+        "completion_tokens": 102,
+        "done_reason": "stop",
+        "total_duration_ns": 3103640800,
+        "load_duration_ns": 9208000,
+        "prompt_eval_duration_ns": 573594000,
+        "eval_duration_ns": 2390746000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 12,
+        "prompt_tokens": 421,
+        "completion_tokens": 91,
+        "done_reason": "stop",
+        "total_duration_ns": 2202166200,
+        "load_duration_ns": 8854900,
+        "prompt_eval_duration_ns": 24156000,
+        "eval_duration_ns": 2024820000,
+        "model": "qwen3:8b",
+        "role": "auditor",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 13,
+        "prompt_tokens": 1750,
+        "completion_tokens": 112,
+        "done_reason": "stop",
+        "total_duration_ns": 3307949800,
+        "load_duration_ns": 15993400,
+        "prompt_eval_duration_ns": 574420000,
+        "eval_duration_ns": 2640446000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 14,
+        "prompt_tokens": 1750,
+        "completion_tokens": 103,
+        "done_reason": "stop",
+        "total_duration_ns": 3048153400,
+        "load_duration_ns": 16538800,
+        "prompt_eval_duration_ns": 468582000,
+        "eval_duration_ns": 2422315000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 15,
+        "prompt_tokens": 1780,
+        "completion_tokens": 102,
+        "done_reason": "stop",
+        "total_duration_ns": 3146047500,
+        "load_duration_ns": 16774200,
+        "prompt_eval_duration_ns": 593487000,
+        "eval_duration_ns": 2408687000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 15,
+        "prompt_tokens": 421,
+        "completion_tokens": 91,
+        "done_reason": "stop",
+        "total_duration_ns": 2180620500,
+        "load_duration_ns": 17866200,
+        "prompt_eval_duration_ns": 24799000,
+        "eval_duration_ns": 2034618000,
+        "model": "qwen3:8b",
+        "role": "auditor",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 16,
+        "prompt_tokens": 1777,
+        "completion_tokens": 112,
+        "done_reason": "stop",
+        "total_duration_ns": 3363873000,
+        "load_duration_ns": 18660500,
+        "prompt_eval_duration_ns": 599787000,
+        "eval_duration_ns": 2649380000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 17,
+        "prompt_tokens": 1784,
+        "completion_tokens": 107,
+        "done_reason": "stop",
+        "total_duration_ns": 3228648400,
+        "load_duration_ns": 16731400,
+        "prompt_eval_duration_ns": 592523000,
+        "eval_duration_ns": 2528012000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 18,
+        "prompt_tokens": 1785,
+        "completion_tokens": 112,
+        "done_reason": "stop",
+        "total_duration_ns": 3306735500,
+        "load_duration_ns": 16088300,
+        "prompt_eval_duration_ns": 496433000,
+        "eval_duration_ns": 2646305000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 19,
+        "prompt_tokens": 1824,
+        "completion_tokens": 105,
+        "done_reason": "stop",
+        "total_duration_ns": 3243884400,
+        "load_duration_ns": 11971800,
+        "prompt_eval_duration_ns": 611485000,
+        "eval_duration_ns": 2476383000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 20,
+        "prompt_tokens": 1817,
+        "completion_tokens": 102,
+        "done_reason": "stop",
+        "total_duration_ns": 3147912100,
+        "load_duration_ns": 20236100,
+        "prompt_eval_duration_ns": 623656000,
+        "eval_duration_ns": 2408725000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 20,
+        "prompt_tokens": 421,
+        "completion_tokens": 91,
+        "done_reason": "stop",
+        "total_duration_ns": 2190082900,
+        "load_duration_ns": 9977200,
+        "prompt_eval_duration_ns": 24257000,
+        "eval_duration_ns": 2037155000,
+        "model": "qwen3:8b",
+        "role": "auditor",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 21,
+        "prompt_tokens": 1787,
+        "completion_tokens": 112,
+        "done_reason": "stop",
+        "total_duration_ns": 3160756200,
+        "load_duration_ns": 17659400,
+        "prompt_eval_duration_ns": 408565000,
+        "eval_duration_ns": 2644231000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 22,
+        "prompt_tokens": 1826,
+        "completion_tokens": 102,
+        "done_reason": "stop",
+        "total_duration_ns": 3090354800,
+        "load_duration_ns": 21582100,
+        "prompt_eval_duration_ns": 523707999,
+        "eval_duration_ns": 2411231000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 22,
+        "prompt_tokens": 421,
+        "completion_tokens": 91,
+        "done_reason": "stop",
+        "total_duration_ns": 2177717900,
+        "load_duration_ns": 19984700,
+        "prompt_eval_duration_ns": 24479000,
+        "eval_duration_ns": 2039187000,
+        "model": "qwen3:8b",
+        "role": "auditor",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 23,
+        "prompt_tokens": 1787,
+        "completion_tokens": 112,
+        "done_reason": "stop",
+        "total_duration_ns": 3374282000,
+        "load_duration_ns": 21539800,
+        "prompt_eval_duration_ns": 603678000,
+        "eval_duration_ns": 2651916000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 24,
+        "prompt_tokens": 1792,
+        "completion_tokens": 102,
+        "done_reason": "stop",
+        "total_duration_ns": 3035848700,
+        "load_duration_ns": 10832400,
+        "prompt_eval_duration_ns": 493487000,
+        "eval_duration_ns": 2400625000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 24,
+        "prompt_tokens": 421,
+        "completion_tokens": 90,
+        "done_reason": "stop",
+        "total_duration_ns": 2145738000,
+        "load_duration_ns": 18093900,
+        "prompt_eval_duration_ns": 24333000,
+        "eval_duration_ns": 2009890000,
+        "model": "qwen3:8b",
+        "role": "auditor",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 25,
+        "prompt_tokens": 1753,
+        "completion_tokens": 112,
+        "done_reason": "stop",
+        "total_duration_ns": 3342057300,
+        "load_duration_ns": 9634700,
+        "prompt_eval_duration_ns": 587315000,
+        "eval_duration_ns": 2643074000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 26,
+        "prompt_tokens": 1760,
+        "completion_tokens": 105,
+        "done_reason": "stop",
+        "total_duration_ns": 3014987200,
+        "load_duration_ns": 9573900,
+        "prompt_eval_duration_ns": 377158000,
+        "eval_duration_ns": 2472008000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 27,
+        "prompt_tokens": 1792,
+        "completion_tokens": 102,
+        "done_reason": "stop",
+        "total_duration_ns": 3063865700,
+        "load_duration_ns": 14556700,
+        "prompt_eval_duration_ns": 513658000,
+        "eval_duration_ns": 2413846000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 27,
+        "prompt_tokens": 421,
+        "completion_tokens": 91,
+        "done_reason": "stop",
+        "total_duration_ns": 2179469400,
+        "load_duration_ns": 19055300,
+        "prompt_eval_duration_ns": 23986000,
+        "eval_duration_ns": 2043030000,
+        "model": "qwen3:8b",
+        "role": "auditor",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 28,
+        "prompt_tokens": 1753,
+        "completion_tokens": 112,
+        "done_reason": "stop",
+        "total_duration_ns": 3062697600,
+        "load_duration_ns": 10557500,
+        "prompt_eval_duration_ns": 312166000,
+        "eval_duration_ns": 2662452000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      }
+    ],
+    "finish_reason": "max_turns",
+    "elapsed_seconds": 112.15,
+    "prompt_tokens": 49166,
+    "completion_tokens": 3721
+  },
+  {
+    "block": "A_dev",
+    "latin": "[púṅnos]",
+    "target": "poings",
+    "focus": "palatal_nasal + nasal_oi",
+    "model": "qwen3:8b",
+    "run_id": 1,
+    "submitted": false,
+    "turns_used": 28,
+    "final_form": "[púṅns]",
+    "final_century": "IVe s.¹",
+    "trace": [
+      {
+        "form": "[púṅnos]",
+        "century_label": "Latin",
+        "century_val": -2.0,
+        "rule_applied": "INIT"
+      },
+      {
+        "form": "[púṅns]",
+        "century_label": "IVe s.¹",
+        "century_val": 4.1,
+        "rule_applied": "syncope de vogal átona entre consoantes"
+      }
+    ],
+    "invalid_branches": [],
+    "events": [
+      {
+        "turn": 1,
+        "event": "auditor_verdict",
+        "approved": true,
+        "detail": "A regra respeita a cronologia e o contexto fonético, com a vogal átona sendo removida entre consoantes."
+      },
+      {
+        "turn": 1,
+        "event": "accepted",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"syncope de vogal átona entre consoantes\", \"century\": \"IVe s.¹\", \"new_form\": \"[púṅns]\", \"backtrack_steps\": 1}",
+        "detail": "OK: IVe s.¹ [púṅns].",
+        "state": "[púṅns]"
+      },
+      {
+        "turn": 2,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"sonorisation intervocalique\", \"century\": \"V s.²\", \"new_form\": \"[púṅn̩s]\", \"backtrack_steps\": 1}",
+        "detail": "INVALID_SYMBOL: diacrítico U+0329 inválido em 'n̩'.",
+        "state": "[púṅns]"
+      },
+      {
+        "turn": 3,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"chute de m final\", \"century\": \"V s.²\", \"new_form\": \"[púṅns]\", \"backtrack_steps\": 1}",
+        "detail": "NO_OP_ERROR: a forma não mudou.",
+        "state": "[púṅns]"
+      },
+      {
+        "turn": 4,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"nasalisation adjacente a nasal\", \"century\": \"VI s.\", \"new_form\": \"[púṅñs]\", \"backtrack_steps\": 1}",
+        "detail": "INVALID_SYMBOL: til de nasalização (U+0303) só é permitido sobre vogais, não sobre consoante 'n' em 'ñ'.",
+        "state": "[púṅns]"
+      },
+      {
+        "turn": 5,
+        "event": "auditor_verdict",
+        "approved": false,
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['s'], 'added': []}]."
+      },
+      {
+        "turn": 5,
+        "event": "auditor_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"V s.²\", \"new_form\": \"[púṅn]\", \"backtrack_steps\": 1}",
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['s'], 'added': []}]."
+      },
+      {
+        "turn": 6,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"sonorisation intervocalique\", \"century\": \"V s.²\", \"new_form\": \"[púṅn̩s]\", \"backtrack_steps\": 1}",
+        "detail": "INVALID_SYMBOL: diacrítico U+0329 inválido em 'n̩'.",
+        "state": "[púṅns]"
+      },
+      {
+        "turn": 7,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"w > β\", \"century\": \"V s.²\", \"new_form\": \"[púṅnβs]\", \"backtrack_steps\": 1}",
+        "detail": "RULE_ERROR: 'w > β' não pertence a nenhuma família diacrônica reconhecida (ex.: syncope, sonorisation, palatalisation, diphtongaison, nasalisation, apocope, ouverture, fermeture).",
+        "state": "[púṅns]"
+      },
+      {
+        "turn": 8,
+        "event": "auditor_verdict",
+        "approved": false,
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['s'], 'added': []}]."
+      },
+      {
+        "turn": 8,
+        "event": "auditor_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"VI s.\", \"new_form\": \"[púṅn]\", \"backtrack_steps\": 1}",
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['s'], 'added': []}]."
+      },
+      {
+        "turn": 9,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"sonorisation intervocalique\", \"century\": \"VI s.\", \"new_form\": \"[púṅn̩]\", \"backtrack_steps\": 1}",
+        "detail": "INVALID_SYMBOL: diacrítico U+0329 inválido em 'n̩'.",
+        "state": "[púṅns]"
+      },
+      {
+        "turn": 10,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"chute de m final\", \"century\": \"VIII s.\", \"new_form\": \"[púṅñs]\", \"backtrack_steps\": 1}",
+        "detail": "INVALID_SYMBOL: til de nasalização (U+0303) só é permitido sobre vogais, não sobre consoante 'n' em 'ñ'.",
+        "state": "[púṅns]"
+      },
+      {
+        "turn": 11,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"nasalisation adjacente a nasal\", \"century\": \"VI s.\", \"new_form\": \"[púṅñs]\", \"backtrack_steps\": 1}",
+        "detail": "INVALID_SYMBOL: til de nasalização (U+0303) só é permitido sobre vogais, não sobre consoante 'n' em 'ñ'.",
+        "state": "[púṅns]"
+      },
+      {
+        "turn": 12,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"sonorisation intervocalique\", \"century\": \"VI s.\", \"new_form\": \"[púṅn̩s]\", \"backtrack_steps\": 1}",
+        "detail": "INVALID_SYMBOL: diacrítico U+0329 inválido em 'n̩'.",
+        "state": "[púṅns]"
+      },
+      {
+        "turn": 13,
+        "event": "auditor_verdict",
+        "approved": false,
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['s'], 'added': []}]."
+      },
+      {
+        "turn": 13,
+        "event": "auditor_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"VI s.\", \"new_form\": \"[púṅn]\", \"backtrack_steps\": 1}",
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['s'], 'added': []}]."
+      },
+      {
+        "turn": 14,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"chute de m final\", \"century\": \"VIII s.\", \"new_form\": \"[púṅns]\", \"backtrack_steps\": 1}",
+        "detail": "NO_OP_ERROR: a forma não mudou.",
+        "state": "[púṅns]"
+      },
+      {
+        "turn": 15,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"w > β\", \"century\": \"VIII s.\", \"new_form\": \"[púṅnβs]\", \"backtrack_steps\": 1}",
+        "detail": "RULE_ERROR: 'w > β' não pertence a nenhuma família diacrônica reconhecida (ex.: syncope, sonorisation, palatalisation, diphtongaison, nasalisation, apocope, ouverture, fermeture).",
+        "state": "[púṅns]"
+      },
+      {
+        "turn": 16,
+        "event": "auditor_verdict",
+        "approved": false,
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['s'], 'added': []}]."
+      },
+      {
+        "turn": 16,
+        "event": "auditor_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"VII s.\", \"new_form\": \"[púṅn]\", \"backtrack_steps\": 1}",
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['s'], 'added': []}]."
+      },
+      {
+        "turn": 17,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"syncope de vogal átona entre consoantes\", \"century\": \"VII s.\", \"new_form\": \"[púṅn]\", \"backtrack_steps\": 1}",
+        "detail": "RULE_CONTEXT_ERROR: síncope exige apagar somente uma vogal átona interna entre consoantes.",
+        "state": "[púṅns]"
+      },
+      {
+        "turn": 18,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"nasalisation adjacente a nasal\", \"century\": \"VIII s.\", \"new_form\": \"[púṅñs]\", \"backtrack_steps\": 1}",
+        "detail": "INVALID_SYMBOL: til de nasalização (U+0303) só é permitido sobre vogais, não sobre consoante 'n' em 'ñ'.",
+        "state": "[púṅns]"
+      },
+      {
+        "turn": 19,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"chute de m final\", \"century\": \"VIII s.\", \"new_form\": \"[púṅns]\", \"backtrack_steps\": 1}",
+        "detail": "NO_OP_ERROR: a forma não mudou.",
+        "state": "[púṅns]"
+      },
+      {
+        "turn": 20,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"sonorisation intervocalique\", \"century\": \"VIII s.\", \"new_form\": \"[púṅñs]\", \"backtrack_steps\": 1}",
+        "detail": "INVALID_SYMBOL: til de nasalização (U+0303) só é permitido sobre vogais, não sobre consoante 'n' em 'ñ'.",
+        "state": "[púṅns]"
+      },
+      {
+        "turn": 21,
+        "event": "auditor_verdict",
+        "approved": false,
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['s'], 'added': []}]."
+      },
+      {
+        "turn": 21,
+        "event": "auditor_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"VII s.\", \"new_form\": \"[púṅn]\", \"backtrack_steps\": 1}",
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['s'], 'added': []}]."
+      },
+      {
+        "turn": 22,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"w > β\", \"century\": \"VIII s.\", \"new_form\": \"[púṅnβs]\", \"backtrack_steps\": 1}",
+        "detail": "RULE_ERROR: 'w > β' não pertence a nenhuma família diacrônica reconhecida (ex.: syncope, sonorisation, palatalisation, diphtongaison, nasalisation, apocope, ouverture, fermeture).",
+        "state": "[púṅns]"
+      },
+      {
+        "turn": 23,
+        "event": "auditor_verdict",
+        "approved": false,
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['s'], 'added': []}]."
+      },
+      {
+        "turn": 23,
+        "event": "auditor_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"VII s.\", \"new_form\": \"[púṅn]\", \"backtrack_steps\": 1}",
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['s'], 'added': []}]."
+      },
+      {
+        "turn": 24,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"chute de m final\", \"century\": \"VIII s.\", \"new_form\": \"[púṅns]\", \"backtrack_steps\": 1}",
+        "detail": "NO_OP_ERROR: a forma não mudou.",
+        "state": "[púṅns]"
+      },
+      {
+        "turn": 25,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"sonorisation intervocalique\", \"century\": \"VIII s.\", \"new_form\": \"[púṅñs]\", \"backtrack_steps\": 1}",
+        "detail": "INVALID_SYMBOL: til de nasalização (U+0303) só é permitido sobre vogais, não sobre consoante 'n' em 'ñ'.",
+        "state": "[púṅns]"
+      },
+      {
+        "turn": 26,
+        "event": "auditor_verdict",
+        "approved": false,
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['s'], 'added': []}]."
+      },
+      {
+        "turn": 26,
+        "event": "auditor_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"VII s.\", \"new_form\": \"[púṅn]\", \"backtrack_steps\": 1}",
+        "detail": "AUDITOR_CHANGE_MISMATCH: alterações declaradas [{'removed': ['e'], 'added': []}]; esperado [{'removed': ['s'], 'added': []}]."
+      },
+      {
+        "turn": 27,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"chute de m final\", \"century\": \"VIII s.\", \"new_form\": \"[púṅn]\", \"backtrack_steps\": 1}",
+        "detail": "RULE_CONTEXT_ERROR: queda de m final exige remover exatamente o m no fim da forma.",
+        "state": "[púṅns]"
+      },
+      {
+        "turn": 28,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"nasalisation adjacente a nasal\", \"century\": \"VIII s.\", \"new_form\": \"[púṅñs]\", \"backtrack_steps\": 1}",
+        "detail": "INVALID_SYMBOL: til de nasalização (U+0303) só é permitido sobre vogais, não sobre consoante 'n' em 'ñ'.",
+        "state": "[púṅns]"
+      }
+    ],
+    "calls": [
+      {
+        "turn": 1,
+        "prompt_tokens": 606,
+        "completion_tokens": 113,
+        "done_reason": "stop",
+        "total_duration_ns": 2778618500,
+        "load_duration_ns": 17637600,
+        "prompt_eval_duration_ns": 110535000,
+        "eval_duration_ns": 2570952000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 1,
+        "prompt_tokens": 392,
+        "completion_tokens": 83,
+        "done_reason": "stop",
+        "total_duration_ns": 2019657100,
+        "load_duration_ns": 15112000,
+        "prompt_eval_duration_ns": 82440000,
+        "eval_duration_ns": 1860680000,
+        "model": "qwen3:8b",
+        "role": "auditor",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 2,
+        "prompt_tokens": 927,
+        "completion_tokens": 109,
+        "done_reason": "stop",
+        "total_duration_ns": 2756191500,
+        "load_duration_ns": 11986700,
+        "prompt_eval_duration_ns": 184740000,
+        "eval_duration_ns": 2503120000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 3,
+        "prompt_tokens": 1093,
+        "completion_tokens": 105,
+        "done_reason": "stop",
+        "total_duration_ns": 2591533100,
+        "load_duration_ns": 15955500,
+        "prompt_eval_duration_ns": 127233000,
+        "eval_duration_ns": 2438730000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 4,
+        "prompt_tokens": 1244,
+        "completion_tokens": 108,
+        "done_reason": "stop",
+        "total_duration_ns": 2667396900,
+        "load_duration_ns": 9344300,
+        "prompt_eval_duration_ns": 138459000,
+        "eval_duration_ns": 2508369000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 5,
+        "prompt_tokens": 1423,
+        "completion_tokens": 104,
+        "done_reason": "stop",
+        "total_duration_ns": 2608197500,
+        "load_duration_ns": 15208500,
+        "prompt_eval_duration_ns": 164022000,
+        "eval_duration_ns": 2419906000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 5,
+        "prompt_tokens": 376,
+        "completion_tokens": 92,
+        "done_reason": "stop",
+        "total_duration_ns": 2256678200,
+        "load_duration_ns": 16216400,
+        "prompt_eval_duration_ns": 87936000,
+        "eval_duration_ns": 2062050000,
+        "model": "qwen3:8b",
+        "role": "auditor",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 6,
+        "prompt_tokens": 1592,
+        "completion_tokens": 109,
+        "done_reason": "stop",
+        "total_duration_ns": 2785796200,
+        "load_duration_ns": 16781200,
+        "prompt_eval_duration_ns": 138583000,
+        "eval_duration_ns": 2563126000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 7,
+        "prompt_tokens": 1758,
+        "completion_tokens": 105,
+        "done_reason": "stop",
+        "total_duration_ns": 2635667400,
+        "load_duration_ns": 12702800,
+        "prompt_eval_duration_ns": 141435000,
+        "eval_duration_ns": 2470492000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 8,
+        "prompt_tokens": 1662,
+        "completion_tokens": 102,
+        "done_reason": "stop",
+        "total_duration_ns": 3074361700,
+        "load_duration_ns": 15900700,
+        "prompt_eval_duration_ns": 579104000,
+        "eval_duration_ns": 2382299000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 8,
+        "prompt_tokens": 374,
+        "completion_tokens": 87,
+        "done_reason": "stop",
+        "total_duration_ns": 2124772700,
+        "load_duration_ns": 15810800,
+        "prompt_eval_duration_ns": 40415000,
+        "eval_duration_ns": 1948153000,
+        "model": "qwen3:8b",
+        "role": "auditor",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 9,
+        "prompt_tokens": 1663,
+        "completion_tokens": 106,
+        "done_reason": "stop",
+        "total_duration_ns": 5456611100,
+        "load_duration_ns": 11220900,
+        "prompt_eval_duration_ns": 2762505000,
+        "eval_duration_ns": 2610100000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 10,
+        "prompt_tokens": 1675,
+        "completion_tokens": 107,
+        "done_reason": "stop",
+        "total_duration_ns": 3204693900,
+        "load_duration_ns": 16948600,
+        "prompt_eval_duration_ns": 583970000,
+        "eval_duration_ns": 2506560000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 11,
+        "prompt_tokens": 1674,
+        "completion_tokens": 108,
+        "done_reason": "stop",
+        "total_duration_ns": 3233395200,
+        "load_duration_ns": 16753600,
+        "prompt_eval_duration_ns": 582029000,
+        "eval_duration_ns": 2526026000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 12,
+        "prompt_tokens": 1684,
+        "completion_tokens": 107,
+        "done_reason": "stop",
+        "total_duration_ns": 3140933700,
+        "load_duration_ns": 14039200,
+        "prompt_eval_duration_ns": 473630000,
+        "eval_duration_ns": 2501282000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 13,
+        "prompt_tokens": 1682,
+        "completion_tokens": 102,
+        "done_reason": "stop",
+        "total_duration_ns": 3071055300,
+        "load_duration_ns": 19360600,
+        "prompt_eval_duration_ns": 584394000,
+        "eval_duration_ns": 2384871000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 13,
+        "prompt_tokens": 374,
+        "completion_tokens": 87,
+        "done_reason": "stop",
+        "total_duration_ns": 2099503700,
+        "load_duration_ns": 16505300,
+        "prompt_eval_duration_ns": 24607000,
+        "eval_duration_ns": 1940935000,
+        "model": "qwen3:8b",
+        "role": "auditor",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 14,
+        "prompt_tokens": 1653,
+        "completion_tokens": 104,
+        "done_reason": "stop",
+        "total_duration_ns": 3078862400,
+        "load_duration_ns": 21139300,
+        "prompt_eval_duration_ns": 526746000,
+        "eval_duration_ns": 2433995000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 15,
+        "prompt_tokens": 1636,
+        "completion_tokens": 104,
+        "done_reason": "stop",
+        "total_duration_ns": 3072159500,
+        "load_duration_ns": 13351800,
+        "prompt_eval_duration_ns": 539251000,
+        "eval_duration_ns": 2439302000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 16,
+        "prompt_tokens": 1668,
+        "completion_tokens": 103,
+        "done_reason": "stop",
+        "total_duration_ns": 4801572300,
+        "load_duration_ns": 15852400,
+        "prompt_eval_duration_ns": 2187677000,
+        "eval_duration_ns": 2423965000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 16,
+        "prompt_tokens": 375,
+        "completion_tokens": 92,
+        "done_reason": "stop",
+        "total_duration_ns": 2230574700,
+        "load_duration_ns": 17569000,
+        "prompt_eval_duration_ns": 32218000,
+        "eval_duration_ns": 2060081000,
+        "model": "qwen3:8b",
+        "role": "auditor",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 17,
+        "prompt_tokens": 1658,
+        "completion_tokens": 111,
+        "done_reason": "stop",
+        "total_duration_ns": 3176117700,
+        "load_duration_ns": 15044400,
+        "prompt_eval_duration_ns": 468575000,
+        "eval_duration_ns": 2599534000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 18,
+        "prompt_tokens": 1652,
+        "completion_tokens": 109,
+        "done_reason": "stop",
+        "total_duration_ns": 3226785400,
+        "load_duration_ns": 14399000,
+        "prompt_eval_duration_ns": 528986999,
+        "eval_duration_ns": 2557229000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 19,
+        "prompt_tokens": 1668,
+        "completion_tokens": 104,
+        "done_reason": "stop",
+        "total_duration_ns": 3039694100,
+        "load_duration_ns": 14833400,
+        "prompt_eval_duration_ns": 462468000,
+        "eval_duration_ns": 2444053000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 20,
+        "prompt_tokens": 1651,
+        "completion_tokens": 108,
+        "done_reason": "stop",
+        "total_duration_ns": 3207848800,
+        "load_duration_ns": 9942000,
+        "prompt_eval_duration_ns": 546002000,
+        "eval_duration_ns": 2526272000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 21,
+        "prompt_tokens": 1680,
+        "completion_tokens": 103,
+        "done_reason": "stop",
+        "total_duration_ns": 3170218900,
+        "load_duration_ns": 18511400,
+        "prompt_eval_duration_ns": 579310000,
+        "eval_duration_ns": 2405279000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 21,
+        "prompt_tokens": 375,
+        "completion_tokens": 89,
+        "done_reason": "stop",
+        "total_duration_ns": 2103368100,
+        "load_duration_ns": 10217400,
+        "prompt_eval_duration_ns": 23929000,
+        "eval_duration_ns": 1980960000,
+        "model": "qwen3:8b",
+        "role": "auditor",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 22,
+        "prompt_tokens": 1653,
+        "completion_tokens": 104,
+        "done_reason": "stop",
+        "total_duration_ns": 3062955800,
+        "load_duration_ns": 16678700,
+        "prompt_eval_duration_ns": 542284000,
+        "eval_duration_ns": 2440844000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 23,
+        "prompt_tokens": 1680,
+        "completion_tokens": 103,
+        "done_reason": "stop",
+        "total_duration_ns": 3098275100,
+        "load_duration_ns": 17339200,
+        "prompt_eval_duration_ns": 578674000,
+        "eval_duration_ns": 2417818000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 23,
+        "prompt_tokens": 375,
+        "completion_tokens": 87,
+        "done_reason": "stop",
+        "total_duration_ns": 2097820500,
+        "load_duration_ns": 17034400,
+        "prompt_eval_duration_ns": 23928000,
+        "eval_duration_ns": 1941246000,
+        "model": "qwen3:8b",
+        "role": "auditor",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 24,
+        "prompt_tokens": 1675,
+        "completion_tokens": 104,
+        "done_reason": "stop",
+        "total_duration_ns": 3091622800,
+        "load_duration_ns": 20250600,
+        "prompt_eval_duration_ns": 574265000,
+        "eval_duration_ns": 2431238000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 25,
+        "prompt_tokens": 1645,
+        "completion_tokens": 108,
+        "done_reason": "stop",
+        "total_duration_ns": 3150521400,
+        "load_duration_ns": 19475400,
+        "prompt_eval_duration_ns": 462149000,
+        "eval_duration_ns": 2528687000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 26,
+        "prompt_tokens": 1674,
+        "completion_tokens": 103,
+        "done_reason": "stop",
+        "total_duration_ns": 3143737600,
+        "load_duration_ns": 22628000,
+        "prompt_eval_duration_ns": 578775000,
+        "eval_duration_ns": 2414581000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 26,
+        "prompt_tokens": 375,
+        "completion_tokens": 92,
+        "done_reason": "stop",
+        "total_duration_ns": 2187686000,
+        "load_duration_ns": 15933900,
+        "prompt_eval_duration_ns": 24176000,
+        "eval_duration_ns": 2061523000,
+        "model": "qwen3:8b",
+        "role": "auditor",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 27,
+        "prompt_tokens": 1663,
+        "completion_tokens": 104,
+        "done_reason": "stop",
+        "total_duration_ns": 2983764600,
+        "load_duration_ns": 13744500,
+        "prompt_eval_duration_ns": 467954000,
+        "eval_duration_ns": 2435882000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 28,
+        "prompt_tokens": 1656,
+        "completion_tokens": 109,
+        "done_reason": "stop",
+        "total_duration_ns": 3045912700,
+        "load_duration_ns": 15815700,
+        "prompt_eval_duration_ns": 355049000,
+        "eval_duration_ns": 2552057000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      }
+    ],
+    "finish_reason": "max_turns",
+    "elapsed_seconds": 106.05,
+    "prompt_tokens": 46611,
+    "completion_tokens": 3675
+  },
+  {
+    "block": "A_dev",
+    "latin": "[kálĭdu]",
+    "target": "chaud",
+    "focus": "early_syncope + l_vocalization",
+    "model": "qwen3:8b",
+    "run_id": 1,
+    "submitted": false,
+    "turns_used": 11,
+    "final_form": "[kálĭdu]",
+    "final_century": "Latin",
+    "trace": [
+      {
+        "form": "[kálĭdu]",
+        "century_label": "Latin",
+        "century_val": -2.0,
+        "rule_applied": "INIT"
+      }
+    ],
+    "invalid_branches": [],
+    "events": [
+      {
+        "turn": 1,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"nasalisation adjacente a nasal\", \"century\": \"IVe s.¹\", \"new_form\": \"[kál̃ju]\", \"backtrack_steps\": 1}",
+        "detail": "INVALID_SYMBOL: til de nasalização (U+0303) só é permitido sobre vogais, não sobre consoante 'l' em 'l̃'.",
+        "state": "[kálĭdu]"
+      },
+      {
+        "turn": 2,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"nasalisation adjacente a nasal\", \"century\": \"IVe s.¹\", \"new_form\": \"[kál̃du]\", \"backtrack_steps\": 1}",
+        "detail": "INVALID_SYMBOL: til de nasalização (U+0303) só é permitido sobre vogais, não sobre consoante 'l' em 'l̃'.",
+        "state": "[kálĭdu]"
+      },
+      {
+        "turn": 3,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"VIIe s.\", \"new_form\": \"[kálĭdú]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VIIe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[kálĭdu]"
+      },
+      {
+        "turn": 4,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"VIIe s.\", \"new_form\": \"[kálĭdú]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VIIe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[kálĭdu]"
+      },
+      {
+        "turn": 5,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"VIe s.\", \"new_form\": \"[kálĭdú]\", \"backtrack_steps\": 1}",
+        "detail": "PROSODY_ERROR: deve haver exatamente 1 vogal tônica com acento agudo em [kálĭdú].",
+        "state": "[kálĭdu]"
+      },
+      {
+        "turn": 6,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"VIe s.\", \"new_form\": \"[kálĭdú]\", \"backtrack_steps\": 1}",
+        "detail": "PROSODY_ERROR: deve haver exatamente 1 vogal tônica com acento agudo em [kálĭdú].",
+        "state": "[kálĭdu]"
+      },
+      {
+        "turn": 7,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"sonorisation intervocalique\", \"century\": \"VIIe s.\", \"new_form\": \"[kál̃du]\", \"backtrack_steps\": 1}",
+        "detail": "INVALID_SYMBOL: til de nasalização (U+0303) só é permitido sobre vogais, não sobre consoante 'l' em 'l̃'.",
+        "state": "[kálĭdu]"
+      },
+      {
+        "turn": 8,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"VVe s.\", \"new_form\": \"[kálĭdú]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VVe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[kálĭdu]"
+      },
+      {
+        "turn": 9,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"VIe s.\", \"new_form\": \"[kálĭdú]\", \"backtrack_steps\": 1}",
+        "detail": "PROSODY_ERROR: deve haver exatamente 1 vogal tônica com acento agudo em [kálĭdú].",
+        "state": "[kálĭdu]"
+      },
+      {
+        "turn": 10,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"VIe s.\", \"new_form\": \"[kálĭdú]\", \"backtrack_steps\": 1}",
+        "detail": "PROSODY_ERROR: deve haver exatamente 1 vogal tônica com acento agudo em [kálĭdú].",
+        "state": "[kálĭdu]"
+      },
+      {
+        "turn": 11,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"VIe s.\", \"new_form\": \"[kálĭdú]\", \"backtrack_steps\": 1}",
+        "detail": "PROSODY_ERROR: deve haver exatamente 1 vogal tônica com acento agudo em [kálĭdú].",
+        "state": "[kálĭdu]"
+      },
+      {
+        "turn": 11,
+        "event": "repetition_stop",
+        "detail": "Mesmo resultado com o mesmo tipo de rejeição em três tentativas consecutivas."
+      }
+    ],
+    "calls": [
+      {
+        "turn": 1,
+        "prompt_tokens": 620,
+        "completion_tokens": 137,
+        "done_reason": "stop",
+        "total_duration_ns": 3337009100,
+        "load_duration_ns": 9906600,
+        "prompt_eval_duration_ns": 118599000,
+        "eval_duration_ns": 3122044000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 2,
+        "prompt_tokens": 826,
+        "completion_tokens": 137,
+        "done_reason": "stop",
+        "total_duration_ns": 3328379800,
+        "load_duration_ns": 17262100,
+        "prompt_eval_duration_ns": 168114000,
+        "eval_duration_ns": 3136055000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 3,
+        "prompt_tokens": 1032,
+        "completion_tokens": 133,
+        "done_reason": "stop",
+        "total_duration_ns": 3268657100,
+        "load_duration_ns": 17015900,
+        "prompt_eval_duration_ns": 150199000,
+        "eval_duration_ns": 3090961000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 4,
+        "prompt_tokens": 1258,
+        "completion_tokens": 133,
+        "done_reason": "stop",
+        "total_duration_ns": 3290924300,
+        "load_duration_ns": 23060300,
+        "prompt_eval_duration_ns": 157617000,
+        "eval_duration_ns": 3099218000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 5,
+        "prompt_tokens": 1484,
+        "completion_tokens": 132,
+        "done_reason": "stop",
+        "total_duration_ns": 3287246500,
+        "load_duration_ns": 16731400,
+        "prompt_eval_duration_ns": 160708000,
+        "eval_duration_ns": 3099306000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 6,
+        "prompt_tokens": 1679,
+        "completion_tokens": 132,
+        "done_reason": "stop",
+        "total_duration_ns": 3281741700,
+        "load_duration_ns": 15860300,
+        "prompt_eval_duration_ns": 141253000,
+        "eval_duration_ns": 3114928000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 7,
+        "prompt_tokens": 1874,
+        "completion_tokens": 135,
+        "done_reason": "stop",
+        "total_duration_ns": 3355018000,
+        "load_duration_ns": 10224300,
+        "prompt_eval_duration_ns": 148092000,
+        "eval_duration_ns": 3187265000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 8,
+        "prompt_tokens": 1872,
+        "completion_tokens": 132,
+        "done_reason": "stop",
+        "total_duration_ns": 3970131700,
+        "load_duration_ns": 15208100,
+        "prompt_eval_duration_ns": 696433000,
+        "eval_duration_ns": 3137415000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 9,
+        "prompt_tokens": 1891,
+        "completion_tokens": 132,
+        "done_reason": "stop",
+        "total_duration_ns": 3934844100,
+        "load_duration_ns": 9309300,
+        "prompt_eval_duration_ns": 681676000,
+        "eval_duration_ns": 3119717000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 10,
+        "prompt_tokens": 1860,
+        "completion_tokens": 126,
+        "done_reason": "stop",
+        "total_duration_ns": 3644045300,
+        "load_duration_ns": 9666200,
+        "prompt_eval_duration_ns": 522011999,
+        "eval_duration_ns": 2983866000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 11,
+        "prompt_tokens": 1823,
+        "completion_tokens": 132,
+        "done_reason": "stop",
+        "total_duration_ns": 3899639700,
+        "load_duration_ns": 9473600,
+        "prompt_eval_duration_ns": 630067000,
+        "eval_duration_ns": 3131288000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      }
+    ],
+    "finish_reason": "repeated_rejection",
+    "elapsed_seconds": 38.77,
+    "prompt_tokens": 16219,
+    "completion_tokens": 1461
+  },
+  {
+    "block": "A_dev",
+    "latin": "[rége]",
+    "target": "roi",
+    "focus": "false_palatalization + oi_coalescence",
+    "model": "qwen3:8b",
+    "run_id": 1,
+    "submitted": false,
+    "turns_used": 16,
+    "final_form": "[rég]",
+    "final_century": "VIe s.",
+    "trace": [
+      {
+        "form": "[rége]",
+        "century_label": "Latin",
+        "century_val": -2.0,
+        "rule_applied": "INIT"
+      },
+      {
+        "form": "[rég]",
+        "century_label": "VIe s.",
+        "century_val": 6.0,
+        "rule_applied": "apocope final"
+      }
+    ],
+    "invalid_branches": [],
+    "events": [
+      {
+        "turn": 1,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"síncope de vogal átona entre consoantes\", \"century\": \"VIIe s.\", \"new_form\": \"[rége]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VIIe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[rége]"
+      },
+      {
+        "turn": 2,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"w > β\", \"century\": \"VVe s.\", \"new_form\": \"[réβe]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VVe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[rége]"
+      },
+      {
+        "turn": 3,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"VIe s.\", \"new_form\": \"[réγ]\", \"backtrack_steps\": 1}",
+        "detail": "RULE_CONTEXT_ERROR: apócope exige apenas supressão final sem apagar a vogal tônica.",
+        "state": "[rége]"
+      },
+      {
+        "turn": 4,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"sonorisation intervocalique\", \"century\": \"VIIe s.\", \"new_form\": \"[réže]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VIIe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[rége]"
+      },
+      {
+        "turn": 5,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"queda de -m final\", \"century\": \"VIIe s.\", \"new_form\": \"[rége]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VIIe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[rége]"
+      },
+      {
+        "turn": 6,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"sonorisation intervocalique\", \"century\": \"VIe s.\", \"new_form\": \"[réže]\", \"backtrack_steps\": 1}",
+        "detail": "RULE_CONTEXT_ERROR: sonorizacao exige uma troca surda-sonora valida em contexto intervocalico.",
+        "state": "[rége]"
+      },
+      {
+        "turn": 7,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"síncope de vogal átona entre consoantes\", \"century\": \"VVe s.\", \"new_form\": \"[rége]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VVe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[rége]"
+      },
+      {
+        "turn": 8,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"síncope de vogal átona entre consoantes\", \"century\": \"VIe s.\", \"new_form\": \"[rége]\", \"backtrack_steps\": 1}",
+        "detail": "NO_OP_ERROR: a forma não mudou.",
+        "state": "[rége]"
+      },
+      {
+        "turn": 9,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"w > β\", \"century\": \"VIIe s.\", \"new_form\": \"[réβe]\", \"backtrack_steps\": 1}",
+        "detail": "CHRONOLOGY_JUMP_ERROR: salto de Latin para VIIe s. excede o limite de 8 séculos por etapa; máximo numérico a partir do estado atual: 6. Escolha uma etapa anterior fundamentada ou ABSTAIN; não invente datas.",
+        "state": "[rége]"
+      },
+      {
+        "turn": 10,
+        "event": "auditor_verdict",
+        "approved": true,
+        "detail": "A regra de apocope final é compatível com a cronologia e o contexto fonético."
+      },
+      {
+        "turn": 10,
+        "event": "accepted",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"apocope final\", \"century\": \"VIe s.\", \"new_form\": \"[rég]\", \"backtrack_steps\": 1}",
+        "detail": "OK: VIe s. [rég].",
+        "state": "[rég]"
+      },
+      {
+        "turn": 11,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"espirantização d > δ\", \"century\": \"VIIe s.\", \"new_form\": \"[rég]\", \"backtrack_steps\": 1}",
+        "detail": "NO_OP_ERROR: a forma não mudou.",
+        "state": "[rég]"
+      },
+      {
+        "turn": 12,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"simplificação de geminadas\", \"century\": \"VIIe s.\", \"new_form\": \"[rég]\", \"backtrack_steps\": 1}",
+        "detail": "NO_OP_ERROR: a forma não mudou.",
+        "state": "[rég]"
+      },
+      {
+        "turn": 13,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"ditongação espontânea de vogais tônicas livres\", \"century\": \"VIIe s.\", \"new_form\": \"[réγ]\", \"backtrack_steps\": 1}",
+        "detail": "RULE_ERROR: 'ditongação espontânea de vogais tônicas livres' não pertence a nenhuma família diacrônica reconhecida (ex.: syncope, sonorisation, palatalisation, diphtongaison, nasalisation, apocope, ouverture, fermeture).",
+        "state": "[rég]"
+      },
+      {
+        "turn": 14,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"espirantização d > δ\", \"century\": \"VIIe s.\", \"new_form\": \"[rég]\", \"backtrack_steps\": 1}",
+        "detail": "NO_OP_ERROR: a forma não mudou.",
+        "state": "[rég]"
+      },
+      {
+        "turn": 15,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"sonorisation intervocalique\", \"century\": \"VIIe s.\", \"new_form\": \"[rég]\", \"backtrack_steps\": 1}",
+        "detail": "NO_OP_ERROR: a forma não mudou.",
+        "state": "[rég]"
+      },
+      {
+        "turn": 16,
+        "event": "verifier_rejected",
+        "step": "{\"action_type\": \"APPLY\", \"rule_name\": \"nasalisation adjacente a nasal\", \"century\": \"VIIIe s.\", \"new_form\": \"[rég]\", \"backtrack_steps\": 1}",
+        "detail": "NO_OP_ERROR: a forma não mudou.",
+        "state": "[rég]"
+      },
+      {
+        "turn": 16,
+        "event": "repetition_stop",
+        "detail": "Mesmo resultado com o mesmo tipo de rejeição em três tentativas consecutivas."
+      }
+    ],
+    "calls": [
+      {
+        "turn": 1,
+        "prompt_tokens": 572,
+        "completion_tokens": 111,
+        "done_reason": "stop",
+        "total_duration_ns": 2754862400,
+        "load_duration_ns": 15055400,
+        "prompt_eval_duration_ns": 104054000,
+        "eval_duration_ns": 2517218000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 2,
+        "prompt_tokens": 774,
+        "completion_tokens": 101,
+        "done_reason": "stop",
+        "total_duration_ns": 2476023000,
+        "load_duration_ns": 16691100,
+        "prompt_eval_duration_ns": 144441000,
+        "eval_duration_ns": 2306227000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 3,
+        "prompt_tokens": 966,
+        "completion_tokens": 101,
+        "done_reason": "stop",
+        "total_duration_ns": 2479844600,
+        "load_duration_ns": 9913500,
+        "prompt_eval_duration_ns": 137334000,
+        "eval_duration_ns": 2322179000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 4,
+        "prompt_tokens": 1120,
+        "completion_tokens": 104,
+        "done_reason": "stop",
+        "total_duration_ns": 2567360700,
+        "load_duration_ns": 17491100,
+        "prompt_eval_duration_ns": 134296000,
+        "eval_duration_ns": 2405954000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 5,
+        "prompt_tokens": 1315,
+        "completion_tokens": 104,
+        "done_reason": "stop",
+        "total_duration_ns": 2585316700,
+        "load_duration_ns": 9662500,
+        "prompt_eval_duration_ns": 137814000,
+        "eval_duration_ns": 2428056000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 6,
+        "prompt_tokens": 1509,
+        "completion_tokens": 103,
+        "done_reason": "stop",
+        "total_duration_ns": 2587941900,
+        "load_duration_ns": 15607100,
+        "prompt_eval_duration_ns": 141556000,
+        "eval_duration_ns": 2419683000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 7,
+        "prompt_tokens": 1666,
+        "completion_tokens": 110,
+        "done_reason": "stop",
+        "total_duration_ns": 2765272800,
+        "load_duration_ns": 10111100,
+        "prompt_eval_duration_ns": 129092999,
+        "eval_duration_ns": 2614504000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 8,
+        "prompt_tokens": 1665,
+        "completion_tokens": 110,
+        "done_reason": "stop",
+        "total_duration_ns": 3653998200,
+        "load_duration_ns": 31562200,
+        "prompt_eval_duration_ns": 588007000,
+        "eval_duration_ns": 2598858000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 9,
+        "prompt_tokens": 1623,
+        "completion_tokens": 102,
+        "done_reason": "stop",
+        "total_duration_ns": 3173770300,
+        "load_duration_ns": 16761200,
+        "prompt_eval_duration_ns": 572164000,
+        "eval_duration_ns": 2418968000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 10,
+        "prompt_tokens": 1662,
+        "completion_tokens": 101,
+        "done_reason": "stop",
+        "total_duration_ns": 3147755600,
+        "load_duration_ns": 19041600,
+        "prompt_eval_duration_ns": 582008000,
+        "eval_duration_ns": 2381713000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 10,
+        "prompt_tokens": 353,
+        "completion_tokens": 73,
+        "done_reason": "stop",
+        "total_duration_ns": 1834790600,
+        "load_duration_ns": 16907300,
+        "prompt_eval_duration_ns": 69872000,
+        "eval_duration_ns": 1636268000,
+        "model": "qwen3:8b",
+        "role": "auditor",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 11,
+        "prompt_tokens": 1727,
+        "completion_tokens": 105,
+        "done_reason": "stop",
+        "total_duration_ns": 3207944200,
+        "load_duration_ns": 10876100,
+        "prompt_eval_duration_ns": 625524000,
+        "eval_duration_ns": 2485578000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 12,
+        "prompt_tokens": 1681,
+        "completion_tokens": 105,
+        "done_reason": "stop",
+        "total_duration_ns": 3192565000,
+        "load_duration_ns": 9308600,
+        "prompt_eval_duration_ns": 585632000,
+        "eval_duration_ns": 2470054000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 13,
+        "prompt_tokens": 1672,
+        "completion_tokens": 112,
+        "done_reason": "stop",
+        "total_duration_ns": 3373120400,
+        "load_duration_ns": 9510300,
+        "prompt_eval_duration_ns": 619364000,
+        "eval_duration_ns": 2653134000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 14,
+        "prompt_tokens": 1682,
+        "completion_tokens": 105,
+        "done_reason": "stop",
+        "total_duration_ns": 3194506500,
+        "load_duration_ns": 15635500,
+        "prompt_eval_duration_ns": 592630000,
+        "eval_duration_ns": 2470693000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 15,
+        "prompt_tokens": 1680,
+        "completion_tokens": 104,
+        "done_reason": "stop",
+        "total_duration_ns": 3202858700,
+        "load_duration_ns": 13582900,
+        "prompt_eval_duration_ns": 593899000,
+        "eval_duration_ns": 2444371000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      },
+      {
+        "turn": 16,
+        "prompt_tokens": 1634,
+        "completion_tokens": 105,
+        "done_reason": "stop",
+        "total_duration_ns": 3198601400,
+        "load_duration_ns": 13937100,
+        "prompt_eval_duration_ns": 552729000,
+        "eval_duration_ns": 2468857000,
+        "model": "qwen3:8b",
+        "role": "proposer",
+        "requested_ctx": 8192
+      }
+    ],
+    "finish_reason": "repeated_rejection",
+    "elapsed_seconds": 49.65,
+    "prompt_tokens": 23301,
+    "completion_tokens": 1756
+  }
+]

@@ -1,0 +1,91 @@
+{
+ "_sobre": "Escolhas manuais sobre a validação (65 fichas). A lista vem do índice do reference-guide §5 por código; aqui ficam só as exceções, cada uma com o motivo.",
+ "fora": {
+  "_motivo": "estão entre as 24 de construção, ou são reservadas (test, dev): DECISOES.md D-8",
+  "ids": [
+   "AMANT",
+   "AUCELLOS",
+   "CASTELLOS",
+   "CIVITATEM",
+   "CONSILIUM",
+   "COXAS",
+   "INFANTEM",
+   "LOCUM",
+   "MANDUCARE",
+   "NEPOTEM",
+   "NOCTEM",
+   "NUMERUM",
+   "OCULOS",
+   "PLACERE",
+   "POSTIUS",
+   "PROBAM",
+   "PUNCTUM",
+   "SACRAMENTUM",
+   "SAPIATIS",
+   "VIDERE",
+   "VIGILARE",
+   "VOLERE",
+   "MANSIONEM",
+   "INGENIUM",
+   "REGEM"
+  ]
+ },
+ "palavra_moderna": {
+  "PRECARE": {
+   "palavra": "prier",
+   "motivo": "o índice (ficha 67) diz: refeito em prier (XIVᵉ s.)"
+  },
+  "CALUMNIAM": {
+   "palavra": "challenge",
+   "consultar_tambem": [
+    "chalonge"
+   ],
+   "motivo": "o índice dá CHALONGE, CHALLENGE; as duas são consultadas"
+  },
+  "MEDIUM": {
+   "palavra": "mi-",
+   "motivo": "a página mi do Wiktionnaire é a nota musical (etimologia: Hino de São João Batista), não descende de MEDIUM; consulto o prefixo mi-"
+  }
+ },
+ "refeitas": {
+  "CORRUPTIATUS": "índice, ficha 21: analogia *corruptiat > corroce",
+  "NEGARE": "índice, ficha 52: refeito em nier",
+  "PRECARE": "índice, ficha 67: refeito em prier (XIVᵉ s.)",
+  "PREHENSIONEM": "índice, ficha 69: e inicial > i por analogia com pris/prīsī"
+ },
+ "contaminadas_extra": {
+  "PAVOREM": "derivação parcial lida no exemplo trabalhado do cap. 9 (p. 104): [pœ̣́], [pœ̨́ʀ]",
+  "PRECARE": "exemplo trabalhado do cap. 5 (pp. 67–68), lido na Fase 2 ao extrair as 24",
+  "OCULUM": "decisão do usuário: contaminação por família (Fase 2 revisada, item 6)",
+  "BONUM": "decisão do usuário: contaminação por família (Fase 2 revisada, item 6); além disso, a coluna de fenômenos do índice (ficha 8) foi lida nesta sessão",
+  "MELIUS": "decisão do usuário: contaminação por família (Fase 2 revisada, item 6)",
+  "CABALLICANTEM": "decisão do usuário: contaminação por família (Fase 2 revisada, item 6)",
+  "PRECAT": "decisão do usuário: contaminação por família (Fase 2 revisada, item 6)",
+  "NEGARE": "coluna de fenômenos do índice (ficha 52) lida nesta sessão ao buscar refeitas por analogia",
+  "CORRUPTIATUS": "coluna de fenômenos do índice (ficha 21) lida nesta sessão ao buscar refeitas por analogia",
+  "PREHENSIONEM": "coluna de fenômenos do índice (ficha 69) lida nesta sessão ao buscar refeitas por analogia",
+  "TALIATU": "exemplos históricos do TLFi (taillié, talié, tailliez) apareceram na saída ao extrair a pronúncia de taillé/tailler (Fase 2 revisada, item 5)",
+  "MACULAM": "exemplos históricos do TLFi (maclie) apareceram na saída ao extrair a pronúncia de maille (Fase 2 revisada, item 5)"
+ },
+ "fora_da_medida": {
+  "_motivo": "ficam no arquivo, mas não entram nas contas",
+  "CALUMNIAM": "decisão do usuário (Fase 2 revisada, item 4): challenge é empréstimo do inglês e chalonge não tem página"
+ },
+ "pronuncias_tlfi": {
+  "_motivo": "pronúncia aceita a mais só quando o TLFi a registra (Fase 2 revisada, item 5); a forma API é a do TLFi com a troca que ele indica",
+  "MACULAM": {
+   "palavra": "maille",
+   "api": "maj",
+   "citacao": "Prononciation et orthographe [mɑ:j] et [-a-]",
+   "link": "https://www.cnrtl.fr/definition/maille",
+   "arquivo": "fichas/fontes_tlfi/maille.html"
+  },
+  "TALIATU": {
+   "palavra": "taillé",
+   "api": "ta.je",
+   "citacao": "Prononciation et orthographe [tɑje], [ta-]",
+   "link": "https://www.cnrtl.fr/definition/taill%C3%A9",
+   "arquivo": "fichas/fontes_tlfi/taillé.html"
+  }
+ }
+}

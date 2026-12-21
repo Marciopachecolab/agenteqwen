@@ -1,0 +1,170 @@
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|la|fr|mot=plaga}} (« [[coup]] », « [[blessure]] », « plaie », « [[calamité]] »).
+
+=== {{S|nom|fr}} ===
+{{fr-rég|plɛ}}
+'''plaie''' {{pron|plɛ|fr}} {{f}}
+# [[lésion|Lésion]] du [[corps]] [[provenir|provenant]] soit d’une [[blessure]] [[sanglant]]e ou d’une [[contusion]], soit d’un [[accident]] [[physiologique]].
+#* {{exemple | lang=fr
+ | Le suc d'une certaine plante appelée par les Caraïbes ''touloula'', et par les Français ''herbes aux flèches'', est, dit-on, le seul remède contre les '''plaies''' faites par les flèches empoisonnées avec le suc de mancenilier.
+ | source=R. P. {{w|Jean-Baptiste Labat}}, ''Voyages aux iles françaises de l'Amérique'', nouvelle édition d'après celle de 1722, Paris : chez Lefebvre & chez A.-J. Ducollet, 1831, p. 75}}
+#* {{exemple | lang=fr
+ | […] Marguerite, d’une aiguille d’or à la pointe arrondie, sondait les '''plaies''' avec toute la délicatesse et l’habileté que maître Ambroise Paré eût pu déployer en pareille circonstance.
+ | source={{Citation/Alexandre Dumas/La Reine Margot/1886|I|X}}}}
+#* {{exemple | lang=fr
+ | Il est donc conseillé de pratiquer immédiatement un nettoyage rigoureux de la '''plaie''' avec un virucide puissant (eau de Javel diluée au 1/10{{e|ème}} par exemple).
+ | source=Pharmacologie clinique, page 45, Éditions INSERM, 1989}}
+#* {{exemple | lang=fr
+ | Les indications des radiographies du crâne sont limitées aux suspicions d’embarrure et aux '''plaies''' profondes.
+ | source=Philippe Labrune, ''Urgences pédiatriques'', vol.1, ''Pathologies : clinique, examens, stratégies, gestes'', page 1337, ESTEM/De Boeck, 2004}}
+# {{par analogie|fr}} Lésion ou [[ouverture]] dans l’[[écorce]] des [[arbre]]s.
+#* {{exemple|Mais ta pensée, toujours présente, me suivait dans le jardin où fleurissent des chrysanthèmes, sous les voûtes grises des platanes aux '''plaies''' blanches qui paraissent souffrir.|lang=fr|source={{w|Marguerite Burnat-Provins}}, ''{{WS|Le Livre pour toi}}'', [https://fr.wikisource.org/wiki/Le_Livre_pour_toi/Je_dois_te_dire,_Sylvius,_o%C3%B9_je_portai_mes_pas LXXII. « Je dois te dire, Sylvius, où je portai mes pas »], E. Sansot et Cie, 1907, page 148}}
+# [[cicatrice|Cicatrice]].
+#* {{exemple | lang=fr | Il racontait ses campagnes et montrait ses '''plaies'''.}}
+# {{figuré|fr}} Ce qui est très [[préjudiciable]] à un état, à une [[famille]], à un [[particulier]].
+#* {{exemple | lang=fr
+ | Mais quand tout fut fini, les magnats accoururent des quatre coins de la Pologne, en qualité de sauveurs de la patrie. Les sauveurs sont la '''plaie''' des révolutions populaires.
+ | source={{w|François-Vincent Raspail}}, ''De la Pologne — Les deux insurrections'', 1839}}
+#* {{exemple|[…], mais on peut aussi être tout à la fois très riche et très malheureux, car l'argent ne donne ni la santé, ni le contentement de soi-même, et il ne préserve pas de l’ennui, cette '''plaie''' des oisifs opulents. |source={{w|Fortuné du Boisgobey}}, ''Double-Blanc'', Paris : chez Plon & Nourrit, 1889, p. 219|lang=fr}}
+#* {{exemple|lang=fr
+ | Ce type était une véritable '''plaie'''. Il l’avait senti dès le début qu’il ne lui attirerait que des ennuis. 
+| source={{w|Philippe Morvan}}, ''Ours'', Calmann-Lévy, 2018}}
+#* {{exemple | lang=fr | Cet enfant est la '''plaie''' de sa famille.}}
+# [[fléau|Fléau]].
+#* {{exemple | lang=fr | Les '''plaies''' d’Égypte.}}
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[agiter le couteau dans la plaie]] ''(insister lourdement sur un sujet douloureux)''
+* [[dix plaies d’Égypte]]
+* [[enfoncer le couteau dans la plaie]] ''(insister lourdement sur un sujet douloureux)''
+* [[herbe-aux-plaies]]
+* [[mettre le doigt dans la plaie]]
+* [[mettre le doigt sur la plaie]]
+* [[mettre le fer sur une plaie]]
+* [[microplaie]]
+* [[ne chercher que plaie et bosse]]
+* [[plaie de lit]] {{Québec|nocat}}
+* [[porter la plume dans la plaie]]
+* [[porter le fer dans la plaie]]
+* [[remuer le couteau dans la plaie]] ''(insister lourdement sur un sujet douloureux)''
+* [[remuer le fer dans la plaie]]
+* [[retourner le couteau dans la plaie]] ''(insister lourdement sur un sujet douloureux)''
+* [[retourner le fer dans la plaie]]
+* [[silène à cinq plaies]]
+* [[tourner le fer dans la plaie]]
+{{)}}
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|bagarre|cou|urgence|secourisme|hygiène hospitalière|infection nosocomiale|infection associée aux soins|hygiène des soins|asepsie|antisepsie|risque infectieux|inflammation}}
+* {{lien|débridement|fr|nom}}
+* {{lien|désinfection|fr|nom}}
+* {{lien|pansement|fr|nom}}
+* {{lien|suture|fr|nom}}
+
+==== {{S|phrases}} ====
+* [[plaie d’argent n’est pas mortelle]] ''(se dit en parlant d’une dépense ou d’une perte fâcheuse, mais qui ne ruine pas et qu’on peut supporter, par comparaison avec d’autres malheurs, qui sont irréparables)''
+
+==== {{S|hyponymes}} ====
+* [[bobo]]
+* {{lien|dermabrasion|fr|nom}}
+
+==== {{S|traductions}} ====
+{{trad-début|Lésion (1)}}
+* {{T|en}} : {{trad+|en|sore}}, {{trad+|en|wound}}
+* {{T|eu}} : {{trad-|eu|zauri}}
+* {{T|bété}} : {{trad|bété|"ja}}
+* {{T|br}} : {{trad+|br|gouli}}
+* {{T|xbm}} : {{trad|xbm|gouli}}, {{trad|xbm|gouly}}
+* {{T|ca}} : {{trad+|ca|ferida|f}}, {{trad+|ca|nafra|f}}
+* {{T|co}} : {{trad-|co|muca}}, {{trad-|co|piaca}}, {{trad-|co|firita}}
+* {{T|es}} : {{trad+|es|herida}}, {{trad+|es|plaga}}, {{trad+|es|llaga}}
+* {{T|fi}} : {{trad+|fi|haava}}
+* {{T|io}} : {{trad+|io|plago}}
+* {{T|it}} : {{trad+|it|ferita|f}}
+* {{T|kk}} : {{trad-|kk|жара}}
+* {{T|ky}} : {{trad+|ky|жара|tr=žara}}
+* {{T|avk}} : {{trad|avk|eepta}}
+* {{T|mg}} : {{trad+|mg|fery}}
+* {{T|cmn}} : {{trad|zh|伤口|tr=shāngkǒu|tradi=傷口}}
+* {{T|nog}} : {{trad|nog|яра}}
+* {{T|non}} : {{trad|non|ben}}
+* {{T|oc}} : {{trad+|oc|plaga}}, {{trad+|oc|nafra}}
+* {{T|pt}} : {{trad+|pt|lesão}}, {{trad+|pt|ferida}}, {{trad+|pt|praga}}, {{trad+|pt|chaga}}
+* {{T|swb}} : {{trad|swb|shondra}}
+* {{T|zdj}} : {{trad|zdj|ɓanguzi}}, {{trad|zdj|djaraha}}
+* {{T|cs}} : {{trad+|cs|zranění}}
+* {{T|uk}} : {{trad-|uk|рана|f|tr=rana}}
+{{trad-fin}}
+
+{{trad-début|Cicatrice|3}}
+* {{T|en}} : {{trad+|en|scar}}
+* {{T|ca}} : {{trad+|ca|cicatriu|f}}
+* {{T|co}} : {{trad-|co|vènice|f}}
+* {{T|es}} : {{trad+|es|cicatriz}}
+* {{T|it}} : {{trad+|it|cicatrice|f}}
+* {{T|pt}} : {{trad+|pt|cicatriz}}
+* {{T|ro}} : {{trad+|ro|cicatrice|f}}
+{{trad-fin}}
+
+{{trad-début|(Figuré) Calamité (4)}}
+* {{T|en}} : {{trad+|en|plague}}
+* {{T|ca}} : {{trad+|ca|plaga}}
+* {{T|co}} : {{trad-|co|piaca}}
+* {{T|es}} : {{trad+|es|plaga}}
+* {{T|eo}} : {{trad+|eo|plago}}
+* {{T|fo}} : {{trad-|fo|plága}}
+* {{T|fy}} : {{trad-|fy|pleach}}
+* {{T|hbo}} : {{trad|hbo|חבורה|dif=חַבּורָה|f}}
+* {{T|io}} : {{trad+|io|kalamitato}}
+* {{T|it}} : {{trad+|it|piaga}}
+* {{T|nl}} : {{trad+|nl|plaag}}
+* {{T|oc}} : {{trad+|oc|plaga}}
+* {{T|pt}} : {{trad+|pt|calamidade}}, {{trad+|pt|flagelo}}, {{trad+|pt|praga}}
+* {{T|ro}} : {{trad+|ro|plagă|f}}
+* {{T|ses}} : {{trad|ses|futta}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=fr|France|plɛ|audio=Fr-plaie.ogg}}
+* {{écouter|lang=fr|Suisse (canton du Valais)|audio=LL-Q150 (fra)-DSwissK-plaie.wav}}
+* {{écouter|lang=fr|Suisse (Lausanne)||audio=LL-Q150 (fra)-Eihel-plaie.wav}}
+* {{écouter|Cornimont (France)||lang=fr|audio=LL-Q150 (fra)-Poslovitch-plaie.wav}}
+
+==== {{S|homophones|fr}} ====
+* [[plaid]], [[plais]], [[plait]]
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{WP}}
+* {{Le Dico des Ados}}
+
+=== {{S|références}} ===
+* {{R:DAF8}}
+
+[[Catégorie:Mots féminins en français pouvant désigner des hommes]]
+
+== {{langue|fro}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|fro}}
+
+=== {{S|nom|fro}} ===
+'''plaie''' {{pron-recons||fro}} {{f}}
+# [[plaie#fr|Plaie]].
+
+==== {{S|dérivés autres langues}} ====
+* {{L|fr}} : {{lien|plaie|fr}}
+
+== {{langue|frm}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|frm}}
+
+=== {{S|nom|frm}} ===
+'''plaie''' {{pron-recons||frm}} {{f}}
+# [[plaie#fr|Plaie]].
+
+==== {{S|dérivés autres langues}} ====
+* {{L|fr}} : {{lien|plaie|fr}}

@@ -1,0 +1,1435 @@
+{
+ "_sobre": "saída da cópia fiel do Loop 6, igual ao original, antes de qualquer correção",
+ "palavras": {
+  "AMANT": {
+   "latim": "[ắmănt]",
+   "passos": [
+    {
+     "forma": "[áęmant]",
+     "regra": "diph_fr_a"
+    },
+    {
+     "forma": "[ái̯mant]",
+     "regra": "nasal_prefermeture"
+    },
+    {
+     "forma": "[ái̯me̥nt]",
+     "regra": "affaib_fin"
+    },
+    {
+     "forma": "[áĩme̥nt]",
+     "regra": "nasal_diph_2"
+    },
+    {
+     "forma": "[ã́ĩme̥nt]",
+     "regra": "nasal_diph_1"
+    },
+    {
+     "forma": "[ẹ̃́ĩme̥nt]",
+     "regra": "ai_e"
+    },
+    {
+     "forma": "[ę̃́me̥nt]",
+     "regra": "ai_e"
+    },
+    {
+     "forma": "[ę̃́me̥n]",
+     "regra": "t_final_apres_C"
+    },
+    {
+     "forma": "[ę̃́mœn]",
+     "regra": "e_central_oe"
+    },
+    {
+     "forma": "[ę́mœn]",
+     "regra": "denasal"
+    }
+   ]
+  },
+  "AMATUM": {
+   "latim": "[ămā́tŭm]",
+   "passos": [
+    {
+     "forma": "[amátu]",
+     "regra": "amuis_m_final"
+    },
+    {
+     "forma": "[amádu]",
+     "regra": "sonorisation"
+    },
+    {
+     "forma": "[amádọ]",
+     "regra": "boulev_voc_u_final"
+    },
+    {
+     "forma": "[amáδọ]",
+     "regra": "spir_d"
+    },
+    {
+     "forma": "[amáęδọ]",
+     "regra": "diph_fr_a"
+    },
+    {
+     "forma": "[amę́δọ]",
+     "regra": "monoph_ae"
+    },
+    {
+     "forma": "[amę́δ]",
+     "regra": "amuis_fin"
+    },
+    {
+     "forma": "[amę́θ]",
+     "regra": "assourd"
+    },
+    {
+     "forma": "[amę́]",
+     "regra": "t_final_apres_V"
+    },
+    {
+     "forma": "[ãmę́]",
+     "regra": "nasal_a"
+    },
+    {
+     "forma": "[ãmẹ́]",
+     "regra": "ferm_e_long"
+    },
+    {
+     "forma": "[amẹ́]",
+     "regra": "denasal"
+    }
+   ]
+  },
+  "AUCELLOS": {
+   "latim": "[au̯kĕ́llŏs]",
+   "passos": [
+    {
+     "forma": "[au̯kę́llǫs]",
+     "regra": "boulev_voc_e_o"
+    },
+    {
+     "forma": "[au̯kę́łlǫs]",
+     "regra": "velar_l"
+    },
+    {
+     "forma": "[au̯yt͜sę́łlǫs]",
+     "regra": "palat_ke_interv"
+    },
+    {
+     "forma": "[au̯yd͜zę́łlǫs]",
+     "regra": "sonorisation"
+    },
+    {
+     "forma": "[ǫyd͜zę́łlǫs]",
+     "regra": "au_monoph"
+    },
+    {
+     "forma": "[ǫyd͜zę́łle̥s]",
+     "regra": "affaib_fin"
+    },
+    {
+     "forma": "[ǫydzę́łle̥s]",
+     "regra": "depal"
+    },
+    {
+     "forma": "[ǫi̯dzę́łle̥s]",
+     "regra": "coalesc_y"
+    },
+    {
+     "forma": "[ǫi̯dzę́u̯le̥s]",
+     "regra": "vocal_l"
+    },
+    {
+     "forma": "[ǫi̯zę́u̯le̥s]",
+     "regra": "reduc_affr"
+    },
+    {
+     "forma": "[ǫi̯zę́u̯le̥]",
+     "regra": "s_final"
+    },
+    {
+     "forma": "[ǫi̯zę́u̯lœ]",
+     "regra": "e_central_oe"
+    },
+    {
+     "forma": "[ǫi̯zę́u̯l]",
+     "regra": "oe_final_amuis"
+    }
+   ]
+  },
+  "CASTELLOS": {
+   "latim": "[kăstĕ́llŏs]",
+   "passos": [
+    {
+     "forma": "[kastę́llǫs]",
+     "regra": "boulev_voc_e_o"
+    },
+    {
+     "forma": "[kastę́łlǫs]",
+     "regra": "velar_l"
+    },
+    {
+     "forma": "[k̮astę́łlǫs]",
+     "regra": "palat_ka"
+    },
+    {
+     "forma": "[t̮astę́łlǫs]",
+     "regra": "dental_ka"
+    },
+    {
+     "forma": "[t͜šastę́łlǫs]",
+     "regra": "assib_ka"
+    },
+    {
+     "forma": "[t͜šastę́łle̥s]",
+     "regra": "affaib_fin"
+    },
+    {
+     "forma": "[tšastę́łle̥s]",
+     "regra": "depal"
+    },
+    {
+     "forma": "[tšastę́u̯le̥s]",
+     "regra": "vocal_l"
+    },
+    {
+     "forma": "[tšatę́u̯le̥s]",
+     "regra": "s_preconson"
+    },
+    {
+     "forma": "[šatę́u̯le̥s]",
+     "regra": "reduc_affr"
+    },
+    {
+     "forma": "[šatę́u̯le̥]",
+     "regra": "s_final"
+    },
+    {
+     "forma": "[šatę́u̯lœ]",
+     "regra": "e_central_oe"
+    },
+    {
+     "forma": "[šatę́u̯l]",
+     "regra": "oe_final_amuis"
+    }
+   ]
+  },
+  "CAUSA": {
+   "latim": "[káu̯să]",
+   "passos": [
+    {
+     "forma": "[káu̯za]",
+     "regra": "sonorisation"
+    },
+    {
+     "forma": "[k̮áu̯za]",
+     "regra": "palat_ka"
+    },
+    {
+     "forma": "[t̮áu̯za]",
+     "regra": "dental_ka"
+    },
+    {
+     "forma": "[t͜šáu̯za]",
+     "regra": "assib_ka"
+    },
+    {
+     "forma": "[t͜šǫ́za]",
+     "regra": "au_monoph"
+    },
+    {
+     "forma": "[t͜šǫ́ze̥]",
+     "regra": "affaib_fin"
+    },
+    {
+     "forma": "[tšǫ́ze̥]",
+     "regra": "depal"
+    },
+    {
+     "forma": "[šǫ́ze̥]",
+     "regra": "reduc_affr"
+    },
+    {
+     "forma": "[šǫ́zœ]",
+     "regra": "e_central_oe"
+    },
+    {
+     "forma": "[šǫ́z]",
+     "regra": "oe_final_amuis"
+    }
+   ]
+  },
+  "CIVITATEM": {
+   "latim": "[kīwĭtā́tĕm]",
+   "passos": [
+    {
+     "forma": "[kiwitáte]",
+     "regra": "amuis_m_final"
+    },
+    {
+     "forma": "[kiβitáte]",
+     "regra": "b_w_spirant"
+    },
+    {
+     "forma": "[kiβitátę]",
+     "regra": "boulev_voc_e_o"
+    },
+    {
+     "forma": "[kẹβẹtátę]",
+     "regra": "boulev_voc_i"
+    },
+    {
+     "forma": "[kẹβtátę]",
+     "regra": "syncope_pret"
+    },
+    {
+     "forma": "[k̮ẹβtátę]",
+     "regra": "palat_ke"
+    },
+    {
+     "forma": "[t̮ẹβtátę]",
+     "regra": "dental_ke"
+    },
+    {
+     "forma": "[t͜sẹβtátę]",
+     "regra": "assib_ke"
+    },
+    {
+     "forma": "[t͜sẹβtádę]",
+     "regra": "sonorisation"
+    },
+    {
+     "forma": "[t͜sẹβtáδę]",
+     "regra": "spir_d"
+    },
+    {
+     "forma": "[t͜sẹβtáęδę]",
+     "regra": "diph_fr_a"
+    },
+    {
+     "forma": "[t͜sẹβtę́δę]",
+     "regra": "monoph_ae"
+    },
+    {
+     "forma": "[t͜sẹβtę́δ]",
+     "regra": "amuis_fin"
+    },
+    {
+     "forma": "[tsẹβtę́δ]",
+     "regra": "depal"
+    },
+    {
+     "forma": "[tsẹβtę́θ]",
+     "regra": "assourd"
+    },
+    {
+     "forma": "[tsẹβtę́]",
+     "regra": "t_final_apres_V"
+    },
+    {
+     "forma": "[tsẹβtẹ́]",
+     "regra": "ferm_e_long"
+    },
+    {
+     "forma": "[tsęβtẹ́]",
+     "regra": "init_ouverture"
+    },
+    {
+     "forma": "[sęβtẹ́]",
+     "regra": "reduc_affr"
+    }
+   ]
+  },
+  "CLARITATEM": {
+   "latim": "[klārĭtā́tĕm]",
+   "passos": [
+    {
+     "forma": "[klaritáte]",
+     "regra": "amuis_m_final"
+    },
+    {
+     "forma": "[klaritátę]",
+     "regra": "boulev_voc_e_o"
+    },
+    {
+     "forma": "[klarẹtátę]",
+     "regra": "boulev_voc_i"
+    },
+    {
+     "forma": "[klartátę]",
+     "regra": "syncope_pret"
+    },
+    {
+     "forma": "[ylartátę]",
+     "regra": "kg_preconson"
+    },
+    {
+     "forma": "[ylartádę]",
+     "regra": "sonorisation"
+    },
+    {
+     "forma": "[ylartáδę]",
+     "regra": "spir_d"
+    },
+    {
+     "forma": "[ylartáęδę]",
+     "regra": "diph_fr_a"
+    },
+    {
+     "forma": "[ylartę́δę]",
+     "regra": "monoph_ae"
+    },
+    {
+     "forma": "[ylartę́δ]",
+     "regra": "amuis_fin"
+    },
+    {
+     "forma": "[ylartę́θ]",
+     "regra": "assourd"
+    },
+    {
+     "forma": "[ylartę́]",
+     "regra": "t_final_apres_V"
+    },
+    {
+     "forma": "[ylartẹ́]",
+     "regra": "ferm_e_long"
+    },
+    {
+     "forma": "[ylaRtẹ́]",
+     "regra": "r_uvulaire"
+    }
+   ]
+  },
+  "CONSILIUM": {
+   "latim": "[kŏnsĭ́lĭŭm]",
+   "passos": [
+    {
+     "forma": "[kosílium]",
+     "regra": "amuis_n_s"
+    },
+    {
+     "forma": "[kosíliu]",
+     "regra": "amuis_m_final"
+    },
+    {
+     "forma": "[kosílyu]",
+     "regra": "hiatus_y_w"
+    },
+    {
+     "forma": "[kǫsílyu]",
+     "regra": "boulev_voc_e_o"
+    },
+    {
+     "forma": "[kǫsíl̮u]",
+     "regra": "palat_ly"
+    },
+    {
+     "forma": "[kọsíl̮u]",
+     "regra": "init_fermeture"
+    },
+    {
+     "forma": "[kọzíl̮u]",
+     "regra": "sonorisation"
+    },
+    {
+     "forma": "[kọzíl̮ọ]",
+     "regra": "boulev_voc_u_final"
+    },
+    {
+     "forma": "[kọzíl̮]",
+     "regra": "amuis_fin"
+    },
+    {
+     "forma": "[kọzíy]",
+     "regra": "l_mouille_y"
+    }
+   ]
+  },
+  "COXAS": {
+   "latim": "[kŏ́ksās]",
+   "passos": [
+    {
+     "forma": "[kǫ́ksas]",
+     "regra": "boulev_voc_e_o"
+    },
+    {
+     "forma": "[kǫ́ysas]",
+     "regra": "kg_preconson"
+    },
+    {
+     "forma": "[kǫ́yse̥s]",
+     "regra": "affaib_fin"
+    },
+    {
+     "forma": "[kǫ́i̯se̥s]",
+     "regra": "coalesc_y"
+    },
+    {
+     "forma": "[kúẹ̯se̥s]",
+     "regra": "oi_ue"
+    },
+    {
+     "forma": "[kuẹ́se̥s]",
+     "regra": "bascule"
+    },
+    {
+     "forma": "[kwẹ́se̥s]",
+     "regra": "consonif"
+    },
+    {
+     "forma": "[kwę́se̥s]",
+     "regra": "we_ouv"
+    },
+    {
+     "forma": "[kwę́se̥]",
+     "regra": "s_final"
+    },
+    {
+     "forma": "[kwę́sœ]",
+     "regra": "e_central_oe"
+    },
+    {
+     "forma": "[kwę́s]",
+     "regra": "oe_final_amuis"
+    },
+    {
+     "forma": "[kwás]",
+     "regra": "we_wa"
+    }
+   ]
+  },
+  "INFANTEM": {
+   "latim": "[ĭnfắntĕm]",
+   "passos": [
+    {
+     "forma": "[ifántem]",
+     "regra": "amuis_n_s"
+    },
+    {
+     "forma": "[ifánte]",
+     "regra": "amuis_m_final"
+    },
+    {
+     "forma": "[ifántę]",
+     "regra": "boulev_voc_e_o"
+    },
+    {
+     "forma": "[ẹfántę]",
+     "regra": "boulev_voc_i"
+    },
+    {
+     "forma": "[ẹβántę]",
+     "regra": "sonorisation"
+    },
+    {
+     "forma": "[ẹβánt]",
+     "regra": "amuis_fin"
+    },
+    {
+     "forma": "[ẹβã́nt]",
+     "regra": "nasal_a"
+    },
+    {
+     "forma": "[e̥βã́nt]",
+     "regra": "init_centr"
+    },
+    {
+     "forma": "[e̥βã́n]",
+     "regra": "t_final_apres_C"
+    },
+    {
+     "forma": "[œβã́n]",
+     "regra": "e_central_oe"
+    },
+    {
+     "forma": "[œβã́]",
+     "regra": "denasal"
+    }
+   ]
+  },
+  "LOCUM": {
+   "latim": "[lŏ́kŭm]",
+   "passos": [
+    {
+     "forma": "[lóku]",
+     "regra": "amuis_m_final"
+    },
+    {
+     "forma": "[lǫ́ku]",
+     "regra": "boulev_voc_e_o"
+    },
+    {
+     "forma": "[lúǫku]",
+     "regra": "diph_romane_o"
+    },
+    {
+     "forma": "[lúǫgu]",
+     "regra": "sonorisation"
+    },
+    {
+     "forma": "[lúǫu]",
+     "regra": "g_ou_amuis"
+    },
+    {
+     "forma": "[lọ́ǫu]",
+     "regra": "boulev_voc_u_final"
+    }
+   ]
+  },
+  "MANDUCARE": {
+   "latim": "[măndūkā́rĕ]",
+   "passos": [
+    {
+     "forma": "[mandukárę]",
+     "regra": "boulev_voc_e_o"
+    },
+    {
+     "forma": "[mandkárę]",
+     "regra": "syncope_pret"
+    },
+    {
+     "forma": "[mandk̮árę]",
+     "regra": "palat_ka"
+    },
+    {
+     "forma": "[mandt̮árę]",
+     "regra": "dental_ka"
+    },
+    {
+     "forma": "[mandt͜šárę]",
+     "regra": "assib_ka"
+    },
+    {
+     "forma": "[mandt͜šẹ́rę]",
+     "regra": "bartsch_1"
+    },
+    {
+     "forma": "[mandt͜šíẹrę]",
+     "regra": "bartsch_1"
+    },
+    {
+     "forma": "[mandt͜šíẹr]",
+     "regra": "amuis_fin"
+    },
+    {
+     "forma": "[mandtšíẹr]",
+     "regra": "depal"
+    },
+    {
+     "forma": "[mantšíẹr]",
+     "regra": "groupe_3c"
+    },
+    {
+     "forma": "[mãntšíẹr]",
+     "regra": "nasal_a"
+    },
+    {
+     "forma": "[mãntšiẹ́r]",
+     "regra": "bascule"
+    },
+    {
+     "forma": "[mãntšyẹ́r]",
+     "regra": "consonif"
+    },
+    {
+     "forma": "[mãnšyẹ́r]",
+     "regra": "reduc_affr"
+    },
+    {
+     "forma": "[mãnšẹ́r]",
+     "regra": "y_amuis"
+    },
+    {
+     "forma": "[mãnšẹ́]",
+     "regra": "r_final"
+    },
+    {
+     "forma": "[mãšẹ́]",
+     "regra": "denasal"
+    }
+   ]
+  },
+  "NEPOTEM": {
+   "latim": "[nĕpṓtĕm]",
+   "passos": [
+    {
+     "forma": "[nepóte]",
+     "regra": "amuis_m_final"
+    },
+    {
+     "forma": "[nępọ́tę]",
+     "regra": "boulev_voc_e_o"
+    },
+    {
+     "forma": "[nẹpọ́tę]",
+     "regra": "init_fermeture"
+    },
+    {
+     "forma": "[nẹbọ́dę]",
+     "regra": "sonorisation"
+    },
+    {
+     "forma": "[nẹvọ́dę]",
+     "regra": "b_v"
+    },
+    {
+     "forma": "[nẹvọ́δę]",
+     "regra": "spir_d"
+    },
+    {
+     "forma": "[nẹvọ́u̯δę]",
+     "regra": "diph_fr_o"
+    },
+    {
+     "forma": "[nẹvọ́u̯δ]",
+     "regra": "amuis_fin"
+    },
+    {
+     "forma": "[nẹvọ́u̯θ]",
+     "regra": "assourd"
+    },
+    {
+     "forma": "[nẹvọ́u̯]",
+     "regra": "t_final_apres_V"
+    },
+    {
+     "forma": "[ne̥vọ́u̯]",
+     "regra": "init_centr"
+    },
+    {
+     "forma": "[ne̥vẹ́u̯]",
+     "regra": "ou_eu"
+    },
+    {
+     "forma": "[ne̥vœ̣́u̯]",
+     "regra": "eu_oeu"
+    },
+    {
+     "forma": "[ne̥vœ̣́]",
+     "regra": "oeu_oe"
+    },
+    {
+     "forma": "[nœvœ̣́]",
+     "regra": "e_central_oe"
+    }
+   ]
+  },
+  "NOCTEM": {
+   "latim": "[nŏ́ktĕm]",
+   "passos": [
+    {
+     "forma": "[nókte]",
+     "regra": "amuis_m_final"
+    },
+    {
+     "forma": "[nǫ́ktę]",
+     "regra": "boulev_voc_e_o"
+    },
+    {
+     "forma": "[nǫ́ytę]",
+     "regra": "kg_preconson"
+    },
+    {
+     "forma": "[nǫ́yt]",
+     "regra": "amuis_fin"
+    },
+    {
+     "forma": "[nǫ́i̯t]",
+     "regra": "coalesc_y"
+    },
+    {
+     "forma": "[nǫ́i̯]",
+     "regra": "t_final_apres_V"
+    },
+    {
+     "forma": "[núẹ̯]",
+     "regra": "oi_ue"
+    },
+    {
+     "forma": "[nuẹ́]",
+     "regra": "bascule"
+    },
+    {
+     "forma": "[nwẹ́]",
+     "regra": "consonif"
+    },
+    {
+     "forma": "[nwę́]",
+     "regra": "we_ouv"
+    },
+    {
+     "forma": "[nwá]",
+     "regra": "we_wa"
+    }
+   ]
+  },
+  "NUMERUM": {
+   "latim": "[nŭ́mĕrŭm]",
+   "passos": [
+    {
+     "forma": "[númeru]",
+     "regra": "amuis_m_final"
+    },
+    {
+     "forma": "[númru]",
+     "regra": "syncope_pen"
+    },
+    {
+     "forma": "[númbru]",
+     "regra": "epenthese"
+    },
+    {
+     "forma": "[nọ́mbru]",
+     "regra": "boulev_voc_u"
+    },
+    {
+     "forma": "[nọ́mbrọ]",
+     "regra": "boulev_voc_u_final"
+    },
+    {
+     "forma": "[nọ́mbre̥]",
+     "regra": "affaib_fin"
+    },
+    {
+     "forma": "[nọ́nbre̥]",
+     "regra": "labiales_impl"
+    },
+    {
+     "forma": "[nọ̃́nbre̥]",
+     "regra": "o_nasal"
+    },
+    {
+     "forma": "[nǫ̃́nbre̥]",
+     "regra": "o_nasal_ouv"
+    },
+    {
+     "forma": "[nǫ̃́nbrœ]",
+     "regra": "e_central_oe"
+    },
+    {
+     "forma": "[nǫ̃́brœ]",
+     "regra": "denasal"
+    },
+    {
+     "forma": "[nǫ̃́br]",
+     "regra": "oe_final_amuis"
+    },
+    {
+     "forma": "[nǫ̃́bR]",
+     "regra": "r_uvulaire"
+    }
+   ]
+  },
+  "OCULOS": {
+   "latim": "[ŏ́kŭlōs]",
+   "passos": [
+    {
+     "forma": "[óklos]",
+     "regra": "syncope_pen"
+    },
+    {
+     "forma": "[ǫ́klọs]",
+     "regra": "boulev_voc_e_o"
+    },
+    {
+     "forma": "[ǫ́ylọs]",
+     "regra": "kg_preconson"
+    },
+    {
+     "forma": "[ǫ́yle̥s]",
+     "regra": "affaib_fin"
+    },
+    {
+     "forma": "[ǫ́i̯le̥s]",
+     "regra": "coalesc_y"
+    },
+    {
+     "forma": "[úẹ̯le̥s]",
+     "regra": "oi_ue"
+    },
+    {
+     "forma": "[uẹ́le̥s]",
+     "regra": "bascule"
+    },
+    {
+     "forma": "[wẹ́le̥s]",
+     "regra": "consonif"
+    },
+    {
+     "forma": "[wę́le̥s]",
+     "regra": "we_ouv"
+    },
+    {
+     "forma": "[wę́le̥]",
+     "regra": "s_final"
+    },
+    {
+     "forma": "[wę́lœ]",
+     "regra": "e_central_oe"
+    },
+    {
+     "forma": "[wę́l]",
+     "regra": "oe_final_amuis"
+    },
+    {
+     "forma": "[wál]",
+     "regra": "we_wa"
+    }
+   ]
+  },
+  "PLACERE": {
+   "latim": "[plăkḗrĕ]",
+   "passos": [
+    {
+     "forma": "[plakẹ́rę]",
+     "regra": "boulev_voc_e_o"
+    },
+    {
+     "forma": "[playt͜sẹ́rę]",
+     "regra": "palat_ke_interv"
+    },
+    {
+     "forma": "[playd͜zẹ́rę]",
+     "regra": "sonorisation"
+    },
+    {
+     "forma": "[playd͜zẹ́i̯rę]",
+     "regra": "diph_fr_e"
+    },
+    {
+     "forma": "[playd͜zẹ́i̯r]",
+     "regra": "amuis_fin"
+    },
+    {
+     "forma": "[playdzẹ́i̯r]",
+     "regra": "depal"
+    },
+    {
+     "forma": "[plai̯dzẹ́i̯r]",
+     "regra": "coalesc_y"
+    },
+    {
+     "forma": "[plai̯dzǫ́i̯r]",
+     "regra": "ei_oi"
+    },
+    {
+     "forma": "[plai̯dzúẹ̯r]",
+     "regra": "oi_ue"
+    },
+    {
+     "forma": "[plẹi̯dzúẹ̯r]",
+     "regra": "ai_e"
+    },
+    {
+     "forma": "[plędzúẹ̯r]",
+     "regra": "ai_e"
+    },
+    {
+     "forma": "[plędzuẹ́r]",
+     "regra": "bascule"
+    },
+    {
+     "forma": "[plędzwẹ́r]",
+     "regra": "consonif"
+    },
+    {
+     "forma": "[plędzwę́r]",
+     "regra": "we_ouv"
+    },
+    {
+     "forma": "[plęzwę́r]",
+     "regra": "reduc_affr"
+    },
+    {
+     "forma": "[plęzwę́]",
+     "regra": "r_final"
+    },
+    {
+     "forma": "[plęzwę́r]",
+     "regra": "retab_fin"
+    },
+    {
+     "forma": "[plęzwę́R]",
+     "regra": "r_uvulaire"
+    },
+    {
+     "forma": "[plęzwáR]",
+     "regra": "we_wa"
+    }
+   ]
+  },
+  "POSTIUS": {
+   "latim": "[pŏ́stĭŭs]",
+   "passos": [
+    {
+     "forma": "[póstyus]",
+     "regra": "hiatus_y_w"
+    },
+    {
+     "forma": "[pǫ́styus]",
+     "regra": "boulev_voc_e_o"
+    },
+    {
+     "forma": "[pǫ́st͜sus]",
+     "regra": "palat_ty"
+    },
+    {
+     "forma": "[pǫ́st͜sọs]",
+     "regra": "boulev_voc_u_final"
+    },
+    {
+     "forma": "[pǫ́st͜ss]",
+     "regra": "amuis_fin"
+    },
+    {
+     "forma": "[pǫ́stss]",
+     "regra": "depal"
+    },
+    {
+     "forma": "[pǫ́sts]",
+     "regra": "gemin"
+    },
+    {
+     "forma": "[pǫ́ts]",
+     "regra": "s_preconson"
+    },
+    {
+     "forma": "[pǫ́s]",
+     "regra": "reduc_affr"
+    },
+    {
+     "forma": "[pǫ́]",
+     "regra": "s_final"
+    }
+   ]
+  },
+  "POTET": {
+   "latim": "[pŏ́tĕt]",
+   "passos": [
+    {
+     "forma": "[pǫ́tęt]",
+     "regra": "boulev_voc_e_o"
+    },
+    {
+     "forma": "[púǫtęt]",
+     "regra": "diph_romane_o"
+    },
+    {
+     "forma": "[púǫdęt]",
+     "regra": "sonorisation"
+    },
+    {
+     "forma": "[púǫδęt]",
+     "regra": "spir_d"
+    },
+    {
+     "forma": "[púọδęt]",
+     "regra": "diph_uo_rappr"
+    },
+    {
+     "forma": "[púọδt]",
+     "regra": "amuis_fin"
+    },
+    {
+     "forma": "[púọθt]",
+     "regra": "assourd"
+    },
+    {
+     "forma": "[púęθt]",
+     "regra": "uo_ue"
+    },
+    {
+     "forma": "[puę́θt]",
+     "regra": "bascule"
+    },
+    {
+     "forma": "[pwę́θt]",
+     "regra": "consonif"
+    },
+    {
+     "forma": "[pwę́θ]",
+     "regra": "t_final_apres_C"
+    },
+    {
+     "forma": "[pwáθ]",
+     "regra": "we_wa"
+    }
+   ]
+  },
+  "PROBAM": {
+   "latim": "[prŏ́băm]",
+   "passos": [
+    {
+     "forma": "[próba]",
+     "regra": "amuis_m_final"
+    },
+    {
+     "forma": "[próβa]",
+     "regra": "b_w_spirant"
+    },
+    {
+     "forma": "[prǫ́βa]",
+     "regra": "boulev_voc_e_o"
+    },
+    {
+     "forma": "[prǫ́a]",
+     "regra": "beta_amuis"
+    },
+    {
+     "forma": "[prǫá]",
+     "regra": "bascule"
+    },
+    {
+     "forma": "[pRǫá]",
+     "regra": "r_uvulaire"
+    }
+   ]
+  },
+  "PUNCTUM": {
+   "latim": "[pŭ́ṅktŭm]",
+   "passos": [
+    {
+     "forma": "[púṅktu]",
+     "regra": "amuis_m_final"
+    },
+    {
+     "forma": "[púṅytu]",
+     "regra": "kg_preconson"
+    },
+    {
+     "forma": "[pọ́ṅytu]",
+     "regra": "boulev_voc_u"
+    },
+    {
+     "forma": "[pọ́ṅytọ]",
+     "regra": "boulev_voc_u_final"
+    },
+    {
+     "forma": "[pọ́ṅyt]",
+     "regra": "amuis_fin"
+    },
+    {
+     "forma": "[pọ̃́ṅyt]",
+     "regra": "o_nasal"
+    },
+    {
+     "forma": "[pǫ̃́ṅyt]",
+     "regra": "o_nasal_ouv"
+    },
+    {
+     "forma": "[pǫ̃́ṅy]",
+     "regra": "t_final_apres_C"
+    }
+   ]
+  },
+  "SACRAMENTUM": {
+   "latim": "[săkrāmĕ́ntŭm]",
+   "passos": [
+    {
+     "forma": "[sakraméntu]",
+     "regra": "amuis_m_final"
+    },
+    {
+     "forma": "[sakramę́ntu]",
+     "regra": "boulev_voc_e_o"
+    },
+    {
+     "forma": "[sayramę́ntu]",
+     "regra": "kg_preconson"
+    },
+    {
+     "forma": "[sayramę́ntọ]",
+     "regra": "boulev_voc_u_final"
+    },
+    {
+     "forma": "[sayramẹ́ntọ]",
+     "regra": "nasal_prefermeture"
+    },
+    {
+     "forma": "[sayramẹ́nt]",
+     "regra": "amuis_fin"
+    },
+    {
+     "forma": "[sai̯ramẹ́nt]",
+     "regra": "coalesc_y"
+    },
+    {
+     "forma": "[sai̯rãmẹ́nt]",
+     "regra": "nasal_a"
+    },
+    {
+     "forma": "[sai̯rãmẹ̃́nt]",
+     "regra": "nasal_e"
+    },
+    {
+     "forma": "[sai̯rãmã́nt]",
+     "regra": "nasal_e_ouv"
+    },
+    {
+     "forma": "[sẹi̯rãmã́nt]",
+     "regra": "ai_e"
+    },
+    {
+     "forma": "[sęrãmã́nt]",
+     "regra": "ai_e"
+    },
+    {
+     "forma": "[sęrãmã́n]",
+     "regra": "t_final_apres_C"
+    },
+    {
+     "forma": "[sęramã́]",
+     "regra": "denasal"
+    },
+    {
+     "forma": "[sęRamã́]",
+     "regra": "r_uvulaire"
+    }
+   ]
+  },
+  "SAPIATIS": {
+   "latim": "[săpĭắtĭs]",
+   "passos": [
+    {
+     "forma": "[sapyátis]",
+     "regra": "hiatus_y_w"
+    },
+    {
+     "forma": "[sapyátẹs]",
+     "regra": "boulev_voc_i"
+    },
+    {
+     "forma": "[sapyádẹs]",
+     "regra": "sonorisation"
+    },
+    {
+     "forma": "[sapyẹ́dẹs]",
+     "regra": "bartsch_1"
+    },
+    {
+     "forma": "[sapyíẹdẹs]",
+     "regra": "bartsch_1"
+    },
+    {
+     "forma": "[sapyíẹδẹs]",
+     "regra": "spir_d"
+    },
+    {
+     "forma": "[sapyíẹδs]",
+     "regra": "amuis_fin"
+    },
+    {
+     "forma": "[sapyíẹθs]",
+     "regra": "assourd"
+    },
+    {
+     "forma": "[sayíẹθs]",
+     "regra": "labiales_impl"
+    },
+    {
+     "forma": "[sayiẹ́θs]",
+     "regra": "bascule"
+    },
+    {
+     "forma": "[sayyẹ́θs]",
+     "regra": "consonif"
+    },
+    {
+     "forma": "[sayyẹ́θ]",
+     "regra": "s_final"
+    },
+    {
+     "forma": "[sayyę́θ]",
+     "regra": "loi_position"
+    }
+   ]
+  },
+  "VIDERE": {
+   "latim": "[wĭdḗrĕ]",
+   "passos": [
+    {
+     "forma": "[βidére]",
+     "regra": "w_init_beta"
+    },
+    {
+     "forma": "[βidẹ́rę]",
+     "regra": "boulev_voc_e_o"
+    },
+    {
+     "forma": "[βẹdẹ́rę]",
+     "regra": "boulev_voc_i"
+    },
+    {
+     "forma": "[βẹδẹ́rę]",
+     "regra": "spir_d"
+    },
+    {
+     "forma": "[βẹδẹ́i̯rę]",
+     "regra": "diph_fr_e"
+    },
+    {
+     "forma": "[βẹδẹ́i̯r]",
+     "regra": "amuis_fin"
+    },
+    {
+     "forma": "[βe̥δẹ́i̯r]",
+     "regra": "init_centr"
+    },
+    {
+     "forma": "[βe̥δǫ́i̯r]",
+     "regra": "ei_oi"
+    },
+    {
+     "forma": "[βe̥δúẹ̯r]",
+     "regra": "oi_ue"
+    },
+    {
+     "forma": "[βe̥δuẹ́r]",
+     "regra": "bascule"
+    },
+    {
+     "forma": "[βe̥δwẹ́r]",
+     "regra": "consonif"
+    },
+    {
+     "forma": "[βe̥δwę́r]",
+     "regra": "we_ouv"
+    },
+    {
+     "forma": "[βe̥δwę́]",
+     "regra": "r_final"
+    },
+    {
+     "forma": "[βœδwę́]",
+     "regra": "e_central_oe"
+    },
+    {
+     "forma": "[βœδwę́r]",
+     "regra": "retab_fin"
+    },
+    {
+     "forma": "[βœδwę́R]",
+     "regra": "r_uvulaire"
+    },
+    {
+     "forma": "[βœδwáR]",
+     "regra": "we_wa"
+    }
+   ]
+  },
+  "VIGILARE": {
+   "latim": "[wĭgĭlā́rĕ]",
+   "passos": [
+    {
+     "forma": "[βigiláre]",
+     "regra": "w_init_beta"
+    },
+    {
+     "forma": "[βigilárę]",
+     "regra": "boulev_voc_e_o"
+    },
+    {
+     "forma": "[βẹgẹlárę]",
+     "regra": "boulev_voc_i"
+    },
+    {
+     "forma": "[βẹglárę]",
+     "regra": "syncope_pret"
+    },
+    {
+     "forma": "[βẹylárę]",
+     "regra": "kg_preconson"
+    },
+    {
+     "forma": "[βẹyláęrę]",
+     "regra": "diph_fr_a"
+    },
+    {
+     "forma": "[βẹylę́rę]",
+     "regra": "monoph_ae"
+    },
+    {
+     "forma": "[βẹylę́r]",
+     "regra": "amuis_fin"
+    },
+    {
+     "forma": "[βẹi̯lę́r]",
+     "regra": "coalesc_y"
+    },
+    {
+     "forma": "[βẹi̯lẹ́r]",
+     "regra": "ferm_e_long"
+    },
+    {
+     "forma": "[βẹi̯lẹ́]",
+     "regra": "r_final"
+    }
+   ]
+  },
+  "VOLERE": {
+   "latim": "[wŏlḗrĕ]",
+   "passos": [
+    {
+     "forma": "[βolére]",
+     "regra": "w_init_beta"
+    },
+    {
+     "forma": "[βǫlẹ́rę]",
+     "regra": "boulev_voc_e_o"
+    },
+    {
+     "forma": "[ǫlẹ́rę]",
+     "regra": "beta_amuis"
+    },
+    {
+     "forma": "[ọlẹ́rę]",
+     "regra": "init_fermeture"
+    },
+    {
+     "forma": "[ọlẹ́i̯rę]",
+     "regra": "diph_fr_e"
+    },
+    {
+     "forma": "[ọlẹ́i̯r]",
+     "regra": "amuis_fin"
+    },
+    {
+     "forma": "[ọlǫ́i̯r]",
+     "regra": "ei_oi"
+    },
+    {
+     "forma": "[ọlúẹ̯r]",
+     "regra": "oi_ue"
+    },
+    {
+     "forma": "[ọluẹ́r]",
+     "regra": "bascule"
+    },
+    {
+     "forma": "[ọlwẹ́r]",
+     "regra": "consonif"
+    },
+    {
+     "forma": "[ọlwę́r]",
+     "regra": "we_ouv"
+    },
+    {
+     "forma": "[ọlwę́]",
+     "regra": "r_final"
+    },
+    {
+     "forma": "[ọlwę́r]",
+     "regra": "retab_fin"
+    },
+    {
+     "forma": "[ọlwę́R]",
+     "regra": "r_uvulaire"
+    },
+    {
+     "forma": "[ọlwáR]",
+     "regra": "we_wa"
+    }
+   ]
+  }
+ }
+}

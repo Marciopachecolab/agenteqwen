@@ -1,0 +1,990 @@
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|frm|fr|mot=poinct}} – graphie savante refaite par l’influence de l’[[étymon]] latin – de l’{{étyl|fro|fr|point}}, du {{étyl|la|fr|mot=punctum|dif=''pŭnctum''|sens=[[piqûre]], point}}, supin du verbe {{lien|pungo|la|dif=''pŭngĕre''|sens=[[poindre]]}}.
+
+=== {{S|nom|fr}} ===
+{{fr-rég|pwɛ̃}}
+[[Fichier:PaleBlueDot.jpg|vignette|droite|[[point bleu pâle|Un '''point''' bleu pâle]], la [[Terre]] vue par la [[sonde spatiale]] ''{{w|Voyager 1}}'' à une distance de 6,4 milliards de kilomètres.]]
+'''point''' {{pron|pwɛ̃|fr}} {{m}}
+# {{lexique|couture|fr}} [[action|Action]] de [[piquer]] dans un [[tissu]] [[avec]] une [[aiguille]] [[enfiler|enfilée]] ou [[résultat]] de cette action, [[piqûre]].
+#* {{exemple|lang=fr|
+Tu verras, mon cher Pierre, toutes les belles affaires que je prépare, des tabliers, des mouchoirs de poche, tout un beau trousseau de mariage. Je me dépêche de faire mes '''points''', sans penser à autre chose, et comme ça, la journée se passe.
+|source={{w|Émile Moselly}}, ''{{w|Terres lorraines}}'', 1907}}
+#* {{exemple|lang=fr|Elle disait : « Je vais bâtir. » Je savais bien qu’elle allait prendre une aiguillée de fil et coudre à grands '''points'''.|source={{w|Georges Duhamel}}, ''{{w|Le Notaire du Havre}}'', 1933, réédition Folio, page 58}}
+#* {{exemple | lang=fr
+ | Combien de fois je lui ai dit : Renée, va te laver… mets un '''point''' à ta robe… Rien à faire.
+ | source={{w|Elsa Triolet}}, ''{{w|Le premier accroc coûte deux cents francs}}'', 1944, réédition Cercle du Bibliophile, page 24}}
+#* {{exemple | lang=fr
+ | Bleu marine, montant au ras du cou, un '''point''' très compliqué, inventé par tante Aline.
+ | source={{w|Elsa Triolet}}, ''{{w|Le premier accroc coûte deux cents francs}}'', 1944, réédition Cercle du Bibliophile, page 47}}
+#* {{exemple|lang=fr|— Je fais des '''points''', des '''points''' et des '''points'''.<br
+/>— Mais, qu’est-ce que ça sera à la fin, quoi : des bas, un chandail ?<br
+/>— Non, lui dis-je, rien. Ce n’est rien, j’aligne des '''points''' les uns à côté des autres, puis des '''points''' les uns sur les autres. Pour occuper les doigts. Ça sera un cache-nez, ou une écharpe, ou une couverture, selon que j’aurai plus ou moins longtemps besoin d’occuper mes doigts.|source={{w|Jean Giono}}, ''{{w|Un roi sans divertissement}}'', 1947}}
+#* {{exemple | lang=fr
+ | Les filles passaient des heures sur des canevas où il fallait écrire au '''point''' de croix : Jésus-Marie-Joseph suivi du nom et du prénom et de l’année ainsi que d’autres formules pieuses.
+ | source={{w|Pierre Gamarra}}, ''Rosalie Brousse'', chapitre IV ; Éditeurs Français Réunis, Paris, 1953}}
+# {{lexique|dentelle|fr}} [[sorte|Sorte]] de [[dentelle]] de fil, faite à l’[[aiguille]], qui prend [[divers]]es [[nomination]]s, [[selon]] les [[lieu]]x où se font les [[différent]]es [[espèce]]s de cette [[denteler|dentelle]], la manière dont elles sont faites, ou les personnes qui les ont [[mise]]s en [[vogue]].
+#* {{exemple | lang=fr
+ | Des volants de '''point''' d’Alençon se trouvaient jetés en guirlandes.
+ | source={{w|Émile Zola}}, ''{{w|Au Bonheur des Dames}}'', 1883}}
+# {{lexique|menuiserie|fr}} ''Parquet en '''point''' de Hongrie'', parquet dont les lames sont disposées en rangs obliques.
+# Petit [[trou]] qu’on fait à des [[courroie]]s, à des [[étrivière]]s pour y [[passer]] l’[[ardillon]].
+#* {{exemple | lang=fr | Raccourcir une courroie d’un '''point''', de deux '''points'''.}}
+# [[douleur|Douleur]] [[piquant]]e.
+#* {{exemple | lang=fr | Un '''point''' de côté.}}
+# {{lexique|géométrie|fr}} La plus petite [[portion]] d’[[étendue]] qu’il [[être|soit]] [[possible]] de [[concevoir]], [[considérer|considérée]], par [[abstraction]], comme n’ayant [[aucun]]e [[étendre|étendue]]. {{par extension}} [[minimum|Minimum]] d’[[espace]] qui [[pouvoir|puisse]] être [[percevoir|perçu]]. Aussi, intersection de 2 droites.
+#* {{exemple | lang=fr
+ | L’évaluation de la netteté se fait ordinairement par le plus petit intervalle ''e'' mesuré entre deux '''points''' ou deux traits distincts de l'épreuve ; […].
+ | source=''Agenda Lumière 1930'', Paris : Société Lumière & librairie Gauthier-Villars, page 120}}
+#* {{exemple | lang=fr | Les mathématiciens disent que la ligne est la trace d’un '''point''' en mouvement.}}
+#* {{exemple | lang=fr | Ce vaisseau ne paraît plus que comme un '''point''' à l’horizon.}}
+# Endroit [[fixe]] et [[déterminé]].
+#* {{exemple | lang=fr
+ | Un solarigraphe Volochine occupait le sommet d’un monticule à 150 m à l’Est de la baraque. De ce '''point''' l’horizon était dégagé dans tous les secteurs.
+ | source=''Météorologie'', Année géophysique internationale ; participation française, 1961, pages 1-27}}
+#* {{exemple | lang=fr | '''Point''' central.}}
+#* {{exemple | lang=fr | '''Point''' d’équilibre.}}
+#* {{exemple | lang=fr | Le '''point''' d’appui d’une poutre, d’un linteau.}}
+#* {{exemple | lang=fr | '''Point''' de départ.}}
+#* {{exemple | lang=fr | Indiquer à plusieurs personnes un '''point''' de réunion.}}
+#* {{exemple | lang=fr | Des '''points''' de repère.}}
+#* '''''Point''' de section ou d’intersection,'' l’endroit où deux lignes, deux plans se coupent.
+#* '''''Point''' de la plus grande et de la plus petite distance,'' les [[apside]]s.
+#* '''''Points''' verticaux,'' Le [[zénith]], qui est directement au-dessus de notre tête ; et le [[nadir]], qui est directement au-dessous de nos pieds.
+# {{lexique|marine|fr}} [[latitude|Latitude]] et [[longitude]] du lieu où un [[navire]] se trouve en mer.
+# {{spécialement}} {{lexique|chimie|physique|fr}} [[réunion|Réunion]] des conditions (de température, de pression, d'humidité, etc.) pour que se [[réalise]] un [[phénomène]].
+#* {{exemple | lang=fr
+ | Dans la pratique il est difficile de préciser les '''points''' de coagulation d’un mélange aussi complexe que la crème anglaise, par exemple.
+ | source=Henri Dupin, ''Alimentation et nutrition humaines'', ESF Éditeur, 1992, page 185}}
+# {{lexique|typographie|fr}} Petite [[marque]] [[rond]]e que l’on emploie à [[différent]]s [[usage]]s dans l’[[écriture]].
+#* {{exemple | lang=fr | On termine par un '''point''' toute phrase finale, ainsi que toute proposition dont le sens est entièrement indépendant de celle qui la suit.}}
+#* {{exemple | lang=fr | Le tréma consiste en deux '''points''' placés horizontalement au-dessus d’une voyelle, comme dans Saül, Isaïe.}}
+#* {{exemple | lang=fr | Plusieurs '''points''' après un mot indiquent suspension, suppression d’un passage, lacune, etc.}}
+#* {{exemple | lang=fr | L’usage s’est établi de mettre des '''points''' sur les i.}}
+#* '''''Points''' conducteurs,'' points qui servent, dans une table des matières, à compléter une ligne.
+# {{lexique|musique|fr}} Signe que l’on met après une [[note]] et qui [[augmenter|augmente]] de [[moitié]] sa [[valeur]].
+#* {{exemple | lang=fr | Une blanche suivie d’un '''point''' vaut trois noires.}}
+# {{lexique|sculpture|fr}} [[marque|Marques]] que l’on fait sur toutes les [[partie]]s les plus [[saillant]]es d’une [[statue]] que l’on [[vouloir|veut]] [[copier]].
+#* ''Mettre une statue aux '''points''','' la dégrossir de manière que le sculpteur n’ait plus qu’à l’achever.
+#* ''Metteur aux '''points''','' le praticien qui exécute ce travail.
+# {{lexique|finance|jeux|fr}} [[unité arbitraire|Unité arbitraire]] définie selon les règles de chaque domaine.
+#* {{exemple|Si tu montes au cercle, demain, sur le coup de quatre heures, tu m’y trouveras et nous ferons un piquet…, un ''rubicon'', à dix sous le '''point'''… ça ne te compromettra pas. |source={{w|Fortuné du Boisgobey}}, ''Double-Blanc'', Paris : chez Plon & Nourrit, 1889, part. 1, chap. 4.|lang=fr}}
+#* {{exemple | lang=fr
+ | L’indice Dow Jones avait baissé de 508 '''points''' dès le 19 et le 20, plus rien n’était cotable, l’affolement fut général et les cotations durent être interrompues.
+ | source=Daniel Naulleau, ''Protection de la création informatique : problèmes posés par la fraude et la malveillance'', 1991, dans ''Informatique, communication et société'', page 82, L’Harmattan, 1993}}
+# {{argot|fr}} {{vieilli|fr}} [[unité|Unité]] monétaire, en général : [[franc]].
+#* {{exemple | lang=fr
+ | Y en avait pour cent cinquante '''points''' et puis quelques thunes…
+ | source={{w|Louis-Ferdinand Céline}}, ''{{w|Mort à crédit}}'', Denoël, Paris, 1936}}
+#* {{exemple|lang=fr|
+Cinquante billets et cinquante raides égalent cent mille '''points'''.
+|source={{w|Léo Malet}}, ''{{w|Fièvre au Marais}}'', 1955, réédition Le Livre de Poche, 1972, page 110}}
+#* {{exemple | lang=fr
+ | Écoute, Trésor, pour deux cents '''points''' on a droit à de la précision…
+ | source={{w|Frédéric Dard}} ([[w:San-Antonio (série)|San-Antonio]]), ''Fais gaffe à tes os'', Fleuve Noir, 1956}}
+#* {{exemple | lang=fr
+ | Satisfait de l’ouvrage, il lui glissa trois cents '''points'''.
+ | source={{w|Albert Simonin}}, ''Une balle dans le canon'', Série noire, Gallimard, 1958, page 86}}
+# {{lexique|jeux|fr}} [[nombre|Nombre]] qu’on [[attribuer|attribue]] à [[chaque]] [[joueur]], et qui [[varier|varie]] selon les [[jeu]]x et leurs règles ; [[score]].
+#* {{exemple | lang=fr
+ | Des joueurs de belote, assis au fond d’une buvette, comptaient leurs '''points''' parmi les rires, les plaisanteries, les grosses bourrades, […].
+ | source={{Citation/Francis Carco/Messieurs les vrais de vrai/1927}}}}
+#* {{exemple | lang=fr | Son '''point''' est meilleur que le vôtre.}}
+#* {{exemple | lang=fr | Accusez votre '''point'''.}}
+#* ''Avoir le '''point''','' avoir en cartes d’une même couleur un plus grand nombre de '''points''' que son adversaire.
+#* ''Donner ou rendre tant de '''points''' à quelqu’un,'' lui marquer, en commençant la partie, un certain nombre de '''points''', comme s’il les avait déjà gagnés.
+# {{lexique|éducation|fr}} [[marque|Marques]], [[notation]] qui [[servir|servent]] à [[noter]] la [[bon]]ne ou la [[mauvais]]e [[conduite]] des [[écolier]]s et à [[évaluer]] les [[faute]]s qu’ils font dans [[leur]]s [[devoir]]s.
+#* {{exemple|La dernière fois cette salope de prof m'a retiré cinq '''points''' sous prétexte que j'avais employé le mot « très » sept fois dans la même phrase et que je le plaçais à des endroits inappropriés. | source={{w|Shani Boianjiu}}, ''Nous faisions semblant d'être quelqu'un d'autre'', traduit de l'anglais par Annick Le Goyat, Éditions Robert Laffont, 2014 |lang=fr}}
+#* {{exemple | lang=fr | Il a eu tant de bons '''points''' cette semaine. — On lui a marqué, on lui a donné tant de mauvais '''points''' pour avoir fait du bruit en classe.}}
+# {{unités|fr}} {{désuet|fr}} [[douzième|Douzième]] [[partie]] d’une {{lien|ligne|fr|nom}}, soit 1/144 {{lien|pied|fr|nom}}, soit environ {{unité|0.188|mm}}.
+# {{unités|fr}} {{lexique|typographie|fr}} [[mesure|Mesure]] qui [[servir|sert]] à [[déterminer]] la [[force]] du {{lien|corps|fr|nom}} (la taille) des [[caractère]]s et qui vaut environ [[quatre]] [[dixième]]s de [[millimètre]].
+#* {{exemple | lang=fr | Des lettres de huit '''points'''.}}
+#* {{exemple | lang=fr | Il faut composer ce texte en corps de dix '''points''' et interligner d’un '''point'''.}}
+# {{figuré|fr}} [[partie|Parties]] qui forment la [[division]] de [[certain]]s [[discours]], de [[certain]]s [[ouvrage]]s.
+#* {{exemple | lang=fr | Un sermon en trois '''points''', le premier '''point''' d’une dissertation, d’une méditation.}}
+#* {{exemple | lang=fr | Passer au second '''point''', au troisième '''point'''.}}
+# [[réunion|Réunion]], [[rendez-vous]].
+#* {{exemple|lang=fr|Un '''point''' d'équipe est réussi quand chacun ressort de la réunion avec les idées claires et l'envie d'avancer pour l'équipe. Nous vous invitons à prendre connaissance de notre guide pour des réunions efficaces.|source=Roger Moose, « Management et point hebdo : comment bien démarrer la semaine ? », ''blog.teambakery.com'', 20 mars 2020|lien=https://blog.teambakery.com/point-hebdo-comment-bien-demarrer-la-semaine/}}
+# [[question|Question]], [[difficulté]] [[particulier|particulière]] en quelque [[genre]] de [[connaissance]] que ce [[soit]].
+#* {{exemple | lang=fr | Discuter, approfondir un '''point''' de théologie, de morale.}}
+#* {{exemple | lang=fr | Éclaircir un '''point''' de chronologie, d’histoire.}}
+#* {{exemple | lang=fr | Ils sont d’accord sur ce '''point''' ou en ce '''point'''.}}
+# Ce qu’il y a d’[[important]], de [[principal]] dans une [[affaire]], dans une question, dans une difficulté.
+#* {{exemple | lang=fr | C’est là le '''point''' de l’affaire.}}
+#* {{exemple | lang=fr | '''Point''' capital.}}
+#* {{exemple | lang=fr | C’est un grand '''point''' que d’avoir obtenu le sursis.}}
+#* {{exemple|lang=fr|Si je ne fais pas tout moi-même, je sais comment tout se fait, et, ce qui est le grand '''point''', on m’attend toujours.|source={{w|Hector Malot}}, ''Un mariage sous le Second Empire'', 1873}}
+#* {{exemple | lang=fr
+ | Au demeurant choisissez-les collantes, ces chemises : sévères mais justes, '''voilà le point'''.
+ | source={{w|Paul-Jean Toulet}}, ''{{ws|Mon Amie Nane/Texte entier|Mon Amie Nane}}'', 1922}}
+#* {{exemple | lang=fr
+ | Quand je leur ai raconté que dans les villages, des Français tendaient la main comme des mendiants pour recevoir des cigarettes des motocyclistes casqués, ils n’ont pas vu le '''point''' ! Pourquoi ne tendrait-on pas la main ? Pourquoi, comme des mendiants ?
+ | source={{w|Elsa Triolet}}, ''{{w|Le premier accroc coûte deux cents francs}}'', 1944, réédition Cercle du Bibliophile, page 103}}
+# [[état|État]] ; [[situation]].
+#* {{exemple | lang=fr | Il est toujours au même '''point'''.}}
+#* {{exemple | lang=fr | Je l’ai retrouvé au '''point''' où je l’avais laissé.}}
+#* {{exemple | lang=fr | Mon ouvrage en est resté au même '''point'''.}}
+#* {{exemple | lang=fr | Il n’est pas en bon '''point'''.}}
+#* {{exemple | lang=fr | Ses affaires sont en mauvais '''point'''.}}
+# [[degré|Degré]], [[période]].
+#* {{exemple | lang=fr
+ | Elle ne salait les mets qu’après la cuisson, bien qu’elle sût à quel '''point''' la fadeur lui en était désagréable.
+ | source={{Citation/Jean Rogissart/Hurtebise aux griottes/1954|23}}}}
+#* {{exemple | lang=fr | Le raisin est à son '''point''' de maturité.}}
+#* {{exemple | lang=fr | Il est permis de plaisanter, mais jusqu’à un certain '''point'''.}}
+#* {{exemple | lang=fr | Son insolence est arrivée au dernier '''point'''.}}
+#* {{exemple | lang=fr | J’ignore jusqu’à quel '''point''' il est permis d’avoir confiance en lui.}}
+# [[instant|Instant]], [[moment]], [[temps]] [[précis]] dans [[lequel]] on fait quelque chose.
+#* {{exemple | lang=fr | Sur le '''point''' de mourir, il déclara…}}
+# [[action|Action]] de [[poindre]].
+#* {{exemple | lang=fr
+ | Dès le '''point''' du jour il interrogea tous ceux qu’il rencontrait dans le château.
+ | source={{w|Voltaire}}, ''{{w|Zadig|Zadig ou la Destinée}}'', XIV. ''Le brigand'', 1748}}
+# [[point de pourcentage|Point de pourcentage]]. — {{usage}} Il est alors utilisé pour distinguer les cas où la valeur en pourcentage est augmentée d’un certain pourcentage d’elle-même des cas où elle est augmentée d’un certain pourcentage de la valeur totale.
+#* {{exemple | lang=fr
+ | L’idée de déployer tous les fastes de la République et d’afficher une solennité churchillienne pour annoncer une augmentation de 1,6 '''point''' de la TVA ne peut venir que de cerveaux hallucinés.
+ | source={{w|Jacques Julliard}}, ''Impression, soleil couchant'', dans {{w|Marianne (magazine)|''Marianne''}}, {{n°|772}} du 4 février 2012, page 3}}
+# Signe de [[ponctuation]] indiquant la fin d’une phrase.
+# Signe diacritique placé au dessus de certaines lettres.
+# {{lexique|construction|électrotechnique|fr}} Site d’acquisition de donnée, dans une [[gestion technique centralisée]].
+#* ''Les '''points''' installés servent en priorité aux fonctionnements des systèmes techniques. Les capteurs (TM, TCI) et détecteurs (TS, TA) permettent d’automatiser, réguler, assurer la sécurité. Ces '''points''' situés dans les locaux techniques ou disséminés dans le bâtiment peuvent être reliés au système GTB pour échanger, traiter, stocker les informations ''[…] {{source|Programme d’accompagnement des professionnels « Règles de l’Art Grenelle Environnement 2012 », ''Compteurs et Capteurs. Bonnes pratiques pour choisir et installer les points de mesure'', juillet 2015, page 13}}
+# [[point barre|Point barre]].
+#* {{exemple | lang=fr
+ | La liberté est mère de toutes les productions humaines, dont la sécurité, l'inverse n'est pas vrai. '''Point'''.
+ | source={{ouvrage |prénom=Idriss |nom=Aberkane |titre=Libérez votre cerveau ! |sous-titre=Traité de neurosagesse pour changer l’école et la société |éditeur=Robert Laffont |lieu=Paris |année=2018 |année première édition=2016}}, page 44}}
+#* {{exemple | lang=fr
+ | On ne peut pas exploiter plus de bois qu’il en pousse, on ne peut pas exploiter tout le pétrole qu’il y a dans la terre, on ne peut pas pêcher tous les poissons, dit-elle. Ce n’est pas juste "est-ce qu’on arrête de le faire en 2012 ou en 2025 ?", c’est "on ne peut pas le faire". '''Point'''.
+ | source={{w|Sandrine Rousseau}} ''in'' Justine Guitton-Boussion et Anne Speltz, ''Sandrine Rousseau, alternative féministe à Yannick Jadot et à Éric Piolle'', {{w|Reporterre}}, 15 mars 2021|lien=https://reporterre.net/Sandrine-Rousseau-alternative-feministe-a-Yannick-Jadot-et-a-Eric-Piolle}}
+# {{lexique|cartographie|fr}} Élément graphique minimal, correspondant pratiquement en cartographie, à une tache de forme compacte et de très faibles dimensions<ref>{{Import:CFC}}</ref>.
+# {{lexique|navigation|fr}} [[position|Position]] géographique d’un navire ou d’un aéronef déterminée par des observations optiques, radioélectroniques, etc.
+# Valeur d'un [[ticket]] détachable d'une carte de [[rationnement]], en usage en France pendant l’occupation allemande et peu après la fin de la guerre.
+#* {{exemple | lang=fr
+ | ''5 juin 1941'' – Je me suis acheté une chemise de nuit exquise. Huit '''points''' y passèrent. On a l’impression de payer deux fois.
+ | source={{w|Benoîte Groult|Benoîte}} et {{w|Flora Groult|Flora}} Groult, ''Journal à quatre mains'', Denoël, 1962, page 163}}
+# Élément de [[calcul]] de la [[retraite]].
+#* {{exemple | lang=fr | La retraite à '''points''', la retraite par '''points'''.}}
+# Unité de mesure [[arbitraire]] utilisée pour les [[châssis]] entoilés destinés aux peintres. Voir aussi : {{WP|Châssis_(peinture)#Formats|Point}}
+
+==== {{S|faux-amis}} ====
+* {{F|fr|en}} : {{lien|point|en}} ([[but]], [[argument]], [[utilité]], [[propos]]).
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|musique|chaussure|mathématiques|géométrie|dé|ontologie|navigation (technique)|padel|pétanque|diacritique|tennis|braille|Formule 1}}
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[à ce point]]
+* [[à point]]
+* [[à point nommé]]
+* [[allumage par point chaud]]
+* [[appointement]]
+* [[appointer]]
+* [[arrière-point]]
+* [[au point que]]
+* [[au dernier point]]
+* [[cicindèle à six points]]
+* [[coccinelle à deux points]]
+* [[coccinelle à quatorze points]], [[coccinelle à quatorze points blancs]]
+* [[coccinelle à sept points]]
+* [[contrepoint]]
+* [[contre-point]]
+* [[de point en point]]
+* [[désappointer]]
+* [[en tout point]]
+* [[faire le point]]
+* [[faire un point]]
+* [[frère trois points]], [[frère trois-points]]
+* [[gros point]]
+* [[jusqu’à un certain point]]
+* [[petit point]]
+* [[mal en point]]
+* [[méliphage à points]]
+* [[mettre au point]]
+* [[mettre les points sur les i]]
+* [[mettre les points sur les i et les barres aux t]]
+* [[mettre les points sur les i et les barres sur les t]]
+* [[mise au point]]
+* [[pardalote à point jaune]]
+* {{lien|petit point rouge|fr}}
+* [[poinçon]]
+* [[poinçonner]]
+* [[point à l’aiguille]]
+* [[point à la reine]]
+* [[point-arrière]]
+* [[point aveugle]]
+* [[point bleu pâle]]
+* [[point chaud]]
+* [[point commun]]
+* [[point compté]]
+* [[point coupé]]
+* [[point critique]]
+* [[point d’accumulation]]
+* [[point d’admiration]]
+* [[point d’Alençon]]
+* [[point d’ancrage]]
+* [[point d’Angleterre]]
+* [[point d’appui]]
+* [[point d’Argentan]]
+* [[point d’arrêt]] 
+* [[point d’équilibre]]
+* [[point d’Espagne]]
+* [[point d’honneur]]
+* [[point d’incidence]]
+* [[point d’intérêt]]
+* [[point d’invincibilité]]
+* [[point d’interrogation]]
+* [[point d’ironie]]
+* [[point d’orgue]]
+* [[point de bascule]]
+* [[point de base]]
+* [[point de Bevan]]
+* [[point de braquage]]
+* [[point de Bruxelles]]
+* [[point de canevas]]
+* [[point de chainette]] {{ortho1990}}
+* [[point de chaînette]]
+* [[point de cheminement]]
+* [[point de chute]]
+* [[point de code]]
+* [[point de comparaison]]
+* [[point de compression]]
+* [[point de concentration]]
+* [[point de concours]]
+* [[point de conduite]]
+* [[point de côté]]
+* [[point de coupure]]
+* [[point de croix]]
+* [[point de deal]]
+* [[point de défaillance unique]]
+* [[point de dispersion]]
+* [[point de félicité]]
+* [[point de feston]]
+* [[point de flétrissement permanent]]
+* [[point de Flandre]]
+* [[point de France]]
+* [[point de Gênes]]
+* [[point de Gergonne]]
+* [[point de Hongrie]]
+* [[point de marque]]
+* [[point de montage]]
+* [[point de non retour]]
+* [[point de non-retour]]
+* [[point de partage]]
+* [[point de presse]]
+* [[point de prolongation]] {{info lex|musique}}
+* [[point de réflexion]]
+* [[point de réfraction]]
+* [[point de sellier]]
+* [[point de sonde]]
+* [[point de sortie]]
+* [[point de suture]]
+* [[point de trame]]
+* [[point de Venise]]
+* [[point de vente]]
+* [[point de vue]]
+* [[point devant]]
+* [[point diplomatique]]
+* [[point du jour]]
+* [[point du mari]]
+* [[point en chef]]
+* [[point faible]]
+* [[point G]]
+* [[point-image]]
+* [[point mort]]
+* [[point mousse]]
+* [[point noir]]
+* [[point-objet]]
+* [[point presse]]
+* [[point radieux]]
+* [[point relais]]
+* [[point remarquable]]
+* [[point royal]]
+* [[point royal de France]]
+* [[point sellier]]
+* [[point sous satellite]]
+* [[point zéro]]
+* [[point zigzag]]
+* [[pointe]]
+* [[pointer]]
+* [[pointeur]]
+* [[pointeuse]]
+* [[pointillage]]
+* [[pointiller]]
+* [[pointillisme]]
+* [[pointilliste]]
+* [[points conducteurs]]
+* [[pointu]]
+* [[ponctiforme]]
+* [[ponctuel]]
+* [[relier les points]]
+* [[rond-point]]
+* [[salamandre à points bleus]]
+* [[serre-point]]
+* [[serrure trois points]]
+* [[sœur trois points]], [[sœur trois-points]]
+* [[sur le point de]]
+* [[tableau de points]]
+* [[tableau des points]]
+* [[tire-point]]
+* [[tire-pointe]]
+* [[trois points]]
+{{)}}
+
+{{(|''(Géométrie)'' Plus petit domaine de l'espace}}
+* [[point blanc]]
+* [[point de fuite]]
+* [[point de Laplace]]
+* [[point de Lemoine]]
+* [[point de Nagel]]
+* [[point de polygonation]]
+* [[point de rebroussement]]
+* [[point de tangence]]
+* [[point d’inflexion]]
+* [[point fixe]]
+* [[point focal]]
+* [[point stationnaire]]
+* [[tiers-point]]
+{{)}}
+
+{{(|''(Physique, chimie)'' Condition de survenue d’un événement}}
+* [[point d’allumage spontané]]
+* [[point d’auto-ignition]]
+* [[point d’auto-inflammation]]
+* [[point de condensation]]
+* [[point de congélation]]
+* [[point de Curie]]
+* [[point de fusion]]
+* [[point de goutte]]
+* [[point de rosée]]
+* [[point de rupture]]
+* [[point de sublimation]]
+* [[point d’ébullition]]
+* [[point d’éclair]]
+* [[point d’équilibre]]
+* [[point d’eutexie]]
+* [[point d’inflammabilité]]
+* [[point d’inflammation]]
+* [[point isoélectrique]]
+* [[point triple]]
+{{)}}
+
+{{(|''(Géographie, astronomie)'' Endroit fixe et déterminé}}
+* [[point astronomique]]
+* [[point cardinal]]
+* [[point central]]
+* [[point culminant]]
+* [[point d’accès]]
+* [[point d’eau]]
+* [[point de corde]]
+* [[point de départ]]
+* [[point de Lagrange]]
+* [[point de localisation]]
+* [[point de mire]]
+* [[point de nivellement]]
+* [[point d’entrée]]
+* [[point de passage]]
+* [[point de ralliement]]
+* [[point de repère]]
+* [[point de triangulation]]
+* [[point de trilatération]]
+* [[point équinoxial]]
+* [[point géodésique]]
+* [[point K]]
+* [[point Nemo]]
+* [[point oméga]]
+* [[point solsticial]]
+* [[point topographique]]
+* [[point vernal]]
+* [[point zéro]]
+{{)}}
+
+{{(|''(Jeux)'' Unité de score}}
+* [[avoir le point]]
+* [[compter les points]]
+* [[rendre des points]]
+{{)}}
+
+{{(|''(Jeux, économie)'' Unité arbitraire}}
+* [[bon point]]
+* [[mauvais point]]
+* [[point de croissance]]
+* [[point de pourcentage]]
+* [[point de retraite]]
+* [[point de vie]]
+* [[point d’expérience]]
+* [[point d’indice]]
+* [[point Godwin]]
+* [[retraite à points]]
+* [[retraite par points]]
+{{)}}
+
+{{(|''(Typographie)'' Petite marque ronde (ponctuation)}}
+* [[deux-points]]
+* [[point à la ligne]]
+* [[point barre]]
+* [[point d’exclamation]]
+* [[point d’interrogation]]
+* [[point en haut]]
+* [[point exclarrogatif]]
+* [[point final]]
+* [[point haut]]
+* [[point médian]]
+* [[point parfait]]
+* [[point souscrit]]
+* [[point suscrit]]
+* [[point-virgule]]
+* [[point-voyelle]]
+* [[ponctuation]]
+* [[ponctuer]]
+{{)}}
+
+{{(|''(Typographie, métrologie)'' Unité utilisée pour exprimer le corps (taille des caractères)}}
+* [[point DIDOT]], [[point Didot]]
+* [[point DTP]]
+* [[point Fournier]]
+* [[point IN]]
+* [[point par pouce]]
+* [[point pica]]
+* [[point Truchet]]
+* [[point typographique]]
+* [[points de suspension]]
+{{)}}
+
+==== {{S|apparentés}} ====
+* [[poindre]]
+* [[ponctuaire]]
+* [[ponctualité]]
+* [[ponctuation]]
+* [[ponctuel]]
+* [[ponctuer]]
+* [[punctum]]
+
+==== {{S|phrases}} ====
+* [[tout vient à point à qui sait attendre]]
+* [[un point c’est tout]]
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|automobile|typographie}}
+
+==== {{S|hyponymes}} ====
+{{(|Couture}}
+* [[arrière-point]]
+* [[point-arrière]]
+* [[point de canevas]]
+* [[point de croix]]
+* [[point de marque]]
+* [[point de feston]]
+* [[point de chaînette]]
+* [[point de Hongrie]]
+* [[gros point]], sorte de '''point''' de tapisserie où l’aiguille prend deux fils du canevas.
+* [[petit point]], celui où elle n’en prend qu’un fil du canevas.
+* {{info lex|médecine}} [[point de suture]], point de couture fait pour tenir réunis les bords d’une plaie.
+{{)}}
+{{(|Dentelle|2}}
+* [[point à l’aiguille]]
+* [[point de gênes]]
+* [[point de Venise]]
+* [[point d’Espagne]]
+* [[point d’Alençon]]
+* [[point d’Argentan]]
+* [[point coupé]]
+* [[point à la reine]]
+{{)}}
+{{(|Endroit fixe, moment donné|6}}
+* {{info lex|anatomie}} [[point aveugle]]
+* [[point cardinal]]
+* [[point culminant]]
+* [[point de cheminement]]
+* [[point d’eutexie]]
+* [[point d’orgue]]
+* [[point de non retour]]
+* [[point de presse]]
+* {{info lex|optique}} [[point de concours]], où les rayons convergents se rencontrent.
+* {{info lex|optique}} [[point d’incidence]], où tombe un rayon sur la surface d’un miroir ou d’un autre corps.
+* {{info lex|optique}} [[point de dispersion]], où les rayons commencent à être divergents.
+* {{info lex|optique}} [[point de réfraction]], où un rayon se rompt sur la surface d’un verre ou sur toute autre surface réfringente.
+* {{info lex|optique}} [[point de réflexion]], d’où un rayon est réfléchi par la surface d’un miroir ou de tout autre corps.
+* {{info lex|optique}} [[point radieux]], qui renvoie les rayons, d’où partent les rayons.
+* [[point de mire]], endroit où l’on veut que le coup porte.
+* {{info lex|géographie}} [[point de partage]], entre deux vallées, ou les eaux coulent indifféremment dans l’une ou dans l’autre ; et, lorsqu’il s’agit des branches d’un canal, le '''point''' où l’on place le réservoir supérieur qui doit les alimenter.
+* {{info lex|géographie}} [[point Nemo]]
+* {{info lex|mécanique}} [[point d’appui]], sur lequel une partie d’une machine s’appuie en exécutant son mouvement.
+* [[point kilométrique]]
+* [[point médian]]
+* [[point stationnaire]]
+* [[point zéro]]
+{{)}}
+
+==== {{S|traductions}} ====
+{{trad-début|{{info lex|couture}} Action de piquer dans un tissu avec une aiguille enfilée|1}}
+* {{T|de}} : {{trad+|de|Stich}}
+* {{T|en}} : {{trad+|en|stitch}}
+* {{T|ca}} : {{trad+|ca|punt|m}}
+* {{T|da}} : {{trad-|da|sting}}
+* {{T|es}} : {{trad+|es|puntada}}
+* {{T|fi}} : {{trad+|fi|pisto}}
+* {{T|it}} : {{trad+|it|punto}}
+* {{T|nl}} : {{trad+|nl|steek}}
+* {{T|oc}} : {{trad+|oc|ponch}}
+* {{T|pt}} : {{trad+|pt|ponto}}
+* {{T|ru}} : {{trad+|ru|точка|tr=totchka}}
+* {{T|sv}} : {{trad+|sv|styng}}
+* {{T|wa}} : {{trad+|wa|pont|m}}
+{{trad-fin}}
+
+{{trad-début|Sorte de dentelle|2}}
+* {{T|de}} : {{trad+|de|Spitze}}
+* {{T|en}} : {{trad+|en|lace}}
+* {{T|ca}} : {{trad+|ca|punt|m}}
+* {{T|da}} : {{trad+|da|blonde}}
+* {{T|es}} : {{trad+|es|encaje}}
+* {{T|it}} : {{trad+|it|pizzo}}
+* {{T|nl}} : {{trad+|nl|kant}}
+* {{T|oc}} : {{trad+|oc|ponch}}
+* {{T|pt}} : {{trad+|pt|renda}}
+* {{T|sv}} : {{trad+|sv|spets}}
+{{trad-fin}}
+
+{{trad-début|Douleur piquante|5}}
+* {{T|en}} : {{trad+|en|stitch}}
+* {{T|da}} : {{trad-|da|stikkende smerte}}, {{trad-|da|sidestik}} ''point de côté''
+* {{T|fi}} : {{trad+|fi|pisto}}
+* {{T|oc}} : {{trad+|oc|ponch}}
+* {{T|sv}} : {{trad-|sv|stickande smärta}}, {{trad+|sv|håll}} ''point de côté''
+* {{T|wa}} : {{trad-|wa|lançmint|m}}
+{{trad-fin}}
+
+{{trad-début|{{info lex|géométrie}} La plus petite portion d’étendue qu’il soit possible|6}}
+* {{T|de}} : {{trad+|de|Punkt}}
+* {{T|en}} : {{trad+|en|point}}, {{trad+|en|dot}}
+* {{T|zh}} : {{trad+|zh|点|tradi=點|tr=diǎn}}
+* {{T|da}} : {{trad+|da|punkt}}
+* {{T|es}} : {{trad+|es|punto}}
+* {{T|eo}} : {{trad-|eo|punkto}}
+* {{T|hu}} : {{trad+|hu|pont}}
+* {{T|it}} : {{trad+|it|punto}}
+* {{T|ja}} : {{trad+|ja|点|tr=ten}}
+* {{T|avk}} : {{trad|avk|u}}
+* {{T|lv}} : {{trad+|lv|punkts|m}}
+* {{T|jbo}} : {{trad+|jbo|mokca}}
+* {{T|nl}} : {{trad+|nl|punt}}
+* {{T|oc}} : {{trad+|oc|ponch}}
+* {{T|pt}} : {{trad+|pt|ponto}}
+* {{T|ro}} : {{trad+|ro|punct|n}}
+* {{T|se}} : {{trad|se|čuokkisi}}
+* {{T|solrésol}} : {{trad|solrésol|l'asila}}
+* {{T|sv}} : {{trad+|sv|punkt}}
+* {{T|cs}} : {{trad+|cs|bod|m}}
+* {{T|wa}} : {{trad+|wa|pont|m}}
+{{trad-fin}}
+
+{{trad-début|Endroit fixe et déterminé|7}}
+* {{T|de}} : {{trad+|de|Punkt}}
+* {{T|en}} : {{trad+|en|point}}
+* {{T|zh}} : {{trad+|zh|点|tradi=點|tr=diǎn}}
+* {{T|da}} : {{trad+|da|punkt}}
+* {{T|es}} : {{trad+|es|punto}}
+* {{T|hu}} : {{trad+|hu|pont}}
+* {{T|it}} : {{trad+|it|punto}}
+* {{T|ja}} : {{trad+|ja|点|tr=ten}}
+* {{T|avk}} : {{trad|avk|uta}}
+* {{T|nl}} : {{trad+|nl|punt}}
+* {{T|oc}} : {{trad+|oc|ponch}}
+* {{T|pt}} : {{trad+|pt|ponto}}
+* {{T|ro}} : {{trad+|ro|punct|n}}
+* {{T|solrésol}} : {{trad|solrésol|l'asido}}
+* {{T|sv}} : {{trad+|sv|punkt}}
+* {{T|wa}} : {{trad+|wa|pont|m}} 
+{{trad-fin}}
+
+{{trad-début|Petite marque ronde que l’on emploie à différents usages dans l’écriture.|10}}
+* {{T|de}} : {{trad+|de|Punkt}}
+* {{T|en}} : {{trad+|en|period}}, {{trad+|en|full stop}} ''(fin de phrase)'' ; {{trad+|en|point}} ''(numéro : e.g., 3.1428)'' ; {{trad+|en|dot}} ''(A colon is made up of two dots.)'' ; {{trad+|en|tittle}} ''(des lettres `i` et `j`)''
+* {{T|az}} : {{trad+|az|nöqtə}}
+* {{T|ba}} : {{trad|ba|нөктә|R=nöktä}}
+* {{T|zh}} : {{trad+|zh|句号|tr=jùhào|tradi=句號}}, {{trad+|zh|句点|tr=jùdiǎn|tradi=句點}}
+* {{T|da}} : {{trad+|da|punkt}}
+* {{T|es}} : {{trad+|es|punto}}
+* {{T|gag}} : {{trad|gag|nokta}}
+* {{T|hu}} : {{trad+|hu|pont}}
+* {{T|it}} : {{trad+|it|punto}}
+* {{T|ja}} : {{trad+|ja|ピリオド|tr=piriodo}}, {{trad+|ja|点|tr=ten}}
+* {{T|kk}} : {{trad-|kk|нүкте|tr=nükte}}
+* {{T|ky}} : {{trad+|ky|чекит|tr=çekit}}
+* {{T|avk}} : {{trad|avk|blayaku}}
+* {{T|kum}} : {{trad|kum|бюртюк}}
+* {{T|nl}} : {{trad+|nl|punt}}, {{trad+|nl|stip}}
+* {{T|oc}} : {{trad+|oc|ponch}}
+* {{T|pl}} : {{trad+|pl|kropka|f}}
+* {{T|pt}} : {{trad+|pt|ponto}}
+* {{T|ro}} : {{trad+|ro|punct|n}}
+* {{T|se}} : {{trad|se|čuokkis}}
+* {{T|sk}} : {{trad+|sk|bodka|f}}
+* {{T|solrésol}} : {{trad|solrésol|l'asila}}
+* {{T|sv}} : {{trad+|sv|punkt}}, {{trad+|sv|prick}}
+* {{T|crh}} : {{trad|crh|noqta}}
+* {{T|tt}} : {{trad+|tt|нокта|R=nokta}}
+* {{T|cs}} : {{trad+|cs|bod|m}}, {{trad+|cs|tečka|f}}
+* {{T|cv}} : {{trad|cv|пăнчă}}
+* {{T|tr}} : {{trad+|tr|nokta}}
+* {{T|tk}} : {{trad-|tk|nokat}}
+* {{T|wa}} : {{trad+|wa|pont|m}}
+{{trad-fin}}
+
+{{trad-début|{{info lex|musique}} Signe que l’on met après une note|11}}
+* {{T|de}} : {{trad+|de|Punkt}}
+* {{T|en}} : {{trad+|en|dot}}
+* {{T|da}} : {{trad+|da|punkt}}
+* {{T|es}} : {{trad+|es|puntillo}}
+* {{T|eo}} : {{trad-|eo|punkto}}
+* {{T|it}} : {{trad+|it|punto}}
+* {{T|nl}} : {{trad+|nl|punt}}
+* {{T|oc}} : {{trad+|oc|ponch}}
+* {{T|pt}} : {{trad+|pt|ponto}}
+* {{T|ro}} : {{trad+|ro|punct|n}}
+* {{T|solrésol}} : {{trad|solrésol|l'asila}}
+* {{T|sv}} : {{trad+|sv|punkt}}
+{{trad-fin}}
+
+{{trad-début|{{info lex|sculpture}} Marques que l’on fait sur toutes les parties les plus saillantes d’une statue que l’on veut copier|12}}
+* {{T|oc}} : {{trad+|oc|ponch}}
+* {{T|sv}} : {{trad+|sv|punkt}}
+{{trad-fin}}
+
+{{trad-début|{{info lex|finance}} {{info lex|jeux}} Unité arbitraire définie selon les règles de chaque domaine.|13}}
+* {{T|de}} : {{trad+|de|Punkt}}
+* {{T|en}} : {{trad+|en|point}}
+* {{T|da}} : {{trad+|da|point}}
+* {{T|es}} : {{trad+|es|punto}}, {{trad+|es|tanto|m}}
+* {{T|it}} : {{trad+|it|punto}}
+* {{T|ja}} : {{trad+|ja|点|tr=ten}}, {{trad+|ja|ポイント|tr=pointo}}
+* {{T|kk}} : {{trad-|kk|ұпай|tr=upay}}
+* {{T|avk}} : {{trad|avk|uuk}}
+* {{T|nl}} : {{trad+|nl|punt}}
+* {{T|oc}} : {{trad+|oc|ponch}}
+* {{T|pt}} : {{trad+|pt|ponto}}
+* {{T|sv}} : {{trad+|sv|poäng}}
+* {{T|cs}} : {{trad+|cs|bod|m}}
+* {{T|uk}} : {{trad-|uk|вічко|n}}
+* {{T|wa}} : {{trad+|wa|pont|m}}
+{{trad-fin}}
+
+{{trad-début|{{info lex|jeux}} Nombre qu’on attribue à chaque joueur, et qui varie selon les jeux et leurs règles ; [[score]]|15}}
+* {{T|en}} : {{trad+|en|score}}
+* {{T|zh}} : {{trad+|zh|分数|tr=fēnshù|tradi=分數}}
+* {{T|ja}} : {{trad+|ja|点数|tr=tensū}}, {{trad+|ja|点|tr=ten}}, {{trad+|ja|スコア|tr=sukoa}}
+* {{T|avk}} : {{trad|avk|kiretca}}, {{trad|avk|uuk}}
+* {{T|oc}} : {{trad+|oc|ponch}}
+* {{T|ru}} : {{trad+|ru|балл|tr=ball}}
+{{trad-fin}}
+
+{{trad-début|{{info lex|éducation}} Marques, notation qui servent à évaluer les fautes qu’ils font dans leurs devoirs|16}}
+* {{T|en}} : {{trad+|en|grade}} {{US|nocat=1}}, {{trad+|en|marks}} {{au pluriel|nocat=1}} {{UK|nocat=1}}
+* {{T|zh}} : {{trad+|zh|分数|tr=fēnshù|tradi=分數}}
+* {{T|oc}} : {{trad+|oc|ponch}}
+* {{T|ru}} : {{trad+|ru|балл|tr=ball}}
+{{trad-fin}}
+
+{{trad-début|{{info lex|typographie}} Mesure qui vaut environ quatre dixièmes de millimètre.|18}}
+* {{T|de}} : {{trad+|de|Punkt}}
+* {{T|en}} : {{trad+|en|point}}
+* {{T|da}} : {{trad+|da|punkt}}
+* {{T|es}} : {{trad+|es|punto}}
+* {{T|eo}} : {{trad-|eo|punkto}}
+* {{T|it}} : {{trad+|it|punto}}
+* {{T|ja}} : {{trad+|ja|ポイント|tr=pointo}}
+* {{T|nl}} : {{trad+|nl|punt}}, {{trad+|nl|stip}}
+* {{T|oc}} : {{trad+|oc|ponch}}
+* {{T|pt}} : {{trad+|pt|ponto}}
+* {{T|sv}} : {{trad+|sv|punkt}}
+{{trad-fin}}
+
+{{trad-début|{{figuré|nocat=1}} Parties qui forment la division de certains discours, de certains ouvrages|19}}
+* {{T|en}} : {{trad+|en|point}}
+* {{T|oc}} : {{trad+|oc|ponch}}
+* {{T|se}} : {{trad|se|čuokkisi}}
+* {{T|sv}} : {{trad+|sv|punkt}}
+* {{T|wa}} : {{trad+|wa|pont|m}}
+{{trad-fin}}
+
+{{trad-début|Question, difficulté particulière en quelque genre de connaissance que ce soit|21}}
+* {{T|en}} : {{trad+|en|point}}
+* {{T|da}} : {{trad+|da|punkt}}
+* {{T|avk}} : {{trad|avk|uum}}
+* {{T|oc}} : {{trad+|oc|ponch}}
+{{trad-fin}}
+
+{{trad-début|Ce qu’il y a d’important, de principal dans une affaire, dans une question, dans une difficulté|22}}
+* {{T|en}} : {{trad+|en|point}}
+* {{T|da}} : {{trad-|da|hovedsag}}
+* {{T|avk}} : {{trad|avk|uuy}}
+* {{T|oc}} : {{trad+|oc|ponch}}
+{{trad-fin}}
+
+{{trad-début|État ; situation|23}}
+* {{T|da}} : {{trad+|da|tilstand}}
+* {{T|oc}} : {{trad+|oc|ponch}}
+{{trad-fin}}
+
+{{trad-début|Degré, période|24}}
+* {{T|de}} : {{trad+|de|Punkt}}
+* {{T|en}} : {{trad+|en|point}}
+* {{T|da}} : {{trad+|da|punkt}}, {{trad-|da|på kanten}} (de maturité)
+* {{T|oc}} : {{trad+|oc|ponch}}
+* {{T|ru}} : {{trad+|ru|градус|tr=gradous}}
+{{trad-fin}}
+
+{{trad-début|Instant, moment, temps précis dans lequel on fait quelque chose|25}}
+* {{T|en}} : {{trad+|en|point}}
+* {{T|jbo}} : {{trad+|jbo|mokca}}
+* {{T|oc}} : {{trad+|oc|ponch}}
+{{trad-fin}}
+
+{{trad-début|Action de poindre|26}}
+* {{T|oc}} : {{trad+|oc|ponch}}
+{{trad-fin}}
+
+{{trad-début|Point de pourcentage|27}}
+* {{T|en}} : {{trad+|en|point}}
+* {{T|da}} : {{trad-|da|procentpunkt}}
+* {{T|oc}} : {{trad+|oc|ponch}}
+{{trad-fin}}
+
+{{trad-début|Signe de ponctuation indiquant la fin d’une phrase|28}}
+* {{T|de}} : {{trad+|de|Punkt}}, {{trad+|de|Schlusspunkt}}
+* {{T|en}} : {{trad+|en|period}} {{US|nocat=1}}, {{trad+|en|full stop}} {{UK|nocat=1}}, {{trad+|en|dot}}
+* {{T|br}} : {{trad+|br|pik|m}}
+* {{T|ko}} : {{trad+|ko|마침표|tr=machimpyo}}
+* {{T|ht}} : {{trad|ht|pwen}}
+* {{T|da}} : {{trad+|da|punkt}}
+* {{T|es}} : {{trad+|es|punto}}
+* {{T|eo}} : {{trad-|eo|punkto}}
+* {{T|hu}} : {{trad+|hu|pont}}
+* {{T|it}} : {{trad+|it|punto}}
+* {{T|avk}} : {{trad|avk|blayaku}}
+* {{T|nl}} : {{trad+|nl|punt}}, {{trad+|nl|stip}}
+* {{T|oc}} : {{trad+|oc|ponch}}
+* {{T|pl}} : {{trad+|pl|kropka|f}}
+* {{T|pt}} : {{trad+|pt|ponto}}
+* {{T|sk}} : {{trad+|sk|bodka}}
+* {{T|sv}} : {{trad+|sv|punkt}}
+* {{T|cs}} : {{trad+|cs|tečka}}
+* {{T|wa}} : {{trad+|wa|pont|m}}
+{{trad-fin}}
+
+{{trad-début|Signe diacritique placé au dessus de certaines lettres|29}}
+* {{T|de}} : {{trad+|de|Punkt}}
+* {{T|en}} : {{trad+|en|dot}}
+* {{T|bm}} : {{trad-|bm|tomi}}
+* {{T|br}} : {{trad+|br|pik|m}}
+* {{T|da}} : {{trad+|da|punkt}}
+* {{T|es}} : {{trad+|es|punto}}
+* {{T|hu}} : {{trad+|hu|pont}}
+* {{T|it}} : {{trad+|it|punto}}
+* {{T|avk}} : {{trad|avk|u}}
+* {{T|nl}} : {{trad+|nl|punt}}, {{trad+|nl|stip}}
+* {{T|oc}} : {{trad+|oc|ponch}}
+* {{T|pt}} : {{trad+|pt|ponto}}
+* {{T|sv}} : {{trad+|sv|punkt}}
+* {{T|wa}} : {{trad+|wa|pont|m}}
+{{trad-fin}}
+
+===== {{S|traductions à trier}} =====
+{{trad-début}}
+* {{T|af|trier}} : {{trad+|af|punt}}
+* {{T|br|trier}} : {{trad+|br|poent}}
+* {{T|ca|trier}} : {{trad+|ca|punt}}, {{trad+|ca|punta}}, {{trad+|ca|randa}}, {{trad+|ca|punt}}
+* {{T|es|trier}} : {{trad+|es|tanto}}
+* {{T|eo|trier}} : {{trad-|eo|punkto}}, {{trad-|eo|poento}}
+* {{T|fo|trier}} : {{trad-|fo|stig}}
+* {{T|fi|trier}} : {{trad+|fi|piste}}
+* {{T|hu|trier}} : {{trad+|hu|pont}}
+* {{T|io|trier}} : {{trad+|io|punto}}
+* {{T|lv|trier}} : {{trad+|lv|punkts|m}}
+* {{T|lt|trier}} : {{trad+|lt|taškas}}
+* {{T|no|trier}} : {{trad+|no|punkt}}
+* {{T|pap|trier}} : {{trad|pap|punto}}
+* {{T|pl|trier}} : {{trad+|pl|punkt}}, {{trad+|pl|kropka}}
+{{trad-fin}}
+
+=== {{S|adverbe|fr}} ===
+{{fr-inv|pwɛ̃}}
+'''point''' {{pron|pwɛ̃|fr}} {{invariable|fr}} (adverbe de négation)
+# {{littéraire|fr}} ''ou'' {{région|lang=fr}} [[pas|Pas]]. — {{note}} Adverbe de négation qui s’utilise avec ''{{lien|ne|fr|part}}'', plus rarement avec ''[[non]]''.
+#* {{exemple | lang=fr
+ | La veuve de Henri II était vêtue de ce deuil qu’elle n’avait '''point''' quitté depuis la mort de son mari.
+ | source={{Citation/Alexandre Dumas/La Reine Margot/1886|I|VI}}}}
+#* {{exemple | lang=fr | '''Point''' d'autre table que le sol; ils étendaient la nappe sur le sable. On allait manger assis par terre, car il s'agissait d'un repas rustique ; […]. |source= {{w|Paul Perret}}, '' Ce que coûte l'amour'', Éditions E. Dentu, 1881, p. 149}}
+#* {{exemple | lang=fr
+ | L’amour, par l’enthousiasme qu’il engendre, peut produire le sublime sans lequel il n’y aurait '''point''' de morale efficace.
+ | source={{w|Georges {{pc|Sorel}}}}, ''Réflexions sur la violence'', chapitre VII, ''La morale des producteurs'', 1908, page 342}}
+#* {{exemple | lang=fr
+ | Il n’y avait '''point''' de nationalités, quoique les nuances de la peau différassent dans les diverses parties de la planète.
+ | source={{w|Benjamin De Casseres}}, ''Arcvad le terrible'', traduit par {{w|Émile Armand}}, dans ''Les Réfractaires'', {{n°|1}}, janvier 1914}}
+#* {{exemple | lang=fr
+ | Il répéta sa question. Ils s’obstinaient à ne '''point''' faire la moindre attention à lui.
+ | source={{w|H.G. Wells}}, ''{{w|La Guerre dans les Airs}}'', 1908, traduit par Henry-D. Davray et B. Kozakiewicz, page 352, Mercure de France, 1921}}
+#* {{exemple | lang=fr
+ | Il se conformait de la sorte à une vieille coutume gauloise qui voulait qu'on ne portât '''point''' la main sur les choses offertes aux dieux.
+ | source=Ernest Bosc, L. Bonnemère, ''Histoire des Gaulois sous Vercingétorix'', Librairie de Firmin-Didot, Paris, 1882}}
+
+==== {{S|phrases}} ====
+* [[à bon vin point d’enseigne]]
+* [[hors de l'Église, point de salut]]
+* [[point trop n’en faut]]
+* [[ventre affamé n’a point d’oreilles]]
+
+==== {{S|traductions}} ====
+{{cf|pas|lang=fr-adv}}
+
+=== {{S|verbe|fr|flexion}} ===
+{{fr-verbe-flexion|poindre|grp=3|pp=oui|ind.p.3s}}
+'''point''' {{pron|pwɛ̃|fr}}
+# ''Participe passé masculin singulier de'' [[poindre]].
+#* {{exemple|lang=fr|L’envie qui l’'''avait point''', tout à l’heure, de jouer des jambes, s’était dissipée.|source={{w|Richard Jorif}}, ''Le Burelain'', éditions François Bourin, 1989, page 23}}
+# ''Troisième personne du singulier du présent de'' [[poindre]].
+#* {{exemple | lang=fr
+ | Réveil. Le plomb qui, à trois heures du matin, a scellé ses paupières et ses membres, se dissout en nappes pesantes. Mais tout de suite une idée de délivrance '''point''' et agit dans son corps : je suis entré décidément dans la zone de mort.
+ | source=Pierre Drieu La Rochelle, ''{{ws|Le Feu follet (Drieu La Rochelle)|Le Feu follet (1931)}}''}}
+
+=== {{S|prononciation}} ===
+* {{pron|pwɛ̃|fr}}
+** {{écouter|Paris (France)|pwœ̃|lang=fr|audio=Fr-Paris--point.ogg}}
+** {{écouter|lang=fr|France (Paris)|ɛ̃ pwɛ̃|audio=Fr-point.ogg|titre=un point}}
+* Français méridional : {{pron|pwɛŋ|fr}}
+* Canada : {{pron|pwẽ|fr}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-Poslovitch-point.wav}}
+* {{écouter|lang=fr|France (Toulouse)||audio=LL-Q150 (fra)-Lepticed7-point.wav}}
+* {{écouter|lang=fr|France (Grenoble)||audio=LL-Q150 (fra)-Taousert-point.wav}}
+* {{écouter|Lyon (France)||lang=fr|audio=LL-Q150 (fra)-WikiLucas00-point.wav}}
+* {{écouter|canton du Valais (Suisse)||lang=fr|audio=LL-Q150 (fra)-DSwissK-point.wav}}
+* {{écouter|Vosges (France)||lang=fr|audio=LL-Q150 (fra)-LoquaxFR-point.wav}}
+* {{écouter|Montpouillan (France)||lang=fr|audio=LL-Q150 (fra)-Yug-point.wav}}
+* {{écouter|Somain (France)||lang=fr|audio=LL-Q150 (fra)-Jérémy-Günther-Heinz Jähnick-point.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-point.wav}}
+
+==== {{S|homophones|fr}} ====
+* [[poing]]
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|références}} ===
+==== {{S|sources}} ====
+{{Références}}
+
+==== {{S|bibliographie}} ====
+* {{R:FranceTerme}}
+* {{R:TLFi}}
+
+[[Catégorie:Négations en français]]
+[[Catégorie:Points de couture en français]]
+
+== {{langue|fro}} ==
+=== {{S|étymologie}} ===
+: {{refnec|Du {{étyl|la|fro|punctum|sens=point, petite marque}}.|lang=fro}} Dans le contexte de la négation, le mot '''''point''''' renforce l’idée de nullité ou de rien du tout, comme si l’on disait « pas même un '''point''' ».
+
+=== {{S|adverbe|fro}} ===
+'''point''' {{pron-recons||fro}}
+# [[point#fr|Point]], [[pas]] (adverbe de négation).
+#* {{exemple
+ | lang=fro
+ | N’i avoit ore '''point''' d’orguel
+ | Il n’y avait alors absolument aucun orgueil.
+ | source=''Vie de sainte Marie l’Égyptienne'', [[manuscrit|ms.]] 23112 de la {{w|BnF}}
+}}
+
+==== {{S|variantes}} ====
+* {{lien|poinct|fro}} ''(variante tardive)''
+
+==== {{S|dérivés autres langues}} ====
+* {{L|fr}} : {{lien|point|fr}}
+* {{L|normand}} : {{lien|pon|normand}}
+
+=== {{S|références}} ===
+* {{R:Godefroy}}
+
+== {{langue|en}} ==
+=== {{S|étymologie}} ===
+: De l’{{étyl|fro|en|mot=point}}.
+
+=== {{S|nom|en}} ===
+{{en-nom-rég|pɔɪnt|s=s}}
+'''point''' {{pron|pɔɪnt|en}}
+# [[point#fr|Point]].
+# [[pointe|Pointe]].
+# [[virgule|Virgule]] (d’un décimal). {{note}} En anglais, on utilise un point comme [[séparateur décimal]].
+# [[but|But]], [[intérêt]], [[utilité]], [[point#fr|point]].
+#* {{exemple | lang=en | What is the '''point''' of this conversation?}}
+# [[point de vue|Point de vue]], [[avis]], [[opinion]].
+#* {{exemple | lang=en | '''point''' of view, to make a '''point'''}}
+# {{lexique|jeux|en}} [[point#fr|Point]].
+#* {{exemple | lang=en | The winner is the one with the most '''points'''.}}
+
+==== {{S|dérivés}} ====
+{{(}}
+* {{info lex|physique}} {{lien|boiling point|en}} (''point d’ébullition'')
+* {{lien|checkpoint|en}}
+* {{lien|code point|en}}
+* {{lien|counterpoint|en}} ''(contrepoint)''
+* {{lien|critical point|en}}
+* [[decimal point]]
+* {{lien|endpoint|en}}
+* {{info lex|informatique}} {{lien|floating point|en}} (''virgule flottante'')
+* {{info lex|physique}} {{lien|freezing point|en}} (''point de congélation'')
+* {{lien|match point|en}}
+* {{info lex|physique}} {{lien|melting point|en}} (''point de fusion'')
+* {{lien|midpoint|en}} (''point médian'')
+* {{lien|on point|en}}
+* {{lien|point blank|en}}
+* {{lien|point of no return|en}} (''point de non-retour'')
+* {{lien|point of view|en}} (''point de vue'')
+* {{lien|pointed|en}}
+* {{lien|pointless|en}} ''(oiseux)''
+* {{lien|pointy|en}}
+* {{lien|standpoint|en}}
+* {{lien|starting point|en}}
+* {{lien|tipping point|en}} ''(point de bascule)''
+* {{lien|to the point|en}}
+* {{lien|viewpoint|en}} (''point de vue'')
+{{)}}
+
+=== {{S|verbe|en}} ===
+{{en-conj-rég|inf.pron=pɔɪnt|p3s.psuf=s|prét.pron=ˈpɔɪn.tɪd|ppr.pron=ˈpɔɪn.tɪŋ}}
+'''point''' {{pron|pɔɪnt|en}} {{i|en}} ou {{t|en}}
+# [[montrer|Montrer]], [[indiquer]], [[montrer]] du [[doigt]]. ''Construction'' : point '''to''' something / someone.
+#* {{exemple | lang=en
+ | The old gentleman '''pointed''', with some surprise, to his card.
+ | Le vieux monsieur, un peu surpris de cette question, '''montra''' sa carte du doigt.''
+ | source=Charles Dickens. Oliver Twist.}}
+# [[braquer|Braquer]].
+#* {{exemple | lang=en | The tourist '''pointed''' her camera at the cathedral and took the picture.}}
+# {{lexique|maçonnerie|en}} [[jointoyer|Jointoyer]].
+
+==== {{S|dérivés}} ====
+{{(}}
+* {{lien|point out|en}}
+* {{lien|pointer|en}}
+* {{lien|pointing|en}} (''jointoiement'')
+* {{lien|pointing device|en}}
+* {{lien|repoint|en}} (''rejointoyer'')
+* {{lien|repointing|en}} (''rejointoiement'')
+{{)}}
+
+=== {{S|prononciation}} ===
+* {{écouter|États-Unis (Californie)|pɔɪnt|lang=en|audio=En-us-point.ogg}}
+* {{écouter|lang=en|Suisse (Genève)|audio=LL-Q1860 (eng)-Nattes à chat-point.wav}}
+* {{écouter|lang=en|Royaume-Uni (Londres)|pɔɪnt|audio=LL-Q1860 (eng)-Back ache-point.wav}}
+* {{écouter|Sud de l'Angleterre (Royaume-Uni)||lang=en|audio=LL-Q1860 (eng)-Vealhurl-point.wav}}
+* {{écouter|Texas (États-Unis)||lang=en|audio=LL-Q1860 (eng)-Wodencafe-point.wav}}
+* {{écouter|Connecticut (États-Unis)||lang=en|audio=LL-Q1860 (eng)-Grendelkhan-point.wav}}
+
+=== {{S|voir aussi}} ===
+* [[:Catégorie:Signes de ponctuations en anglais]]
+* {{WP|Repointing|repointing (maçonnerie)|en}}
+* {{WP|Point|point (tous les sens)|en}}
+* {{WP|Jointoiement|jointoiement (maçonnerie)}}
+
+== {{langue|cs}} ==
+=== {{S|nom|cs|flexion}} ===
+'''point''' {{pron||cs}}
+# ''Génitif pluriel du nom'' [[pointa]].

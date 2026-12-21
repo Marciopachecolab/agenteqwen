@@ -1,0 +1,190 @@
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{date|lang=fr}} Du {{étyl|la|fr|mot=vicinus}}, par une forme dialectale {{recons|lang-mot-vedette=fr|vecinus}} qui donne aussi ''[[vecino]]'' en espagnol.
+
+=== {{S|adjectif|fr}} ===
+{{fr-accord-in|vwa.z}}
+'''voisin''' {{pron|vwa.zɛ̃|fr}}
+# Qui est [[proche]] ; qui est [[auprès]].
+#* {{exemple | lang=fr
+ | Dans cette partie de son cours, la Lanterne reçoit les eaux de nombreux ruisseaux ou « rus » provenant des vallons tourbeux '''voisins'''.
+ | source={{Citation/Gustave Malcuit/La Lanterne/1929|6}}}}
+#* {{exemple | lang=fr
+ | Lisbeth était allée à la Halle, et le dîner devait être un de ces dîners superfins que Mathurine cuisinait pour son évêque quand il traitait le prélat du diocèse '''voisin'''.
+ | source={{w|Honoré de Balzac}}, ''La Cousine Bette'', 1846}}
+# {{figuré|fr}} Qui [[approche]], qui est sur le point de.
+#* {{exemple | lang=fr | Il est '''voisin''' de sa ruine, de sa perte.}}
+#* {{exemple | lang=fr | Ce discours emphatique est '''voisin''' du galimatias.}}
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[circonvoisin]], [[circumvoisin]]
+* [[droit voisin]]
+* [[sommet voisin]]
+{{)}}
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|musique|distance}}
+
+==== {{S|traductions}} ====
+{{trad-début|Qui est proche de}}
+* {{T|de}} : {{trad+|de|benachbart}}
+* {{T|en}} : {{trad+|en|neighboring}} {{US|nocat=1}} ou {{trad+|en|neighbouring}} {{UK|nocat=1}}
+* {{T|ar}} : {{trad-|ar|قَرِيبٌ|m}}
+* {{T|br}} : {{trad+|br|amezek}}
+* {{T|ca}} : {{trad+|ca|veí}}
+* {{T|zh}} : {{trad+|zh|邻|tr=lín|tradi=鄰}}, {{trad+|zh|近|tr=jìn}}
+* {{T|es}} : {{trad+|es|vecino}}
+* {{T|eo}} : {{trad-|eo|najbara}}
+* {{T|fi}} : {{trad+|fi|läheinen}}
+* {{T|el}} : {{trad+|el|γειτονικός|R=yitonikós}}
+* {{T|grc}} : {{trad|grc|συγγείτων|tr=sungeítōn}}
+* {{T|he}} : {{trad+|he|שכן|tr=shakhen}}
+* {{T|hu}} : {{trad+|hu|szomszédos}}
+* {{T|avk}} : {{trad|avk|vegungaf}}
+* {{T|nl}} : {{trad+|nl|naburig}}
+* {{T|oc}} : {{trad+|oc|vesin}}
+* {{T|ff}} : {{trad|ff|hoɗdiiɗo}}
+* {{T|pcd}} : {{trad|pcd|voisin}}, {{trad|pcd|vijin}}
+* {{T|pl}} : {{trad+|pl|sąsiedni}}
+* {{T|pt}} : {{trad+|pt|vizinho}}
+* {{T|ru}} : {{trad+|ru|соседний|tr=sosedniï}}
+* {{T|se}} : {{trad|se|lagas}}, {{trad|se|lagaš}}
+* {{T|snk}} : {{trad|snk|taaxalenma}}
+* {{T|cs}} : {{trad+|cs|sousední}}
+* {{T|wa}} : {{trad+|wa|djondant|m}}, {{trad+|wa|vijhén|m}}
+{{trad-fin}}
+
+{{trad-début|(Figuré) Sur le point de}}
+* {{T|ca}} : {{trad+|ca|pròxim}}
+* {{T|es}} : {{trad+|es|cerca}}
+* {{T|avk}} : {{trad|avk|moniyaf}}
+{{trad-fin}}
+
+===== {{S|traductions à trier}} =====
+{{trad-début|À trier}}
+* {{T|bm}} : {{trad|bm|sigimɔgɔn}}
+* {{T|io}} : {{trad+|io|vicina}}
+* {{T|id}} : {{trad+|id|tetangga}}, {{trad+|id|berdekatan}}
+* {{T|fa}} : {{trad+|fa|همسایه}}
+* {{T|ff}} : {{trad|ff|houloune duo}}
+* {{T|ses}} : {{trad|ses|talamma}}
+* {{T|tg}} : {{trad-|tg|talamma}}
+{{trad-fin}}
+
+=== {{S|nom|fr|num=1}} ===
+{{fr-rég|vwa.zɛ̃}}
+'''voisin''' {{pron|vwa.zɛ̃|fr}} {{m}} {{équiv-pour|une femme|voisine|lang=fr}}
+# Personne qui est, qui [[demeurer|demeure]] auprès d’une autre.
+#* {{exemple | lang=fr
+ | Rentrée à la maison, ayant réussi à faire partager aux '''voisins''' son inquiétude, Mme Mirondeau les décida ''[…]'' à partir sans tarder à la recherche de son époux.
+ | source={{w|Louis Pergaud}}, « {{ws|La Disparition mystérieuse}} », dans ''{{w|Les Rustiques, nouvelles villageoises}}'', 1921}}
+#* {{exemple | lang=fr
+ | Déjà, autour du cadavre, les '''voisins''' s’affairaient pour sa dernière toilette. À terre, une bassine d’eau rougie, ses vêtements maculés.
+ | source={{Citation/Jean Rogissart/Hurtebise aux griottes/1954|19}}}}
+#* {{exemple | lang=fr
+ | Fabien Le Coïdic, éleveur bio de vaches bretonnes pie noir, tente de s’installer à Adainville, dans les Yvelines. Mais c’est sans compter la vive opposition de cinq de ses '''voisins''', dont l’éditrice Odile Jacob représentée par l’avocate Corinne Lepage. Deux recours ont été formés devant le tribunal administratif.
+ | source=« ''Attaqué en justice : « Il en va de la survie d’un couple » d’éleveurs bio'' », le 27 octobre 2020, sur le site de ''{{w|La France agricole}}'' (www.lafranceagricole.fr)}}
+
+==== {{S|dérivés}} ====
+* [[k plus proches voisins]]
+* [[vicinal]]
+* [[voir la paille dans l’œil de son voisin et ne pas voir une poutre dans le sien]]
+* [[voisinade]]
+* [[voisinage]]
+
+==== {{S|phrases}} ====
+* [[il y a assez à faire de regarder ce qui cuit dans sa marmite sans aller regarder ce qui cuit dans celle du voisin]]
+* [[l’herbe est toujours plus verte dans le pré du voisin]]
+* [[qui a bon voisin a bon matin]] : qui a un bon voisin vit en repos et sans inquiétude.
+
+==== {{S|traductions}} ====
+{{trad-début|Celui qui demeure à côté}}
+* {{T|de}} : {{trad+|de|Nachbar|m}}
+* {{T|en}} : {{trad+|en|neighbor}} {{US|nocat=1}}, {{trad+|en|neighbour}} {{GB|nocat=1}}
+* {{T|ar}} : {{trad-|ar|جَارٌ|m}}
+* {{T|az}} : {{trad+|az|qonşu}}
+* {{T|ba}} : {{trad|ba|күрше}}
+* {{T|eu}} : {{trad-|eu|bizilagun}}
+* {{T|br}} : {{trad+|br|amezeg}}
+* {{T|br}} : {{trad+|zh|邻|tr=lín|tradi=鄰}}, {{trad+|zh|邻居|tr=línjū|tradi=鄰居}}, {{trad+|zh|隔壁|tr=gébì}}
+* {{T|ca}} : {{trad+|ca|veí}}
+* {{T|hr}} : {{trad-|hr|susjed}}
+* {{T|da}} : {{trad+|da|nabo|c}}
+* {{T|es}} : {{trad+|es|vecino}}
+* {{T|eo}} : {{trad+|eo|najbaro}}
+* {{T|fi}} : {{trad+|fi|naapuri}}
+* {{T|gallo-italique de Sicile}} : {{trad|gallo-italique de Sicile|v’sgingh}}
+* {{T|el}} : {{trad+|el|γείτονας|R=yítonas|m}}
+* {{T|grc}} : {{trad|grc|γείτων|tr=geítōn}}
+* {{T|he}} : {{trad+|he|שכן|m|tr=shakhen}}
+* {{T|hu}} : {{trad+|hu|szomszéd}}
+* {{T|it}} : {{trad-|it|vicino di casa|m}}, {{trad-|it|vicina di casa|f}}
+* {{T|ja}} : {{trad+|ja|隣人|tr=rinjin}}
+* {{T|kk}} : {{trad-|kk|көрші|tr=körşi}}
+* {{T|kjh}} : {{trad|kjh|хонӌых}}
+* {{T|avk}} : {{trad|avk|vegungik}}
+* {{T|kum}} : {{trad|kum|хоншу}}
+* {{T|ku}} : {{trad+|ku|cîran}}, {{trad+|ku|cînar}}
+* {{T|cmn}} : {{trad+|cmn|邻居|tr=línjū|tradi=鄰居}}
+* {{T|crg}} : {{trad|crg|waazayn}}, {{trad|crg|vwaazayn}}
+* {{T|nl}} : {{trad+|nl|buurman}}
+* {{T|normand}} : {{trad|normand|veisin}}
+* {{T|oc}} : {{trad+|oc|vesin}}
+* {{T|pln}} : {{trad|pln|besino}}
+* {{T|pcd}} : {{trad|pcd|visin}}
+* {{T|poitevin-saintongeais}} : {{trad|poitevin-saintongeais|voesin}}
+* {{T|pl}} : {{trad+|pl|sąsiad}}
+* {{T|pt}} : {{trad+|pt|vizinho|m}}, {{trad+|pt|vizinha|f}}
+* {{T|ro}} : {{trad+|ro|vecin|m}}
+* {{T|ru}} : {{trad+|ru|сосед|m|tr=soséd|dif=сосе́д}}
+* {{T|se}} : {{trad|se|kránnjá}}, {{trad|se|siidaguoibmi}}
+* {{T|sg}} : {{trad-|sg|waterêda}}
+* {{T|zdj}} : {{trad|zdj|djirani}}
+* {{T|ses}} : {{trad|ses|gorokasine}}
+* {{T|sv}} : {{trad+|sv|granne}}
+* {{T|tt}} : {{trad+|tt|күрше}}
+* {{T|chg}} : {{trad|chg|قونكشى|R=qoŋši}}
+* {{T|cs}} : {{trad+|cs|soused}}
+* {{T|cv}} : {{trad|cv|кӳршĕ}}
+* {{T|tourangeau}} : {{trad|tourangeau|veisin}}, {{trad|tourangeau|horzain}}
+* {{T|uk}} : {{trad+|uk|сусід|tr=susid}}
+* {{T|uum}} : {{trad|uum|хооншу}}
+* {{T|vi}} : {{trad+|vi|hàng xóm}}
+* {{T|wa}} : {{trad+|wa|vijhén}}
+* {{T|yoi}} : {{trad|yoi|隣}}, {{trad|yoi|とぅない}}
+* {{T|yo}} : {{trad|yo|aládúgbò}}, {{trad|yo|ọmọnìkejì}}
+{{trad-fin}}
+
+=== {{S|nom|fr|num=2}} ===
+{{fr-rég|vwa.zɛ̃}}
+[[Fichier:6n-graf.svg|vignette|Dans ce [[graphe non orienté]], les nœuds 1, 2 et 4 sont des '''voisins''' du nœud 5.]]
+'''voisin''' {{pron|vwa.zɛ̃|fr}} {{m}}
+# {{lexique|théorie des graphes|fr}} Dans un [[graphe]], [[nœud]] lié, par un [[arc]] ou une [[arête]], à un autre [[nœud]].
+#* {{exemple|lang=fr}}
+
+==== {{S|vocabulaire}} ====
+* [[prédécesseur]]
+* [[successeur]]
+
+==== {{S|traductions}} ====
+{{trad-début}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{pron-rimes|vwa.zɛ̃|fr}}
+* {{écouter|lang=fr|France|vwa.zɛ̃|audio=Fr-voisin.ogg}}
+* {{écouter|lang=fr|France (Muntzenheim)|audio=LL-Q150 (fra)-0x010C-voisin.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-Poslovitch-voisin.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-LoquaxFR-voisin.wav}}
+* {{écouter|Paris (France)||lang=fr|audio=LL-Q150 (fra)-Althea81-voisin.wav}}
+* {{écouter|Millau (France)||lang=fr|audio=LL-Q150 (fra)-Antochkat-voisin.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-voisin.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{WP}}
+
+=== {{S|références}} ===
+* {{Import:DAF8}}

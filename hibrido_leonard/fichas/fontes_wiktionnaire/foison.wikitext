@@ -1,0 +1,73 @@
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+:Du {{étyl|la|fr|mot=fusio|sens=action de répandre, diffusion}}.
+
+=== {{S|nom|fr}} ===
+{{fr-rég|fwa.zɔ̃}}
+'''foison''' {{pron|fwa.zɔ̃|fr}} {{f}}
+# {{vieilli|fr}} Très grande [[abondance]].
+#* {{exemple | lang=fr | Il y aura '''foison''' de fruits cette année.}}
+#* {{exemple|lang=fr
+ | Simon quitta les rangs, s’avança, traînant les pieds, et faillit bien, sous cette '''foison''' de regards, perdre tout son contrôle.
+|source={{w|Yves Gibeau}}, ''Allons z’enfants'', 1952}}
+#* {{exemple | lang=fr
+ | Une '''foison''' de types intermédiaires [de villages] peuplés de propriétaires exploitants.
+ | source=''Traité sociol.'', 1967, page 326}}
+
+==== {{S|notes}} ====
+: Souvent utilisé sans article et au singulier.
+: En dehors de la locution ''[[à foison]]'', le terme n'est aujourd'hui plus guère employé.
+
+==== {{S|dérivés}} ====
+* [[à foison]]
+* [[foisonner#fr|foisonner]]
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|de}} : {{trad-|de|Hülle und Fülle|f}}, {{trad+|de|Fülle|f}}
+* {{T|en}} : {{trad+|en|profusion}}, {{trad+|en|bounty}}
+* {{T|rcf}} : {{trad|rcf|takon}}
+* {{T|da}} : {{trad-|da|rigeligt}}
+* {{T|hbo}} : {{trad|hbo|שרץ|dif=שֶׁרֶץ|m}}
+* {{T|io}} : {{trad+|io|abundo}}
+* {{T|nl}} : {{trad+|nl|overvloed|m}}
+* {{T|oc}} : {{trad-|oc|abondi}}
+* {{T|pl}} : {{trad+|pl|obfitość|f}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=fr|France (Brétigny-sur-Orge)||audio=LL-Q150 (fra)-Pamputt-foison.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|références}} ===
+*{{R:TLFi}}
+*{{Import:DAF8}}
+
+== {{langue|fro}} ==
+=== {{S|étymologie}} ===
+:Du {{étyl|la|fro|mot=fusio}}.
+
+=== {{S|nom|fro}} ===
+'''foison''' {{pron-recons||fro}} {{f}}
+# [[abondance|Abondance]], grande quantité, [[richesse]].
+#* {{exemple | lang=fro
+ | De la viande lor vint a grant '''foison'''
+ | 
+ | source=''Garin Le Loherain'', [http://gallica.bnf.fr/ark:/12148/btv1b9062189p/f95.item.zoom f. 4, vers la fin de la {{3e|colonne}} (manuscrit du XIII{{e}} siècle)]}}
+
+==== {{S|dérivés}} ====
+* [[foisonable#fro|foisonable]]
+* [[foisoner#fro|foisoner]]
+
+=== {{S|adjectif|fro}} ===
+'''foison''' {{pron-recons||fro}}
+# [[beaucoup|Beaucoup]], [[très]].
+#* {{exemple | lang=fro | je n'y prouffitera '''foison'''.}}
+
+==== {{S|dérivés autres langues}} ====
+* {{L|fr}} : [[foison#fr|foison]]
+
+=== {{S|références}} ===
+*{{R:Godefroy}}

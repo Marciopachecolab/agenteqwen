@@ -1,0 +1,197 @@
+{{voir|Nier}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: ''(vers 1450)'' Du {{étyl|la|fr|mot=negare}}. ''(980) [[neier]]''.
+
+=== {{S|verbe|fr}} ===
+'''nier''' {{pron|nje|fr}} {{t|fr}} {{conj|grp=1|fr}}
+# Dire qu’une chose n’est pas [[vrai]]e, [[soutenir]] qu’une chose n’est pas.
+#* {{exemple | lang=fr | '''Nier''' un fait.}}
+#* {{exemple | lang=fr | C’est une vérité qu’on ne peut '''nier'''.}}
+#* {{exemple | lang=fr | '''Nier''' cette vérité, c’est '''nier''' qu’il fasse jour en plein midi.}}
+#* {{exemple | lang=fr | Il demeure d’accord du droit, mais il '''nie''' le fait, il le '''nie''' formellement.}}
+#* {{exemple | lang=fr | Je ne '''nie''' pas qu’il ait fait cela.}}
+#* {{exemple | lang=fr | Il '''nie''' que cela soit.}}
+#* {{absolument}} — ''Il demeurait les bras croisés, immobile au milieu des gestes multipliés de mon oncle ; pour '''nier''', sa tête tournait de gauche à droite ; elle s’inclinait pour affirmer, et cela si peu, que ses longs cheveux bougeaient à peine.'' {{source|{{w|Jules Verne}}, ''[[s:Voyage au centre de la Terre/Chapitre 11|Voyage au centre de la Terre]]'', chapitre 11, 1867}}
+#* {{exemple | lang=fr
+ | Ce sont vos affirmations qui provoquent et justifient mes négations. Cessez d’affirmer et je cesserai de '''nier'''.
+ | source={{w|Sébastien Faure}}, ''Douze preuves de l'inexistence de Dieu'', conférence de 1908}}
+# {{en particulier|fr}} [[refuser|Refuser]] d'[[admettre]] ou de [[reconnaitre]].
+#* {{exemple|Il n’'''a''' pas '''nié''', d'ailleurs, et au lieu d'essayer de se justifier, il s'est mis en colère. Il l’a pris de très haut avec moi.  |source={{w|Fortuné du Boisgobey}}, ''Double-Blanc'', Paris : chez Plon & Nourrit, 1889, p. 229|lang=fr}}
+#* {{exemple | lang=fr
+ | Il y avait de quoi désespérer ou attaquer ces misogynes qui '''niaient''' aux femmes le droit d'écrire et de défendre leurs talents selon leur propre tempérament.
+ | source={{w|Michel Peyramaure}}, ''L'ange de la paix: Le roman d'Olympe de Gouges'', éditions Robert Laffont, 2008}}
+#* {{exemple | lang=fr | '''Nier''' une dette ou un dépôt}}
+# {{lexique|philosophie|fr}} Ne pas [[demeurer]] d’[[accord]] d’une [[proposition]].
+#* {{exemple | lang=fr
+ | Les successeurs de Descartes '''nient''' l’efficace des causes secondes ; Descartes en partie la '''nie''' et en partie l’accorde. Il l’accorde explicitement, mais implicitement il la '''nie'''.
+ | source=Jules Simon, ''Introduction de : « Œuvres de Descartes »'', édition Charpentier à Paris, 1845}}
+# {{par extension}} [[s’opposer|S’opposer]] à ce que l'on [[désapprouve]].
+#* {{exemple | lang=fr
+ | La violence prolétarienne change l’aspect de tous les conflits au cours desquels on l’observe ; car elle '''nie''' la force organisée par la bourgeoisie, et prétend supprimer l’État qui en forme le noyau central.
+ | source={{w|Georges Sorel}}, ''Réflexions sur la violence'', 1908, page 23}}
+
+==== {{S|synonymes}} ====
+* [[aller à Niort]]
+* [[battre à gnore]]
+* [[battre à Niort]]
+
+==== {{S|apparentés}} ====
+* [[renier]]
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|voix}}
+
+==== {{S|traductions}} ====
+{{trad-début|Dire qu’une chose n’est pas vraie, soutenir qu’une chose n’est pas.|1}}
+* {{T|de}} : {{trad+|de|verneinen}}, {{trad+|de|negieren}}, {{trad+|de|verleugnen}} (''eine Tat ~'')
+* {{T|en}} : {{trad+|en|deny}}, {{trad+|en|negate}}
+* {{T|ar}} : {{trad-|ar|نَفَى}}
+* {{T|br}} : {{trad-|br|nacʼh}}, {{trad-|br|nacʼhiñ}}
+* {{T|es}} : {{trad+|es|negar}}
+* {{T|fi}} : {{trad+|fi|kieltää}}
+* {{T|grc}} : {{trad|grc|ἀποφάσκω|tr=apophásko}}
+* {{T|id}} : {{trad+|id|memungkiri}}, {{trad+|id|memungkari}}, {{trad+|id|menafikan}}, {{trad+|id|meningkah}}
+* {{T|it}} : {{trad+|it|negare}}
+* {{T|avk}} : {{trad|avk|meú}}
+* {{T|lep}} : {{trad|lep|ᰏᰧᰶ}}
+* {{T|xbm}} : {{trad|xbm|nach}}
+* {{T|nl}} : {{trad+|nl|verloochenen}}
+* {{T|oc}} : {{trad+|oc|negar}}, {{trad+|oc|denegar}}
+* {{T|pdt}} : {{trad|pdt|vestrieden}}
+* {{T|pl}} : {{trad+|pl|negować}}, {{trad+|pl|zaprzeczać}}
+* {{T|pt}} : {{trad+|pt|negar}}
+* {{T|ru}} : {{trad+|ru|отрицать|tr=otricatʹ}}
+* {{T|se}} : {{trad|se|šiitit}}, {{trad|se|biehttalit}}
+* {{T|zdj}} : {{trad|zdj|-hana|dif=uhana}}, {{trad|zdj|-kadhibisha|dif=ukadhibisha}}
+* {{T|solrésol}} : {{trad|solrésol|famisisi}}
+{{trad-fin}}
+
+{{trad-début|Ne pas demeurer d’accord d’une proposition.|2}}
+* {{T|de}} : {{trad+|de|verneinen}}, {{trad+|de|negieren}}
+* {{T|en}} : {{trad+|en|deny}}
+* {{T|it}} : {{trad+|it|negare}}, {{trad+|it|rifiutare}}
+* {{T|pt}} : {{trad+|pt|negar}}
+{{trad-fin}}
+
+{{trad-début|S’opposer à ce que l'on désapprouve.|3}}
+* {{T|de}} : {{trad+|de|verneinen}}, {{trad+|de|negieren}}, {{trad+|de|leugnen}}
+* {{T|en}} : {{trad+|en|deny}}
+* {{T|se}} : {{trad|se|biehttalit}}
+{{trad-fin}}
+
+===== {{S|traductions à trier}} =====
+{{trad-début}}
+* {{T|ar|trier}} : {{trad-|ar|نَفى}}; {{trad-|ar|أَنْكَرَ}}
+* {{T|es|trier}} : {{trad+|es|negar}}
+* {{T|hbo|trier}} : {{trad|hbo|כחש|dif=כּחשׁ}}
+* {{T|io|trier}} : {{trad+|io|negar}}
+* {{T|nl|trier}} : {{trad+|nl|ontkennen}}
+* {{T|pt|trier}} : {{trad+|pt|negar}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{pron|nje|fr}} ou {{pron|ni.e|ni.je|fr}}
+* {{écouter|lang=fr|France|ni.je|audio=Fr-nier.ogg}}
+* {{écouter|lang=fr|France (Toulouse)||audio=LL-Q150 (fra)-Lepticed7-nier.wav}}
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-WikiLucas00-nier.wav}}
+* {{écouter|lang=fr|France (Toulouse)||audio=LL-Q150 (fra)-Loumaju-nier.wav}}
+* {{écouter|lang=fr|Tchad (N'Djaména)||audio=LL-Q150 (fra)-Matarimi1-nier.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-Poslovitch-nier.wav}}
+* {{écouter|lang=fr|France (Cesseras)||audio=LL-Q150 (fra)-Guilhelma-nier.wav}}
+* {{écouter|Reims (France)||lang=fr|audio=LL-Q150 (fra)-Mathsou-nier.wav}}
+* {{écouter|Lyon (France)||lang=fr|audio=LL-Q150 (fra)-Lyokoï-nier.wav}}
+* {{écouter|France||lang=fr|audio=LL-Q150 (fra)-Froggyspeak92-nier.wav}}
+* {{écouter|Annecy (France)||lang=fr|audio=LL-Q150 (fra)-Totodu74-nier.wav}}
+* {{écouter|Paris (France)||lang=fr|audio=LL-Q150 (fra)-Ekane-nier.wav}}
+* {{écouter|||lang=fr|audio=LL-Q150 (fra)-Manestra-nier.wav}}
+* {{écouter|Burie (France)||lang=fr|audio=LL-Q150 (fra)-Enutrof à sec-nier.wav}}
+* {{écouter|royaume de France||lang=fr|audio=LL-Q150 (fra)-Jfumedureve-nier.wav}}
+* {{écouter|||lang=fr|audio=LL-Q150 (fra)-Cruelpity-nier.wav}}
+* {{écouter|Mulhouse (France)||lang=fr|audio=LL-Q150 (fra)-Mathieu Kappler-nier.wav}}
+* {{écouter|||lang=fr|audio=LL-Q150 (fra)-Sagnamadr-nier.wav}}
+* {{écouter|Paris (France)||lang=fr|audio=LL-Q150 (fra)-Edoirefaitdel'art-nier.wav}}
+* {{écouter|Nouveau-Brunswick (Canada)||lang=fr|audio=LL-Q150 (fra)-Acadienenexil-nier.wav}}
+* {{écouter|Paris (France)||lang=fr|audio=LL-Q150 (fra)-Dorveille (Nucleos)-nier.wav}}
+* {{écouter|Auvergne (France)||lang=fr|audio=LL-Q150 (fra)-Abalg-nier.wav}}
+* {{écouter|Alsace (France)||lang=fr|audio=LL-Q150 (fra)-Le Commissaire-nier.wav}}
+* {{écouter|Lausanne (Suisse)||lang=fr|audio=LL-Q150 (fra)-MrStrelok75-nier.wav}}
+* {{écouter|France||lang=fr|audio=LL-Q150 (fra)-Lunagrouh-nier.wav}}
+* {{écouter|Québec (Canada)||lang=fr|audio=LL-Q150 (fra)-Cantons-de-l'Est-nier.wav}}
+* {{écouter|France||lang=fr|audio=LL-Q150 (fra)-Selakant-nier.wav}}
+* {{écouter|France||lang=fr|audio=LL-Q150 (fra)-Nantaise1-nier.wav}}
+* {{écouter|Alsace (France)||lang=fr|audio=LL-Q150 (fra)-Obitboy-nier.wav}}
+* {{écouter|Somain (France)||lang=fr|audio=LL-Q150 (fra)-Jérémy-Günther-Heinz Jähnick-nier.wav}}
+* {{écouter|Normandie (bailliage de Guernesey)||lang=fr|audio=LL-Q150 (fra)-Hamuli-nier.wav}}
+* {{écouter|France||lang=fr|audio=LL-Q150 (fra)-Max aucube-nier.wav}}
+* {{écouter|Angers (France)||lang=fr|audio=LL-Q150 (fra)-Procrastineur49-nier.wav}}
+* {{écouter|Montpouillan (France)||lang=fr|audio=LL-Q150 (fra)-Yug-nier.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-nier.wav}}
+* {{écouter|France||lang=fr|audio=LL-Q150 (fra)-Hazealiotrope-nier.wav}}
+* {{écouter|Lausanne (Suisse)||lang=fr|audio=LL-Q150 (fra)-laura (Biblio.bethusy)-nier.wav}}
+* {{écouter|Caen (France)||lang=fr|audio=LL-Q150 (fra)-Mecanautes-nier.wav}}
+* {{écouter|Lausanne (Suisse)||lang=fr|audio=LL-Q150 (fra)-Mykeyto79-nier.wav}}
+* {{écouter|Bordeaux (France)||lang=fr|audio=LL-Q150 (fra)-Bananax47-nier.wav}}
+* {{écouter|Agen (France)||lang=fr|audio=LL-Q150 (fra)-Zephyrette (Bananax47)-nier.wav}}
+* {{écouter|Haute-Loire (France)||lang=fr|audio=LL-Q150 (fra)-Sayoxime-nier.wav}}
+* {{écouter|Bayonne (France)||lang=fr|audio=LL-Q150 (fra)-ManuArrechea-nier.wav}}
+* {{écouter|Lille (France)||lang=fr|audio=LL-Q150 (fra)-Oncle2larry-nier.wav}}
+* {{écouter|Marne (France)||lang=fr|audio=LL-Q150 (fra)-Marinolophus-nier.wav}}
+* {{écouter|France||lang=fr|audio=LL-Q150 (fra)-Pa2chant.bis-nier.wav}}
+* {{écouter|Brest (France)||lang=fr|audio=LL-Q150 (fra)-Plutonora-nier.wav}}
+* {{écouter|||niveau=moyen|lang=fr|audio=LL-Q150 (fra)-Didierwiki-nier.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{Le Dico des Ados}}
+
+=== {{S|références}} ===
+* {{Import:DAF8}}
+
+[[Catégorie:Diérèses en français]]
+[[Catégorie:Verbes de parole en français]]
+[[Catégorie:Verbes de parole en ancien français]]
+
+== {{langue|af}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|af}}
+
+=== {{S|nom|af}} ===
+'''nier''' {{pron||af}}
+# {{lexique|anatomie|af}} [[rein|Rein]].
+#* {{exemple|lang=af}}
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=af|Afrique du Sud (Johannesbourg)|audio=LL-Q14196 (afr)-Oesjaar-nier.wav}}
+
+== {{langue|fro}} ==
+=== {{S|verbe|fro}} ===
+'''nier''' {{t|fro}} {{conj|grp=1|fro}}
+# {{variante de|noier|fro}}
+
+=== {{S|anagrammes}} ===
+* {{lien|rien|fro}}
+
+== {{langue|nl}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|nl}}
+
+=== {{S|nom|nl}} ===
+{{nl-nom-en-rég|cons=t}}
+'''nier''' {{pron||nl}}
+# {{lexique|anatomie|nl}} [[rein|Rein]].
+
+=== {{S|taux de reconnaissance}} ===
+{{nl-taux|99,3|98,8|pourB=99|pourNL=99}}
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=nl|Pays-Bas||audio=Nl-nier.ogg}}
+
+=== {{S|anagrammes}} ===
+* {{lien|rein|nl}}
+
+=== {{S|références}} ===
+{{références}}

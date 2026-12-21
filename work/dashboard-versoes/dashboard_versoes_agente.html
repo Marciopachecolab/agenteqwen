@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Agente de fonética histórica — Loop5/Loop6 até V2.2 Fireworks</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1" integrity="sha384-jb8JQMbMoBUzgWatfe6COACi2ljcDdZQ2OxczGA3bGNeWe+6DChMTBJemed7ZnvJ" crossorigin="anonymous"></script>
+<style>
+.viz-root {
+  color-scheme: light;
+  --bg: #f6f6f4; --surface-1: #ffffff; --border: #e4e4e0;
+  --text-primary: #191919; --text-secondary: #666666; --grid: #ececec;
+  --series-1: #257de0; --series-2: #f47230; --series-3: #00b894; --series-4: #f2a600; --series-5: #ee7fac; --series-6: #008a17;
+  --seq: #257de0; --good: #0aac23; --critical: #dc3c3d;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .viz-root {
+    color-scheme: dark;
+    --bg: #111111; --surface-1: #191919; --border: #2c2c2c;
+    --text-primary: #efefef; --text-secondary: #9c9c9c; --grid: #2a2a2a;
+    --series-1: #338ced; --series-2: #e76624; --series-3: #00a888; --series-4: #d28e05; --series-5: #e24d8b; --series-6: #0aac23;
+    --seq: #338ced;
+  }
+}
+:root[data-theme="dark"] .viz-root {
+  color-scheme: dark;
+  --bg: #111111; --surface-1: #191919; --border: #2c2c2c;
+  --text-primary: #efefef; --text-secondary: #9c9c9c; --grid: #2a2a2a;
+  --series-1: #338ced; --series-2: #e76624; --series-3: #00a888; --series-4: #d28e05; --series-5: #e24d8b; --series-6: #0aac23;
+  --seq: #338ced;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+.viz-root { background: var(--bg); color: var(--text-primary); line-height: 1.5; min-height: 100vh; }
+.wrap { max-width: 1360px; margin: 0 auto; padding: 20px; }
+header { display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; }
+h1 { font-size: 21px; font-weight: 650; }
+.sub { color: var(--text-secondary); font-size: 13px; max-width: 820px; }
+.filters { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+.filters label { font-size: 12px; color: var(--text-secondary); display: flex; flex-direction: column; gap: 2px; }
+select, button { font: inherit; font-size: 13px; padding: 5px 9px; border: 1px solid var(--border); border-radius: 6px; background: var(--surface-1); color: var(--text-primary); }
+button { cursor: pointer; align-self: flex-end; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-bottom: 14px; }
+.card { background: var(--surface-1); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; }
+.kpi-label { font-size: 12px; color: var(--text-secondary); text-transform: uppercase; letter-spacing: .4px; }
+.kpi-value { font-size: 28px; font-weight: 700; margin: 2px 0; font-variant-numeric: tabular-nums; }
+.kpi-note { font-size: 12.5px; color: var(--text-secondary); }
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(520px, 1fr)); gap: 14px; margin-bottom: 14px; }
+h2 { font-size: 15px; font-weight: 620; margin-bottom: 2px; }
+.cap { font-size: 12.5px; color: var(--text-secondary); margin-bottom: 10px; }
+.chart { position: relative; height: 320px; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12.5px; margin-bottom: 8px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.sw { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+.mk { width: 12px; height: 12px; display: inline-block; }
+table { width: 100%; border-collapse: collapse; font-size: 12.8px; font-variant-numeric: tabular-nums; }
+th { text-align: left; padding: 8px 9px; border-bottom: 2px solid var(--border); color: var(--text-secondary); font-weight: 600; font-size: 11.5px; text-transform: uppercase; letter-spacing: .3px; white-space: nowrap; cursor: pointer; user-select: none; }
+td { padding: 7px 9px; border-bottom: 1px solid var(--border); white-space: nowrap; }
+td.num, th.num { text-align: right; }
+tr.muted td { color: var(--text-secondary); font-style: italic; }
+.scroll { overflow-x: auto; }
+.heat td.cell { text-align: center; min-width: 74px; }
+.ok { color: var(--good); font-weight: 700; }
+.ko { color: var(--critical); font-weight: 700; }
+.notes { font-size: 12.5px; color: var(--text-secondary); }
+.notes li { margin: 3px 0 3px 18px; }
+.tag { display: inline-block; padding: 1px 7px; border-radius: 10px; border: 1px solid var(--border); font-size: 11.5px; }
+@media print { .filters, button { display: none; } .card { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<div class="viz-root">
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Agente de fonética histórica: do Loop5/Loop6 à V2.2 Fireworks</h1>
+      <p class="sub">Métricas lidas de cada <code>dev_all_evaluation.json</code> das execuções em <code>fireworks/</code>, <code>V2fireworks/</code>, <code>V21Fireworks/</code> e <code>V22Fireworks/</code>, mais o histórico do repositório de Sara (commit d283c75). Recall e precisão = correspondência exata das etapas com o gabarito do avaliador.</p>
+    </div>
+    <div class="filters">
+      <label>Modelo<select id="f-modelo"><option value="all">Todos</option><option>8B</option><option>14B</option><option>GPT-5</option></select></label>
+      <label>Thinking<select id="f-thinking"><option value="all">Todos</option><option value="ligado">Ligado</option><option value="desligado">Desligado</option></select></label>
+      <button id="theme" type="button" aria-label="Alternar tema claro/escuro">Tema</button>
+    </div>
+  </header>
+
+  <section class="kpis" id="kpis"></section>
+
+  <section class="grid2">
+    <div class="card">
+      <h2>Recall exato médio por versão — lote de 8 palavras</h2>
+      <p class="cap">Média entre repetições. Passe o mouse para ver mínimo, máximo e número de corridas.</p>
+      <div class="legend" id="leg-a"></div>
+      <div class="chart"><canvas id="c-recall" aria-label="Recall médio por versão e configuração" role="img"></canvas></div>
+    </div>
+    <div class="card">
+      <h2>Formas finais corretas (de 8) por versão</h2>
+      <p class="cap">Média de palavras com forma final idêntica à referência. O histórico Qwen3 8B nunca passou de zero.</p>
+      <div class="legend" id="leg-b"></div>
+      <div class="chart"><canvas id="c-finais" aria-label="Formas finais corretas por versão" role="img"></canvas></div>
+    </div>
+  </section>
+
+  <section class="grid2">
+    <div class="card">
+      <h2>Piloto repetido (bonitate + pugnos): variação entre repetições</h2>
+      <p class="cap">Cada ponto é uma corrida com thinking ligado e as mesmas duas palavras. A dispersão vertical é a variabilidade do mesmo modelo.</p>
+      <div class="legend" id="leg-c"></div>
+      <div class="chart"><canvas id="c-piloto" aria-label="Recall de cada repetição do piloto" role="img"></canvas></div>
+    </div>
+    <div class="card">
+      <h2>Custo × qualidade nas corridas Fireworks de 8 palavras</h2>
+      <p class="cap">Duração da corrida contra o recall. Cor = modelo; forma = thinking. Tempos do lançador original são aproximados; várias corridas da V2.2 se sobrepuseram no mesmo deployment.</p>
+      <div class="legend" id="leg-d"></div>
+      <div class="chart"><canvas id="c-custo" aria-label="Duração contra recall" role="img"></canvas></div>
+    </div>
+  </section>
+
+  <section class="card" style="margin-bottom:14px">
+    <h2>Acerto por palavra — V2.1 e V2.2, lote de 8 palavras</h2>
+    <p class="cap">✓ = forma final correta. O sombreado azul cresce com o recall exato daquela palavra.</p>
+    <div class="scroll"><table class="heat" id="t-heat"></table></div>
+  </section>
+
+  <section class="card" style="margin-bottom:14px">
+    <h2>Resumo por versão e configuração (mínimo · média · máximo)</h2>
+    <p class="cap">Lote de 8 palavras. “Parciais” conta corridas com palavras sem previsão avaliável.</p>
+    <div class="scroll"><table id="t-agg"></table></div>
+  </section>
+
+  <section class="card" style="margin-bottom:14px">
+    <h2>Todas as corridas</h2>
+    <p class="cap">Clique no cabeçalho para ordenar. Linhas em itálico ficaram fora dos agregados. * = tempo aproximado.</p>
+    <div class="scroll"><table id="t-runs"></table></div>
+  </section>
+
+  <section class="card notes">
+    <h2 style="color:var(--text-primary)">Como ler</h2>
+    <ul>
+      <li>As corridas de 2 palavras e de 8 palavras não são comparáveis entre si; os gráficos as separam.</li>
+      <li>O conjunto <code>dev</code> de 8 palavras também foi usado para ajustar o motor V2 e o controle V2.1/V2.2. Os ganhos ainda não foram medidos em palavras fora desse conjunto.</li>
+      <li>Referências sem agente: motor determinístico original 4/8 finais, recall 47%; motor V2 offline 8/8 no conjunto de ajuste.</li>
+      <li>Com thinking ligado, há só uma corrida de 8 palavras por modelo na V2.2; as duas corridas “desligado” de cada modelo repetiram exatamente o mesmo resultado.</li>
+    </ul>
+  </section>
+</div>
+</div>
+
+<script>
+const DATA = {"runs": [{"versao": "Loop6-FW", "stamp": "20261220_224442", "modelo": "8B", "thinking": "desligado", "pedidas": 1, "avaliadas": 1, "finais": 0, "recall": 0.0, "precisao": 0.0, "min": null, "tempo_aprox": false, "chamadas": null, "palavras": ["cantare"], "por_palavra": [{"w": "cantare", "final": 0.0, "rec": 0.0}], "excluida": null}, {"versao": "Loop6-FW", "stamp": "20261220_224832", "modelo": "14B", "thinking": "desligado", "pedidas": 1, "avaliadas": 1, "finais": 0, "recall": 0.0, "precisao": 0.0, "min": null, "tempo_aprox": false, "chamadas": null, "palavras": ["cantare"], "por_palavra": [{"w": "cantare", "final": 0.0, "rec": 0.0}], "excluida": null}, {"versao": "Loop6-FW", "stamp": "20261220_225243", "modelo": "8B", "thinking": "ligado", "pedidas": 8, "avaliadas": 8, "finais": 0, "recall": 4.5, "precisao": 21.7, "min": 31.3, "tempo_aprox": true, "chamadas": null, "palavras": ["cantare", "bonitate", "pugnos", "regem", "peccatos", "cinerem", "meliorem", "calidum"], "por_palavra": [{"w": "cantare", "final": 0.0, "rec": 0.0769}, {"w": "bonitate", "final": 0.0, "rec": 0.1333}, {"w": "pugnos", "final": 0.0, "rec": 0.0588}, {"w": "regem", "final": 0.0, "rec": 0.0909}, {"w": "peccatos", "final": 0.0, "rec": 0.0}, {"w": "cinerem", "final": 0.0, "rec": 0.0}, {"w": "meliorem", "final": 0.0, "rec": 0.0}, {"w": "calidum", "final": 0.0, "rec": 0.0}], "excluida": null}, {"versao": "Loop6-FW", "stamp": "20261220_230001", "modelo": "14B", "thinking": "ligado", "pedidas": 8, "avaliadas": 8, "finais": 0, "recall": 1.1, "precisao": 6.2, "min": 14.77, "tempo_aprox": true, "chamadas": null, "palavras": ["cantare", "bonitate", "pugnos", "regem", "peccatos", "cinerem", "meliorem", "calidum"], "por_palavra": [{"w": "cantare", "final": 0.0, "rec": 0.0}, {"w": "bonitate", "final": 0.0, "rec": 0.0}, {"w": "pugnos", "final": 0.0, "rec": 0.0}, {"w": "regem", "final": 0.0, "rec": 0.0909}, {"w": "peccatos", "final": 0.0, "rec": 0.0}, {"w": "cinerem", "final": 0.0, "rec": 0.0}, {"w": "meliorem", "final": 0.0, "rec": 0.0}, {"w": "calidum", "final": 0.0, "rec": 0.0}], "excluida": null}, {"versao": "Loop6-FW", "stamp": "20261220_230216", "modelo": "14B", "thinking": "desligado", "pedidas": 8, "avaliadas": 7, "finais": 0, "recall": 0.0, "precisao": 0.0, "min": 5.12, "tempo_aprox": true, "chamadas": null, "palavras": ["cantare", "bonitate", "regem", "peccatos", "cinerem", "meliorem", "calidum"], "por_palavra": [{"w": "cantare", "final": 0.0, "rec": 0.0}, {"w": "bonitate", "final": 0.0, "rec": 0.0}, {"w": "regem", "final": 0.0, "rec": 0.0}, {"w": "peccatos", "final": 0.0, "rec": 0.0}, {"w": "cinerem", "final": 0.0, "rec": 0.0}, {"w": "meliorem", "final": 0.0, "rec": 0.0}, {"w": "calidum", "final": 0.0, "rec": 0.0}], "excluida": null}, {"versao": "Loop6-FW", "stamp": "20261220_230901", "modelo": "8B", "thinking": "desligado", "pedidas": 8, "avaliadas": 7, "finais": 0, "recall": 1.3, "precisao": 7.1, "min": 6.13, "tempo_aprox": true, "chamadas": null, "palavras": ["cantare", "bonitate", "pugnos", "regem", "cinerem", "meliorem", "calidum"], "por_palavra": [{"w": "cantare", "final": 0.0, "rec": 0.0}, {"w": "bonitate", "final": 0.0, "rec": 0.0}, {"w": "pugnos", "final": 0.0, "rec": 0.0}, {"w": "regem", "final": 0.0, "rec": 0.0909}, {"w": "cinerem", "final": 0.0, "rec": 0.0}, {"w": "meliorem", "final": 0.0, "rec": 0.0}, {"w": "calidum", "final": 0.0, "rec": 0.0}], "excluida": null}, {"versao": "V2", "stamp": "20261221_001334", "modelo": "8B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 2, "recall": 51.2, "precisao": 49.5, "min": 11.23, "tempo_aprox": false, "chamadas": 85, "palavras": ["cantare", "calidum"], "por_palavra": [{"w": "cantare", "final": 1.0, "rec": 0.4615}, {"w": "calidum", "final": 1.0, "rec": 0.5625}], "excluida": null}, {"versao": "V2", "stamp": "20261221_001520", "modelo": "8B", "thinking": "ligado", "pedidas": 8, "avaliadas": 8, "finais": 0, "recall": 40.3, "precisao": 44.9, "min": 32.95, "tempo_aprox": false, "chamadas": 320, "palavras": ["cantare", "bonitate", "pugnos", "regem", "peccatos", "cinerem", "meliorem", "calidum"], "por_palavra": [{"w": "cantare", "final": 0.0, "rec": 0.3846}, {"w": "bonitate", "final": 0.0, "rec": 0.8}, {"w": "pugnos", "final": 0.0, "rec": 0.3529}, {"w": "regem", "final": 0.0, "rec": 0.5455}, {"w": "peccatos", "final": 0.0, "rec": 0.0}, {"w": "cinerem", "final": 0.0, "rec": 0.6}, {"w": "meliorem", "final": 0.0, "rec": 0.1667}, {"w": "calidum", "final": 0.0, "rec": 0.375}], "excluida": null}, {"versao": "V2", "stamp": "20261221_001619", "modelo": "8B", "thinking": "desligado", "pedidas": 8, "avaliadas": 8, "finais": 0, "recall": 10.9, "precisao": 27.1, "min": 5.76, "tempo_aprox": false, "chamadas": 320, "palavras": ["cantare", "bonitate", "pugnos", "regem", "peccatos", "cinerem", "meliorem", "calidum"], "por_palavra": [{"w": "cantare", "final": 0.0, "rec": 0.0}, {"w": "bonitate", "final": 0.0, "rec": 0.4}, {"w": "pugnos", "final": 0.0, "rec": 0.1176}, {"w": "regem", "final": 0.0, "rec": 0.2727}, {"w": "peccatos", "final": 0.0, "rec": 0.0}, {"w": "cinerem", "final": 0.0, "rec": 0.0}, {"w": "meliorem", "final": 0.0, "rec": 0.0833}, {"w": "calidum", "final": 0.0, "rec": 0.0}], "excluida": null}, {"versao": "V2", "stamp": "20261221_001809", "modelo": "14B", "thinking": "ligado", "pedidas": 8, "avaliadas": 8, "finais": 3, "recall": 27.9, "precisao": 26.3, "min": 31.02, "tempo_aprox": false, "chamadas": 266, "palavras": ["cantare", "bonitate", "pugnos", "regem", "peccatos", "cinerem", "meliorem", "calidum"], "por_palavra": [{"w": "cantare", "final": 1.0, "rec": 0.3846}, {"w": "bonitate", "final": 0.0, "rec": 0.1333}, {"w": "pugnos", "final": 0.0, "rec": 0.5294}, {"w": "regem", "final": 1.0, "rec": 0.7273}, {"w": "peccatos", "final": 0.0, "rec": 0.125}, {"w": "cinerem", "final": 0.0, "rec": 0.0}, {"w": "meliorem", "final": 1.0, "rec": 0.3333}, {"w": "calidum", "final": 0.0, "rec": 0.0}], "excluida": null}, {"versao": "V2", "stamp": "20261221_001831", "modelo": "14B", "thinking": "desligado", "pedidas": 8, "avaliadas": 8, "finais": 0, "recall": 33.6, "precisao": 40.6, "min": 9.44, "tempo_aprox": false, "chamadas": 311, "palavras": ["cantare", "bonitate", "pugnos", "regem", "peccatos", "cinerem", "meliorem", "calidum"], "por_palavra": [{"w": "cantare", "final": 0.0, "rec": 0.1538}, {"w": "bonitate", "final": 0.0, "rec": 0.6667}, {"w": "pugnos", "final": 0.0, "rec": 0.3529}, {"w": "regem", "final": 0.0, "rec": 0.6364}, {"w": "peccatos", "final": 0.0, "rec": 0.0}, {"w": "cinerem", "final": 0.0, "rec": 0.4}, {"w": "meliorem", "final": 0.0, "rec": 0.1667}, {"w": "calidum", "final": 0.0, "rec": 0.3125}], "excluida": null}, {"versao": "V2", "stamp": "20261221_002746", "modelo": "8B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 1, "recall": 70.2, "precisao": 80.8, "min": 7.63, "tempo_aprox": false, "chamadas": 80, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 1.0, "rec": 0.9333}, {"w": "pugnos", "final": 0.0, "rec": 0.4706}], "excluida": null}, {"versao": "V2", "stamp": "20261221_003201", "modelo": "8B", "thinking": "ligado", "pedidas": 1, "avaliadas": 1, "finais": 0, "recall": 0.0, "precisao": 0.0, "min": 2.12, "tempo_aprox": false, "chamadas": 18, "palavras": ["calidum"], "por_palavra": [{"w": "calidum", "final": 0.0, "rec": 0.0}], "excluida": null}, {"versao": "V2", "stamp": "20261221_003439", "modelo": "8B", "thinking": "ligado", "pedidas": 8, "avaliadas": 5, "finais": 1, "recall": 34.3, "precisao": 32.7, "min": 20.53, "tempo_aprox": false, "chamadas": 201, "palavras": ["cantare", "bonitate", "pugnos", "regem", "peccatos"], "por_palavra": [{"w": "cantare", "final": 0.0, "rec": 0.3846}, {"w": "bonitate", "final": 0.0, "rec": 0.1333}, {"w": "pugnos", "final": 0.0, "rec": 0.4706}, {"w": "regem", "final": 1.0, "rec": 0.7273}, {"w": "peccatos", "final": 0.0, "rec": 0.0}], "excluida": "interrompida por HTTP 404 (5/8 avaliadas)"}, {"versao": "V2", "stamp": "20261221_004120", "modelo": "8B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 0, "recall": 26.9, "precisao": 26.9, "min": 11.73, "tempo_aprox": false, "chamadas": 106, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 0.0, "rec": 0.0667}, {"w": "pugnos", "final": 0.0, "rec": 0.4706}], "excluida": null}, {"versao": "V2.1", "stamp": "20261221_005911", "modelo": "14B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 0, "recall": 33.1, "precisao": 33.1, "min": 2.93, "tempo_aprox": false, "chamadas": 37, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 0.0, "rec": 0.1333}, {"w": "pugnos", "final": 0.0, "rec": 0.5294}], "excluida": null}, {"versao": "V2.1", "stamp": "20261221_005938", "modelo": "8B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 1, "recall": 69.8, "precisao": 69.8, "min": 4.61, "tempo_aprox": false, "chamadas": 43, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 1.0, "rec": 0.8667}, {"w": "pugnos", "final": 0.0, "rec": 0.5294}], "excluida": null}, {"versao": "V2.1", "stamp": "20261221_010256", "modelo": "8B", "thinking": "ligado", "pedidas": 8, "avaliadas": 8, "finais": 7, "recall": 56.5, "precisao": 48.8, "min": 11.43, "tempo_aprox": false, "chamadas": 149, "palavras": ["cantare", "bonitate", "pugnos", "regem", "peccatos", "cinerem", "meliorem", "calidum"], "por_palavra": [{"w": "cantare", "final": 1.0, "rec": 0.3846}, {"w": "bonitate", "final": 1.0, "rec": 1.0}, {"w": "pugnos", "final": 0.0, "rec": 0.5294}, {"w": "regem", "final": 1.0, "rec": 0.7273}, {"w": "peccatos", "final": 1.0, "rec": 0.0}, {"w": "cinerem", "final": 1.0, "rec": 0.9}, {"w": "meliorem", "final": 1.0, "rec": 0.4167}, {"w": "calidum", "final": 1.0, "rec": 0.5625}], "excluida": null}, {"versao": "V2.1", "stamp": "20261221_010321", "modelo": "14B", "thinking": "ligado", "pedidas": 8, "avaliadas": 8, "finais": 6, "recall": 58.4, "precisao": 50.8, "min": 12.99, "tempo_aprox": false, "chamadas": 151, "palavras": ["cantare", "bonitate", "pugnos", "regem", "peccatos", "cinerem", "meliorem", "calidum"], "por_palavra": [{"w": "cantare", "final": 1.0, "rec": 0.3846}, {"w": "bonitate", "final": 1.0, "rec": 0.9333}, {"w": "pugnos", "final": 0.0, "rec": 0.5294}, {"w": "regem", "final": 1.0, "rec": 0.8182}, {"w": "peccatos", "final": 0.0, "rec": 0.125}, {"w": "cinerem", "final": 1.0, "rec": 0.9}, {"w": "meliorem", "final": 1.0, "rec": 0.4167}, {"w": "calidum", "final": 1.0, "rec": 0.5625}], "excluida": null}, {"versao": "V2.1", "stamp": "20261221_010347", "modelo": "8B", "thinking": "desligado", "pedidas": 8, "avaliadas": 8, "finais": 4, "recall": 40.0, "precisao": 33.3, "min": 2.75, "tempo_aprox": false, "chamadas": 148, "palavras": ["cantare", "bonitate", "pugnos", "regem", "peccatos", "cinerem", "meliorem", "calidum"], "por_palavra": [{"w": "cantare", "final": 1.0, "rec": 0.3846}, {"w": "bonitate", "final": 0.0, "rec": 0.1333}, {"w": "pugnos", "final": 0.0, "rec": 0.2941}, {"w": "regem", "final": 1.0, "rec": 0.8182}, {"w": "peccatos", "final": 0.0, "rec": 0.25}, {"w": "cinerem", "final": 1.0, "rec": 0.9}, {"w": "meliorem", "final": 1.0, "rec": 0.4167}, {"w": "calidum", "final": 0.0, "rec": 0.0}], "excluida": null}, {"versao": "V2.1", "stamp": "20261221_010555", "modelo": "14B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 0, "recall": 33.1, "precisao": 33.1, "min": 3.08, "tempo_aprox": false, "chamadas": 37, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 0.0, "rec": 0.1333}, {"w": "pugnos", "final": 0.0, "rec": 0.5294}], "excluida": null}, {"versao": "V2.1", "stamp": "20261221_010614", "modelo": "8B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 0, "recall": 30.2, "precisao": 30.2, "min": 3.22, "tempo_aprox": false, "chamadas": 37, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 0.0, "rec": 0.1333}, {"w": "pugnos", "final": 0.0, "rec": 0.4706}], "excluida": null}, {"versao": "V2.1", "stamp": "20261221_010923", "modelo": "14B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 1, "recall": 63.1, "precisao": 63.1, "min": 3.29, "tempo_aprox": false, "chamadas": 37, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 1.0, "rec": 0.7333}, {"w": "pugnos", "final": 0.0, "rec": 0.5294}], "excluida": null}, {"versao": "V2.1", "stamp": "20261221_011009", "modelo": "8B", "thinking": "desligado", "pedidas": 8, "avaliadas": 8, "finais": 4, "recall": 41.4, "precisao": 34.5, "min": 2.77, "tempo_aprox": false, "chamadas": 150, "palavras": ["cantare", "bonitate", "pugnos", "regem", "peccatos", "cinerem", "meliorem", "calidum"], "por_palavra": [{"w": "cantare", "final": 1.0, "rec": 0.3846}, {"w": "bonitate", "final": 0.0, "rec": 0.1333}, {"w": "pugnos", "final": 0.0, "rec": 0.4118}, {"w": "regem", "final": 1.0, "rec": 0.8182}, {"w": "peccatos", "final": 0.0, "rec": 0.25}, {"w": "cinerem", "final": 1.0, "rec": 0.9}, {"w": "meliorem", "final": 1.0, "rec": 0.4167}, {"w": "calidum", "final": 0.0, "rec": 0.0}], "excluida": null}, {"versao": "V2.1", "stamp": "20261221_011046", "modelo": "8B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 0, "recall": 29.8, "precisao": 29.8, "min": 3.64, "tempo_aprox": false, "chamadas": 37, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 0.0, "rec": 0.0667}, {"w": "pugnos", "final": 0.0, "rec": 0.5294}], "excluida": null}, {"versao": "V2.1", "stamp": "20261221_011333", "modelo": "8B", "thinking": "desligado", "pedidas": 8, "avaliadas": 8, "finais": 5, "recall": 49.1, "precisao": 42.5, "min": 2.62, "tempo_aprox": false, "chamadas": 148, "palavras": ["cantare", "bonitate", "pugnos", "regem", "peccatos", "cinerem", "meliorem", "calidum"], "por_palavra": [{"w": "cantare", "final": 1.0, "rec": 0.3846}, {"w": "bonitate", "final": 1.0, "rec": 0.8667}, {"w": "pugnos", "final": 0.0, "rec": 0.2941}, {"w": "regem", "final": 1.0, "rec": 0.8182}, {"w": "peccatos", "final": 0.0, "rec": 0.25}, {"w": "cinerem", "final": 1.0, "rec": 0.9}, {"w": "meliorem", "final": 1.0, "rec": 0.4167}, {"w": "calidum", "final": 0.0, "rec": 0.0}], "excluida": null}, {"versao": "V2.1", "stamp": "20261221_011406", "modelo": "14B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 1, "recall": 59.8, "precisao": 59.8, "min": 3.31, "tempo_aprox": false, "chamadas": 37, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 1.0, "rec": 0.6667}, {"w": "pugnos", "final": 0.0, "rec": 0.5294}], "excluida": null}, {"versao": "V2.1", "stamp": "20261221_011904", "modelo": "14B", "thinking": "desligado", "pedidas": 8, "avaliadas": 8, "finais": 6, "recall": 51.6, "precisao": 45.1, "min": 2.5, "tempo_aprox": false, "chamadas": 152, "palavras": ["cantare", "bonitate", "pugnos", "regem", "peccatos", "cinerem", "meliorem", "calidum"], "por_palavra": [{"w": "cantare", "final": 1.0, "rec": 0.3846}, {"w": "bonitate", "final": 1.0, "rec": 0.8}, {"w": "pugnos", "final": 0.0, "rec": 0.4118}, {"w": "regem", "final": 1.0, "rec": 0.7273}, {"w": "peccatos", "final": 0.0, "rec": 0.125}, {"w": "cinerem", "final": 1.0, "rec": 0.7}, {"w": "meliorem", "final": 1.0, "rec": 0.4167}, {"w": "calidum", "final": 1.0, "rec": 0.5625}], "excluida": null}, {"versao": "V2.2", "stamp": "20261221_012645", "modelo": "8B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 1, "recall": 36.1, "precisao": 36.1, "min": 5.66, "tempo_aprox": false, "chamadas": 45, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 0.0, "rec": 0.1333}, {"w": "pugnos", "final": 1.0, "rec": 0.5882}], "excluida": null}, {"versao": "V2.2", "stamp": "20261221_012711", "modelo": "14B", "thinking": "ligado", "pedidas": 2, "avaliadas": 1, "finais": 0, "recall": 11.8, "precisao": 100.0, "min": 2.59, "tempo_aprox": false, "chamadas": 13, "palavras": ["pugnos"], "por_palavra": [{"w": "pugnos", "final": 0.0, "rec": 0.1176}], "excluida": "piloto 14B incompleto (1/2 avaliada)"}, {"versao": "V2.2", "stamp": "20261221_012748", "modelo": "8B", "thinking": "ligado", "pedidas": 8, "avaliadas": 8, "finais": 7, "recall": 55.4, "precisao": 48.9, "min": 13.51, "tempo_aprox": false, "chamadas": 154, "palavras": ["cantare", "bonitate", "pugnos", "regem", "peccatos", "cinerem", "meliorem", "calidum"], "por_palavra": [{"w": "cantare", "final": 1.0, "rec": 0.3846}, {"w": "bonitate", "final": 1.0, "rec": 0.8}, {"w": "pugnos", "final": 1.0, "rec": 0.5882}, {"w": "regem", "final": 1.0, "rec": 0.8182}, {"w": "peccatos", "final": 0.0, "rec": 0.1667}, {"w": "cinerem", "final": 1.0, "rec": 0.9}, {"w": "meliorem", "final": 1.0, "rec": 0.3333}, {"w": "calidum", "final": 1.0, "rec": 0.4375}], "excluida": null}, {"versao": "V2.2", "stamp": "20261221_012817", "modelo": "14B", "thinking": "ligado", "pedidas": 8, "avaliadas": 8, "finais": 6, "recall": 51.4, "precisao": 43.9, "min": 14.05, "tempo_aprox": false, "chamadas": 157, "palavras": ["cantare", "bonitate", "pugnos", "regem", "peccatos", "cinerem", "meliorem", "calidum"], "por_palavra": [{"w": "cantare", "final": 1.0, "rec": 0.4615}, {"w": "bonitate", "final": 0.0, "rec": 0.1333}, {"w": "pugnos", "final": 1.0, "rec": 0.5882}, {"w": "regem", "final": 1.0, "rec": 0.8182}, {"w": "peccatos", "final": 0.0, "rec": 0.125}, {"w": "cinerem", "final": 1.0, "rec": 0.9}, {"w": "meliorem", "final": 1.0, "rec": 0.3333}, {"w": "calidum", "final": 1.0, "rec": 0.75}], "excluida": null}, {"versao": "V2.2", "stamp": "20261221_012845", "modelo": "14B", "thinking": "desligado", "pedidas": 8, "avaliadas": 8, "finais": 7, "recall": 57.6, "precisao": 50.8, "min": 4.05, "tempo_aprox": false, "chamadas": 155, "palavras": ["cantare", "bonitate", "pugnos", "regem", "peccatos", "cinerem", "meliorem", "calidum"], "por_palavra": [{"w": "cantare", "final": 1.0, "rec": 0.3846}, {"w": "bonitate", "final": 1.0, "rec": 1.0}, {"w": "pugnos", "final": 1.0, "rec": 0.5882}, {"w": "regem", "final": 1.0, "rec": 0.8182}, {"w": "peccatos", "final": 0.0, "rec": 0.125}, {"w": "cinerem", "final": 1.0, "rec": 0.8}, {"w": "meliorem", "final": 1.0, "rec": 0.3333}, {"w": "calidum", "final": 1.0, "rec": 0.5625}], "excluida": null}, {"versao": "V2.2", "stamp": "20261221_013015", "modelo": "14B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 2, "recall": 79.4, "precisao": 79.4, "min": 3.3, "tempo_aprox": false, "chamadas": 37, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 1.0, "rec": 1.0}, {"w": "pugnos", "final": 1.0, "rec": 0.5882}], "excluida": null}, {"versao": "V2.2", "stamp": "20261221_013320", "modelo": "8B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 2, "recall": 66.1, "precisao": 68.7, "min": 2.73, "tempo_aprox": false, "chamadas": 36, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 1.0, "rec": 0.7333}, {"w": "pugnos", "final": 1.0, "rec": 0.5882}], "excluida": null}, {"versao": "V2.2", "stamp": "20261221_013350", "modelo": "8B", "thinking": "desligado", "pedidas": 8, "avaliadas": 8, "finais": 5, "recall": 43.0, "precisao": 36.3, "min": 2.67, "tempo_aprox": false, "chamadas": 150, "palavras": ["cantare", "bonitate", "pugnos", "regem", "peccatos", "cinerem", "meliorem", "calidum"], "por_palavra": [{"w": "cantare", "final": 1.0, "rec": 0.4615}, {"w": "bonitate", "final": 0.0, "rec": 0.1333}, {"w": "pugnos", "final": 1.0, "rec": 0.5882}, {"w": "regem", "final": 1.0, "rec": 0.8182}, {"w": "peccatos", "final": 0.0, "rec": 0.2083}, {"w": "cinerem", "final": 1.0, "rec": 0.9}, {"w": "meliorem", "final": 1.0, "rec": 0.3333}, {"w": "calidum", "final": 0.0, "rec": 0.0}], "excluida": null}, {"versao": "V2.2", "stamp": "20261221_013444", "modelo": "14B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 2, "recall": 79.4, "precisao": 79.4, "min": 3.03, "tempo_aprox": false, "chamadas": 37, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 1.0, "rec": 1.0}, {"w": "pugnos", "final": 1.0, "rec": 0.5882}], "excluida": null}, {"versao": "V2.2", "stamp": "20261221_013742", "modelo": "8B", "thinking": "desligado", "pedidas": 8, "avaliadas": 8, "finais": 5, "recall": 43.0, "precisao": 36.3, "min": 2.59, "tempo_aprox": false, "chamadas": 150, "palavras": ["cantare", "bonitate", "pugnos", "regem", "peccatos", "cinerem", "meliorem", "calidum"], "por_palavra": [{"w": "cantare", "final": 1.0, "rec": 0.4615}, {"w": "bonitate", "final": 0.0, "rec": 0.1333}, {"w": "pugnos", "final": 1.0, "rec": 0.5882}, {"w": "regem", "final": 1.0, "rec": 0.8182}, {"w": "peccatos", "final": 0.0, "rec": 0.2083}, {"w": "cinerem", "final": 1.0, "rec": 0.9}, {"w": "meliorem", "final": 1.0, "rec": 0.3333}, {"w": "calidum", "final": 0.0, "rec": 0.0}], "excluida": null}, {"versao": "V2.2", "stamp": "20261221_013942", "modelo": "8B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 1, "recall": 36.1, "precisao": 36.1, "min": 2.65, "tempo_aprox": false, "chamadas": 38, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 0.0, "rec": 0.1333}, {"w": "pugnos", "final": 1.0, "rec": 0.5882}], "excluida": null}, {"versao": "V2.2", "stamp": "20261221_014000", "modelo": "14B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 2, "recall": 72.7, "precisao": 72.7, "min": 2.89, "tempo_aprox": false, "chamadas": 37, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 1.0, "rec": 0.8667}, {"w": "pugnos", "final": 1.0, "rec": 0.5882}], "excluida": null}, {"versao": "V2.2", "stamp": "20261221_014112", "modelo": "14B", "thinking": "desligado", "pedidas": 8, "avaliadas": 8, "finais": 7, "recall": 57.6, "precisao": 50.8, "min": 2.59, "tempo_aprox": false, "chamadas": 151, "palavras": ["cantare", "bonitate", "pugnos", "regem", "peccatos", "cinerem", "meliorem", "calidum"], "por_palavra": [{"w": "cantare", "final": 1.0, "rec": 0.3846}, {"w": "bonitate", "final": 1.0, "rec": 1.0}, {"w": "pugnos", "final": 1.0, "rec": 0.5882}, {"w": "regem", "final": 1.0, "rec": 0.8182}, {"w": "peccatos", "final": 0.0, "rec": 0.125}, {"w": "cinerem", "final": 1.0, "rec": 0.8}, {"w": "meliorem", "final": 1.0, "rec": 0.3333}, {"w": "calidum", "final": 1.0, "rec": 0.5625}], "excluida": null}], "historico": [{"versao": "Loop5 (Sara)", "modelo": "8B", "thinking": "nao registrado", "finais": 0, "pedidas": 8, "avaliadas": 8, "recall": 2.6, "precisao": 18.8, "arquivo": "runs/react/loop5/qwen8b_agent-period-apply/dev_evaluation.json"}, {"versao": "Loop5 (Sara)", "modelo": "8B", "thinking": "nao registrado", "finais": 0, "pedidas": 8, "avaliadas": 8, "recall": 1.3, "precisao": 1.6, "arquivo": "runs/react/loop5/qwen8b_agent-period-apply/dev_evaluation_run2.json"}, {"versao": "Loop5 (Sara)", "modelo": "8B", "thinking": "nao registrado", "finais": 0, "pedidas": 8, "avaliadas": 8, "recall": 1.6, "precisao": 16.7, "arquivo": "runs/react/loop5/qwen8b_agent-period-apply/dev_evaluation_run3.json"}, {"versao": "Loop5 (Sara)", "modelo": "GPT-5", "thinking": "nao registrado", "finais": 5, "pedidas": 8, "avaliadas": 8, "recall": 44.4, "precisao": 46.4, "arquivo": "runs/react/loop5/gpt5_agent-period-apply/dev_evaluation.json"}, {"versao": "Loop6 (Sara)", "modelo": "8B", "thinking": "nao registrado", "finais": 0, "pedidas": 8, "avaliadas": 8, "recall": 4.0, "precisao": 15.6, "arquivo": "runs/react/loop6/qwen8b_agent-period-apply-rebuilt/dev_evaluation.json"}, {"versao": "Loop6 (Sara)", "modelo": "8B", "thinking": "nao registrado", "finais": 0, "pedidas": 8, "avaliadas": 8, "recall": 2.1, "precisao": 9.4, "arquivo": "runs/react/loop6/qwen8b_agent-period-apply-rebuilt/dev_evaluation_run2.json"}, {"versao": "Loop6 (Sara)", "modelo": "8B", "thinking": "nao registrado", "finais": 0, "pedidas": 8, "avaliadas": 8, "recall": 6.9, "precisao": 17.0, "arquivo": "runs/react/loop6/qwen8b_agent-period-apply-rebuilt/dev_evaluation_run3.json"}, {"versao": "Loop6 (Sara)", "modelo": "GPT-5", "thinking": "nao registrado", "finais": 2, "pedidas": 8, "avaliadas": 8, "recall": 38.6, "precisao": 38.4, "arquivo": "runs/react/loop6/gpt5_agent-period-apply-rebuilt/dev_evaluation.json"}], "agregado": [{"versao": "Loop5 (Sara)", "serie": "8B · histórico (Sara)", "n": 3, "rec_min": 1.3, "rec_med": 1.8, "rec_max": 2.6, "fin_min": 0, "fin_med": 0, "fin_max": 0, "prec_med": 12.4, "parciais": 0}, {"versao": "Loop5 (Sara)", "serie": "GPT-5", "n": 1, "rec_min": 44.4, "rec_med": 44.4, "rec_max": 44.4, "fin_min": 5, "fin_med": 5, "fin_max": 5, "prec_med": 46.4, "parciais": 0}, {"versao": "Loop6 (Sara)", "serie": "8B · histórico (Sara)", "n": 3, "rec_min": 2.1, "rec_med": 4.3, "rec_max": 6.9, "fin_min": 0, "fin_med": 0, "fin_max": 0, "prec_med": 14.0, "parciais": 0}, {"versao": "Loop6 (Sara)", "serie": "GPT-5", "n": 1, "rec_min": 38.6, "rec_med": 38.6, "rec_max": 38.6, "fin_min": 2, "fin_med": 2, "fin_max": 2, "prec_med": 38.4, "parciais": 0}, {"versao": "Loop6-FW", "serie": "8B · thinking ligado", "n": 1, "rec_min": 4.5, "rec_med": 4.5, "rec_max": 4.5, "fin_min": 0, "fin_med": 0, "fin_max": 0, "prec_med": 21.7, "parciais": 0}, {"versao": "Loop6-FW", "serie": "14B · thinking ligado", "n": 1, "rec_min": 1.1, "rec_med": 1.1, "rec_max": 1.1, "fin_min": 0, "fin_med": 0, "fin_max": 0, "prec_med": 6.2, "parciais": 0}, {"versao": "Loop6-FW", "serie": "14B · thinking desligado", "n": 1, "rec_min": 0.0, "rec_med": 0.0, "rec_max": 0.0, "fin_min": 0, "fin_med": 0, "fin_max": 0, "prec_med": 0.0, "parciais": 1}, {"versao": "Loop6-FW", "serie": "8B · thinking desligado", "n": 1, "rec_min": 1.3, "rec_med": 1.3, "rec_max": 1.3, "fin_min": 0, "fin_med": 0, "fin_max": 0, "prec_med": 7.1, "parciais": 1}, {"versao": "V2", "serie": "8B · thinking ligado", "n": 1, "rec_min": 40.3, "rec_med": 40.3, "rec_max": 40.3, "fin_min": 0, "fin_med": 0, "fin_max": 0, "prec_med": 44.9, "parciais": 0}, {"versao": "V2", "serie": "8B · thinking desligado", "n": 1, "rec_min": 10.9, "rec_med": 10.9, "rec_max": 10.9, "fin_min": 0, "fin_med": 0, "fin_max": 0, "prec_med": 27.1, "parciais": 0}, {"versao": "V2", "serie": "14B · thinking ligado", "n": 1, "rec_min": 27.9, "rec_med": 27.9, "rec_max": 27.9, "fin_min": 3, "fin_med": 3, "fin_max": 3, "prec_med": 26.3, "parciais": 0}, {"versao": "V2", "serie": "14B · thinking desligado", "n": 1, "rec_min": 33.6, "rec_med": 33.6, "rec_max": 33.6, "fin_min": 0, "fin_med": 0, "fin_max": 0, "prec_med": 40.6, "parciais": 0}, {"versao": "V2.1", "serie": "8B · thinking ligado", "n": 1, "rec_min": 56.5, "rec_med": 56.5, "rec_max": 56.5, "fin_min": 7, "fin_med": 7, "fin_max": 7, "prec_med": 48.8, "parciais": 0}, {"versao": "V2.1", "serie": "14B · thinking ligado", "n": 1, "rec_min": 58.4, "rec_med": 58.4, "rec_max": 58.4, "fin_min": 6, "fin_med": 6, "fin_max": 6, "prec_med": 50.8, "parciais": 0}, {"versao": "V2.1", "serie": "8B · thinking desligado", "n": 3, "rec_min": 40.0, "rec_med": 43.5, "rec_max": 49.1, "fin_min": 4, "fin_med": 4.33, "fin_max": 5, "prec_med": 36.8, "parciais": 0}, {"versao": "V2.1", "serie": "14B · thinking desligado", "n": 1, "rec_min": 51.6, "rec_med": 51.6, "rec_max": 51.6, "fin_min": 6, "fin_med": 6, "fin_max": 6, "prec_med": 45.1, "parciais": 0}, {"versao": "V2.2", "serie": "8B · thinking ligado", "n": 1, "rec_min": 55.4, "rec_med": 55.4, "rec_max": 55.4, "fin_min": 7, "fin_med": 7, "fin_max": 7, "prec_med": 48.9, "parciais": 0}, {"versao": "V2.2", "serie": "14B · thinking ligado", "n": 1, "rec_min": 51.4, "rec_med": 51.4, "rec_max": 51.4, "fin_min": 6, "fin_med": 6, "fin_max": 6, "prec_med": 43.9, "parciais": 0}, {"versao": "V2.2", "serie": "14B · thinking desligado", "n": 2, "rec_min": 57.6, "rec_med": 57.6, "rec_max": 57.6, "fin_min": 7, "fin_med": 7, "fin_max": 7, "prec_med": 50.8, "parciais": 0}, {"versao": "V2.2", "serie": "8B · thinking desligado", "n": 2, "rec_min": 43.0, "rec_med": 43.0, "rec_max": 43.0, "fin_min": 5, "fin_med": 5, "fin_max": 5, "prec_med": 36.3, "parciais": 0}], "piloto": [{"versao": "V2", "stamp": "20261221_002746", "modelo": "8B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 1, "recall": 70.2, "precisao": 80.8, "min": 7.63, "tempo_aprox": false, "chamadas": 80, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 1.0, "rec": 0.9333}, {"w": "pugnos", "final": 0.0, "rec": 0.4706}], "excluida": null}, {"versao": "V2", "stamp": "20261221_004120", "modelo": "8B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 0, "recall": 26.9, "precisao": 26.9, "min": 11.73, "tempo_aprox": false, "chamadas": 106, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 0.0, "rec": 0.0667}, {"w": "pugnos", "final": 0.0, "rec": 0.4706}], "excluida": null}, {"versao": "V2.1", "stamp": "20261221_005911", "modelo": "14B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 0, "recall": 33.1, "precisao": 33.1, "min": 2.93, "tempo_aprox": false, "chamadas": 37, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 0.0, "rec": 0.1333}, {"w": "pugnos", "final": 0.0, "rec": 0.5294}], "excluida": null}, {"versao": "V2.1", "stamp": "20261221_005938", "modelo": "8B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 1, "recall": 69.8, "precisao": 69.8, "min": 4.61, "tempo_aprox": false, "chamadas": 43, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 1.0, "rec": 0.8667}, {"w": "pugnos", "final": 0.0, "rec": 0.5294}], "excluida": null}, {"versao": "V2.1", "stamp": "20261221_010555", "modelo": "14B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 0, "recall": 33.1, "precisao": 33.1, "min": 3.08, "tempo_aprox": false, "chamadas": 37, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 0.0, "rec": 0.1333}, {"w": "pugnos", "final": 0.0, "rec": 0.5294}], "excluida": null}, {"versao": "V2.1", "stamp": "20261221_010614", "modelo": "8B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 0, "recall": 30.2, "precisao": 30.2, "min": 3.22, "tempo_aprox": false, "chamadas": 37, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 0.0, "rec": 0.1333}, {"w": "pugnos", "final": 0.0, "rec": 0.4706}], "excluida": null}, {"versao": "V2.1", "stamp": "20261221_010923", "modelo": "14B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 1, "recall": 63.1, "precisao": 63.1, "min": 3.29, "tempo_aprox": false, "chamadas": 37, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 1.0, "rec": 0.7333}, {"w": "pugnos", "final": 0.0, "rec": 0.5294}], "excluida": null}, {"versao": "V2.1", "stamp": "20261221_011046", "modelo": "8B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 0, "recall": 29.8, "precisao": 29.8, "min": 3.64, "tempo_aprox": false, "chamadas": 37, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 0.0, "rec": 0.0667}, {"w": "pugnos", "final": 0.0, "rec": 0.5294}], "excluida": null}, {"versao": "V2.1", "stamp": "20261221_011406", "modelo": "14B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 1, "recall": 59.8, "precisao": 59.8, "min": 3.31, "tempo_aprox": false, "chamadas": 37, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 1.0, "rec": 0.6667}, {"w": "pugnos", "final": 0.0, "rec": 0.5294}], "excluida": null}, {"versao": "V2.2", "stamp": "20261221_012645", "modelo": "8B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 1, "recall": 36.1, "precisao": 36.1, "min": 5.66, "tempo_aprox": false, "chamadas": 45, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 0.0, "rec": 0.1333}, {"w": "pugnos", "final": 1.0, "rec": 0.5882}], "excluida": null}, {"versao": "V2.2", "stamp": "20261221_013015", "modelo": "14B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 2, "recall": 79.4, "precisao": 79.4, "min": 3.3, "tempo_aprox": false, "chamadas": 37, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 1.0, "rec": 1.0}, {"w": "pugnos", "final": 1.0, "rec": 0.5882}], "excluida": null}, {"versao": "V2.2", "stamp": "20261221_013320", "modelo": "8B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 2, "recall": 66.1, "precisao": 68.7, "min": 2.73, "tempo_aprox": false, "chamadas": 36, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 1.0, "rec": 0.7333}, {"w": "pugnos", "final": 1.0, "rec": 0.5882}], "excluida": null}, {"versao": "V2.2", "stamp": "20261221_013444", "modelo": "14B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 2, "recall": 79.4, "precisao": 79.4, "min": 3.03, "tempo_aprox": false, "chamadas": 37, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 1.0, "rec": 1.0}, {"w": "pugnos", "final": 1.0, "rec": 0.5882}], "excluida": null}, {"versao": "V2.2", "stamp": "20261221_013942", "modelo": "8B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 1, "recall": 36.1, "precisao": 36.1, "min": 2.65, "tempo_aprox": false, "chamadas": 38, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 0.0, "rec": 0.1333}, {"w": "pugnos", "final": 1.0, "rec": 0.5882}], "excluida": null}, {"versao": "V2.2", "stamp": "20261221_014000", "modelo": "14B", "thinking": "ligado", "pedidas": 2, "avaliadas": 2, "finais": 2, "recall": 72.7, "precisao": 72.7, "min": 2.89, "tempo_aprox": false, "chamadas": 37, "palavras": ["bonitate", "pugnos"], "por_palavra": [{"w": "bonitate", "final": 1.0, "rec": 0.8667}, {"w": "pugnos", "final": 1.0, "rec": 0.5882}], "excluida": null}]};
+const VERSOES = ["Loop5 (Sara)", "Loop6 (Sara)", "Loop6-FW", "V2", "V2.1", "V2.2"];
+const VERSAO_LABEL = {"Loop6-FW": "Loop6 Fireworks"};
+const SERIES = ["8B · thinking ligado", "8B · thinking desligado", "14B · thinking ligado", "14B · thinking desligado", "GPT-5", "8B · histórico (Sara)"];
+const SERIE_VAR = ["--series-1", "--series-2", "--series-3", "--series-4", "--series-5", "--series-6"];
+const MODELO_VAR = {"8B": "--series-1", "14B": "--series-3"};
+const charts = {};
+const css = v => getComputedStyle(document.querySelector('.viz-root')).getPropertyValue(v).trim();
+const pct = v => v == null ? '—' : v.toFixed(1).replace('.', ',') + '%';
+const num = (v, d = 1) => v == null ? '—' : v.toFixed(d).replace('.', ',');
+
+function filtros() {
+  return { modelo: document.getElementById('f-modelo').value, thinking: document.getElementById('f-thinking').value };
+}
+function serieVisivel(s) {
+  const f = filtros();
+  const modelo = s === 'GPT-5' ? 'GPT-5' : s.split(' ')[0];
+  if (f.modelo !== 'all' && f.modelo !== modelo) return false;
+  if (f.thinking !== 'all' && !s.endsWith(f.thinking)) return false;
+  return true;
+}
+function runVisivel(r) {
+  const f = filtros();
+  if (f.modelo !== 'all' && r.modelo !== f.modelo) return false;
+  if (f.thinking !== 'all' && r.thinking !== f.thinking) return false;
+  return true;
+}
+
+function baseOpts(yTitle, yMax) {
+  return {
+    responsive: true, maintainAspectRatio: false, animation: false,
+    plugins: { legend: { display: false } },
+    scales: {
+      x: { grid: { display: false }, ticks: { color: css('--text-secondary') }, border: { color: css('--grid') } },
+      y: { beginAtZero: true, max: yMax, grid: { color: css('--grid') }, border: { display: false },
+           title: { display: true, text: yTitle, color: css('--text-secondary') }, ticks: { color: css('--text-secondary') } }
+    }
+  };
+}
+
+function legenda(id, itens) {
+  document.getElementById(id).innerHTML = itens.map(i =>
+    `<span>${i.html || `<i class="sw" style="background:${i.cor}"></i>`}${i.nome}</span>`).join('');
+}
+
+function barras(canvasId, campoMed, campoMin, campoMax, yTitle, yMax, fmt) {
+  const series = SERIES.filter(serieVisivel);
+  const datasets = series.map(s => ({
+    label: s, backgroundColor: css(SERIE_VAR[SERIES.indexOf(s)]), borderColor: css('--surface-1'),
+    borderWidth: { left: 1, right: 1 }, borderRadius: { topLeft: 4, topRight: 4 }, borderSkipped: 'bottom', maxBarThickness: 22,
+    data: VERSOES.map(v => { const a = DATA.agregado.find(x => x.versao === v && x.serie === s); return a ? a[campoMed] : null; }),
+    meta: VERSOES.map(v => DATA.agregado.find(x => x.versao === v && x.serie === s) || null)
+  }));
+  const opts = baseOpts(yTitle, yMax);
+  opts.plugins.tooltip = { callbacks: { label: c => {
+    const a = c.dataset.meta[c.dataIndex]; if (!a) return null;
+    const r = a.n > 1 ? ` (mín ${fmt(a[campoMin])} · máx ${fmt(a[campoMax])}, n=${a.n})` : ' (n=1)';
+    return `${c.dataset.label}: ${fmt(a[campoMed])}${r}`; } } };
+  opts.scales.y.ticks.callback = v => fmt(v);
+  charts[canvasId]?.destroy();
+  charts[canvasId] = new Chart(document.getElementById(canvasId), {
+    type: 'bar', data: { labels: VERSOES.map(v => VERSAO_LABEL[v] || v), datasets }, options: opts });
+  return series.map(s => ({ nome: s, cor: css(SERIE_VAR[SERIES.indexOf(s)]) }));
+}
+
+function marcador(modelo, thinking) {
+  const cor = css(MODELO_VAR[modelo]);
+  return thinking === 'ligado'
+    ? `<svg class="mk" viewBox="0 0 12 12"><circle cx="6" cy="6" r="5" fill="${cor}"/></svg>`
+    : `<svg class="mk" viewBox="0 0 12 12"><polygon points="6,1 11,11 1,11" fill="none" stroke="${cor}" stroke-width="2"/></svg>`;
+}
+
+function piloto() {
+  const pos = { "V2": 1, "V2.1": 2, "V2.2": 3 };
+  const grupos = {};
+  DATA.piloto.filter(runVisivel).forEach(r => (grupos[r.modelo] ||= []).push(r));
+  const datasets = Object.entries(grupos).map(([modelo, itens]) => {
+    const vistos = {};
+    return {
+      label: modelo, showLine: false, pointRadius: 6, pointHoverRadius: 9,
+      pointBackgroundColor: css(MODELO_VAR[modelo]), pointBorderColor: css('--surface-1'), pointBorderWidth: 2,
+      data: itens.map(r => {
+        const k = r.versao + r.recall; vistos[k] = (vistos[k] || 0) + 1;
+        const x = pos[r.versao] + (modelo === '8B' ? -0.14 : 0.14) + (vistos[k] - 1) * 0.07;
+        return { x, y: r.recall, r };
+      })
+    };
+  });
+  const opts = baseOpts('Recall exato (%)', 100);
+  opts.scales.x = { type: 'linear', min: 0.5, max: 3.5, grid: { display: false }, border: { color: css('--grid') },
+    ticks: { stepSize: 1, color: css('--text-secondary'), callback: v => ({ 1: 'V2', 2: 'V2.1', 3: 'V2.2' })[v] || '' } };
+  opts.scales.y.ticks.callback = v => v + '%';
+  opts.plugins.tooltip = { callbacks: { label: c => { const r = c.raw.r;
+    return `${r.modelo} ${r.versao} · ${r.stamp}: recall ${pct(r.recall)} · finais ${r.finais}/2`; } } };
+  charts.piloto?.destroy();
+  charts.piloto = new Chart(document.getElementById('c-piloto'), { type: 'scatter', data: { datasets }, options: opts });
+  legenda('leg-c', Object.keys(grupos).map(m => ({ nome: `Qwen3 ${m}`, html: marcador(m, 'ligado') })));
+}
+
+function custo() {
+  const runs = DATA.runs.filter(r => r.pedidas === 8 && !r.excluida && r.min != null && runVisivel(r));
+  const combos = [["8B", "ligado"], ["8B", "desligado"], ["14B", "ligado"], ["14B", "desligado"]];
+  const datasets = combos.map(([m, t]) => ({
+    label: `${m} · ${t}`, showLine: false,
+    pointStyle: t === 'ligado' ? 'circle' : 'triangle', pointRadius: 7, pointHoverRadius: 10,
+    pointBackgroundColor: t === 'ligado' ? css(MODELO_VAR[m]) : 'transparent',
+    pointBorderColor: t === 'ligado' ? css('--surface-1') : css(MODELO_VAR[m]), pointBorderWidth: 2,
+    data: runs.filter(r => r.modelo === m && r.thinking === t).map(r => ({ x: r.min, y: r.recall, r }))
+  })).filter(d => d.data.length);
+  const opts = baseOpts('Recall exato (%)', 70);
+  opts.scales.x = { type: 'linear', min: 0, grid: { color: css('--grid') }, border: { display: false },
+    title: { display: true, text: 'Duração da corrida (min)', color: css('--text-secondary') }, ticks: { color: css('--text-secondary') } };
+  opts.scales.y.ticks.callback = v => v + '%';
+  opts.plugins.tooltip = { callbacks: { label: c => { const r = c.raw.r;
+    return `${VERSAO_LABEL[r.versao] || r.versao} ${r.modelo} ${r.thinking}: ${num(r.min)} min${r.tempo_aprox ? ' (aprox.)' : ''} · recall ${pct(r.recall)} · finais ${r.finais}/8`; } } };
+  charts.custo?.destroy();
+  charts.custo = new Chart(document.getElementById('c-custo'), { type: 'scatter', data: { datasets }, options: opts });
+  legenda('leg-d', combos.filter(([m, t]) => datasets.some(d => d.label === `${m} · ${t}`))
+    .map(([m, t]) => ({ nome: `${m} · thinking ${t}`, html: marcador(m, t) })));
+}
+
+function kpis() {
+  const fw8 = DATA.runs.filter(r => r.pedidas === 8 && !r.excluida && r.versao !== 'Loop6-FW');
+  const best = fw8.reduce((a, b) => (b.recall > a.recall ? b : a));
+  const hist8b = DATA.historico.filter(h => h.modelo === '8B');
+  const gpt5 = DATA.historico.find(h => h.modelo === 'GPT-5' && h.versao.startsWith('Loop5'));
+  const loopfw = DATA.runs.filter(r => r.versao === 'Loop6-FW' && r.pedidas === 8);
+  const faixa = xs => `${Math.min(...xs).toFixed(1).replace('.', ',')}–${Math.max(...xs).toFixed(1).replace('.', ',')}%`;
+  const cards = [
+    { l: 'Melhor corrida de 8 palavras', v: pct(best.recall), n: `${best.versao} · ${best.modelo} · thinking ${best.thinking} · ${best.finais}/8 finais corretas` },
+    { l: 'Histórico Loop5/Loop6 · Qwen3 8B', v: faixa(hist8b.map(h => h.recall)), n: `${hist8b.length} corridas de Sara · 0/8 finais corretas em todas` },
+    { l: 'Loop6 na Fireworks (lançador original)', v: faixa(loopfw.map(r => r.recall)), n: `${loopfw.length} corridas · 0 formas finais corretas` },
+    { l: 'Referência GPT-5 · Loop5', v: pct(gpt5.recall), n: `${gpt5.finais}/8 finais corretas · 1 corrida` },
+  ];
+  document.getElementById('kpis').innerHTML = cards.map(c =>
+    `<div class="card"><div class="kpi-label">${c.l}</div><div class="kpi-value">${c.v}</div><div class="kpi-note">${c.n}</div></div>`).join('');
+}
+
+function heat() {
+  const runs = DATA.runs.filter(r => r.pedidas === 8 && ['V2.1', 'V2.2'].includes(r.versao) && runVisivel(r));
+  if (!runs.length) { document.getElementById('t-heat').innerHTML = '<tr><td>Sem corridas para o filtro.</td></tr>'; return; }
+  const palavras = runs[0].por_palavra.map(p => p.w);
+  let h = '<thead><tr><th>Corrida</th>' + palavras.map(w => `<th class="num">${w}</th>`).join('') + '<th class="num">Finais</th></tr></thead><tbody>';
+  runs.forEach(r => {
+    h += `<tr><td>${r.versao} · ${r.modelo} · ${r.thinking} <span class="tag">${r.stamp.slice(9, 13)}</span></td>`;
+    r.por_palavra.forEach(p => {
+      const rec = (p.rec || 0) * 100;
+      const bg = `color-mix(in srgb, var(--seq) ${Math.round(rec * 0.45)}%, transparent)`;
+      h += `<td class="cell" style="background:${bg}" title="recall ${pct(rec)}">${p.final ? '<span class="ok">✓</span>' : '<span class="ko">✗</span>'} ${Math.round(rec)}%</td>`;
+    });
+    h += `<td class="num"><b>${r.finais}/8</b></td></tr>`;
+  });
+  document.getElementById('t-heat').innerHTML = h + '</tbody>';
+}
+
+function aggTable() {
+  const rows = DATA.agregado.filter(a => serieVisivel(a.serie))
+    .sort((a, b) => VERSOES.indexOf(a.versao) - VERSOES.indexOf(b.versao) || SERIES.indexOf(a.serie) - SERIES.indexOf(b.serie));
+  let h = '<thead><tr><th>Versão</th><th>Configuração</th><th class="num">n</th><th class="num">Recall mín</th><th class="num">Recall médio</th><th class="num">Recall máx</th><th class="num">Precisão média</th><th class="num">Finais mín–máx</th><th class="num">Parciais</th></tr></thead><tbody>';
+  rows.forEach(a => {
+    h += `<tr><td>${VERSAO_LABEL[a.versao] || a.versao}</td><td><i class="sw" style="background:${css(SERIE_VAR[SERIES.indexOf(a.serie)])};margin-right:6px"></i>${a.serie}</td><td class="num">${a.n}</td><td class="num">${pct(a.rec_min)}</td><td class="num"><b>${pct(a.rec_med)}</b></td><td class="num">${pct(a.rec_max)}</td><td class="num">${pct(a.prec_med)}</td><td class="num">${a.fin_min}–${a.fin_max}</td><td class="num">${a.parciais}</td></tr>`;
+  });
+  document.getElementById('t-agg').innerHTML = h + '</tbody>';
+}
+
+let sortCol = 'stamp', sortDir = 1;
+function runsTable() {
+  const cols = [['versao', 'Versão'], ['stamp', 'Corrida'], ['modelo', 'Modelo'], ['thinking', 'Thinking'], ['pedidas', 'Palavras', 1],
+    ['avaliadas', 'Avaliadas', 1], ['finais', 'Finais', 1], ['recall', 'Recall', 1], ['precisao', 'Precisão', 1], ['min', 'Min', 1], ['chamadas', 'Chamadas', 1]];
+  const rows = DATA.runs.filter(runVisivel).sort((a, b) => {
+    const x = a[sortCol], y = b[sortCol]; return (x == null) - (y == null) || (x < y ? -1 : x > y ? 1 : 0) * sortDir; });
+  let h = '<thead><tr>' + cols.map(([k, l, n]) => `<th class="${n ? 'num' : ''}" data-k="${k}">${l}${sortCol === k ? (sortDir > 0 ? ' ▲' : ' ▼') : ''}</th>`).join('') + '<th>Observação</th></tr></thead><tbody>';
+  rows.forEach(r => {
+    h += `<tr class="${r.excluida ? 'muted' : ''}"><td>${VERSAO_LABEL[r.versao] || r.versao}</td><td>${r.stamp}</td><td>${r.modelo}</td><td>${r.thinking}</td><td class="num">${r.pedidas}</td><td class="num">${r.avaliadas}</td><td class="num">${r.finais}</td><td class="num">${pct(r.recall)}</td><td class="num">${pct(r.precisao)}</td><td class="num">${num(r.min)}${r.tempo_aprox ? '*' : ''}</td><td class="num">${r.chamadas ?? '—'}</td><td>${r.excluida || (r.pedidas <= 2 ? r.palavras.join(', ') : '')}</td></tr>`;
+  });
+  const t = document.getElementById('t-runs');
+  t.innerHTML = h + '</tbody>';
+  t.querySelectorAll('th[data-k]').forEach(th => th.onclick = () => {
+    const k = th.dataset.k; sortDir = sortCol === k ? -sortDir : 1; sortCol = k; runsTable(); });
+}
+
+function render() {
+  Chart.defaults.font.family = getComputedStyle(document.body).fontFamily;
+  Chart.defaults.color = css('--text-secondary');
+  kpis();
+  legenda('leg-a', barras('c-recall', 'rec_med', 'rec_min', 'rec_max', 'Recall exato (%)', 70, v => (typeof v === 'number' ? v.toFixed(1).replace('.', ',') : v) + '%'));
+  legenda('leg-b', barras('c-finais', 'fin_med', 'fin_min', 'fin_max', 'Formas finais corretas', 8, v => typeof v === 'number' ? v.toFixed(v % 1 ? 1 : 0).replace('.', ',') : v));
+  piloto(); custo(); heat(); aggTable(); runsTable();
+}
+document.getElementById('f-modelo').onchange = render;
+document.getElementById('f-thinking').onchange = render;
+document.getElementById('theme').onclick = () => {
+  const dark = document.documentElement.dataset.theme
+    ? document.documentElement.dataset.theme === 'dark'
+    : matchMedia('(prefers-color-scheme: dark)').matches;
+  document.documentElement.dataset.theme = dark ? 'light' : 'dark';
+  render();
+};
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', render);
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,2062 @@
+{
+ "motor": "motor/derivacao.py (hibrido_leonard)",
+ "rotulo": "c1_boulev_quant",
+ "contra": "construcao_copia_fiel_20261220T092025Z.json",
+ "quando": "2026-12-20T09:22:23.865423+00:00",
+ "construcao": {
+  "totais": {
+   "palavras": 24,
+   "alvos": 320,
+   "acertos": 35,
+   "resumidas": 26,
+   "suspeitas": 0,
+   "erros": 259,
+   "etapas_a_mais": 273,
+   "taxa": 0.11904761904761904,
+   "taxa_bruta": 0.109375,
+   "finais_ok": 1,
+   "finais_medidas": 23
+  },
+  "palavras": [
+   {
+    "id": "SACRAMENTUM",
+    "total": 13,
+    "acertos": 2,
+    "resumidas": 2,
+    "suspeitas": 0,
+    "erros": 9,
+    "etapas_a_mais": 13,
+    "repetidas_fundidas": 0,
+    "taxa": 0.18181818181818182,
+    "taxa_bruta": 0.15384615384615385,
+    "final_ok": false,
+    "final_motor": "[sęRamã́]",
+    "perdidas": [
+     {
+      "alvo": "[sagraméntŭ]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[sayre̥mẹ́nt]",
+      "classe": "resumida"
+     },
+     {
+      "alvo": "[sai̯re̥mẹ́nt]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[sai̯re̥mẽ́nt]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[sai̯re̥mã́nt]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[sęi̯re̥mã́nt]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[sęre̥mã́nt]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[sęre̥mã́n]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[sęrœmã́n]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[sęrmã́n]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[sęRmã́]",
+      "classe": "resumida"
+     }
+    ],
+    "a_mais": [
+     "[sakramę́ntu]",
+     "[sayramę́ntu]",
+     "[sayramę́ntọ]",
+     "[sayramẹ́nt]",
+     "[sai̯ramẹ́nt]",
+     "[sai̯rãmẹ́nt]",
+     "[sai̯rãmẹ̃́nt]",
+     "[sai̯rãmã́nt]",
+     "[sẹi̯rãmã́nt]",
+     "[sęrãmã́nt]",
+     "[sęrãmã́n]",
+     "[sęramã́]",
+     "[sęRamã́]"
+    ],
+    "acertados": [
+     "[sakraméntŭ]",
+     "[sayramẹ́ntọ]"
+    ]
+   },
+   {
+    "id": "VIDERE",
+    "total": 14,
+    "acertos": 0,
+    "resumidas": 1,
+    "suspeitas": 0,
+    "erros": 13,
+    "etapas_a_mais": 17,
+    "repetidas_fundidas": 0,
+    "taxa": 0.0,
+    "taxa_bruta": 0.0,
+    "final_ok": false,
+    "final_motor": "[βœδwáR]",
+    "perdidas": [
+     {
+      "alvo": "[vẹdẹ̄́re]",
+      "classe": "resumida"
+     },
+     {
+      "alvo": "[vẹdẹ́i̯re]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vẹδẹ́i̯re]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vẹδẹ́i̯r]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ve̥δẹ́i̯r]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ve̥ẹ́i̯r]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ve̥ǫ́i̯r]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ve̥úẹ̯r]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ve̥wẹ́r]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ve̥wę́r]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ve̥wár]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vwár]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vwá]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vwáR]",
+      "classe": "erro"
+     }
+    ],
+    "a_mais": [
+     "[βidére]",
+     "[βidẹ́rę]",
+     "[βẹdẹ́rę]",
+     "[βẹδẹ́rę]",
+     "[βẹδẹ́i̯rę]",
+     "[βẹδẹ́i̯r]",
+     "[βe̥δẹ́i̯r]",
+     "[βe̥δǫ́i̯r]",
+     "[βe̥δúẹ̯r]",
+     "[βe̥δuẹ́r]",
+     "[βe̥δwẹ́r]",
+     "[βe̥δwę́r]",
+     "[βe̥δwę́]",
+     "[βœδwę́]",
+     "[βœδwę́r]",
+     "[βœδwę́R]",
+     "[βœδwáR]"
+    ],
+    "acertados": []
+   },
+   {
+    "id": "PROBAM",
+    "total": 14,
+    "acertos": 3,
+    "resumidas": 3,
+    "suspeitas": 0,
+    "erros": 8,
+    "etapas_a_mais": 3,
+    "repetidas_fundidas": 0,
+    "taxa": 0.2727272727272727,
+    "taxa_bruta": 0.21428571428571427,
+    "final_ok": false,
+    "final_motor": "[pRǫá]",
+    "perdidas": [
+     {
+      "alvo": "[prǫ́va]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[prúǫ̯va]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[prúọ̯ve̥]",
+      "classe": "resumida"
+     },
+     {
+      "alvo": "[prúę̯ve̥]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[prǘœ̣̯ve̥]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[prü̯œ̣́ve̥]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[prẅœ̣́ve̥]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[prœ̣́ve̥]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[prœ̣́vœ]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[prœ̨́v(e̥)]",
+      "classe": "resumida"
+     },
+     {
+      "alvo": "[pRœ̨́v]",
+      "classe": "resumida"
+     }
+    ],
+    "a_mais": [
+     "[prǫ́a]",
+     "[prǫá]",
+     "[pRǫá]"
+    ],
+    "acertados": [
+     "[prŏ́ba]",
+     "[prŏ́βa]",
+     "[prǫ́βa]"
+    ]
+   },
+   {
+    "id": "VOLERE",
+    "total": 13,
+    "acertos": 0,
+    "resumidas": 1,
+    "suspeitas": 0,
+    "erros": 12,
+    "etapas_a_mais": 15,
+    "repetidas_fundidas": 0,
+    "taxa": 0.0,
+    "taxa_bruta": 0.0,
+    "final_ok": false,
+    "final_motor": "[ọlwáR]",
+    "perdidas": [
+     {
+      "alvo": "[βolẹ́re]",
+      "classe": "resumida"
+     },
+     {
+      "alvo": "[volẹ́re]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vọlẹ́re]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vọlẹ́i̯re]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vọlẹ́i̯r]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vọlǫ́i̯r]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vulǫ́i̯r]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vulúẹ̯r]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vulu̯ẹ́r]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vulwẹ́r]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vulwáR]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vulwá]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vulwáR]",
+      "classe": "erro"
+     }
+    ],
+    "a_mais": [
+     "[βolére]",
+     "[βǫlẹ́rę]",
+     "[ǫlẹ́rę]",
+     "[ọlẹ́rę]",
+     "[ọlẹ́i̯rę]",
+     "[ọlẹ́i̯r]",
+     "[ọlǫ́i̯r]",
+     "[ọlúẹ̯r]",
+     "[ọluẹ́r]",
+     "[ọlwẹ́r]",
+     "[ọlwę́r]",
+     "[ọlwę́]",
+     "[ọlwę́r]",
+     "[ọlwę́R]",
+     "[ọlwáR]"
+    ],
+    "acertados": []
+   },
+   {
+    "id": "NOCTEM",
+    "total": 15,
+    "acertos": 1,
+    "resumidas": 0,
+    "suspeitas": 0,
+    "erros": 14,
+    "etapas_a_mais": 10,
+    "repetidas_fundidas": 0,
+    "taxa": 0.06666666666666667,
+    "taxa_bruta": 0.06666666666666667,
+    "final_ok": false,
+    "final_motor": "[nwá]",
+    "perdidas": [
+     {
+      "alvo": "[nǫ́kte]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[nǫ́χte]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[nǫ́yt̮e]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[núǫ̯yt̮e]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[núọ̯yt̮e]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[núọ̯yte]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[núọ̯yt]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[núọ̯i̯t]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[núę̯i̯t]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[nǘę̯i̯t]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[nǘi̯t]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[nǘi̯]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[nü̯í]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[nẅí]",
+      "classe": "erro"
+     }
+    ],
+    "a_mais": [
+     "[nǫ́ktę]",
+     "[nǫ́ytę]",
+     "[nǫ́yt]",
+     "[nǫ́i̯t]",
+     "[nǫ́i̯]",
+     "[núẹ̯]",
+     "[nuẹ́]",
+     "[nwẹ́]",
+     "[nwę́]",
+     "[nwá]"
+    ],
+    "acertados": [
+     "[nŏ́kte]"
+    ]
+   },
+   {
+    "id": "PLACERE",
+    "total": 17,
+    "acertos": 0,
+    "resumidas": 0,
+    "suspeitas": 0,
+    "erros": 17,
+    "etapas_a_mais": 19,
+    "repetidas_fundidas": 1,
+    "taxa": 0.0,
+    "taxa_bruta": 0.0,
+    "final_ok": false,
+    "final_motor": "[plęzwáR]",
+    "perdidas": [
+     {
+      "alvo": "[plakẹ́re]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[plak̮ẹ́re]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[plat̮ẹ́re]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[playt̮ẹ́re]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[playt͜s̮ẹ́re]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[playd͜z̮ẹ́re]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[playd͜z̮ẹ́i̯re]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[playd͜z̮íre]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[playd͜z̮ír]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[playd͜zír]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[plai̯d͜zír]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[plęi̯d͜zír]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[plęd͜zír]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[plęzír]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[plẹzír]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[plẹzí]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[plẹzíR]",
+      "classe": "erro"
+     }
+    ],
+    "a_mais": [
+     "[plakẹ́rę]",
+     "[playt͜sẹ́rę]",
+     "[playd͜zẹ́rę]",
+     "[playd͜zẹ́i̯rę]",
+     "[playd͜zẹ́i̯r]",
+     "[playdzẹ́i̯r]",
+     "[plai̯dzẹ́i̯r]",
+     "[plai̯dzǫ́i̯r]",
+     "[plai̯dzúẹ̯r]",
+     "[plẹi̯dzúẹ̯r]",
+     "[plędzúẹ̯r]",
+     "[plędzuẹ́r]",
+     "[plędzwẹ́r]",
+     "[plędzwę́r]",
+     "[plęzwę́r]",
+     "[plęzwę́]",
+     "[plęzwę́r]",
+     "[plęzwę́R]",
+     "[plęzwáR]"
+    ],
+    "acertados": []
+   },
+   {
+    "id": "POSTIUS",
+    "total": 18,
+    "acertos": 1,
+    "resumidas": 1,
+    "suspeitas": 0,
+    "erros": 16,
+    "etapas_a_mais": 9,
+    "repetidas_fundidas": 1,
+    "taxa": 0.058823529411764705,
+    "taxa_bruta": 0.05555555555555555,
+    "final_ok": false,
+    "final_motor": "[pǫ́]",
+    "perdidas": [
+     {
+      "alvo": "[pǫ́st̮͜s̮ŭs]",
+      "classe": "resumida"
+     },
+     {
+      "alvo": "[pǫ́s̮t̮͜s̮ŭs]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[pǫ́s̮s̮ŭs]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[pǫ́ys̮s̮ŭs]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[púǫ̯ys̮s̮ŭs]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[púǫ̯ys̮s̮ọs]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[púọ̯ys̮s̮ọs]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[púọ̯ys̮(ọ)s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[púọ̯ys̮]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[púọ̯ys]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[púǫ̯i̯s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[púę̯i̯s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[púi̯s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[pǘi̯s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[pü̯ís]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[pẅís]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[pẅí(z)]",
+      "classe": "erro"
+     }
+    ],
+    "a_mais": [
+     "[pǫ́styus]",
+     "[pǫ́st͜sus]",
+     "[pǫ́st͜sọs]",
+     "[pǫ́st͜ss]",
+     "[pǫ́stss]",
+     "[pǫ́sts]",
+     "[pǫ́ts]",
+     "[pǫ́s]",
+     "[pǫ́]"
+    ],
+    "acertados": [
+     "[pŏ́styŭs]"
+    ]
+   },
+   {
+    "id": "LOCUM",
+    "total": 14,
+    "acertos": 2,
+    "resumidas": 1,
+    "suspeitas": 0,
+    "erros": 11,
+    "etapas_a_mais": 4,
+    "repetidas_fundidas": 1,
+    "taxa": 0.15384615384615385,
+    "taxa_bruta": 0.14285714285714285,
+    "final_ok": false,
+    "final_motor": "[lọ́ǫu]",
+    "perdidas": [
+     {
+      "alvo": "[lúǫ̯kŭ]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[lúǫ̯gŭ]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[lúǫ̯γu]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[lúǫ̯wu]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[lúǫ̯u̯]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[lúọ̯u̯]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[lúę̯u̯]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[lǘę̯u̯]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[lǘœ̣̯u̯]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[lü̯œ̣́u̯]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[li̯œ̣́u̯]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[lyœ̣́]",
+      "classe": "resumida"
+     }
+    ],
+    "a_mais": [
+     "[lúǫku]",
+     "[lúǫgu]",
+     "[lúǫu]",
+     "[lọ́ǫu]"
+    ],
+    "acertados": [
+     "[lŏ́kŭ]",
+     "[lǫ́kŭ]"
+    ]
+   },
+   {
+    "id": "INFANTEM",
+    "total": 8,
+    "acertos": 0,
+    "resumidas": 1,
+    "suspeitas": 0,
+    "erros": 7,
+    "etapas_a_mais": 11,
+    "repetidas_fundidas": 0,
+    "taxa": 0.0,
+    "taxa_bruta": 0.0,
+    "final_ok": false,
+    "final_motor": "[œβã́]",
+    "perdidas": [
+     {
+      "alvo": "[ĭnfánte]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ẹnfánte]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ẹnfánt]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ẹnfã́nt]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ẹ̃nfã́nt]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ãnfã́nt]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ãnfã́n]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ãfã́]",
+      "classe": "resumida"
+     }
+    ],
+    "a_mais": [
+     "[ifántem]",
+     "[ifánte]",
+     "[ifántę]",
+     "[ẹfántę]",
+     "[ẹβántę]",
+     "[ẹβánt]",
+     "[ẹβã́nt]",
+     "[e̥βã́nt]",
+     "[e̥βã́n]",
+     "[œβã́n]",
+     "[œβã́]"
+    ],
+    "acertados": []
+   },
+   {
+    "id": "AMANT",
+    "total": 12,
+    "acertos": 2,
+    "resumidas": 0,
+    "suspeitas": 0,
+    "erros": 10,
+    "etapas_a_mais": 8,
+    "repetidas_fundidas": 0,
+    "taxa": 0.16666666666666666,
+    "taxa_bruta": 0.16666666666666666,
+    "final_ok": false,
+    "final_motor": "[ę́mœn]",
+    "perdidas": [
+     {
+      "alvo": "[ámant]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[áę̯mant]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[áę̯me̥nt]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[áĩ̯me̥nt]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[á̃ĩ̯me̥nt]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ẹ̃́ĩ̯me̥nt]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ẹ̃́me̥nt]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ę̃́mœ]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ę́mœ]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ę́m(e̥)]",
+      "classe": "erro"
+     }
+    ],
+    "a_mais": [
+     "[áęmant]",
+     "[ái̯mant]",
+     "[áĩme̥nt]",
+     "[ã́ĩme̥nt]",
+     "[ẹ̃́ĩme̥nt]",
+     "[ę̃́me̥n]",
+     "[ę̃́mœn]",
+     "[ę́mœn]"
+    ],
+    "acertados": [
+     "[ái̯me̥nt]",
+     "[ę̃́me̥nt]"
+    ]
+   },
+   {
+    "id": "PUNCTUM",
+    "total": 17,
+    "acertos": 1,
+    "resumidas": 2,
+    "suspeitas": 0,
+    "erros": 14,
+    "etapas_a_mais": 7,
+    "repetidas_fundidas": 0,
+    "taxa": 0.06666666666666667,
+    "taxa_bruta": 0.058823529411764705,
+    "final_ok": false,
+    "final_motor": "[pǫ̃́ṅy]",
+    "perdidas": [
+     {
+      "alvo": "[pŭ́ṅχtŭ]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[pŭ́ṅyt̮ŭ]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[pŭ́yn̮t̮ŭ]",
+      "classe": "resumida"
+     },
+     {
+      "alvo": "[pọ́yn̮t̮ŭ]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[pọ́yn̮t̮ọ]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[pọ́i̯n̮t̮]",
+      "classe": "resumida"
+     },
+     {
+      "alvo": "[pọ́i̯n̮t]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[pọ́ĩ̯n̮t]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[pọ̃́ĩ̯n̮t]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[pọ̃́ĩ̯nt]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[pú̃ẹ̯̃nt]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[pũ̯ẹ̃́nt]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[pwẹ̃́nt]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[pwę̃́nt]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[pwę̃́n]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[pwę̃́]",
+      "classe": "erro"
+     }
+    ],
+    "a_mais": [
+     "[púṅytu]",
+     "[pọ́ṅytu]",
+     "[pọ́ṅytọ]",
+     "[pọ́ṅyt]",
+     "[pọ̃́ṅyt]",
+     "[pǫ̃́ṅyt]",
+     "[pǫ̃́ṅy]"
+    ],
+    "acertados": [
+     "[pŭ́ṅktŭ]"
+    ]
+   },
+   {
+    "id": "CASTELLOS",
+    "total": 17,
+    "acertos": 0,
+    "resumidas": 1,
+    "suspeitas": 0,
+    "erros": 16,
+    "etapas_a_mais": 13,
+    "repetidas_fundidas": 1,
+    "taxa": 0.0,
+    "taxa_bruta": 0.0,
+    "final_ok": false,
+    "final_motor": "[šatę́u̯l]",
+    "perdidas": [
+     {
+      "alvo": "[kastę́llos]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[k̮astę́llos]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[t̮astę́llos]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[t̮͜šastę́llos]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[t͜šastę́llos]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[t͜šastę́los]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[t͜šastę́ls]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[t͜šastę́łs]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[t͜šastę́u̯s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[t͜šastę́a̯u̯s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[t͜šatę́a̯u̯s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[t͜šatẹáu̯s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[t͜šate̯̥áu̯s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[šate̯̥áu̯(z)]",
+      "classe": "resumida"
+     },
+     {
+      "alvo": "[šatœ̯áu̯(z)]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[šatœ̯ọ́(z)]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[šatọ́(z)]",
+      "classe": "erro"
+     }
+    ],
+    "a_mais": [
+     "[kastę́llǫs]",
+     "[kastę́łlǫs]",
+     "[k̮astę́łlǫs]",
+     "[t̮astę́łlǫs]",
+     "[t͜šastę́łlǫs]",
+     "[t͜šastę́łle̥s]",
+     "[tšastę́łle̥s]",
+     "[tšastę́u̯le̥s]",
+     "[tšatę́u̯le̥s]",
+     "[šatę́u̯le̥s]",
+     "[šatę́u̯le̥]",
+     "[šatę́u̯lœ]",
+     "[šatę́u̯l]"
+    ],
+    "acertados": []
+   },
+   {
+    "id": "OCULOS",
+    "total": 16,
+    "acertos": 1,
+    "resumidas": 1,
+    "suspeitas": 0,
+    "erros": 14,
+    "etapas_a_mais": 12,
+    "repetidas_fundidas": 0,
+    "taxa": 0.06666666666666667,
+    "taxa_bruta": 0.0625,
+    "final_ok": false,
+    "final_motor": "[wál]",
+    "perdidas": [
+     {
+      "alvo": "[ǫ́klos]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ǫ́χlos]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ǫ́ylos]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ǫ́l̮os]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[úǫ̯l̮os]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[úǫ̯l̮t̮͜s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[úǫ̯łt͜s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[úǫ̯u̯t͜s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[úẹ̯u̯t͜s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ǘœ̣̯u̯t͜s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ü̯œ̣́u̯t͜s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[i̯œ̣́u̯t͜s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[yœ̣́t͜s]",
+      "classe": "resumida"
+     },
+     {
+      "alvo": "[yœ̣́s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[yœ̣́(z)]",
+      "classe": "erro"
+     }
+    ],
+    "a_mais": [
+     "[ǫ́klọs]",
+     "[ǫ́ylọs]",
+     "[ǫ́yle̥s]",
+     "[ǫ́i̯le̥s]",
+     "[úẹ̯le̥s]",
+     "[uẹ́le̥s]",
+     "[wẹ́le̥s]",
+     "[wę́le̥s]",
+     "[wę́le̥]",
+     "[wę́lœ]",
+     "[wę́l]",
+     "[wál]"
+    ],
+    "acertados": [
+     "[ŏ́klos]"
+    ]
+   },
+   {
+    "id": "MANDUCARE",
+    "total": 11,
+    "acertos": 0,
+    "resumidas": 1,
+    "suspeitas": 0,
+    "erros": 10,
+    "etapas_a_mais": 17,
+    "repetidas_fundidas": 0,
+    "taxa": 0.0,
+    "taxa_bruta": 0.0,
+    "final_ok": false,
+    "final_motor": "[mãšẹ́]",
+    "perdidas": [
+     {
+      "alvo": "[mandūgáre]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[mandgáre]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[mandg̮áre]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[mandd̮áre]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[mandd͜žáre]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[mand͜žáre]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[mãnd͜žyẹ́r]",
+      "classe": "resumida"
+     },
+     {
+      "alvo": "[mãnd͜žẹ́r]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[mãnžẹ́r]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[mãnžẹ́]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[mãžẹ́]",
+      "classe": "erro"
+     }
+    ],
+    "a_mais": [
+     "[mandukárę]",
+     "[mandkárę]",
+     "[mandk̮árę]",
+     "[mandt̮árę]",
+     "[mandt͜šárę]",
+     "[mandt͜šẹ́rę]",
+     "[mandt͜šíẹrę]",
+     "[mandt͜šíẹr]",
+     "[mandtšíẹr]",
+     "[mantšíẹr]",
+     "[mãntšíẹr]",
+     "[mãntšiẹ́r]",
+     "[mãntšyẹ́r]",
+     "[mãnšyẹ́r]",
+     "[mãnšẹ́r]",
+     "[mãnšẹ́]",
+     "[mãšẹ́]"
+    ],
+    "acertados": []
+   },
+   {
+    "id": "NEPOTEM",
+    "total": 14,
+    "acertos": 8,
+    "resumidas": 2,
+    "suspeitas": 0,
+    "erros": 4,
+    "etapas_a_mais": 7,
+    "repetidas_fundidas": 0,
+    "taxa": 0.6666666666666666,
+    "taxa_bruta": 0.5714285714285714,
+    "final_ok": false,
+    "final_motor": "[nœvœ̣́]",
+    "perdidas": [
+     {
+      "alvo": "[nepọ́te]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[nẹpọ́te]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[nẹbọ́de]",
+      "classe": "resumida"
+     },
+     {
+      "alvo": "[nẹvọ́δe]",
+      "classe": "resumida"
+     },
+     {
+      "alvo": "[nẹvọ́u̯δe]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[n(e̥)vœ̣́]",
+      "classe": "erro"
+     }
+    ],
+    "a_mais": [
+     "[nępọ́tę]",
+     "[nẹpọ́tę]",
+     "[nẹbọ́dę]",
+     "[nẹvọ́dę]",
+     "[nẹvọ́δę]",
+     "[nẹvọ́u̯δę]",
+     "[nẹvọ́u̯δ]"
+    ],
+    "acertados": [
+     "[nepóte]",
+     "[nẹvọ́u̯θ]",
+     "[nẹvọ́u̯]",
+     "[ne̥vọ́u̯]",
+     "[ne̥vẹ́u̯]",
+     "[ne̥vœ̣́u̯]",
+     "[ne̥vœ̣́]",
+     "[nœvœ̣́]"
+    ]
+   },
+   {
+    "id": "AMATUM",
+    "total": 5,
+    "acertos": 4,
+    "resumidas": 0,
+    "suspeitas": 0,
+    "erros": 1,
+    "etapas_a_mais": 8,
+    "repetidas_fundidas": 0,
+    "taxa": 0.8,
+    "taxa_bruta": 0.8,
+    "final_ok": null,
+    "final_motor": "[amẹ́]",
+    "perdidas": [
+     {
+      "alvo": "[amę́δo]",
+      "classe": "erro"
+     }
+    ],
+    "a_mais": [
+     "[amádọ]",
+     "[amáδọ]",
+     "[amáęδọ]",
+     "[amę́δọ]",
+     "[amę́δ]",
+     "[ãmę́]",
+     "[ãmẹ́]",
+     "[amẹ́]"
+    ],
+    "acertados": [
+     "[amátŭ]",
+     "[amádu]",
+     "[amę́θ]",
+     "[amę́]"
+    ]
+   },
+   {
+    "id": "POTET",
+    "total": 4,
+    "acertos": 0,
+    "resumidas": 0,
+    "suspeitas": 0,
+    "erros": 4,
+    "etapas_a_mais": 12,
+    "repetidas_fundidas": 0,
+    "taxa": 0.0,
+    "taxa_bruta": 0.0,
+    "final_ok": false,
+    "final_motor": "[pwáθ]",
+    "perdidas": [
+     {
+      "alvo": "[pǫ́det]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[púǫ̯δet]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[púǫ̯θt]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[pœ̣́]",
+      "classe": "erro"
+     }
+    ],
+    "a_mais": [
+     "[pǫ́tęt]",
+     "[púǫtęt]",
+     "[púǫdęt]",
+     "[púǫδęt]",
+     "[púọδęt]",
+     "[púọδt]",
+     "[púọθt]",
+     "[púęθt]",
+     "[puę́θt]",
+     "[pwę́θt]",
+     "[pwę́θ]",
+     "[pwáθ]"
+    ],
+    "acertados": []
+   },
+   {
+    "id": "AUCELLOS",
+    "total": 22,
+    "acertos": 0,
+    "resumidas": 1,
+    "suspeitas": 0,
+    "erros": 21,
+    "etapas_a_mais": 13,
+    "repetidas_fundidas": 1,
+    "taxa": 0.0,
+    "taxa_bruta": 0.0,
+    "final_ok": false,
+    "final_motor": "[ǫi̯zę́u̯l]",
+    "perdidas": [
+     {
+      "alvo": "[au̯kę́llos]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[au̯k̮ę́llos]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[au̯t̮ę́llos]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[au̯yt̮ę́llos]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[au̯yt͜s̮ę́llos]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[au̯yd͜z̮ę́llos]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ọyd͜z̮ę́llos]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ọyd͜z̮ę́los]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ọyd͜z̮ę́ls]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ọyd͜z̮ę́łs]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ọyd͜zę́łs]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ọi̯d͜zę́łs]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ọi̯d͜zę́u̯s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[ọi̯d͜zę́a̯u̯s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[u̯ẹd͜zę́a̯u̯s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[u̯ẹd͜ze̥áu̯s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[węd͜ze̥áu̯s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[węze̥áu̯(z)]",
+      "classe": "resumida"
+     },
+     {
+      "alvo": "[węzœáu̯z]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[węzœọ́z]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[węzọ́z]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[wazọ́z]",
+      "classe": "erro"
+     }
+    ],
+    "a_mais": [
+     "[au̯kę́llǫs]",
+     "[au̯kę́łlǫs]",
+     "[au̯yt͜sę́łlǫs]",
+     "[au̯yd͜zę́łlǫs]",
+     "[ǫyd͜zę́łlǫs]",
+     "[ǫyd͜zę́łle̥s]",
+     "[ǫydzę́łle̥s]",
+     "[ǫi̯dzę́łle̥s]",
+     "[ǫi̯dzę́u̯le̥s]",
+     "[ǫi̯zę́u̯le̥s]",
+     "[ǫi̯zę́u̯le̥]",
+     "[ǫi̯zę́u̯lœ]",
+     "[ǫi̯zę́u̯l]"
+    ],
+    "acertados": []
+   },
+   {
+    "id": "VIGILARE",
+    "total": 13,
+    "acertos": 1,
+    "resumidas": 1,
+    "suspeitas": 0,
+    "erros": 11,
+    "etapas_a_mais": 10,
+    "repetidas_fundidas": 0,
+    "taxa": 0.08333333333333333,
+    "taxa_bruta": 0.07692307692307693,
+    "final_ok": false,
+    "final_motor": "[βẹi̯lẹ́]",
+    "perdidas": [
+     {
+      "alvo": "[βĭgláre]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vẹgláre]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vẹγláre]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vẹyláre]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vẹl̮áre]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vẹl̮íę̯re]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vẹl̮íẹ̯r]",
+      "classe": "resumida"
+     },
+     {
+      "alvo": "[vẹl̮i̯ę́r]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vẹl̮yę́r]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vẹl̮ẹ́r]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vẹl̮ẹ́]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[vẹyẹ́]",
+      "classe": "erro"
+     }
+    ],
+    "a_mais": [
+     "[βigilárę]",
+     "[βẹgẹlárę]",
+     "[βẹglárę]",
+     "[βẹylárę]",
+     "[βẹyláęrę]",
+     "[βẹylę́rę]",
+     "[βẹylę́r]",
+     "[βẹi̯lę́r]",
+     "[βẹi̯lẹ́r]",
+     "[βẹi̯lẹ́]"
+    ],
+    "acertados": [
+     "[βĭgĭláre]"
+    ]
+   },
+   {
+    "id": "SAPIATIS",
+    "total": 11,
+    "acertos": 0,
+    "resumidas": 3,
+    "suspeitas": 0,
+    "erros": 8,
+    "etapas_a_mais": 13,
+    "repetidas_fundidas": 0,
+    "taxa": 0.0,
+    "taxa_bruta": 0.0,
+    "final_ok": false,
+    "final_motor": "[sayyę́θ]",
+    "perdidas": [
+     {
+      "alvo": "[sapçátĭs]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[sapt̮͜šátẹs]",
+      "classe": "resumida"
+     },
+     {
+      "alvo": "[sapt̮͜šádẹs]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[sapt̮͜šíę̯δẹs]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[sapt̮͜šíẹ̯δ(ẹ)s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[sapt̮͜šíẹ̯t͜s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[sapt͜šíẹ̯t͜s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[sat͜šíẹ̯t͜s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[sat͜šyẹ́t͜s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[sašyẹ́s]",
+      "classe": "resumida"
+     },
+     {
+      "alvo": "[sašẹ́(z)]",
+      "classe": "resumida"
+     }
+    ],
+    "a_mais": [
+     "[sapyátis]",
+     "[sapyátẹs]",
+     "[sapyádẹs]",
+     "[sapyẹ́dẹs]",
+     "[sapyíẹdẹs]",
+     "[sapyíẹδẹs]",
+     "[sapyíẹδs]",
+     "[sapyíẹθs]",
+     "[sayíẹθs]",
+     "[sayiẹ́θs]",
+     "[sayyẹ́θs]",
+     "[sayyẹ́θ]",
+     "[sayyę́θ]"
+    ],
+    "acertados": []
+   },
+   {
+    "id": "COXAS",
+    "total": 14,
+    "acertos": 1,
+    "resumidas": 1,
+    "suspeitas": 0,
+    "erros": 12,
+    "etapas_a_mais": 11,
+    "repetidas_fundidas": 0,
+    "taxa": 0.07692307692307693,
+    "taxa_bruta": 0.07142857142857142,
+    "final_ok": false,
+    "final_motor": "[kwás]",
+    "perdidas": [
+     {
+      "alvo": "[kǫ́χsas]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[kǫ́ys̮as]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[kúǫ̯ys̮as]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[kúọ̯ys̮e̥s]",
+      "classe": "resumida"
+     },
+     {
+      "alvo": "[kúọ̯i̯se̥s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[kúẹ̯i̯se̥s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[kǘẹ̯i̯se̥s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[kǘi̯se̥s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[kü̯íse̥s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[kẅíse̥s]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[kẅíse̥]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[kẅísœ]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[kẅís]",
+      "classe": "erro"
+     }
+    ],
+    "a_mais": [
+     "[kǫ́ysas]",
+     "[kǫ́yse̥s]",
+     "[kǫ́i̯se̥s]",
+     "[kúẹ̯se̥s]",
+     "[kuẹ́se̥s]",
+     "[kwẹ́se̥s]",
+     "[kwę́se̥s]",
+     "[kwę́se̥]",
+     "[kwę́sœ]",
+     "[kwę́s]",
+     "[kwás]"
+    ],
+    "acertados": [
+     "[kǫ́ksas]"
+    ]
+   },
+   {
+    "id": "NUMERUM",
+    "total": 10,
+    "acertos": 7,
+    "resumidas": 0,
+    "suspeitas": 0,
+    "erros": 3,
+    "etapas_a_mais": 6,
+    "repetidas_fundidas": 0,
+    "taxa": 0.7,
+    "taxa_bruta": 0.7,
+    "final_ok": true,
+    "final_motor": "[nǫ̃́bR]",
+    "perdidas": [
+     {
+      "alvo": "[nọ̃́mbre̥]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[nǫ̃́mbre̥]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[nǫ̃́mbrœ]",
+      "classe": "erro"
+     }
+    ],
+    "a_mais": [
+     "[nọ́nbre̥]",
+     "[nọ̃́nbre̥]",
+     "[nǫ̃́nbre̥]",
+     "[nǫ̃́nbrœ]",
+     "[nǫ̃́brœ]",
+     "[nǫ̃́br]"
+    ],
+    "acertados": [
+     "[nŭ́mĕrŭ]",
+     "[nŭ́m(ĕ)rŭ]",
+     "[nŭ́mbrŭ]",
+     "[nọ́mbrŭ]",
+     "[nọ́mbrọ]",
+     "[nọ́mbre̥]",
+     "[nǫ̃́bR(e̥)]"
+    ]
+   },
+   {
+    "id": "CIVITATEM",
+    "total": 17,
+    "acertos": 1,
+    "resumidas": 1,
+    "suspeitas": 0,
+    "erros": 15,
+    "etapas_a_mais": 17,
+    "repetidas_fundidas": 0,
+    "taxa": 0.0625,
+    "taxa_bruta": 0.058823529411764705,
+    "final_ok": false,
+    "final_motor": "[siβtẹ́]",
+    "perdidas": [
+     {
+      "alvo": "[kiβẹtáte]",
+      "classe": "resumida"
+     },
+     {
+      "alvo": "[kivẹtáte]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[kivtáte]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[kiftáte]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[k̮iftáte]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[t̮iftáte]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[t̮͜siftáte]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[t̮͜siftáde]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[t̮͜siftę̄́δ]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[t̮͜siftę̄́θ]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[t͜siftę̄́θ]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[t͜sitę̄́θ]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[t͜sitę̄́]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[t͜sitẹ̄́]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[sitẹ̄́]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[sitẹ́]",
+      "classe": "erro"
+     }
+    ],
+    "a_mais": [
+     "[kiwitáte]",
+     "[kiβitátę]",
+     "[kiβẹtátę]",
+     "[kiβtátę]",
+     "[k̮iβtátę]",
+     "[t̮iβtátę]",
+     "[t͜siβtátę]",
+     "[t͜siβtádę]",
+     "[t͜siβtáδę]",
+     "[t͜siβtáęδę]",
+     "[t͜siβtę́δę]",
+     "[t͜siβtę́δ]",
+     "[tsiβtę́δ]",
+     "[tsiβtę́θ]",
+     "[tsiβtę́]",
+     "[tsiβtẹ́]",
+     "[siβtẹ́]"
+    ],
+    "acertados": [
+     "[kīβĭtáte]"
+    ]
+   },
+   {
+    "id": "CONSILIUM",
+    "total": 11,
+    "acertos": 0,
+    "resumidas": 2,
+    "suspeitas": 0,
+    "erros": 9,
+    "etapas_a_mais": 18,
+    "repetidas_fundidas": 0,
+    "taxa": 0.0,
+    "taxa_bruta": 0.0,
+    "final_ok": false,
+    "final_motor": "[kọzwáy]",
+    "perdidas": [
+     {
+      "alvo": "[konsĭ́lyŭ]",
+      "classe": "resumida"
+     },
+     {
+      "alvo": "[konsĭ́l̮ŭ]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[konsẹ́l̮u]",
+      "classe": "resumida"
+     },
+     {
+      "alvo": "[kọnsẹ́l̮u]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[kọnsẹ́l̮ọ]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[kọnsẹ́l̮]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[kọ̃nsẹ́l̮]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[kǫ̃nsẹ́l̮]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[kǫ̃sẹ́l̮]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[kǫ̃sę́l̮]",
+      "classe": "erro"
+     },
+     {
+      "alvo": "[kǫ̃sę́y]",
+      "classe": "erro"
+     }
+    ],
+    "a_mais": [
+     "[kosílium]",
+     "[kosíliu]",
+     "[kosílyu]",
+     "[kǫsílyu]",
+     "[kǫsíl̮u]",
+     "[kǫsẹ́l̮u]",
+     "[kọsẹ́l̮u]",
+     "[kọzẹ́l̮u]",
+     "[kọzẹ́l̮ọ]",
+     "[kọzẹ́i̯l̮ọ]",
+     "[kọzẹ́i̯l̮]",
+     "[kọzǫ́i̯l̮]",
+     "[kọzúẹ̯l̮]",
+     "[kọzuẹ́l̮]",
+     "[kọzwẹ́l̮]",
+     "[kọzwę́l̮]",
+     "[kọzwę́y]",
+     "[kọzwáy]"
+    ],
+    "acertados": []
+   }
+  ]
+ },
+ "negativos": [
+  {
+   "id": "CLARITATEM_kl",
+   "ok": false,
+   "formas_em_falta": [
+    "[ylartátę]",
+    "[ylartádę]",
+    "[ylartáδę]",
+    "[ylartáęδę]",
+    "[ylartę́δę]",
+    "[ylartę́δ]",
+    "[ylartę́θ]",
+    "[ylartę́]",
+    "[ylartẹ́]",
+    "[ylaRtẹ́]"
+   ]
+  },
+  {
+   "id": "CLARITATEM_sem_Bartsch",
+   "ok": true,
+   "formas_em_falta": []
+  },
+  {
+   "id": "INFANTEM_nf",
+   "ok": false,
+   "formas_em_falta": [
+    "[ifántem]",
+    "[ifánte]",
+    "[ifántę]",
+    "[ẹfántę]",
+    "[ẹβántę]",
+    "[ẹβánt]",
+    "[ẹβã́nt]",
+    "[e̥βã́nt]",
+    "[e̥βã́n]"
+   ]
+  },
+  {
+   "id": "CONSILIUM_ns",
+   "ok": false,
+   "formas_em_falta": [
+    "[kosílium]",
+    "[kosíliu]",
+    "[kosílyu]",
+    "[kǫsílyu]",
+    "[kǫsíl̮u]",
+    "[kǫsẹ́l̮u]",
+    "[kọsẹ́l̮u]",
+    "[kọzẹ́l̮u]",
+    "[kọzẹ́l̮ọ]",
+    "[kọzẹ́i̯l̮ọ]",
+    "[kọzẹ́i̯l̮]",
+    "[kọzǫ́i̯l̮]",
+    "[kọzúẹ̯l̮]",
+    "[kọzuẹ́l̮]",
+    "[kọzwẹ́l̮]",
+    "[kọzwę́l̮]",
+    "[kọzwę́y]"
+   ]
+  },
+  {
+   "id": "CASTELLOS_sem_l_velar_em_ll",
+   "ok": false,
+   "formas_em_falta": [
+    "[kastę́łlǫs]",
+    "[k̮astę́łlǫs]",
+    "[t̮astę́łlǫs]",
+    "[t͜šastę́łlǫs]",
+    "[t͜šastę́łle̥s]",
+    "[tšastę́łle̥s]"
+   ]
+  },
+  {
+   "id": "CASTELLOS_sem_ditongo",
+   "ok": true,
+   "formas_em_falta": []
+  },
+  {
+   "id": "CIVITATEM_i_inicial",
+   "ok": true,
+   "formas_em_falta": []
+  },
+  {
+   "id": "CIVITATEM_sem_sonorizacao",
+   "ok": true,
+   "formas_em_falta": []
+  },
+  {
+   "id": "CAUSA_au_V",
+   "ok": true,
+   "formas_em_falta": [
+    "[tšǫ́ze̥]"
+   ]
+  },
+  {
+   "id": "AUCELLOS_au_de_l_tardio",
+   "ok": false,
+   "formas_em_falta": [
+    "[ǫi̯zę́u̯le̥]"
+   ]
+  },
+  {
+   "id": "PUNCTUM_we_nasal",
+   "ok": false,
+   "formas_em_falta": [
+    "[pǫ̃́ṅy]"
+   ]
+  },
+  {
+   "id": "MANDUCARE_sem_r",
+   "ok": true,
+   "formas_em_falta": [
+    "[mãšẹ́]"
+   ]
+  },
+  {
+   "id": "POTET_t_ate_XIII",
+   "ok": true,
+   "formas_em_falta": []
+  }
+ ]
+}

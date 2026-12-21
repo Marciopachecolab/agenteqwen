@@ -1,0 +1,1363 @@
+{
+  "run": {
+    "name": "qwen",
+    "output": "baselines",
+    "provider": "groq",
+    "prompt": "v1",
+    "model": "qwen/qwen3.8-27b",
+    "sleep": 60,
+    "extra": {
+      "reasoning_effort": "medium",
+      "reasoning_format": "parsed",
+      "max_completion_tokens": 4000
+    },
+    "last_run": "2026-12-02T13:34:20+00:00"
+  },
+  "split": "dev",
+  "run_number": 3,
+  "summary": {
+    "entries_scored": 8,
+    "entries_total": 8,
+    "no_prediction": [],
+    "latin_form_correct": 0,
+    "final_form_correct": 0,
+    "exact_recall": 0.0,
+    "exact_precision": 0.0,
+    "recall": 0.0,
+    "precision": 0.0,
+    "order": null,
+    "date_accuracy": null,
+    "etymon_score": 0.119,
+    "transformation_score": 0.0,
+    "tag_counts": {
+      "unrelated": 46,
+      "ipa_symbol": 44,
+      "substituted_chars": 14,
+      "stress": 13,
+      "missing_chars": 5,
+      "diacritic": 4,
+      "extra_chars": 3
+    }
+  },
+  "entries": [
+    {
+      "id": "2016_externe_phon_a",
+      "word": "cantare > chanter",
+      "latin_form": {
+        "jury": "[kantáre]",
+        "model": "[k̄anˈtare]"
+      },
+      "jury_steps": [
+        "[kantáre]",
+        "[k̮antáre]",
+        "[t̮antáre]",
+        "[t͜šantáre]",
+        "[t͜šantáęre]",
+        "[t͜šantę̄́re]",
+        "[tšantę̄́re]",
+        "[tšantę̄́r]",
+        "[tšãntę̄́r]",
+        "[tšãntẹ̄́r]",
+        "[šãntẹ́r]",
+        "[šãntẹ́]",
+        "[šãtẹ́]"
+      ],
+      "etymon": {
+        "score": 0.0,
+        "deductions": [
+          "IPA symbol(s) in Bourciez transcription (-0.50): IPA symbol 'ˈ': Use acute accent (´) on the stressed vowel instead of IPA 'ˈ'",
+          "Segmental edits: 1 (-0.35)",
+          "Missing, duplicated, or misplaced tonic stress (´) (-0.50)"
+        ],
+        "warnings": [],
+        "segmental_edits": 1,
+        "stress_ok": false,
+        "has_brackets": true,
+        "has_ipa": true,
+        "tags": [
+          "ipa_symbol:ˈ",
+          "stress"
+        ]
+      },
+      "transformations": {
+        "score": 0.0,
+        "base_score": 0.0,
+        "recall": 0.0,
+        "order": 0.0,
+        "precision": 0.0,
+        "final_form": 0.0,
+        "deductions": [
+          "IPA symbol(s) detected in step(s) [1, 3, 4, 5, 6, 7, 8] (-0.30)"
+        ],
+        "warnings": [],
+        "exact_recall": 0.0,
+        "exact_precision": 0.0,
+        "date_accuracy": null,
+        "steps": [
+          {
+            "step": 1,
+            "form": "[k̄andər]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[kantáre]",
+            "tags": [
+              "ipa_symbol:ə",
+              "stress",
+              "substituted_chars:2",
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 2,
+            "form": "[k̄ãðr]",
+            "status": "wrong",
+            "gold_step": 13,
+            "gold_form": "[šãtẹ́]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 3,
+            "form": "[ʃãzr]",
+            "status": "wrong",
+            "gold_step": 13,
+            "gold_form": "[šãtẹ́]",
+            "tags": [
+              "ipa_symbol:ʃ",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 4,
+            "form": "[ʃõz]",
+            "status": "wrong",
+            "gold_step": 13,
+            "gold_form": "[šãtẹ́]",
+            "tags": [
+              "ipa_symbol:ʃ",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 5,
+            "form": "[ʃɔ̃]",
+            "status": "wrong",
+            "gold_step": 13,
+            "gold_form": "[šãtẹ́]",
+            "tags": [
+              "ipa_symbol:ʃ",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 6,
+            "form": "[ʃãte]",
+            "status": "wrong",
+            "gold_step": 13,
+            "gold_form": "[šãtẹ́]",
+            "tags": [
+              "ipa_symbol:ʃ",
+              "stress",
+              "diacritic:1",
+              "substituted_chars:1"
+            ]
+          },
+          {
+            "step": 7,
+            "form": "[ʃɔ̃te]",
+            "status": "wrong",
+            "gold_step": 13,
+            "gold_form": "[šãtẹ́]",
+            "tags": [
+              "ipa_symbol:ʃ",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 8,
+            "form": "[ʃɑ̃te]",
+            "status": "wrong",
+            "gold_step": 13,
+            "gold_form": "[šãtẹ́]",
+            "tags": [
+              "ipa_symbol:ʃ",
+              "unrelated"
+            ]
+          }
+        ],
+        "missing_gold_steps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      "original_forms": {}
+    },
+    {
+      "id": "2017_externe_phon_a",
+      "word": "bonitate > bonté",
+      "latin_form": {
+        "jury": "[bŏnĭtā́tĕ]",
+        "model": "[ˈbɔnitɛte]"
+      },
+      "jury_steps": [
+        "[bǫnĭtátę]",
+        "[bǫnẹtā́tę]",
+        "[bǫntā́tę]",
+        "[bọntā́tę]",
+        "[bọntā́dę]",
+        "[bọntā́δę]",
+        "[bọntáęδę]",
+        "[bọntę̄́δę]",
+        "[bọntę̄́δ]",
+        "[bọntę̄́θ]",
+        "[bọntę̄́]",
+        "[bọntẹ̄́]",
+        "[bọ̃ntẹ̄́]",
+        "[bǫ̃ntẹ̄́]",
+        "[bǫ̃tẹ́]"
+      ],
+      "etymon": {
+        "score": 0.0,
+        "deductions": [
+          "IPA symbol(s) in Bourciez transcription (-0.50): IPA symbol 'ˈ': Use acute accent (´) on the stressed vowel instead of IPA 'ˈ'",
+          "Segmental edits: 3 (-1.05)",
+          "Missing, duplicated, or misplaced tonic stress (´) (-0.50)"
+        ],
+        "warnings": [
+          "Quantity (short) omitted on 'i' (0.00 penalty)",
+          "Quantity (short) omitted on 'e' (0.00 penalty)"
+        ],
+        "segmental_edits": 3,
+        "stress_ok": false,
+        "has_brackets": true,
+        "has_ipa": true,
+        "tags": [
+          "ipa_symbol:ˈ",
+          "stress",
+          "substituted_chars:2"
+        ]
+      },
+      "transformations": {
+        "score": 0.0,
+        "base_score": 0.0,
+        "recall": 0.0,
+        "order": 0.0,
+        "precision": 0.0,
+        "final_form": 0.0,
+        "deductions": [
+          "IPA symbol(s) detected in step(s) [1, 2, 3] (-0.30)"
+        ],
+        "warnings": [],
+        "exact_recall": 0.0,
+        "exact_precision": 0.0,
+        "date_accuracy": null,
+        "steps": [
+          {
+            "step": 1,
+            "form": "[ˈbɔnɛtɛte]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[bǫnĭtátę]",
+            "tags": [
+              "ipa_symbol:ˈ",
+              "stress",
+              "diacritic:1",
+              "substituted_chars:3"
+            ]
+          },
+          {
+            "step": 2,
+            "form": "[ˈbɔnɛt]",
+            "status": "wrong",
+            "gold_step": 11,
+            "gold_form": "[bọntę̄́]",
+            "tags": [
+              "ipa_symbol:ˈ",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 3,
+            "form": "[ˈbɔ̃t]",
+            "status": "wrong",
+            "gold_step": 15,
+            "gold_form": "[bǫ̃tẹ́]",
+            "tags": [
+              "ipa_symbol:ˈ",
+              "stress",
+              "substituted_chars:1",
+              "missing_chars:1"
+            ]
+          },
+          {
+            "step": 4,
+            "form": "[bɔ̃t]",
+            "status": "wrong",
+            "gold_step": 15,
+            "gold_form": "[bǫ̃tẹ́]",
+            "tags": [
+              "stress",
+              "substituted_chars:1",
+              "missing_chars:1"
+            ]
+          }
+        ],
+        "missing_gold_steps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      "original_forms": {}
+    },
+    {
+      "id": "2018_externe_phon_a",
+      "word": "pugnos > poinz",
+      "latin_form": {
+        "jury": "[pŭ́ṅnōs]",
+        "model": "[púgnos]"
+      },
+      "jury_steps": [
+        "[pŭ́ṅnọs]",
+        "[pŭ́yn̮n̮ọs]",
+        "[pọ́yn̮n̮ọs]",
+        "[pọ́yn̮ọs]",
+        "[pọ́yn̮s]",
+        "[pọ́yn̮ts]",
+        "[pọ́i̯nts]",
+        "[pọ́ĩnts]",
+        "[pọ̃́ĩnts]",
+        "[pọ̃́ẹ̃nts]",
+        "[pṹẹ̃nts]",
+        "[pũẹ̃́nts]",
+        "[pwẹ̃́nts]",
+        "[pwẹ̃́ns]",
+        "[pwę̃́ns]",
+        "[pwę̃́n(s)]",
+        "[pwę̃́]"
+      ],
+      "etymon": {
+        "score": 0.65,
+        "deductions": [
+          "Segmental edits: 1 (-0.35)"
+        ],
+        "warnings": [
+          "Quantity (short) omitted on 'u' (0.00 penalty)",
+          "Quantity (long) omitted on 'o' (0.00 penalty)"
+        ],
+        "segmental_edits": 1,
+        "stress_ok": true,
+        "has_brackets": true,
+        "has_ipa": false,
+        "tags": [
+          "substituted_chars:1"
+        ]
+      },
+      "transformations": {
+        "score": 0.0,
+        "base_score": 0.0,
+        "recall": 0.0,
+        "order": 0.0,
+        "precision": 0.0,
+        "final_form": 0.0,
+        "deductions": [
+          "IPA symbol(s) detected in step(s) [1, 2, 3, 4] (-0.30)"
+        ],
+        "warnings": [],
+        "exact_recall": 0.0,
+        "exact_precision": 0.0,
+        "date_accuracy": null,
+        "steps": [
+          {
+            "step": 1,
+            "form": "[púgnjos]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[pŭ́ṅnọs]",
+            "tags": [
+              "ipa_symbol:j",
+              "diacritic:1",
+              "substituted_chars:1",
+              "extra_chars:1"
+            ]
+          },
+          {
+            "step": 2,
+            "form": "[púgnjœ]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[pŭ́ṅnọs]",
+            "tags": [
+              "ipa_symbol:j",
+              "substituted_chars:3"
+            ]
+          },
+          {
+            "step": 3,
+            "form": "[põjœ]",
+            "status": "wrong",
+            "gold_step": 17,
+            "gold_form": "[pwę̃́]",
+            "tags": [
+              "ipa_symbol:j",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 4,
+            "form": "[pɔjœ]",
+            "status": "wrong",
+            "gold_step": 17,
+            "gold_form": "[pwę̃́]",
+            "tags": [
+              "ipa_symbol:j",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 5,
+            "form": "[pwɔ̃]",
+            "status": "wrong",
+            "gold_step": 17,
+            "gold_form": "[pwę̃́]",
+            "tags": [
+              "stress",
+              "substituted_chars:1"
+            ]
+          }
+        ],
+        "missing_gold_steps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      },
+      "original_forms": {}
+    },
+    {
+      "id": "2019_externe_phon_a",
+      "word": "regem > rei",
+      "latin_form": {
+        "jury": "[rḗgem]",
+        "model": "[ˈrɛ.ɡɛm]"
+      },
+      "jury_steps": [
+        "[rḗge]",
+        "[rẹ́ge]",
+        "[rẹ́yye]",
+        "[rẹ́y]",
+        "[rẹ́i̯]",
+        "[rǫ́i̯]",
+        "[rúẹ̯]",
+        "[rwẹ́]",
+        "[rwę́]",
+        "[Rwę́]",
+        "[Rwá]"
+      ],
+      "etymon": {
+        "score": 0.0,
+        "deductions": [
+          "IPA symbol(s) in Bourciez transcription (-0.50): IPA symbol 'ˈ': Use acute accent (´) on the stressed vowel instead of IPA 'ˈ'",
+          "Segmental edits: 5 (-1.75)",
+          "Missing, duplicated, or misplaced tonic stress (´) (-0.50)"
+        ],
+        "warnings": [],
+        "segmental_edits": 5,
+        "stress_ok": false,
+        "has_brackets": true,
+        "has_ipa": true,
+        "tags": [
+          "ipa_symbol:ˈ",
+          "stress",
+          "substituted_chars:3",
+          "extra_chars:1"
+        ]
+      },
+      "transformations": {
+        "score": 0.0,
+        "base_score": 0.0,
+        "recall": 0.0,
+        "order": 0.0,
+        "precision": 0.0,
+        "final_form": 0.0,
+        "deductions": [
+          "IPA symbol(s) detected in step(s) [1, 2, 3, 4, 5, 6, 7, 8] (-0.30)"
+        ],
+        "warnings": [],
+        "exact_recall": 0.0,
+        "exact_precision": 0.0,
+        "date_accuracy": null,
+        "steps": [
+          {
+            "step": 1,
+            "form": "[ˈɹɛ.ɡɛm]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[rḗge]",
+            "tags": [
+              "ipa_symbol:ˈ",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 2,
+            "form": "[ˈɹɛ.ɡam]",
+            "status": "wrong",
+            "gold_step": 11,
+            "gold_form": "[Rwá]",
+            "tags": [
+              "ipa_symbol:ˈ",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 3,
+            "form": "[ˈɹɛ.ɣam]",
+            "status": "wrong",
+            "gold_step": 11,
+            "gold_form": "[Rwá]",
+            "tags": [
+              "ipa_symbol:ˈ",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 4,
+            "form": "[ˈɹe.ɣam]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[rḗge]",
+            "tags": [
+              "ipa_symbol:ˈ",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 5,
+            "form": "[ˈɹe.dʒam]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[rḗge]",
+            "tags": [
+              "ipa_symbol:ˈ",
+              "ipa_symbol:ʒ",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 6,
+            "form": "[ˈɹe.dʒa]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[rḗge]",
+            "tags": [
+              "ipa_symbol:ˈ",
+              "ipa_symbol:ʒ",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 7,
+            "form": "[ˈwe.ja]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[rḗge]",
+            "tags": [
+              "ipa_symbol:j",
+              "ipa_symbol:ˈ",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 8,
+            "form": "[we.j]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[rḗge]",
+            "tags": [
+              "ipa_symbol:j",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 9,
+            "form": "[wa]",
+            "status": "wrong",
+            "gold_step": 11,
+            "gold_form": "[Rwá]",
+            "tags": [
+              "stress",
+              "missing_chars:1"
+            ]
+          }
+        ],
+        "missing_gold_steps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      },
+      "original_forms": {}
+    },
+    {
+      "id": "2020_externe_phon_a",
+      "word": "peccatos > pechiez",
+      "latin_form": {
+        "jury": "[pekkā́tos]",
+        "model": "[pɛkkatoś̬]"
+      },
+      "jury_steps": [
+        "[pẹkkā́tos]",
+        "[pẹkkā́dos]",
+        "[pẹkk̮ā́dos]",
+        "[pẹtt̮ā́dos]",
+        "[pẹtt͜šā́dos]",
+        "[pẹtt͜šáędos]",
+        "[pẹtt͜šíaędos]",
+        "[pẹtt͜šíęędos]",
+        "[pẹtt͜šíędos]",
+        "[pẹtt͜šíẹdos]",
+        "[pẹtt͜šiẹ́δos]",
+        "[pẹtt͜šíẹδs]",
+        "[pẹtt͜šíẹθs]",
+        "[pẹtt͜šíẹts]",
+        "[pẹttšíẹts]",
+        "[pẹtšíẹts]",
+        "[pe̥tšíẹts] / [pẹtšíẹts]",
+        "[pe̥tšiẹ́ts] / [pẹtšiẹ́ts]",
+        "[pe̥tšyẹ́ts] / [pẹtšyẹ́ts]",
+        "[pe̥šyẹ́s] / [pẹšyẹ́s]",
+        "[pe̥šyẹ́(z)] / [pẹšyẹ́(z)]",
+        "[pe̥š(y)ẹ́(z)] / [pẹš(y)ẹ́(z)]",
+        "[pœšẹ́(z)] / [pẹšẹ́(z)]",
+        "[pẹšẹ́(z)]"
+      ],
+      "etymon": {
+        "score": 0.0,
+        "deductions": [
+          "Segmental edits: 2 (-0.70)",
+          "Missing, duplicated, or misplaced tonic stress (´) (-0.50)"
+        ],
+        "warnings": [
+          "Quantity (long) omitted on 'a' (0.00 penalty)"
+        ],
+        "segmental_edits": 2,
+        "stress_ok": false,
+        "has_brackets": true,
+        "has_ipa": false,
+        "tags": [
+          "stress",
+          "diacritic:1",
+          "substituted_chars:1"
+        ]
+      },
+      "transformations": {
+        "score": 0.0,
+        "base_score": 0.0,
+        "recall": 0.0,
+        "order": 0.0,
+        "precision": 0.0,
+        "final_form": 0.0,
+        "deductions": [
+          "IPA symbol(s) detected in step(s) [6, 7, 8, 9, 10] (-0.30)"
+        ],
+        "warnings": [],
+        "exact_recall": 0.0,
+        "exact_precision": 0.0,
+        "date_accuracy": null,
+        "steps": [
+          {
+            "step": 1,
+            "form": "[pɛkkatsṓ]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[pẹkkā́tos]",
+            "tags": [
+              "stress",
+              "substituted_chars:3"
+            ]
+          },
+          {
+            "step": 2,
+            "form": "[pɛksṓ]",
+            "status": "wrong",
+            "gold_step": 23,
+            "gold_form": "[pœšẹ́(z)]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 3,
+            "form": "[pɛksḗ]",
+            "status": "wrong",
+            "gold_step": 23,
+            "gold_form": "[pœšẹ́(z)]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 4,
+            "form": "[pɛkswḗ]",
+            "status": "wrong",
+            "gold_step": 20,
+            "gold_form": "[pe̥šyẹ́s]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 5,
+            "form": "[pɛtsḗ]",
+            "status": "wrong",
+            "gold_step": 23,
+            "gold_form": "[pœšẹ́(z)]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 6,
+            "form": "[pɛʃsḗ]",
+            "status": "wrong",
+            "gold_step": 23,
+            "gold_form": "[pœšẹ́(z)]",
+            "tags": [
+              "ipa_symbol:ʃ",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 7,
+            "form": "[pɛʒsḗ]",
+            "status": "wrong",
+            "gold_step": 23,
+            "gold_form": "[pœšẹ́(z)]",
+            "tags": [
+              "ipa_symbol:ʒ",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 8,
+            "form": "[pɛʒsiḗ]",
+            "status": "wrong",
+            "gold_step": 20,
+            "gold_form": "[pe̥šyẹ́s]",
+            "tags": [
+              "ipa_symbol:ʒ",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 9,
+            "form": "[pɛʒje]",
+            "status": "wrong",
+            "gold_step": 23,
+            "gold_form": "[pœšẹ́(z)]",
+            "tags": [
+              "ipa_symbol:j",
+              "ipa_symbol:ʒ",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 10,
+            "form": "[peʃje]",
+            "status": "wrong",
+            "gold_step": 23,
+            "gold_form": "[pœšẹ́(z)]",
+            "tags": [
+              "ipa_symbol:j",
+              "ipa_symbol:ʃ",
+              "unrelated"
+            ]
+          }
+        ],
+        "missing_gold_steps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24
+        ]
+      },
+      "original_forms": {}
+    },
+    {
+      "id": "2021_externe_phon_a",
+      "word": "cinerem > cendre",
+      "latin_form": {
+        "jury": "[kĭ́nĕre(m)]",
+        "model": "[kɪ́nɛrem]"
+      },
+      "jury_steps": [
+        "[kẹ́nęrę]",
+        "[t͜sẹ́ndrę]",
+        "[tsẹ́ndrę]",
+        "[tsẹ́ndre̥]",
+        "[tsẹ̃́ndre̥]",
+        "[tsã́ndre̥]",
+        "[sã́ndre̥]",
+        "[sã́ndrœ]",
+        "[sã́drœ]",
+        "[sã́dR]"
+      ],
+      "etymon": {
+        "score": 0.3,
+        "deductions": [
+          "Segmental edits: 2 (-0.70)"
+        ],
+        "warnings": [],
+        "segmental_edits": 2,
+        "stress_ok": true,
+        "has_brackets": true,
+        "has_ipa": false,
+        "tags": [
+          "substituted_chars:2"
+        ]
+      },
+      "transformations": {
+        "score": 0.0,
+        "base_score": 0.0,
+        "recall": 0.0,
+        "order": 0.0,
+        "precision": 0.0,
+        "final_form": 0.0,
+        "deductions": [
+          "IPA symbol(s) detected in step(s) [3, 4, 5] (-0.30)"
+        ],
+        "warnings": [],
+        "exact_recall": 0.0,
+        "exact_precision": 0.0,
+        "date_accuracy": null,
+        "steps": [
+          {
+            "step": 1,
+            "form": "[kɪnɛrem]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[kẹ́nęrę]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 2,
+            "form": "[kɪnɛre]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[kẹ́nęrę]",
+            "tags": [
+              "stress",
+              "diacritic:1",
+              "substituted_chars:2"
+            ]
+          },
+          {
+            "step": 3,
+            "form": "[tʃɪnɛre]",
+            "status": "wrong",
+            "gold_step": 3,
+            "gold_form": "[tsẹ́ndrę]",
+            "tags": [
+              "ipa_symbol:ʃ",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 4,
+            "form": "[tʃeɲere]",
+            "status": "wrong",
+            "gold_step": 3,
+            "gold_form": "[tsẹ́ndrę]",
+            "tags": [
+              "ipa_symbol:ʃ",
+              "ipa_symbol:ɲ",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 5,
+            "form": "[tʃɛ̃re]",
+            "status": "wrong",
+            "gold_step": 9,
+            "gold_form": "[sã́drœ]",
+            "tags": [
+              "ipa_symbol:ʃ",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 6,
+            "form": "[sɛ̃re]",
+            "status": "wrong",
+            "gold_step": 9,
+            "gold_form": "[sã́drœ]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 7,
+            "form": "[sɛ̃z]",
+            "status": "wrong",
+            "gold_step": 10,
+            "gold_form": "[sã́dR]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 8,
+            "form": "[sɑ̃z]",
+            "status": "wrong",
+            "gold_step": 10,
+            "gold_form": "[sã́dR]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 9,
+            "form": "[sɑ̃r]",
+            "status": "wrong",
+            "gold_step": 9,
+            "gold_form": "[sã́drœ]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 10,
+            "form": "[sɑ̃]",
+            "status": "wrong",
+            "gold_step": 10,
+            "gold_form": "[sã́dR]",
+            "tags": [
+              "unrelated"
+            ]
+          },
+          {
+            "step": 11,
+            "form": "[sɑ̃dʁ]",
+            "status": "wrong",
+            "gold_step": 10,
+            "gold_form": "[sã́dR]",
+            "tags": [
+              "stress",
+              "substituted_chars:2"
+            ]
+          }
+        ],
+        "missing_gold_steps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      "original_forms": {}
+    },
+    {
+      "id": "2022_externe_phon_a",
+      "word": "meliorem > meillor",
+      "latin_form": {
+        "jury": "[melĭṓre(m)]",
+        "model": "[meːljoːrem̥]"
+      },
+      "jury_steps": [
+        "[melyṓre]",
+        "[meyl̮yọ́re] / [mel̮ọ́re]",
+        "[mẹyl̮yọ́re] / [mẹl̮ọ́re]",
+        "[mẹyl̮yọ́ure] / [mẹl̮ọ́ure]",
+        "[mẹl̮ọ́ur]",
+        "[mẹl̮ẹ́ur]",
+        "[męl̮œ̣́ur]",
+        "[męl̮œ̣́r]",
+        "[męl̮œ̣́r] / [męyœ̣́r]",
+        "[męl̮œ̣́]",
+        "[męl̮œ̨́R]",
+        "[męyœ̨́R]"
+      ],
+      "etymon": {
+        "score": 0.0,
+        "deductions": [
+          "IPA symbol(s) in Bourciez transcription (-0.50): IPA symbol 'j': Use Bourciez 'y' instead of IPA 'j'; IPA symbol 'ː': Use macron (¯) instead of IPA length mark 'ː'",
+          "Segmental edits: 4 (-1.40)",
+          "Missing, duplicated, or misplaced tonic stress (´) (-0.50)"
+        ],
+        "warnings": [
+          "Quantity (long) omitted on 'o' (0.00 penalty)"
+        ],
+        "segmental_edits": 4,
+        "stress_ok": false,
+        "has_brackets": true,
+        "has_ipa": true,
+        "tags": [
+          "ipa_symbol:j",
+          "ipa_symbol:ː",
+          "stress",
+          "diacritic:1",
+          "substituted_chars:1"
+        ]
+      },
+      "transformations": {
+        "score": 0.0,
+        "base_score": 0.0,
+        "recall": 0.0,
+        "order": 0.0,
+        "precision": 0.0,
+        "final_form": 0.0,
+        "deductions": [
+          "IPA symbol(s) detected in step(s) [1, 2, 3, 4, 5, 6, 7, 8] (-0.30)"
+        ],
+        "warnings": [],
+        "exact_recall": 0.0,
+        "exact_precision": 0.0,
+        "date_accuracy": null,
+        "steps": [
+          {
+            "step": 1,
+            "form": "[meljoːrem̥]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[melyṓre]",
+            "tags": [
+              "ipa_symbol:j",
+              "ipa_symbol:ː",
+              "stress",
+              "substituted_chars:1",
+              "extra_chars:1"
+            ]
+          },
+          {
+            "step": 2,
+            "form": "[mjɤːrem̥]",
+            "status": "wrong",
+            "gold_step": 2,
+            "gold_form": "[mel̮ọ́re]",
+            "tags": [
+              "ipa_symbol:j",
+              "ipa_symbol:ː",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 3,
+            "form": "[mɤˈʒɤr]",
+            "status": "wrong",
+            "gold_step": 8,
+            "gold_form": "[męl̮œ̣́r]",
+            "tags": [
+              "ipa_symbol:ˈ",
+              "ipa_symbol:ʒ",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 4,
+            "form": "[mɛˈʃɔr]",
+            "status": "wrong",
+            "gold_step": 8,
+            "gold_form": "[męl̮œ̣́r]",
+            "tags": [
+              "ipa_symbol:ˈ",
+              "ipa_symbol:ʃ",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 5,
+            "form": "[mɛˈjɔr]",
+            "status": "wrong",
+            "gold_step": 8,
+            "gold_form": "[męl̮œ̣́r]",
+            "tags": [
+              "ipa_symbol:j",
+              "ipa_symbol:ˈ",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 6,
+            "form": "[møjœr]",
+            "status": "wrong",
+            "gold_step": 8,
+            "gold_form": "[męl̮œ̣́r]",
+            "tags": [
+              "ipa_symbol:j",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 7,
+            "form": "[møjœř]",
+            "status": "wrong",
+            "gold_step": 8,
+            "gold_form": "[męl̮œ̣́r]",
+            "tags": [
+              "ipa_symbol:j",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 8,
+            "form": "[møjœœ]",
+            "status": "wrong",
+            "gold_step": 8,
+            "gold_form": "[męl̮œ̣́r]",
+            "tags": [
+              "ipa_symbol:j",
+              "unrelated"
+            ]
+          }
+        ],
+        "missing_gold_steps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      "original_forms": {}
+    },
+    {
+      "id": "2023_externe_phon_a",
+      "word": "calidum > chaut",
+      "latin_form": {
+        "jury": "[kálĭdŭm]",
+        "model": "[ˈkalidum]"
+      },
+      "jury_steps": [
+        "[kálĭdŭ(m)]",
+        "[kál(ĭ)dŭ]",
+        "[káłdŭ]",
+        "[k̮áłdŭ]",
+        "[t̮áłdŭ]",
+        "[t͜šáłdŭ]",
+        "[t͜šáłdọ]",
+        "[tšáłdọ]",
+        "[tšáłd]",
+        "[tšáłt]",
+        "[tšáu̯t]",
+        "[šáu̯t]",
+        "[šáu̯(t)]",
+        "[šáọ]",
+        "[šấọ]",
+        "[šọ́]"
+      ],
+      "etymon": {
+        "score": 0.0,
+        "deductions": [
+          "IPA symbol(s) in Bourciez transcription (-0.50): IPA symbol 'ˈ': Use acute accent (´) on the stressed vowel instead of IPA 'ˈ'",
+          "Segmental edits: 1 (-0.35)",
+          "Missing, duplicated, or misplaced tonic stress (´) (-0.50)"
+        ],
+        "warnings": [
+          "Quantity (short) omitted on 'i' (0.00 penalty)",
+          "Quantity (short) omitted on 'u' (0.00 penalty)"
+        ],
+        "segmental_edits": 1,
+        "stress_ok": false,
+        "has_brackets": true,
+        "has_ipa": true,
+        "tags": [
+          "ipa_symbol:ˈ",
+          "stress"
+        ]
+      },
+      "transformations": {
+        "score": 0.0,
+        "base_score": 0.0,
+        "recall": 0.0,
+        "order": 0.0,
+        "precision": 0.0,
+        "final_form": 0.0,
+        "deductions": [
+          "IPA symbol(s) detected in step(s) [1, 2, 3, 4, 5, 6] (-0.30)"
+        ],
+        "warnings": [],
+        "exact_recall": 0.0,
+        "exact_precision": 0.0,
+        "date_accuracy": null,
+        "steps": [
+          {
+            "step": 1,
+            "form": "[ˈkalitʃum]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[kálĭdŭ(m)]",
+            "tags": [
+              "ipa_symbol:ˈ",
+              "ipa_symbol:ʃ",
+              "stress",
+              "substituted_chars:1",
+              "extra_chars:1"
+            ]
+          },
+          {
+            "step": 2,
+            "form": "[ˈkaʃum]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[kálĭdŭ(m)]",
+            "tags": [
+              "ipa_symbol:ˈ",
+              "ipa_symbol:ʃ",
+              "stress",
+              "substituted_chars:1",
+              "missing_chars:2"
+            ]
+          },
+          {
+            "step": 3,
+            "form": "[ˈtaʃum]",
+            "status": "wrong",
+            "gold_step": 1,
+            "gold_form": "[kálĭdŭ(m)]",
+            "tags": [
+              "ipa_symbol:ˈ",
+              "ipa_symbol:ʃ",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 4,
+            "form": "[ˈtaʃu]",
+            "status": "wrong",
+            "gold_step": 3,
+            "gold_form": "[káłdŭ]",
+            "tags": [
+              "ipa_symbol:ˈ",
+              "ipa_symbol:ʃ",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 5,
+            "form": "[ˈʃau]",
+            "status": "wrong",
+            "gold_step": 14,
+            "gold_form": "[šáọ]",
+            "tags": [
+              "ipa_symbol:ˈ",
+              "ipa_symbol:ʃ",
+              "unrelated"
+            ]
+          },
+          {
+            "step": 6,
+            "form": "[ʃo]",
+            "status": "wrong",
+            "gold_step": 16,
+            "gold_form": "[šọ́]",
+            "tags": [
+              "ipa_symbol:ʃ",
+              "unrelated"
+            ]
+          }
+        ],
+        "missing_gold_steps": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      "original_forms": {}
+    }
+  ]
+}

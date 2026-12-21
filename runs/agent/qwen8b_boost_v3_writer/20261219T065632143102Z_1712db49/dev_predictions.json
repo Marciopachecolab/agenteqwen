@@ -1,0 +1,1259 @@
+[
+  {
+    "id": "2016_externe_phon_a",
+    "latin_form": "[kantā́rĕ]",
+    "accent_justification": "L'accent tonique est sur la première syllabe car c'est un infinitif présent actif. En latin, les infinitifs présents actifs ont l'accent tonique sur la première syllabe, et le 'a' est accentué pour le",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IIe s. ; ā, ă > a IIe–Ve s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[kantárę]",
+        "explanation": "bouleversement vocalique (boulev_voc_e_o) : bouleversement vocalique sur les voyelles toniques et atones",
+        "form_raw": "[kantárę]"
+      },
+      {
+        "step": 2,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[kantā́rę]",
+        "explanation": "bouleversement quantitatif (boulev_quant) : vowel tonic open syllable changed to long",
+        "form_raw": "[kantā́rę]"
+      },
+      {
+        "step": 3,
+        "date": "fin IVe s.",
+        "period": {
+          "start": 350,
+          "end": 399
+        },
+        "form": "[kantā́rẹ]",
+        "explanation": "fermeture de la voyelle initiale atone (init_fermeture) : fermeture de la voyelle initiale atone",
+        "form_raw": "[kantā́rẹ]"
+      },
+      {
+        "step": 4,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[k̮antā́rẹ]",
+        "explanation": "palatalisation (palat_ka) : palatalisation de k devant a en position initiale",
+        "form_raw": "[k̮antā́rẹ]"
+      },
+      {
+        "step": 5,
+        "date": "Ve s.²",
+        "period": {
+          "start": 450,
+          "end": 499
+        },
+        "form": "[k̮antẹ́rẹ]",
+        "explanation": "loi de Bartsch (bartsch_1) : réduction de la voyelle tonique libre suivant la loi de Bartsch",
+        "form_raw": "[k̮antẹ́rẹ]"
+      },
+      {
+        "step": 6,
+        "date": "VIe s.",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[k̮antẹ́i̯rẹ]",
+        "explanation": "diphtongaison spontanée (diph_fr_e) : diphtongaison spontanée de la voyelle tonique fermée libre",
+        "form_raw": "[k̮antẹ́i̯rẹ]"
+      },
+      {
+        "step": 7,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[k̮antẹ́i̯r]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : voyelle finale atone supprimée",
+        "form_raw": "[k̮antẹ́i̯r]"
+      },
+      {
+        "step": 8,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[k̮anté̥e̥r]",
+        "explanation": "affaiblissement de la voyelle finale (affaib_fin) : affaiblissement de la voyelle finale avec entrave",
+        "form_raw": "[k̮anté̥e̥r]"
+      },
+      {
+        "step": 9,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[k̮ãnté̥e̥r]",
+        "explanation": "nasalisation (nasal_a) : a devant n (consonne nasale) devient ã",
+        "form_raw": "[k̮ãnté̥e̥r]"
+      },
+      {
+        "step": 10,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[k̮ãnté̥e̥]",
+        "explanation": "amuïssement de la consonne finale (r_final) : consonne finale r supprimée",
+        "form_raw": "[k̮ãnté̥e̥]"
+      },
+      {
+        "step": 11,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[k̮ãnté̥]",
+        "explanation": "réduction des hiatus (hiatus_e) : hiatus réduit en supprimant le e̥ secondaire",
+        "form_raw": "[k̮ãnté̥]"
+      },
+      {
+        "step": 12,
+        "date": "XVe s.",
+        "period": {
+          "start": 1400,
+          "end": 1499
+        },
+        "form": "[k̮ãntœ́]",
+        "explanation": "labialisation (e_central_oe) : labialisation de la voyelle finale",
+        "form_raw": "[k̮ãntœ́]"
+      }
+    ],
+    "final_form": "[k̮ãntœ́]",
+    "latin_form_raw": "[kantā́rĕ]",
+    "final_form_raw": "[k̮ãntœ́]"
+  },
+  {
+    "id": "2017_externe_phon_a",
+    "latin_form": "[bŏnĭtā́tĕ]",
+    "accent_justification": "L'accent tonique est placé sur le dernier syllabe du mot, car il s'agit d'un ablatif singulier en -āt- qui suit la règle de l'accentuation latine : l'accent tombe sur le dernier syllabe du mot en -āt-",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IIe s. ; ā, ă > a IIe–Ve s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[bǫnĭtátę]",
+        "explanation": "bouleversement vocalique (boulev_voc_e_o) : bouleversement vocalique sur toutes les voyelles toniques et atones",
+        "form_raw": "[bǫnĭtátę]"
+      },
+      {
+        "step": 2,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[bǫnẹtátę]",
+        "explanation": "bouleversement vocalique (boulev_voc_i) : bouleversement vocalique de ĭ à ẹ",
+        "form_raw": "[bǫnẹtátę]"
+      },
+      {
+        "step": 3,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[bǫnẹtā́tę]",
+        "explanation": "bouleversement quantitatif (boulev_quant) : vowel tonic in open syllable",
+        "form_raw": "[bǫnẹtā́tę]"
+      },
+      {
+        "step": 4,
+        "date": "fin IVe s.",
+        "period": {
+          "start": 350,
+          "end": 399
+        },
+        "form": "[bọnẹtā́tẹ]",
+        "explanation": "fermeture de la voyelle initiale atone (init_fermeture) : fermeture de la voyelle initiale atone",
+        "form_raw": "[bọnẹtā́tẹ]"
+      },
+      {
+        "step": 5,
+        "date": "Ve s.²",
+        "period": {
+          "start": 450,
+          "end": 499
+        },
+        "form": "[bọnẹtẹ́tẹ]",
+        "explanation": "loi de Bartsch (bartsch_1) : réduction de la voyelle tonique libre après une consonne palatale",
+        "form_raw": "[bọnẹtẹ́tẹ]"
+      },
+      {
+        "step": 6,
+        "date": "VIe s.",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[bọnẹtẹ́i̯tẹ]",
+        "explanation": "diphtongaison spontanée (diph_fr_e) : diphtongaison spontanée de la voyelle tonique fermée",
+        "form_raw": "[bọnẹtẹ́i̯tẹ]"
+      },
+      {
+        "step": 7,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[bọnẹtẹ́i̯t]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : voyelle finale atone supprimée",
+        "form_raw": "[bọnẹtẹ́i̯t]"
+      },
+      {
+        "step": 8,
+        "date": "entre le IXe et le XIe s.",
+        "period": {
+          "start": 800,
+          "end": 899
+        },
+        "form": "[bọnẹtẹ́i̯]",
+        "explanation": "amuïssement de la consonne finale (t_final_apres_V) : consonne finale supprimée",
+        "form_raw": "[bọnẹtẹ́i̯]"
+      },
+      {
+        "step": 9,
+        "date": "Xe s.",
+        "period": {
+          "start": 900,
+          "end": 999
+        },
+        "form": "[bọnẹtẹ́ĩ]",
+        "explanation": "nasalisation (nasal_diph_2) : diphtongue finale en i̯ devient ĩ",
+        "form_raw": "[bọnẹtẹ́ĩ]"
+      },
+      {
+        "step": 10,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[bọne̥té̥ĩ]",
+        "explanation": "centralisation (init_centr) : centralisation de la voyelle initiale atone libre",
+        "form_raw": "[bọne̥té̥ĩ]"
+      },
+      {
+        "step": 11,
+        "date": "XIIe s.",
+        "period": {
+          "start": 1100,
+          "end": 1199
+        },
+        "form": "[bune̥té̥ĩ]",
+        "explanation": "fermeture de la voyelle initiale (init_o_u) : fermeture de la voyelle initiale atone",
+        "form_raw": "[bune̥té̥ĩ]"
+      },
+      {
+        "step": 12,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[bunté̥ĩ]",
+        "explanation": "réduction des hiatus (hiatus_e) : réduction du hiatus e̥-t en e̥ > Ø",
+        "form_raw": "[bunté̥ĩ]"
+      },
+      {
+        "step": 13,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[bunté̥ę̃]",
+        "explanation": "ouverture des nasales (nasal_i_u_ouv) : ouverture de la nasal entravée",
+        "form_raw": "[bunté̥ę̃]"
+      },
+      {
+        "step": 14,
+        "date": "XVe s.",
+        "period": {
+          "start": 1400,
+          "end": 1499
+        },
+        "form": "[buntœ́ę̃]",
+        "explanation": "labialisation (e_central_oe) : labialisation de l'oeuvre",
+        "form_raw": "[buntœ́ę̃]"
+      },
+      {
+        "step": 15,
+        "date": "XVIe s.²",
+        "period": {
+          "start": 1550,
+          "end": 1599
+        },
+        "form": "[bọntẹ́ę̃]",
+        "explanation": "réforme érasmienne (erasme) : application de la réforme érasmienne sur les voyelles initiales et la voyelle œ́",
+        "form_raw": "[bọntẹ́ę̃]"
+      },
+      {
+        "step": 16,
+        "date": "XVIe²–XVIIe¹ (œ̣) ; XVIIIe s. (ẹ < á)",
+        "period": {
+          "start": 1550,
+          "end": 1599
+        },
+        "form": "[bọntę́ę̃]",
+        "explanation": "loi de position (loi_position) : voyelle tonique fermée en syllabe ouverte",
+        "form_raw": "[bọntę́ę̃]"
+      }
+    ],
+    "final_form": "[bọntę́ę̃]",
+    "latin_form_raw": "[bŏnĭtā́tĕ]",
+    "final_form_raw": "[bọntę́ę̃]"
+  },
+  {
+    "id": "2018_externe_phon_a",
+    "latin_form": "[púṅnōs]",
+    "accent_justification": "L'accent tonique est placé sur le premier syllabe [pú] car le mot est un accusatif pluriel de pugnus, qui est un nom masculin en -us. En latin, les noms masculins en -us ont l'accent tonique sur la 1ʳ",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IIe s. ; ā, ă > a IIe–Ve s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[púṅnọs]",
+        "explanation": "bouleversement vocalique (boulev_voc_e_o) : bouleversement vocalique : ō > ọ",
+        "form_raw": "[púṅnọs]"
+      },
+      {
+        "step": 2,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[pún̮n̮ọs]",
+        "explanation": "assimilation (palat_ngn) : assimilation de la consonne gn en n̮n̮",
+        "form_raw": "[pún̮n̮ọs]"
+      },
+      {
+        "step": 3,
+        "date": "IVe s.",
+        "period": {
+          "start": 300,
+          "end": 399
+        },
+        "form": "[pọ́n̮n̮ọs]",
+        "explanation": "bouleversement vocalique (boulev_voc_u) : vocalique bouleversée : ŭ > ő",
+        "form_raw": "[pọ́n̮n̮ọs]"
+      },
+      {
+        "step": 4,
+        "date": "VIe s.",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[pọ́un̮n̮ọs]",
+        "explanation": "diphtongaison spontanée (diph_fr_o) : diphtongaison spontanée de la voyelle tonique fermée",
+        "form_raw": "[pọ́un̮n̮ọs]"
+      },
+      {
+        "step": 5,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[pọ́unnọs]",
+        "explanation": "réduction de la géminée (gemin) : réduction de la géminée de n̮n̮ en n",
+        "form_raw": "[pọ́unnọs]"
+      },
+      {
+        "step": 6,
+        "date": "VIIIe s.",
+        "period": {
+          "start": 700,
+          "end": 799
+        },
+        "form": "[pọ́ünnọs]",
+        "explanation": "palatalisation de [u] (u_long_palat) : palatalisation de [u] en [ü]",
+        "form_raw": "[pọ́ünnọs]"
+      },
+      {
+        "step": 7,
+        "date": "XIIe²",
+        "period": {
+          "start": 1150,
+          "end": 1199
+        },
+        "form": "[púünnọs]",
+        "explanation": "fermeture (o_ton_entr_u) : fermeture de la voyelle tonique entravée",
+        "form_raw": "[púünnọs]"
+      },
+      {
+        "step": 8,
+        "date": "XIIe s.²-XIIIe s.¹ (vers 1200)",
+        "period": {
+          "start": 1150,
+          "end": 1199
+        },
+        "form": "[púẅnnọs]",
+        "explanation": "consonification (consonif) : diphtongue devenant atone après la bascule de l'accent",
+        "form_raw": "[púẅnnọs]"
+      },
+      {
+        "step": 9,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[púẅnnws]",
+        "explanation": "réduction des hiatus (hiatus_e) : hiatus avec e̥ effacé",
+        "form_raw": "[púẅnnws]"
+      }
+    ],
+    "final_form": "[púẅnnws]",
+    "latin_form_raw": "[púṅnōs]",
+    "final_form_raw": "[púẅnnws]"
+  },
+  {
+    "id": "2019_externe_phon_a",
+    "latin_form": "[rḗgĕm]",
+    "accent_justification": "L'accent tonique est sur le premier syllabe car le mot est un accusatif singulier en -em, qui est un cas où l'accent est placé sur la syllabe qui suit le suffixe -em.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ier s. av. J.-C.",
+        "period": {
+          "start": -100,
+          "end": -1
+        },
+        "form": "[rḗgĕ]",
+        "explanation": "amuïssement de la consonne finale (amuis_m_final) : consonne finale m supprimée",
+        "form_raw": "[rḗgĕ]"
+      },
+      {
+        "step": 2,
+        "date": "IIe s. ; ā, ă > a IIe–Ve s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[rę́gę]",
+        "explanation": "bouleversement vocalique (boulev_voc_e_o) : bouleversement vocalique sur les voyelles atones et toniques",
+        "form_raw": "[rę́gę]"
+      },
+      {
+        "step": 3,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[rę́ęgę]",
+        "explanation": "diphtongaison spontanée (diph_romane_e) : diphtongaison spontanée de la voyelle tonique libre",
+        "form_raw": "[rę́ęgę]"
+      },
+      {
+        "step": 4,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[rę́ęγę]",
+        "explanation": "spirantisation (spir_g_ei) : spirantisation de g devant e",
+        "form_raw": "[rę́ęγę]"
+      },
+      {
+        "step": 5,
+        "date": "entre le Ier s. av. J.-C. et le Ve s.",
+        "period": {
+          "start": 300,
+          "end": 399
+        },
+        "form": "[rę́γę]",
+        "explanation": "amuïssement de la voyelle pénultième atone (syncope_pen) : syncope de la voyelle pénultième atone",
+        "form_raw": "[rę́γę]"
+      },
+      {
+        "step": 6,
+        "date": "seconde moitié du IVe s.",
+        "period": {
+          "start": 350,
+          "end": 399
+        },
+        "form": "[rę́ęγę]",
+        "explanation": "diphtongaison conditionnée (diph_cond_e) : diphtongaison conditionnée par yod et γ",
+        "form_raw": "[rę́ęγę]"
+      },
+      {
+        "step": 7,
+        "date": "fin IVe s.",
+        "period": {
+          "start": 350,
+          "end": 399
+        },
+        "form": "[rẹ́ẹγẹ]",
+        "explanation": "fermeture de la voyelle initiale atone (init_fermeture) : fermeture de la voyelle initiale atone selon la règle",
+        "form_raw": "[rẹ́ẹγẹ]"
+      },
+      {
+        "step": 8,
+        "date": "VIe s.",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[rẹ́i̯ẹγẹ]",
+        "explanation": "diphtongaison spontanée (diph_fr_e) : diphtongaison spontanée de la voyelle fermée tonique libre",
+        "form_raw": "[rẹ́i̯ẹγẹ]"
+      },
+      {
+        "step": 9,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[rẹ́i̯ẹγ]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : voyelle finale atone supprimée",
+        "form_raw": "[rẹ́i̯ẹγ]"
+      },
+      {
+        "step": 10,
+        "date": "Xe s.",
+        "period": {
+          "start": 900,
+          "end": 999
+        },
+        "form": "[rẹ́ĩẹγ]",
+        "explanation": "nasalisation (nasal_diph_2) : diphtongue en position intermédiaire avec i̯ devant une consonne nasale (γ est une consonne nasale)",
+        "form_raw": "[rẹ́ĩẹγ]"
+      },
+      {
+        "step": 11,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[ré̥ĩe̥γ]",
+        "explanation": "centralisation (init_centr) : centralisation de la voyelle initiale atone libre",
+        "form_raw": "[ré̥ĩe̥γ]"
+      },
+      {
+        "step": 12,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[ré̥ẹ̃e̥γ]",
+        "explanation": "ouverture des nasales (nasal_i_u_ouv) : ouverture de la nasale entravée",
+        "form_raw": "[ré̥ẹ̃e̥γ]"
+      },
+      {
+        "step": 13,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[ré̥ẹ̃γ]",
+        "explanation": "réduction des hiatus (hiatus_e) : hiatus entre e̥ et γ (consonne finale)",
+        "form_raw": "[ré̥ẹ̃γ]"
+      },
+      {
+        "step": 14,
+        "date": "XVe s.",
+        "period": {
+          "start": 1400,
+          "end": 1499
+        },
+        "form": "[rœ́ẹ̃γ]",
+        "explanation": "labialisation (e_central_oe) : labialisation de la voyelle é̥",
+        "form_raw": "[rœ́ẹ̃γ]"
+      },
+      {
+        "step": 15,
+        "date": "XVIe s.²",
+        "period": {
+          "start": 1550,
+          "end": 1599
+        },
+        "form": "[rẹ́ẹ̃γ]",
+        "explanation": "réforme érasmienne (erasme) : réforme érasmienne : œ > ę",
+        "form_raw": "[rẹ́ẹ̃γ]"
+      },
+      {
+        "step": 16,
+        "date": "XVIe²–XVIIe¹ (œ̣) ; XVIIIe s. (ẹ < á)",
+        "period": {
+          "start": 1600,
+          "end": 1699
+        },
+        "form": "[rę́ẹ̃γ]",
+        "explanation": "loi de position (loi_position) : voyelle tonique fermée devant consonne articulée",
+        "form_raw": "[rę́ẹ̃γ]"
+      },
+      {
+        "step": 17,
+        "date": "XVIIe s.",
+        "period": {
+          "start": 1600,
+          "end": 1699
+        },
+        "form": "[Rę́ẹ̃γ]",
+        "explanation": "changement d’articulation de [r] (r_uvulaire) : r apical devient R dorso-uvulaire",
+        "form_raw": "[Rę́ẹ̃γ]"
+      }
+    ],
+    "final_form": "[Rę́ẹ̃γ]",
+    "latin_form_raw": "[rḗgĕm]",
+    "final_form_raw": "[Rę́ẹ̃γ]"
+  },
+  {
+    "id": "2020_externe_phon_a",
+    "latin_form": "[pekkā́tōs]",
+    "accent_justification": "Le mot latin a un accent tonique sur le premier syllabe (pekkā́tōs) car le participe parfait passif est formé par la conjugaison du verbe 'pecco' avec la terminaison -tōs, et l'accent tonique tombe à ",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IIe s. ; ā, ă > a IIe–Ve s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[pękkátọs]",
+        "explanation": "bouleversement vocalique (boulev_voc_e_o) : bouleversement vocalique sur les voyelles toniques et atones selon la règle",
+        "form_raw": "[pękkátọs]"
+      },
+      {
+        "step": 2,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[pękkā́tọs]",
+        "explanation": "bouleversement quantitatif (boulev_quant) : voyelle tonique libre en syllabe ouverte",
+        "form_raw": "[pękkā́tọs]"
+      },
+      {
+        "step": 3,
+        "date": "fin IVe s.",
+        "period": {
+          "start": 350,
+          "end": 399
+        },
+        "form": "[pẹkkā́tọs]",
+        "explanation": "fermeture de la voyelle initiale atone (init_fermeture) : fermeture de la voyelle initiale atone",
+        "form_raw": "[pẹkkā́tọs]"
+      },
+      {
+        "step": 4,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[pẹkk̮ā́tọs]",
+        "explanation": "palatalisation (palat_ka) : palatalisation de k devant a en position forte",
+        "form_raw": "[pẹkk̮ā́tọs]"
+      },
+      {
+        "step": 5,
+        "date": "Ve s.²",
+        "period": {
+          "start": 450,
+          "end": 499
+        },
+        "form": "[pẹkk̮ẹ́tọs]",
+        "explanation": "loi de Bartsch (bartsch_1) : voyelle tonique libre précédée d'une consonne palatale (k̮)",
+        "form_raw": "[pẹkk̮ẹ́tọs]"
+      },
+      {
+        "step": 6,
+        "date": "VIe s.",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[pẹkk̮ẹ́i̯tọs]",
+        "explanation": "diphtongaison spontanée (diph_fr_e) : diphtongaison spontanée de la voyelle tonique libre",
+        "form_raw": "[pẹkk̮ẹ́i̯tọs]"
+      },
+      {
+        "step": 7,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[pẹkk̮ẹ́i̯ts]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : voyelle finale atone supprimée",
+        "form_raw": "[pẹkk̮ẹ́i̯ts]"
+      },
+      {
+        "step": 8,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[pẹkkẹ́i̯ts]",
+        "explanation": "réduction de la géminée (gemin) : réduction de la géminée kk̮ en k",
+        "form_raw": "[pẹkkẹ́i̯ts]"
+      },
+      {
+        "step": 9,
+        "date": "Xe s.",
+        "period": {
+          "start": 900,
+          "end": 999
+        },
+        "form": "[pẹkkẹ́ĩts]",
+        "explanation": "nasalisation (nasal_diph_2) : diphtongue devant consonne nasale (n̦)",
+        "form_raw": "[pẹkkẹ́ĩts]"
+      },
+      {
+        "step": 10,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[pe̥kké̥ĩts]",
+        "explanation": "centralisation (init_centr) : centralisation de la voyelle initiale atone libre",
+        "form_raw": "[pe̥kké̥ĩts]"
+      },
+      {
+        "step": 11,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[pe̥kké̥ę̃ts]",
+        "explanation": "ouverture des nasales (nasal_i_u_ouv) : ouverture de la nasale entravée",
+        "form_raw": "[pe̥kké̥ę̃ts]"
+      },
+      {
+        "step": 12,
+        "date": "XVe s.",
+        "period": {
+          "start": 1400,
+          "end": 1499
+        },
+        "form": "[pœkkœ́ę̃ts]",
+        "explanation": "labialisation (e_central_oe) : e̥ centralisé en œ",
+        "form_raw": "[pœkkœ́ę̃ts]"
+      },
+      {
+        "step": 13,
+        "date": "XVIe s.²",
+        "period": {
+          "start": 1550,
+          "end": 1599
+        },
+        "form": "[pẹkkẹ́ę̃ts]",
+        "explanation": "réforme érasmienne (erasme) : application de la réforme érasmienne sur les voyelles initiales et la voyelle tonique",
+        "form_raw": "[pẹkkẹ́ę̃ts]"
+      },
+      {
+        "step": 14,
+        "date": "XVIe²–XVIIe¹ (œ̣) ; XVIIIe s. (ẹ < á)",
+        "period": {
+          "start": 1550,
+          "end": 1599
+        },
+        "form": "[pẹkkę́ę̃ts]",
+        "explanation": "loi de position (loi_position) : voyelle tonique moyenne devant consonne articulée",
+        "form_raw": "[pẹkkę́ę̃ts]"
+      }
+    ],
+    "final_form": "[pẹkkę́ę̃ts]",
+    "latin_form_raw": "[pekkā́tōs]",
+    "final_form_raw": "[pẹkkę́ę̃ts]"
+  },
+  {
+    "id": "2021_externe_phon_a",
+    "latin_form": "[kĭ́nĕrĕm]",
+    "accent_justification": "L'accent tonique est placé sur le premier syllabe de l'ancien latin, car le mot est un accusatif singulier en -em, qui est un cas où l'accent tonique est généralement placé sur le premier syllabe (cf.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "entre le Ier s. av. J.-C. et le Ve s.",
+        "period": {
+          "start": -100,
+          "end": -1
+        },
+        "form": "[kĭ́nrĕm]",
+        "explanation": "amuïssement de la voyelle pénultième atone (syncope_pen) : syncope de la voyelle pénultième atone dans un proparoxyton",
+        "form_raw": "[kĭ́nrĕm]"
+      },
+      {
+        "step": 2,
+        "date": "IIe s. ; ā, ă > a IIe–Ve s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[kĭ́nręm]",
+        "explanation": "bouleversement vocalique (boulev_voc_e_o) : bouleversement vocalique : ĕ > ę",
+        "form_raw": "[kĭ́nręm]"
+      },
+      {
+        "step": 3,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[kẹ́nręm]",
+        "explanation": "bouleversement vocalique (boulev_voc_i) : bouleversement vocalique sur la voyelle tonique",
+        "form_raw": "[kẹ́nręm]"
+      },
+      {
+        "step": 4,
+        "date": "au plus tard fin IVe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[kẹ́ndręm]",
+        "explanation": "consonne épenthétique (epenthese) : contact consonantique r après n, avec amuïssement de la voyelle pénultième",
+        "form_raw": "[kẹ́ndręm]"
+      },
+      {
+        "step": 5,
+        "date": "fin IVe s.",
+        "period": {
+          "start": 350,
+          "end": 399
+        },
+        "form": "[kẹ́ndrẹm]",
+        "explanation": "fermeture de la voyelle initiale atone (init_fermeture) : fermeture de la voyelle initiale atone",
+        "form_raw": "[kẹ́ndrẹm]"
+      },
+      {
+        "step": 6,
+        "date": "VIe s.",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[kẹ́i̯ndrẹm]",
+        "explanation": "diphtongaison spontanée (diph_fr_e) : diphtongaison spontanée de la voyelle tonique fermée",
+        "form_raw": "[kẹ́i̯ndrẹm]"
+      },
+      {
+        "step": 7,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[kẹ́i̯ndrm]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : voyelle finale atone supprimée",
+        "form_raw": "[kẹ́i̯ndrm]"
+      },
+      {
+        "step": 8,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[kẹ́i̯ntrm]",
+        "explanation": "assourdissement (assourd) : assourdissement de la consonne finale",
+        "form_raw": "[kẹ́i̯ntrm]"
+      },
+      {
+        "step": 9,
+        "date": "Xe s.",
+        "period": {
+          "start": 900,
+          "end": 999
+        },
+        "form": "[kẹ́ĩntrm]",
+        "explanation": "nasalisation (nasal_diph_2) : diphtongue fermée devant m, n ou n̦, nasalisation de la voyelle",
+        "form_raw": "[kẹ́ĩntrm]"
+      },
+      {
+        "step": 10,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[ké̥ĩntrm]",
+        "explanation": "centralisation (init_centr) : centralisation de la voyelle initiale atone",
+        "form_raw": "[ké̥ĩntrm]"
+      },
+      {
+        "step": 11,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[ké̥ĩntm]",
+        "explanation": "amuïssement de la consonne finale (r_final) : r final supprimé",
+        "form_raw": "[ké̥ĩntm]"
+      },
+      {
+        "step": 12,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[ké̥ę̃ntm]",
+        "explanation": "ouverture des nasales (nasal_i_u_ouv) : ouverture de la nasal entravée",
+        "form_raw": "[ké̥ę̃ntm]"
+      },
+      {
+        "step": 13,
+        "date": "XVe s.",
+        "period": {
+          "start": 1400,
+          "end": 1499
+        },
+        "form": "[kœ́ę̃ntm]",
+        "explanation": "labialisation (e_central_oe) : labialisation de l'oeuvre",
+        "form_raw": "[kœ́ę̃ntm]"
+      }
+    ],
+    "final_form": "[kœ́ę̃ntm]",
+    "latin_form_raw": "[kĭ́nĕrĕm]",
+    "final_form_raw": "[kœ́ę̃ntm]"
+  },
+  {
+    "id": "2022_externe_phon_a",
+    "latin_form": "[mĕlĭṓrĕm]",
+    "accent_justification": "L'accent tonique est placé sur le deuxième syllabe de l'accent tonique est placé sur le deuxième syllabe de l'accent tonique est placé sur le deuxième syllabe de l'accent tonique est placé sur le...",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ier s. av. J.-C.",
+        "period": {
+          "start": -100,
+          "end": -1
+        },
+        "form": "[mĕlĭṓrĕ]",
+        "explanation": "amuïssement de la consonne finale (amuis_m_final) : consonne finale muette supprimée",
+        "form_raw": "[mĕlĭṓrĕ]"
+      },
+      {
+        "step": 2,
+        "date": "fin du Ier s. av. J.-C.",
+        "period": {
+          "start": -50,
+          "end": -1
+        },
+        "form": "[mĕlyṓrĕ]",
+        "explanation": "consonification (hiatus_y_w) : consonification de la voyelle atone en hiatus",
+        "form_raw": "[mĕlyṓrĕ]"
+      },
+      {
+        "step": 3,
+        "date": "IIe s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[mĕl̮yṓrĕ]",
+        "explanation": "palatalisation (palat_ly) : palatalisation de l devant yod",
+        "form_raw": "[mĕl̮yṓrĕ]"
+      },
+      {
+        "step": 4,
+        "date": "IIe s. ; ā, ă > a IIe–Ve s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[męl̮yọ́rę]",
+        "explanation": "bouleversement vocalique (boulev_voc_e_o) : bouleversement vocalique sur les voyelles atones",
+        "form_raw": "[męl̮yọ́rę]"
+      },
+      {
+        "step": 5,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[męl̮yṓrę]",
+        "explanation": "bouleversement quantitatif (boulev_quant) : voyelle tonique libre en syllabe ouverte",
+        "form_raw": "[męl̮yṓrę]"
+      },
+      {
+        "step": 6,
+        "date": "fin IVe s.",
+        "period": {
+          "start": 350,
+          "end": 399
+        },
+        "form": "[mẹl̮yṓrẹ]",
+        "explanation": "fermeture de la voyelle initiale atone (init_fermeture) : fermeture de la voyelle initiale atone",
+        "form_raw": "[mẹl̮yṓrẹ]"
+      },
+      {
+        "step": 7,
+        "date": "VIe s.",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[mẹl̮yṓurẹ]",
+        "explanation": "diphtongaison spontanée (diph_fr_o) : diphtongaison spontanée de la voyelle tonique fermée libre",
+        "form_raw": "[mẹl̮yṓurẹ]"
+      },
+      {
+        "step": 8,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[mẹl̮yṓur]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : voyelle finale atone supprimée",
+        "form_raw": "[mẹl̮yṓur]"
+      },
+      {
+        "step": 9,
+        "date": "VIIIe s.",
+        "period": {
+          "start": 700,
+          "end": 799
+        },
+        "form": "[mẹl̮yṓür]",
+        "explanation": "palatalisation de [u] (u_long_palat) : palatalisation de [u] en [ü]",
+        "form_raw": "[mẹl̮yṓür]"
+      },
+      {
+        "step": 10,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[me̥l̮yṓür]",
+        "explanation": "centralisation (init_centr) : centralisation de la voyelle initiale atone entravée",
+        "form_raw": "[me̥l̮yṓür]"
+      },
+      {
+        "step": 11,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[me̥l̮yṓü]",
+        "explanation": "amuïssement de la consonne finale (r_final) : consonne finale r supprimée",
+        "form_raw": "[me̥l̮yṓü]"
+      },
+      {
+        "step": 12,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[ml̮yṓü]",
+        "explanation": "réduction des hiatus (hiatus_e) : hiatus entre e̥ et y supprimé par réduction",
+        "form_raw": "[ml̮yṓü]"
+      },
+      {
+        "step": 13,
+        "date": "XIIIe-XVIIIe s.²",
+        "period": {
+          "start": 1400,
+          "end": 1499
+        },
+        "form": "[myyṓü]",
+        "explanation": "relâchement de [l̮] en [y] (l_mouille_y) : relâchement de l mouillé en y",
+        "form_raw": "[myyṓü]"
+      }
+    ],
+    "final_form": "[myyṓü]",
+    "latin_form_raw": "[mĕlĭṓrĕm]",
+    "final_form_raw": "[myyṓü]"
+  },
+  {
+    "id": "2023_externe_phon_a",
+    "latin_form": "[kắlĭdŭm]",
+    "accent_justification": "L'accent tonique est sur le premier syllabe car le mot est un accusatif masculin singulier, et l'accent tonique en latin est placé sur la syllabe qui porte le radical du verbe ou le nom propre. Dans l",
+    "steps": [
+      {
+        "step": 1,
+        "date": "entre le Ier s. av. J.-C. et le Ve s.",
+        "period": {
+          "start": -100,
+          "end": -1
+        },
+        "form": "[kắldŭm]",
+        "explanation": "amuïssement de la voyelle pénultième atone (syncope_pen) : voyelle pénultième atone supprimée",
+        "form_raw": "[kắldŭm]"
+      },
+      {
+        "step": 2,
+        "date": "Ier s. av. J.-C.",
+        "period": {
+          "start": -100,
+          "end": -1
+        },
+        "form": "[kắldŭ]",
+        "explanation": "amuïssement de la consonne finale (amuis_m_final) : consonne finale m supprimée dans un polysyllabe",
+        "form_raw": "[kắldŭ]"
+      },
+      {
+        "step": 3,
+        "date": "IIIe s. (primaire) ; secondaire dès le contact jusqu'au IXe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[kắłdŭ]",
+        "explanation": "vélarisation (velar_l) : l devant consonne (antéconsonantique)",
+        "form_raw": "[kắłdŭ]"
+      },
+      {
+        "step": 4,
+        "date": "IVe s.",
+        "period": {
+          "start": 300,
+          "end": 399
+        },
+        "form": "[kắłdọ]",
+        "explanation": "bouleversement vocalique (boulev_voc_u) : bouleversement vocalique de la voyelle finale atone",
+        "form_raw": "[kắłdọ]"
+      },
+      {
+        "step": 5,
+        "date": "Ve s.²",
+        "period": {
+          "start": 450,
+          "end": 499
+        },
+        "form": "[kíęłdọ]",
+        "explanation": "loi de Bartsch (bartsch_1) : voyelle tonique entravée précédée de k (palatale)",
+        "form_raw": "[kíęłdọ]"
+      },
+      {
+        "step": 6,
+        "date": "VIe s.",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[kíęłδọ]",
+        "explanation": "spirantisation (spir_d) : spirantisation de la consonne d intervocalique",
+        "form_raw": "[kíęłδọ]"
+      },
+      {
+        "step": 7,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[kíẹẹłδọ]",
+        "explanation": "assimilation (diph_ie_rappr) : diphtongaison de la voyelle atone ę en ẹ",
+        "form_raw": "[kíẹẹłδọ]"
+      },
+      {
+        "step": 8,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[kíẹẹłδ]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : voyelle finale atone supprimée",
+        "form_raw": "[kíẹẹłδ]"
+      },
+      {
+        "step": 9,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[kíẹẹu̯δ]",
+        "explanation": "vocalisation (vocal_l) : coalescence de la consonne l avec la consonne suivante",
+        "form_raw": "[kíẹẹu̯δ]"
+      },
+      {
+        "step": 10,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[kíe̥e̥u̯δ]",
+        "explanation": "centralisation (init_centr) : centralisation de la voyelle entravée en e̥",
+        "form_raw": "[kíe̥e̥u̯δ]"
+      },
+      {
+        "step": 11,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[kíe̥e̥u̯]",
+        "explanation": "amuïssement (delta_amuis) : consonne finale δ intervocalique supprimée",
+        "form_raw": "[kíe̥e̥u̯]"
+      },
+      {
+        "step": 12,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[kíu̯]",
+        "explanation": "réduction des hiatus (hiatus_e) : hiatus réduit par effacement des e̥",
+        "form_raw": "[kíu̯]"
+      },
+      {
+        "step": 13,
+        "date": "XVIe s.²",
+        "period": {
+          "start": 1550,
+          "end": 1599
+        },
+        "form": "[kíọ]",
+        "explanation": "réforme érasmienne (erasme) : application de la réforme érasmienne sur la voyelle initiale u̯",
+        "form_raw": "[kíọ]"
+      }
+    ],
+    "final_form": "[kíọ]",
+    "latin_form_raw": "[kắlĭdŭm]",
+    "final_form_raw": "[kíọ]"
+  }
+]

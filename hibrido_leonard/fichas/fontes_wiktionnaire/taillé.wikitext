@@ -1,0 +1,70 @@
+{{voir/taille}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: Participe passé masculin singulier du verbe ''[[tailler]]''.
+
+=== {{S|adjectif|fr}} ===
+{{fr-accord-rég|tɑ.je}}
+[[Fichier:Blason ville fr rieux 60.svg|vignette|120px|Écu '''taillé''' ''(sens héraldique)'']]
+'''taillé''' {{pron|tɑ.je|fr}}
+# [[fait|Fait]], [[proportionné]].
+#* {{exemple | lang=fr | Cet homme est bien '''taillé'''.}}
+#* ''Il est '''taillé''' en Hercule'' : Il a une forte [[carrure]].
+#* {{exemple|lang=fr|Ce M. Gauthier était un gros jeune homme '''taillé''' en hercule.|source={{w|Stendhal}}, ''{{w|Lucien Leuwen}}'', 1834}}
+#* {{exemple | lang=fr
+ | Mais la plus forte tête du salon jaune était à coup sûr le commandant Sicardot, le beau-père d’Aristide. '''Taillé''' en Hercule, le visage rouge brique, couturé et planté de bouquets de poil gris, il comptait parmi les plus glorieuses ganaches de la grande armée.
+ | source=Émile Zola, ''La Fortune des Rougon'', {{nobr|G. Charpentier}}, Paris, 1871, {{nobr|chapitre III}} ; réédition 1879, {{nobr|page 93}}}}
+# [[préparé|Préparé]].
+#* ''C’est de la besogne toute '''taillée''''' : Se dit en parlant d’un ouvrage quelconque, dont les matériaux sont si bien préparés qu’il n’y a plus qu’à en faire usage.
+# {{lexique|héraldique|fr}} [[partagé|Partagé]] en [[deux]] [[partie]]s par une [[ligne]] [[oblique]] [[tirer|tirée]] de l’[[angle]] [[senestre]] du [[chef]] au [[côté]] [[dextre]] de la [[pointe]].
+#* {{exemple | lang=fr | Il porte '''taillé''' d’argent et de gueules.}}
+#* '''''Taillé''' d’or et d’azur, qui est de Rieux de l’Oise'' {{cf}} illustration « écu taillé »
+
+==== {{S|antonymes}} ====
+; {{info lex|héraldique}}
+* [[tranché]]
+
+==== {{S|dérivés}} ====
+* [[cote mal taillée]]
+* [[taillé en pointe]]
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|héraldique}}
+
+==== {{S|traductions}} ====
+{{trad-début|Héraldique|3}}
+* {{T|de}} : {{trad-|de|schräglinks geteilt}}
+* {{T|en}} : {{trad-|en|per bend sinister}}
+* {{T|ca}} : {{trad+|ca|tallat}}
+* {{T|hr}} : {{trad-|hr|građen|tr=(1)}}, {{trad-|hr|po šabloni|tr=(2)}}, {{trad-|hr|ukoso ulijevo|tr=(3)}}
+* {{T|es}} : {{trad+|es|tajado}}
+* {{T|eo}} : {{trad-|eo|malbende duonigita}}
+* {{T|fi}} : {{trad-|fi|vastalohkoinen}}
+* {{T|ia}} : {{trad-|ia|taliate}}
+* {{T|it}} : {{trad+|it|tagliato}}
+* {{T|nl}} : {{trad-|nl|links geschuind}}
+* {{T|sv}} : {{trad-|sv|ginstyckad}}
+{{trad-fin}}
+
+=== {{S|verbe|fr|flexion}} ===
+{{fr-verbe-flexion|tailler|pp=oui}}
+'''taillé''' {{pron|tɑ.je|fr}}
+# ''Participe passé masculin singulier du verbe'' [[tailler]].
+#* {{exemple | lang=fr
+ | Elle avait été fondée en 1960 par Guy Sorlut, un Saintais qui s’était '''taillé''' une belle réputation dans la haute couture.
+ | source=journal ''Sud Ouest'', édition Charente-Maritime, 19 août 2023, page 16}}
+
+=== {{S|prononciation}} ===
+* {{pron-rimes|tɑ.je|fr}}
+* {{écouter|lang=fr|France (Vosges)|t̪ɑ.je|audio=LL-Q150 (fra)-LoquaxFR-taillé.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{Thésaurus|fr|héraldique}}
+* {{WP|Partition héraldique}}
+
+=== {{S|références}} ===
+* {{Import:DAF8}}

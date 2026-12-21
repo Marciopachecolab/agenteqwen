@@ -1,0 +1,694 @@
+{{voir|méttre}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{date|lang=fr|vers 1050}} Du {{étyl|frm|fr|mettre}}{{R|DMF}}, de l’{{étyl|fro|fr|mot=metre}}, du {{étyl|la|fr|mitto|dif=mittere|sens=[[envoyer]]}}{{R|TLFi}}.
+
+=== {{S|verbe|fr}} ===
+'''mettre''' {{pron|mɛtʁ|fr}} {{t|fr}} {{conjugaison|fr|groupe=3}} {{lien pronominal}}
+# [[placer|Placer]] une [[personne]], ou un [[animal]], ou une [[chose]] dans un [[lieu]] [[déterminé]].
+#* {{exemple | lang=fr
+ | Tous les millions que je possède je les '''ai mis''' dans un grand coffre, sous le tombeau de Charlemagne, à Aix-la-Chapelle.
+ | source={{w|Raymond Queneau}}, ''{{w|Les Derniers Jours}}'', Gallimard, collection Blanche, 1936}}
+#* '''''Mettre''' un cheval dans l’écurie, à l’écurie; un oiseau dans une cage, en cage. — '''Mettre''' du foin dans le grenier, au grenier. — '''Mettre''' du bois dans la cheminée.
+#* {{exemple|lang=fr
+ | Enfin, il parvint à un tel degré de maladie que, pour le '''mettre''' au lit, il fallait le manœuvrer comme une felouque entrant dans un chenal dangereux.
+ |source={{w|Honoré de Balzac}}, {{w|L’Élixir de longue vie}}, 1831}}
+#* ''La dame Labache ne pouvait indiquer le moment. En raison du changement d’heure, survenu la même nuit, la déposante hésitait : elle avait, '''en se mettant''' au lit, retardé sa pendule pour s’épargner la peine d’y penser le lendemain ''[…] {{source|{{Citation/Francis Carco/L’Homme de minuit/1938}}}}
+# {{ellipse|fr}} {{vulgaire|fr}} Introduire un pénis lors d’un rapport sexuel.
+#* {{exemple | lang=fr | Tu parles d’une obsédée : tout le temps à raconter comment son mari la lui a '''mise''' !}}
+#* {{Québec|fr}} ''Ils pensent rien qu’à se '''mettre''', les adolescents.''
+# {{figuré|fr}} Infliger quelque chose à quelqu’un.
+#* {{exemple | lang=fr
+ | Pour le mettre ? Tu sais ce que je vais te '''mettre''', moi ?!?
+ | source={{w|Maëster}}, {{w|Sœur Marie-Thérèse des Batignolles}}, ''La Guère Sainte'', Drugstore, 2008, {{ISBN|978-2226175601}}}}
+#* {{exemple | lang=fr
+ | « Écoutez ça, quand il parle de Lamartine ! Ouh là là, qu’est ce qu’il lui '''met''', à Lamartine !… »
+ | source={{w|Michel Houellebecq}}, ''{{w|La carte et le territoire}}'', 2010, J’ai lu, page 251}}
+# {{figuré|fr}} [[placer|Placer]] une [[personne]], ou un [[animal]], ou une [[chose]] dans une situation.
+#* '''Mettre''' un enfant dans un collège, au collège ; dans une pension, en pension; dans une école, à l’école.  — '''Mettre''' un prince sur le trône. — '''Mettre''' quelqu’un dans un poste. — '''Mettre''' un enfant en pénitence. — La vache, qu’est-ce que tu lui as '''mis''' !
+# [[revêtir|Revêtir]], [[enfiler]] sur [[soi]], en parlant de ce qui [[servir|sert]] à l’[[habillement]], à la [[parure]].
+#* {{exemple | lang=fr
+ | Les vieillards étaient prêts. On leur donna des galettes, on leur cousit des sacs, on leur coupa des bandelettes neuves; ils '''mirent''' des chaussures neuves, prirent avec eux une paire de lapti de rechange et partirent.
+ | source=Léon Tolstoï, ''Récits populaires'', trad. de Charles Salomon, éditions Rencontres, Lausanne, 1961, page 378}}
+#* {{exemple | lang=fr | '''Mettre''' sa chemise, son habit, ses souliers, ses gants, son chapeau, etc.}}
+#* {{exemple | lang=fr
+ | Il '''était''' simplement '''mis''', mais élégamment vêtu d'un pourpoint de drap violet foncé avec do légères broderies de soie de même couleur.
+ | source={{w|Alexandre Dumas}}, ''Les Deux Diane'', 1847, chapitre 1}}
+# {{term|quelquefois}} [[porter|Porter]] [[habituellement]] sur [[soi]].
+#* {{exemple | lang=fr | Il ne '''met''' pas de manchettes.}}
+# {{lexique|cuisine|fr}} [[accommoder|Accommoder]], [[apprêter]] d’une [[certain]]e [[façon]], en parlant des choses qui se [[mangent]].
+#* {{exemple | lang=fr | '''Mettre''' une carpe à l’étuvée, au bleu, en matelote; un poulet en fricassée; un lièvre en pâté; des épinards au jus; des œufs à la poulette; des fruits en compote.}}
+# [[placer|Placer]] ou [[employer]] d’une [[certain]]e manière, en parlant de l’[[argent]] qu’on [[possède]].
+#* {{exemple | lang=fr | '''Mettre''' son argent, ses fonds dans une entreprise industrielle.}}
+#* {{exemple | lang=fr | '''Mettre''' son argent en rentes, en viager, à fonds perdu.}}
+#* {{exemple|Il disait qu’on ne peut gagner à la loterie sans y '''mettre''', et que, pour avoir des chances, il faut prendre beaucoup de billets.|lang=fr|source={{w|Léonie d'Aunet|Léonie d’Aunet}}, ''Un mariage en province'', Hachette, Paris, 1857, page 40}}
+# {{lexique|agriculture|fr}} [[ensemencer|Ensemencer]], [[planter]], employer d’une [[certain]]e manière, en parlant des [[terre]]s.
+#* {{exemple | lang=fr
+ | On combat l’ivraie annuelle par des assolements; elle ne repousse pas dans un champ '''mis''' en luzerne ou en trèfle; s'il est ensemencé en pois gris ou en vesces, elle se trouve étouffée; enfin, elle périt sous les binages […].
+ | source=Ch. de Bussy, ''Dictionnaire usuel et pratique d'agriculture et d’horticulture'', Paris : Humbert libraire-éditeur, 1863, page 390}}
+#* {{exemple | lang=fr | '''Mettre''' une terre en blé, en orge, en seigle, en avoine. — Il '''a mis''' son terrain en vigne, en bois, en jachère.}}
+# [[écrire|Écrire]] sur le [[papier]], dans un [[livre]].
+#* ''Il '''a mis''' cette remarque en marge.
+#* {{exemple | lang=fr | Il '''a mis''' son nom au bas de la lettre.}}
+#* ''Il '''fut mis''' sur la liste.
+#* {{exemple | lang=fr | Il '''mit''' ses raisons par écrit.}}
+#* {{exemple | lang=fr | '''Mettre''' un mot en italiques.}}
+# {{term|Au sens physique ou moral}} [[faire|Faire]] [[passer]] d’un [[état]] à un autre, en parlant des personnes et des choses — {{note}} Dans cette [[acception]], le [[complément]] est [[souvent]] [[précéder|précédé]] de la [[préposition]] '''[[en]]'''.
+#* {{exemple | lang=fr | '''Mettre''' une chose en morceaux, en pièces, en poudre, en poussière, en cendre.}}
+#*'''Mettre''' une vigne en espalier. — '''Mettre''' une armée en bataille, en ligne. — '''Mettre''' du latin en français. — '''Mettre''' des paroles en musique.
+#* {{exemple | lang=fr
+ | Les 180 rescapés qui se trouvaient à bord de l’Ocean Viking ont enfin pu débarquer la nuit dernière à Porto Empedocle, en Sicile, après 11 jours d’une attente inutile qui '''a mis''' des vies en danger.
+ | source=''[https://www.sosmediterranee.fr/journal-de-bord/180-rescapes-debarques 180 rescapés débarqués cette nuit après 11 jours d’attente insupportable]'', sosmediterranee.fr, 7 juillet 2020}}
+# {{term|quelquefois}} [[ajouter|Ajouter]] à [[quelque chose]] une [[partie]] qui y [[manquer|manque]].
+#* {{exemple | lang=fr
+ | Ça me fait penser à allumer la téloche pour regarder les infos de 9 h. J'attrape la télécommande et je '''mets''' la dix.
+ | source=Boris Tzaprenko, ''Noti Flap'', vol.2 : ''Tribulations détectivesques méziguifères'', (autoédition), 2013, page 96}}
+#* {{exemple | lang=fr | '''Mettre''' un manche à un balai, un pied à une table, une corde à un violon, un bouton à un habit, une roue à une voiture, un fer à un cheval.}}
+# {{par extension|fr}} [[action|Action]], pour un [[marchand]], d’ajouter de la [[marchandise]] dans la partie destinée à un [[client]].
+#* {{exemple | lang=fr | Alors, ma bonne dame, qu’est-ce que je vous '''mets''' ?}}
+#* {{exemple | lang=fr
+ | Alors, conformément à la tradition, vous avez droit à trois vœux… Je vous '''mets''' quoi ?
+ | source={{w|Maëster}}, {{w|Sœur Marie-Thérèse des Batignolles}}, ''{{w|Sur la Terre comme au ciel...|Sur la Terre comme au ciel…}}'', {{w|Fluide Glacial}}, 2004, {{ISBN|978-2858154012}}}}
+# [[employer|Employer]] ses [[qualité]]s et ses [[disposition]]s [[moral]]es, les [[manifester]] dans ses [[action]]s, dans ses [[discours]], dans ses [[ouvrage]]s.
+#* {{exemple | lang=fr | '''Mettre''' de la bonne foi, de l’adresse, de la réserve, de la modération, du mystère, de la discrétion dans sa conduite.}}
+#* {{exemple | lang=fr | '''Mettre''' de la passion, de la haine, du ressentiment, de la colère, de l’injustice dans une action.}}
+#* {{exemple | lang=fr | '''Mettre''' de la douceur, de la sévérité, de l’aigreur, de la dureté dans ses discours, dans ses réprimandes.}}
+#* {{exemple | lang=fr | '''Mettre''' de la chaleur, de la vivacité dans ses paroles.}}
+#* {{exemple | lang=fr | '''Mettre''' de l’esprit, du jugement, du goût, de l’imagination, de l’art, du sentiment dans ses écrits.}}
+#* {{exemple | lang=fr | '''Mettre''' de l’âme, de l’expression dans son chant, de l’accent dans son langage.}}
+# {{absolument}} [[miser|Miser]].
+#* '''''Mettre''' au jeu.'' : Mettre à la loterie.
+# {{familier|fr}} [[admettre|Admettre]], [[supposer]]. — {{note}} Il est alors généralement suivi de '''[[que]]''' et d’un verbe conjugué à l’indicatif ou au subjonctif.
+#* {{exemple|On commence par dire, '''mettons''', que les éléphants c’est trop gros, trop encombrant, qu’ils renversent les poteaux télégraphiques, piétinent les récoltes, qu’ils sont un anachronisme, et puis on finit par dire la même chose de la liberté – la liberté et l’homme deviennent encombrants à la longue…|source={{ouvrage |prénom=Romain |nom=Gary |titre=Les Racines du ciel |éditeur=Gallimard |lieu= |année=1980 |année première édition=1956}}, page 222|lang=fr}}
+#* {{exemple | lang=fr
+ | J’étais effrayée, voire sottement hilare à l’idée de papoter sur la météo baskets aux pieds et seins à l’air avec, '''mettons''', Jean-Michel Apoual du chalet d’à côté, sandales aux pieds mais surtout sexe à l’air (que les choses soient claires : c’est impossible de ne pas regarder).
+ | source=Johanna Luyssen, « [http://www.liberation.fr/planete/2018/08/21/les-teutons-a-l-air_1673744 Les Teutons à l’air] », ''[[w:Libération (journal)|Libération]]'', 21 août 2018}}
+#* {{exemple | lang=fr | '''Mettez''' que je n’ai rien dit.}}
+#* {{exemple | lang=fr | '''Mettons''' que ce soit vrai.}}
+# {{auxiliaire|fr}} À la forme simple, peut être [[auxiliaire]] de [[mode]] factitif et se construire avec un [[infinitif]]  et une préposition pour [[signifier]] : faire consister, faire exister. Le sujet du verbe à l’infinitif peut être exprimé dans la phrase ou être absent de la phrase. De même, le complément d’objet du verbe à l’infinitif n’est pas toujours exprimé.
+#* {{exemple | lang=fr | '''Mettre''' sa gloire, son plaisir, son bonheur ''à'' faire quelque chose.}}
+#* {{exemple | lang=fr | Je '''mets''' mon orgueil ''à'' vous imiter.}}
+#* {{exemple | lang=fr | On le '''met''' ''de'' toutes les fêtes, ''de'' toutes les corvées.}}
+#* {{exemple | lang=fr | On le '''mit''' ''sur'' ce chapitre.}}
+# {{auxiliaire|fr}} À la forme pronominale, peut être [[auxiliaire]] de [[mode]] inchoatif. Il est alors pronominal et suivi de la préposition '''[[à]]''' et d’un verbe à l’infinitif. Il signifie : [[commencer]].
+#* {{exemple | lang=fr | Il se '''met''' à pleuvoir.}}
+# [[temps|Temps]] [[nécessaire]].
+#* {{exemple | lang=fr | Nous avons '''mis''' deux heures pour venir}}
+#* {{exemple|Le DFW '''met''' une éternité '''à''' enquêter.
+|source=Sous-titres Jurassic World Dominion, 3:31
+|lang=fr}}
+# Déposer quelqu’un, au terme d’un déplacement dans un véhicule.
+#* {{exemple | lang=fr
+ | La voiture la '''mit''' au coin de la petite rue de La Chaise.
+ | source={{w|Anatole France}}, ''{{ws|Le Lys rouge/Texte entier|Le Lys rouge}}'', 1894, réédition Le Livre de Poche, page 99}}
+
+==== {{S|notes}} ====
+: Tout comme les verbes de mouvement, ''mettre'' gouvernant un verbe à l’infinitif prend un sens final (cette tournure, littéraire, est le plus souvent remplacée aujourd’hui par ''mettre à'' régissant un verbe à infinitif, ce que les puristes désapprouvent) :
+::* ''Quelques bouteilles de vin de Jérès que nous '''mettions''' rafraîchir dans la fontaine.'' {{source|{{w|Théophile Gautier}}, ''Voyage en Espagne'', chapitre XI, Éditions Julliard, collection Littérature, Paris, 1964, page 272}}
+::* ''Notre nourriture '''est mise''' chauffer sur des feux allumés d’avance.'' {{source|{{w|Roger Peyrefitte}}, ''Les Juifs'', quatrième partie, chapitre VI, Éditions Flammarion, Paris, 1965, page 432}}
+::* ''— Je vais '''mettre''' chauffer de l’eau, disait-elle.'' {{source|{{w|Bernard Clavel}}, ''{{w|Les Fruits de l’hiver}}'', chapitre 53, Robert Laffont, 1968}}
+
+==== {{S|synonymes}} ====
+* [[placer]]
+* [[poser]]
+
+==== {{S|dérivés}} ====
+{{(|colonnes=4}}
+* [[aller se faire mettre]]
+* [[démettre]]
+* [[en mettre plein la vue]]
+* [[en mettre un coup]]
+* [[les mettre]]
+* [[mets-en]] {{Canada|nocat=1}}
+* [[mettre à bout]]
+* [[mettre à cran]]
+* [[mettre à contribution]]
+* [[mettre à couvert]]
+* [[mettre à cul]]
+* [[mettre à disposition]]
+* [[mettre à exécution]]
+* [[mettre à flot]]
+* [[mettre à gauche]]
+* [[mettre à jour]]
+* [[mettre à l’abri]]
+* [[mettre à l’alignement]]
+* [[mettre à l’amende]]
+* [[mettre à l’écart]]
+* [[mettre à l’encan]]
+* [[mettre à l’enchère]]
+* [[mettre à l’épreuve]]
+* [[mettre à la cape]]
+* [[mettre à la disposition]]
+* [[mettre à la lanterne]]
+* [[mettre à la lourde]]
+* [[mettre à la mer]]
+* [[mettre à la porte]]
+* [[mettre à la raison]]
+* [[mettre à la rue]]
+* [[mettre à la voile]]
+* [[mettre à mort]]
+* [[mettre à pied]]
+* [[mettre à point]]
+* [[mettre à portée]]
+* [[mettre à prix]]
+* [[mettre à profit]]
+* [[mettre à rude épreuve]]
+* [[mettre à sac]]
+* [[mettre à sec]]
+* [[mettre à terre]]
+* [[mettre à toutes les sauces]]
+* [[mettre au ban]]
+* [[mettre au chaud]]
+* [[mettre au clair]]
+* [[mettre au courant]]
+* [[mettre au fait]]
+* [[mettre au four]]
+* [[mettre au frigo]]
+* [[mettre au froid]]
+* [[mettre au galop]]
+* [[mettre au monde]]
+* [[mettre au net]]
+* [[mettre au panier]]
+* [[mettre au pas]]
+* [[mettre au pied du mur]]
+* [[mettre au pillage]]
+* [[mettre au pis]]
+* [[mettre au point]]
+* [[mettre au pot]]
+* [[mettre au pré]]
+* [[mettre au rebut]]
+* [[mettre au régime]]
+* [[mettre au sac]]
+* [[mettre au secret]]
+* [[mettre au tapis]]
+* [[mettre au travail]]
+* [[mettre au trot]]
+* [[mettre au trou]]
+* [[mettre aux arrêts]]
+* [[mettre aux champs]]
+* [[mettre aux mains]]
+* [[mettre aux enchères]]
+* [[mettre aux pieds de]]
+* [[mettre aux prises]]
+* [[mettre bas]]
+* [[mettre bien]]
+* [[mettre bon ordre]]
+* [[mettre chapeau bas]]
+* [[mettre dans de beaux draps]]
+* [[mettre dans l’embarras]]
+* [[mettre dans la sauce]]
+* [[mettre dans le même panier]]
+* [[mettre dans le même sac]]
+* [[mettre dans le secret des dieux]]
+* [[mettre dans tous ses états]]
+* [[mettre de côté]]
+* [[mettre de l’eau dans son vin]]
+* [[mettre dedans]]
+* [[mettre dehors]]
+* [[mettre des bâtons dans les roues]]
+* [[mettre des mots sur]]
+* [[mettre du beurre dans les épinards]]
+* [[mettre du cœur à]]
+* [[mettre du cœur au ventre]]
+* [[mettre du foin dans ses bottes]]
+* [[mettre du sien]]
+* [[mettre du temps]]
+* [[mettre en appétit]]
+* [[mettre en avant]]
+* [[mettre en balance]]
+* [[mettre en batterie]]
+* [[mettre en cage]]
+* [[mettre en campagne]]
+* [[mettre en cause]]
+* [[mettre en cervelle]]
+* [[mettre en colère]]
+* [[mettre en contact]]
+* [[mettre en contexte]]
+* [[mettre en crédit]]
+* [[mettre en danger]]
+* [[mettre en demeure]]
+* [[mettre en dépense]]
+* [[mettre en dépôt]]
+* [[mettre en déroute]]
+* [[mettre en désordre]]
+* [[mettre en doute]]
+* [[mettre en état]]
+* [[mettre en évidence]]
+* [[mettre en exergue]]
+* [[mettre en faveur]]
+* [[mettre en forme]]
+* [[mettre en frais]]
+* [[mettre en fuite]]
+* [[mettre en fureur]]
+* [[mettre en gage]]
+* [[mettre en goût]]
+* [[mettre en honneur]]
+* [[mettre en jauge]]
+* [[mettre en joie]]
+* [[mettre en joue]]
+* [[mettre en jugement]]
+* [[mettre en l’air]]
+* [[mettre en ligne]]
+* [[mettre en mots]]
+* [[mettre en mouvement]]
+* [[mettre en musique]]
+* [[mettre en œuvre]]
+* [[mettre en ordre]]
+* [[mettre en page]]
+* [[mettre en panne]]
+* [[mettre en peine]]
+* [[mettre en pénitence]]
+* [[mettre en péril]]
+* [[mettre en pièces]]
+* [[mettre en place]]
+* [[mettre en poche]]
+* [[mettre en présence]]
+* [[mettre en prison]]
+* [[mettre en regard]]
+* [[mettre en relief]]
+* [[mettre en repos]]
+* [[mettre en roman]]
+* [[mettre en selle]]
+* [[mettre en service]]
+* [[mettre en sureté]] {{ortho1990}}
+* [[mettre en sûreté]]
+* [[mettre en terre]]
+* [[mettre en train]]
+* [[mettre en usage]]
+* [[mettre en valeur]]
+* [[mettre en veilleuse]]
+* [[mettre en vente]]
+* [[mettre entre guillemets]]
+* [[mettre entre parenthèses]]
+* [[mettre fin]]
+* [[mettre fin à ses jours]]
+* [[mettre habit bas]]
+* [[mettre hors de combat]]
+* [[mettre hors d’état de nuire]]
+* [[mettre hors de ses gonds]]
+* [[mettre hors des gonds]]
+* [[mettre hors service]]
+* [[mettre l’accent sur]]
+* [[mettre l’âme en vrille]]
+* [[mettre l’eau à la bouche]]
+* [[mettre l’emphase sur]]
+* [[mettre l’épaule à la roue]]
+* [[mettre l’épée à la main]]
+* [[mettre l’épée dans les reins]]
+* [[mettre la charrue avant les bœufs]]
+* [[mettre la clé sous la porte]]
+* [[mettre la clef sous la porte]]
+* [[mettre la crosse en l’air]]
+* [[mettre la main]]
+* [[mettre la main à l’œuvre ]]
+* [[mettre la main à l’ouvrage]]
+* [[mettre la main à la pâte]]
+* [[mettre la main au feu]]
+* [[mettre la main au portefeuille]]
+* [[mettre la main au porte-monnaie]]
+* [[mettre la main sur sa conscience]]
+* [[mettre la misère]]
+* [[mettre la porte contre]] {{Belgique|nocat=1}}
+* [[mettre la pression]]
+* [[mettre la table]]
+* [[mettre la viande dans le torchon]]
+* [[mettre le bazar]]
+* [[mettre le cap]]
+* [[mettre le cap en route]]
+* [[mettre le contact]]
+* [[mettre le couteau sous la gorge]]
+* [[mettre le couvercle sur la marmite]]
+* [[mettre le couvert]]
+* [[mettre le doigt dans l’engrenage]]
+* [[mettre le doigt dans la plaie]]
+* [[mettre le doigt là où ça fait mal]]
+* [[mettre le doigt sur]] ''(deviner, découvrir une chose)''
+* [[mettre le doigt sur la plaie]]
+* [[mettre le feu]]
+* [[mettre le feu aux poudres]]
+* [[mettre le genou sur l’estomac]]
+* [[mettre le grappin]]
+* [[mettre le grappin sur]]
+* [[mettre le marché en main]]
+* [[mettre le nez dans la plume]]
+* [[mettre le nez dans les livres]]
+* [[mettre le nez de quelqu’un dans sa merde]]
+* [[mettre le nez dehors]]
+* [[mettre le paquet]]
+* [[mettre le pied]]
+* [[mettre le pied à l’étrier]]
+* [[mettre le pied dans la porte]]
+* [[mettre le temps]]
+* [[mettre les bouchées doubles]]
+* [[mettre les morceaux doubles]]
+* [[mettre les bouts]]
+* [[mettre les deux mains]]
+* [[mettre ses deux mains au feu]]
+* [[mettre les fers au feu]]
+* [[mettre les formes]]
+* [[mettre les gaz]]
+* [[mettre les nerfs à vif]]
+* [[mettre les petits plats dans les grands]]
+* [[mettre les pieds sous la table]]
+* [[mettre les points sur les i]]
+* [[mettre les points sur les i et les barres aux t]]
+* [[mettre les points sur les i et les barres sur les t]]
+* [[mettre les pouces]]
+* [[mettre les voiles]]
+* [[mettre les voiles dedans]]
+* [[mettre les voiles dehors]]
+* [[mettre mal]]
+* [[mettre minable]] {{argot|nocat=1}}
+* [[mettre misère]]
+* [[mettre obstacle]]
+* [[mettre opposition]]
+* [[mettre ordre]]
+* [[mettre pavillon bas]]
+* [[mettre dans sa poche]]
+* [[mettre quelque chose dans sa poche avec son mouchoir par-dessus]]
+* [[mettre sa face sur le poteau]]
+* [[mettre son drapeau dans sa poche]]
+* [[mettre son orgueil sous ses pieds]]
+* [[mettre son grain de sel]]
+* [[mettre sou sur sou]]
+* [[mettre sous clé]]
+* [[mettre sous cloche]]
+* [[mettre sous l’éteignoir]]
+* [[mettre sous le tapis]]
+* [[mettre sous presse]]
+* [[mettre sur l’âne]] {{Lorraine|nocat=1}}
+* [[mettre sur la gueule]]
+* [[mettre sur la paille]]
+* [[mettre sur la sellette]]
+* [[mettre sur la table]]
+* [[mettre sur la voie]]
+* [[mettre sur le corps]]
+* [[mettre sur le dos]]
+* [[mettre sur le gril]]
+* [[mettre sur le tapis]]
+* [[mettre sur le marché]]
+* [[mettre sur le pavé]]
+* [[mettre sur les bras]]
+* [[mettre sur les dents]]
+* [[mettre sur orbite]]
+* [[mettre sur pause]]
+* [[mettre sur pied]]
+* [[mettre sur soi tout ce qu’on gagne]]
+* [[mettre tous les œufs dans le même panier]]
+* [[mettre tous ses œufs dans le même panier]]
+* [[mettre tout le monde dans le même bateau]]
+* [[mettre tout au vent]]
+* [[mettre toutes voiles dehors]]
+* [[mettre un bémol]]
+* [[mettre un bras dans le tordeur]] ''(Québec)''
+* [[mettre un crêpe]] ''(attrister)''
+* [[mettre un pain]]
+* [[mettre un pied]]
+* [[mettre un pied à terre]]
+* [[mettre un point final]]
+* [[mettre un tonneau en perce]]
+* [[mettre une chasse]]
+* [[mettre une croix dessus]]
+* [[mettre une disquette]]
+* [[mettre une olive]]
+* [[mettre une sourdine]]
+* [[mettre une vitesse]] {{France|nocat=1}} {{familier|nocat=1}}
+* [[mettre vent en poupe]]
+* [[mettre veste bas]]
+* [[mise]]
+* [[ne pouvoir mettre un pied devant l’autre]]
+* [[remettre]]
+* [[remettre en cause]]
+* [[remettre dans le droit chemin]]
+* [[ne savoir où se mettre]]
+* [[s’en mettre plein la gorge]]
+* [[s’en mettre plein la lampe]]
+* [[s’en mettre plein les fouilles]]
+* [[s’en mettre plein les poches]]
+* [[s’y mettre]]
+* [[se mettre]]
+* [[se mettre à la colle]]
+* [[se mettre à table]]
+* [[se mettre à tout]]
+* [[se mettre au lit]]
+* [[se mettre au travail]]
+* [[se mettre au turbin]]
+* [[se mettre chaud]] ''(s’enivrer)''
+* [[se mettre en boule]]
+* [[se mettre en chance]]
+* [[se mettre en dépense]]
+* [[se mettre en ménage]]
+* [[se mettre en noce]]
+* [[se mettre en route]]
+* [[se mettre en tête]]
+* [[se mettre sur les rangs]]
+* [[y mettre de la conscience]]
+* [[y mettre du sien]]
+{{)}}
+
+==== {{S|phrases}} ====
+* [[avec des si on mettrait Paris en bouteille]]
+* [[entre l’arbre et l’écorce, il ne faut pas mettre le doigt]]
+* [[et la marmotte elle met le chocolat dans le papier d’alu]]
+* [[il ne faut pas mettre le doigt entre le bois et l’écorce]]
+* [[ôte-toi de là que je m’y mette]]
+* [[pousse-toi de là que je m’y mette]]
+* [[si le chapeau te fait, mets-le]]
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|bijou}}
+
+==== {{S|traductions}} ====
+{{trad-début|Placer une personne, ou un animal, ou une chose dans un lieu déterminé ''(Sens général)''|1}}
+* {{T|af}} : {{trad-|af|aansit}}
+* {{T|ain}} : {{trad|ain|アーンカ|tr=aanka}}
+* {{T|de}} : {{trad+|de|setzen}}, {{trad+|de|stellen}}, {{trad+|de|legen}}, {{trad+|de|hinzufügen}}, {{trad+|de|stecken}}, {{trad+|de|tun}}, {{trad-|de|hineinsetzen}}
+* {{T|en}} : {{trad+|en|put}}
+* {{T|bm}} : {{trad-|bm|kɛ}}
+* {{T|br}} : {{trad+|br|lakaat}}
+* {{T|ht}} : {{trad|ht|mete}}
+* {{T|da}} : {{trad+|da|sætte}}, {{trad+|da|stille}}, {{trad+|da|anbringe}}
+* {{T|es}} : {{trad+|es|poner}}
+* {{T|fi}} : {{trad+|fi|panna}}
+* {{T|frp}} : ''(savoyard)'' {{trad|frp|bëtâ}}
+* {{T|it}} : {{trad+|it|mettere}}
+* {{T|avk}} : {{trad|avk|plekú}}
+* {{T|lep}} : {{trad|lep|ᰋᰦᰱ}}, {{trad|lep|ᰋᰨ}}, {{trad|lep|ᰋᰩᰮ}}
+* {{T|ln}} : {{trad-|ln|kotia}}
+* {{T|mk}} : {{trad-|mk|става|tr=stava}}
+* {{T|nl}} : {{trad+|nl|zetten}}, {{trad+|nl|plaatsen}}, {{trad+|nl|leggen}}
+* {{T|nb}} : {{trad+|no|sette}}
+* {{T|nn}} : {{trad+|no|setje}}
+* {{T|pln}} : {{trad|pln|meté}}
+* {{T|myp}} : {{trad|myp|xihiaí}}
+* {{T|pt}} : {{trad+|pt|pôr}}
+* {{T|ro}} : {{trad+|ro|pune}}
+* {{T|ru}} : {{trad+|ru|положить|tr=položitʹ}}
+* {{T|se}} : {{trad|se|bidjat}}, {{trad|se|coggat}}
+* {{T|swb}} : {{trad|swb|uhetsi}}
+* {{T|zdj}} : {{trad|zdj|-tria|dif=utria}}, {{trad|zdj|-kaza|dif=ukaza}}
+* {{T|solrésol}} : {{trad|solrésol|doladofa}}
+* {{T|sv}} : {{trad+|sv|sätta}}, {{trad+|sv|ställa}}, {{trad+|sv|lägga}}, {{trad+|sv|placera}}
+* {{T|swc}} : {{trad|swc|kuweka}}
+* {{T|tr}} : {{trad+|tr|koymak}}
+* {{T|wa}} : {{trad+|wa|mete}}, {{trad+|wa|bouter}}, {{trad+|wa|tchôkî}}
+{{trad-fin}}
+
+{{trad-début|Placer, dans un certain rapport de position, un être animé avec un autre, ou une chose avec une autre, ou un être animé avec une chose|2}}
+* {{T|de}} : {{trad+|de|setzen}}, {{trad+|de|stellen}}, {{trad+|de|legen}}
+* {{T|da}} : {{trad+|da|sætte}}, {{trad+|da|lægge}}, {{trad+|da|bringe}}
+* {{T|ro}} : {{trad+|ro|pune}}
+* {{T|se}} : {{trad|se|coggat}}
+* {{T|solrésol}} : {{trad|solrésol|doladofa}}
+* {{T|wa}} : {{trad+|wa|mete}}
+{{trad-fin}}
+
+{{trad-début|Envoyer, conduire en un lieu, y faire entrer, y établir, en parlant des personnes|4}}
+* {{T|de}} : {{trad+|de|schicken}}, {{trad+|de|stecken}}
+* {{T|da}} : {{trad+|da|sende}}
+* {{T|ro}} : {{trad+|ro|pune}}
+* {{T|zdj}} : {{trad|zdj|-tria|dif=utria}}
+* {{T|sv}} : {{trad+|sv|sätta}}
+* {{T|wa}} : {{trad+|wa|mete}}
+{{trad-fin}}
+
+{{trad-début|Établir, conférer un emploi|5}}
+* {{T|en}} : {{trad+|en|place}}, {{trad+|en|put}}
+* {{T|da}} : {{trad-|da|ansætte}}, {{trad-|da|beskikke}}
+* {{T|ro}} : {{trad+|ro|pune}}
+* {{T|sv}} : {{trad+|sv|uppsätta}}
+* {{T|wa}} : {{trad+|wa|mete}}, {{trad+|wa|stitchî}}
+{{trad-fin}}
+
+{{trad-début|Revêtir, enfiler sur soi, en parlant de ce qui sert à l’habillement, à la parure|9}}
+* {{T|af}} : {{trad-|af|aantrek}}
+* {{T|de}} : {{trad+|de|anziehen}}, {{trad+|de|tragen}}
+* {{T|en}} : {{trad+|en|put on}}
+* {{T|ht}} : {{trad|ht|mete}}
+* {{T|da}} : {{trad-|da|tage på}}
+* {{T|nl}} : {{trad+|nl|aantrekken}}, {{trad+|nl|aandoen}}
+* {{T|nb}} : {{trad-|nb|ta på seg}}
+* {{T|pt}} : {{trad+|pt|vestir}}, {{trad+|pt|pôr}}
+* {{T|se}} : {{trad|se|coggat}}, {{trad|se|nahkehit}}
+* {{T|wni}} : {{trad|wni|-pindra|dif=hupindra}}, {{trad|wni|-vaa|dif=huvaa}}
+* {{T|zdj}} : {{trad|zdj|-vaya|dif=uvaya}}, (des chaussures) {{trad|zdj|-pvamɓa|tr=upvamba|dif=upvamɓa}}, (ses lunettes ou son chapeau) {{trad|zdj|-kaza|dif=ukaza}}, (un bijou) {{trad|zdj|-tria|dif=utria}}
+* {{T|sv}} : {{trad+|sv|ta på sig}}
+* {{T|wa}} : {{trad+|wa|mete}}
+{{trad-fin}}
+
+{{trad-début|Porter habituellement sur soi|10}}
+* {{T|de}} : {{trad+|de|tragen}}, {{trad+|de|brauchen}}
+* {{T|en}} : {{trad+|en|wear}}
+* {{T|da}} : {{trad+|da|bære}}
+* {{T|kk}} : {{trad-|kk|кию|tr=kiyüw}}
+* {{T|avk}} : {{trad|avk|diskí}}
+* {{T|mk}} : {{trad-|mk|облекува|tr=oblekuva}}
+* {{T|nl}} : {{trad+|nl|dragen}}
+* {{T|pt}} : {{trad+|pt|vestir}}, {{trad+|pt|trajar}}
+* {{T|ru}} : {{trad+|ru|носить|tr=nositʹ}}
+* {{T|zdj}} : (des chaussures) {{trad|zdj|-pvamɓa|tr=upvamba|dif=upvamɓa}}
+* {{T|wa}} : {{trad+|wa|mete}}
+{{trad-fin}}
+
+{{trad-début|Accommoder, apprêter d’une certaine façon, en parlant des choses qui se mangent|11}}
+* {{T|sv}} : {{trad+|sv|blanda}}
+* {{T|wa}} : {{trad+|wa|aprester}}
+{{trad-fin}}
+
+{{trad-début|Placer, employer d’une certaine manière, en parlant de l’argent qu’on possède|12}}
+* {{T|en}} : {{trad+|en|put}}
+* {{T|da}} : {{trad-|da|anlægge}}, {{trad+|da|satse}}
+* {{T|kk}} : {{trad-|kk|салу|tr=saluw}}
+* {{T|nn}} : {{trad+|no|setje}}
+* {{T|sv}} : {{trad+|sv|insätta}}
+* {{T|wa}} : {{trad+|wa|mete}}, {{trad-|wa|plaecî}}
+{{trad-fin}}
+
+{{trad-début|Ensemencer, planter|13}}
+* {{T|nb}} : {{trad+|no|sette}}, {{trad+|no|plante}}
+* {{T|nn}} : {{trad+|no|setje}}, {{trad+|no|plante}}
+* {{T|sv}} : {{trad+|sv|sätta}}, {{trad+|sv|odla}}
+* {{T|tr}} : {{trad+|tr|ekmek}}, {{trad+|tr|dikmek}}
+* {{T|wa}} : {{trad+|wa|semer}}, {{trad+|wa|planter}}
+{{trad-fin}}
+
+{{trad-début|Employer ses qualités et ses dispositions morales, les manifester dans ses actions, dans ses discours, dans ses ouvrages|18}}
+* {{T|de}} : {{trad+|de|einbringen}}, {{trad+|de|beitragen}}
+* {{T|sv}} : {{trad+|sv|inlägga}}, {{trad+|sv|ådagalägga}}
+{{trad-fin}}
+
+{{trad-début|Miser|19}}
+* {{T|ar}} : {{trad+|ar|وضع}}
+* {{T|da}} : {{trad+|da|satse}}
+* {{T|avk}} : {{trad|avk|pleká}}
+* {{T|nb}} : {{trad+|no|satse}}, {{trad+|no|sette}}
+* {{T|nn}} : {{trad+|no|satse}}, {{trad+|no|setje}}
+* {{T|sv}} : {{trad+|sv|satsa}}, {{trad+|sv|sätta}}
+* {{T|wa}} : {{trad+|wa|biyter}}
+{{trad-fin}}
+
+{{trad-début|Admettre, supposer|20}}
+* {{T|da}} : {{trad+|da|antage}}, {{trad-|da|sat}}
+* {{T|avk}} : {{trad|avk|dosté}}
+* {{T|sv}} : {{trad+|sv|antag}}, låt oss säga
+* {{T|wa}} : {{trad+|wa|metans}}
+{{trad-fin}}
+
+{{trad-début|Temps nécessaire|24}}
+* {{T|de}} : {{trad+|de|brauchen}}, {{trad+|de|dauern}}
+* {{T|da}} : {{trad+|da|tage}}
+* {{T|sv}} : {{trad+|sv|hålla på}}
+{{trad-fin}}
+
+{{trad-début|Commencer|25}}
+* {{T|de}} : {{trad+|de|beginnen}}, {{trad+|de|anfangen}}
+* {{T|en}} : {{trad+|en|begin}}, {{trad+|en|start}}
+* {{T|da}} : {{trad+|da|begynde}}
+* {{T|ln}} : {{trad+|ln|kobanda}}
+* {{T|mk}} : {{trad-|mk|почнува|tr=počnuva}}
+* {{T|sv}} : {{trad+|sv|börja}}
+* {{T|swc}} : {{trad|swc|kwanza}}
+{{trad-fin}}
+
+===== {{S|traductions à trier}} =====
+{{?||fr}}
+{{trad-début}}
+* {{T|af|trier}} : {{trad-|af|aansit}}, {{trad-|af|aantrek}}, {{trad-|af|omsit}}, {{trad-|af|opsit}}, {{trad+|af|plaas}}, {{trad+|af|sit}}, {{trad-|af|steek}}, {{trad-|af|insit}}
+* {{T|en|trier}} : {{trad+|en|lay down}}, {{trad+|en|place}}, {{trad+|en|put down}}, {{trad+|en|lay}}, {{trad+|en|set}}, {{trad+|en|insert}}, {{trad+|en|put away}}, {{trad+|en|put in}}, {{trad+|en|stow}}, {{trad+|en|enclose}}
+* {{T|ang|trier}} : {{trad-|ang|adon}}, {{trad-|ang|asettan}}
+* {{T|ca|trier}} : {{trad+|ca|metre}}, {{trad+|ca|ficar}}, {{trad+|ca|posar}}, {{trad+|ca|col·locar}}
+* {{T|da|trier}} : {{trad+|da|lægge}}, {{trad+|da|stille}}, {{trad+|da|sætte}}
+* {{T|es|trier}} : {{trad+|es|poner}}, {{trad+|es|meter}}, {{trad+|es|colocar}}
+* {{T|eo|trier}} : {{trad-|eo|surmeti}}, {{trad-|eo|meti}}, {{trad-|eo|enmeti}}
+* {{T|fo|trier}} : {{trad-|fo|koyra}}, {{trad-|fo|seta}}, {{trad-|fo|leggja}}
+* {{T|fi|trier}} : {{trad+|fi|panna}}
+* {{T|fy|trier}} : {{trad-|fy|oandwaan}}, {{trad-|fy|lizze}}, {{trad-|fy|pleatse}}, {{trad-|fy|stelle}}
+* {{T|gd|trier}} : {{trad-|gd|cuir}}
+* {{T|el|trier}} : {{trad+|el|θέτω}}, {{trad+|el|βάζω}}, {{trad+|el|φορώ}}
+* {{T|hu|trier}} : {{trad+|hu|rátesz}}, {{trad+|hu|találkozik}}
+* {{T|io|trier}} : {{trad+|io|pozar}}
+* {{T|is|trier}} : {{trad+|is|leggja}}, {{trad+|is|setja}}
+* {{T|it|trier}} : {{trad+|it|mettere}}, {{trad-|it|ponere}}
+* {{T|la|trier}} : {{trad+|la|ponere}}
+* {{T|mg}} : {{trad+|mg|apetraka}}
+* {{T|nl|trier}} : {{trad+|nl|opleggen}}, {{trad+|nl|opbrengen}}, {{trad+|nl|aanbrengen}}, {{trad+|nl|steken}}, {{trad+|nl|stellen}}, {{trad+|nl|stoppen}}, {{trad+|nl|doen}}, {{trad+|nl|indoen}}, {{trad+|nl|inleggen}}
+* {{T|no|trier}} : {{trad+|no|legge}}, {{trad+|no|sette}}
+*{{T|oc}} : {{trad+|oc|metre}}, {{trad+|oc|plaçar}}, {{trad+|oc|pausar}}
+* {{T|pap|trier}} : {{trad|pap|buta}}, {{trad|pap|pone}}
+* {{T|pl|trier}} : {{trad+|pl|nałożyć}}, {{trad+|pl|kłaść}}
+* {{T|pt|trier}} : {{trad+|pt|aplicar}}, {{trad+|pt|apor}}, {{trad+|pt|vestir}}, {{trad+|pt|colocar}}, {{trad+|pt|meter}}, {{trad+|pt|pôr}}
+* {{T|ro|trier}} : {{trad-|ro|se încălța}}, {{trad+|ro|pune}}, {{trad+|ro|depune}}, {{trad+|ro|plasa}}, {{trad+|ro|așeza}}
+* {{T|ru|trier}} : {{trad+|ru|ставить|tr=stavitʹ}}, {{trad+|ru|поставить|tr=postavitʹ}}
+* {{T|srn|trier}} : {{trad|srn|poti}}, {{trad|srn|seti}}
+* {{T|sv|trier}} : {{trad+|sv|lägga}}, {{trad+|sv|ställa}}, {{trad+|sv|sätta}}
+* {{T|tl}} : {{trad-|tl|ilagáy}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{pron|mɛtʁ|fr}}
+** {{écouter|lang=fr|France <!-- précisez svp la ville ou la région -->|mɛtʁ|audio=Fr-mettre.ogg}}
+* {{écouter|lang=fr|audio=Fr-mettre.wav}}
+** {{écouter|lang=fr|France (Paris)|mɛtʁ|audio=LL-Q150 (fra)-GrandCelinien-mettre.wav}}
+** {{écouter|lang=fr|France (Paris)|mɛtʁ|audio=LL-Q150 (fra)-Exilexi-mettre.wav}}
+** {{écouter|lang=fr|Suisse (canton du Valais)|mɛtʁ|audio=LL-Q150 (fra)-DSwissK-mettre.wav}}
+** {{écouter|lang=fr|France (Brétigny-sur-Orge)|mɛtʁ|audio=LL-Q150 (fra)-Pamputt-mettre.wav}}
+* Français méridional : {{pron|ˈmɛ.tʁə|fr}}
+* Canada : {{pron|mɛtʁ|fr}}
+* {{écouter|lang=fr|France (Toulouse)||audio=LL-Q150 (fra)-Lepticed7-mettre.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-LoquaxFR-mettre.wav}}
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-WikiLucas00-mettre.wav}}
+* {{écouter|lang=fr|France (Cesseras)||audio=LL-Q150 (fra)-Guilhelma-mettre.wav}}
+* {{écouter|Bordeaux (France)||lang=fr|audio=LL-Q150 (fra)-Yug-mettre.wav}}
+* {{écouter|Cornimont (France)||lang=fr|audio=LL-Q150 (fra)-Poslovitch-mettre.wav}}
+* {{écouter|Somain (France)||lang=fr|audio=LL-Q150 (fra)-Jérémy-Günther-Heinz Jähnick-mettre.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-mettre.wav}}
+
+==== {{S|homophones|fr}} ====
+* [[mètre]]
+* [[maître]]
+
+=== {{S|voir aussi}} ===
+* {{Le Dico des Ados}}
+
+=== {{S|références}} ===
+{{Références}}
+* [https://web.archive.org/web/20180806133237/http://mettre.fr/ ''Site de référence sur le verbe mettre'']
+
+== {{langue|frm}} ==
+=== {{S|étymologie}} ===
+: De l’{{étyl|fro|frm|mot=metre}}, du {{étyl|la|frm|mitto|dif=mittere|sens=[[envoyer]]}}.
+
+=== {{S|verbe|frm}} ===
+'''mettre''' {{pron-recons||frm}}
+# [[mettre#fr|Mettre]].
+
+==== {{S|variantes}} ====
+* [[mectre#frm|mectre]]
+* [[metre#frm|metre]]
+
+==== {{S|apparentés}} ====
+* [[desmettre]]
+* [[sousmettre]]
+* [[remettre#frm|remettre]]
+* [[transmettre#frm|transmettre]]

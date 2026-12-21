@@ -1,0 +1,33 @@
+== {{langue|fr}} ==
+=== {{S|adjectif|fr|flexion}} ===
+{{fr-accord-cons|fɛ|t|ms=fait}}
+'''faits''' {{pron|fɛ|fr}}
+# ''Masculin pluriel de'' [[fait]].
+
+=== {{S|nom|fr|flexion}} ===
+{{fr-rég|fɛ|s=fait}}
+'''faits''' {{pron|fɛ|fr}} {{m}}
+# ''Pluriel de'' [[fait#fr|fait]].
+#* {{exemple | lang=fr
+ | Le palau est loin d’être un cas isolé, même parmi les langues austronésiennes et plus spécifiquement par rapport aux langues micronésiennes dont il est le voisin géographique : yap, kusaïen, mokil (dialecte ponapéen), mais il est une des langues de la famille où ces '''faits''' sont les plus frappants.
+ | source=Claude Hagège, ''La Langue Palau : une curiosité typologique'', Fink, 1986, page 50}}
+
+==== {{S|dérivés}} ====
+* [[faits divers]]
+
+=== {{S|verbe|fr|flexion}} ===
+{{fr-verbe-flexion|faire|impers=oui|ppmp=oui}}
+'''faits''' {{pron|fɛ|fr}}
+# ''Participe passé masculin pluriel de'' [[faire]].
+#* {{exemple | lang=fr
+ | Dans tous les éloges qu’en ont '''faits''' les auteurs des trois premiers siècles, nous ne trouvons aucune prière ni aucun vestige d’invocation adressée aux martyrs.
+ | source=Nicolas-Sylvestre Bergier, ''Dictionnaire de théologie'', 1826}}
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=fr|France (Muntzenheim)|audio=LL-Q150 (fra)-0x010C-faits.wav}}
+* {{écouter|lang=fr|Canada (Shawinigan)||audio=LL-Q150 (fra)-DenisdeShawi-faits (verbe).wav}}
+==== {{S|homophones|fr}} ====
+* [[faix]]
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}

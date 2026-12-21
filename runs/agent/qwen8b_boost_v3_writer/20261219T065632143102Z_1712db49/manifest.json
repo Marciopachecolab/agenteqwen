@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-12-19T06:56:32+00:00",
+  "split": "dev",
+  "config": {
+    "name": "qwen8b_boost_v3_writer",
+    "change": "V3 isolada com rules_v3.csv; sem filtros não verificados ou few-shot do júri.",
+    "output": "agent",
+    "provider": "ollama",
+    "model": "qwen3-vl:8b",
+    "prompt": "v4",
+    "agent": "boost_v3_writer",
+    "filter_rules": true,
+    "jury_k": 0,
+    "best_of_n": 1,
+    "turn_sleep": 0.3,
+    "convert_ipa": true,
+    "extra": {
+      "num_predict": 512,
+      "num_ctx": 3072,
+      "temperature": 0.3
+    }
+  },
+  "config_sha256": "a8ce0a81bcb69d4bb34ac78af2e3d302191789ea9257214fd7681dbb992ab0b9",
+  "rules_source": "src/tools/rules_v3.csv",
+  "rules_sha256": "1712db49d01f2e90567889b7e044b0c60307b19b120bc3aa81f88b20021d0e77",
+  "code_sha256": {
+    "src/run.py": "903d17553bdd71c2f33f54773d9fbd8c4c40e2f3ec6351cbf6ab42bb5625b1db",
+    "src/agent_boost_v3_writer.py": "f6906dcd1b2c450cc9be57728f1c52af01c80c7fa29a99015e899b50f123aebd",
+    "src/writer_experimental.py": "ea4682afd66116cc88ac8961d441d3832f98a3a779f5b80cdc00eafd236ec269",
+    "src/evaluation_v3.py": "90be1ca99924963a66a748596a1f21146301f2a3ac0dd470bc5d1b205e11ffc3",
+    "src/tools/check_v3.py": "a651babf809f8a0556a3771b273cda119959ea840c8e6e3dad68d6adb38cc849",
+    "src/tools/rules_v3.py": "50df205c49e627f02a87a1ca17bae06dcca132be1ff7beda4f4a480d42d622b6",
+    "src/tools/check.py": "be482c413661e1e9c00aa4433fc05ba8982a101503bf1f68c3ff5ebf9eaf46c2",
+    "src/tools/facts.py": "f6f782ff5d9d203a4d5186fdfb4e4e5e63a912c235cc45454fa0fc252a09fd05",
+    "src/tools/latin_v3.py": "d0f38f541ab333e4cbf2462ec2b20711e16c6cc13fd87cede75ec97e9e82624a"
+  }
+}

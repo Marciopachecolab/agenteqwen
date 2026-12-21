@@ -1,0 +1,190 @@
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{siècle|lang=fr|XI}} Du {{étyl|la|fr|mot=servus|sens=serviteur, [[esclave]]}}.
+
+=== {{S|nom|fr}} ===
+{{fr-rég|sɛʁf}}
+[[Fichier:Reeve and Serfs.jpg|vignette|Illustration médiévale de '''serfs''' au travail.]]
+'''serf''' {{pron|sɛʁf|fr}} ou {{pron|sɛʁ|fr}} {{m}} {{équiv-pour|lang=fr|une femme|serve}}
+# {{lexique|histoire|fr}} [[homme|Homme]] [[attacher|attachés]] au [[domaine]] qu’ils [[cultiver|cultivent]] [[moyennant]] [[redevance]] au [[seigneur]] qui en [[est]] le [[propriétaire]].
+#* {{exemple|Le '''serf''' appartenait exclusivement à son propriétaire terrien.|source=Célestin M’Peya, ''Afrique: L’alibi colonial se consume'', 2014|lang=fr}}
+#* {{exemple | lang=fr
+ | Je suis riche, Hedwige, immensément riche, mais à la façon des seigneurs moldaves : riche de terres, de troupeaux, de '''serfs'''. Eh bien ! j’ai vendu au monastère de Hango pour un million de terres, de troupeaux, de villages.
+ | source={{w|Alexandre Dumas}}, ''[[s:Les Mille et Un Fantômes|Les Mille et Un Fantômes]]''}}
+#* {{exemple | lang=fr
+ | […], et la plupart d’entre eux, au XII{{e}} siècle surtout, sont encore des '''serfs''' : dans la commune de Senlis, fondée par le roi en 1173, l’évêque a encore des mainmortables ; […].
+ | source={{w|Henri Sée}}, ''Les classes rurales et le régime domanial en France au Moyen Âge'', p. 283, V. Giard et E. Brière, 1901}}
+#* {{exemple | lang=fr
+ | Selon la coutume qui avait encore force de loi en Franche-Comté (et cela, disait Voltaire, est contradictoire avec le nom de cette province), il y avait des '''serfs''', c'est-à-dire des gens de mainmorte, dont la condition était de ne pouvoir disposer de leurs biens et de leur personne.
+ | source={{w|René Vallery-Radot}}, ''La vie de Pasteur'', Hachette, 1900, Flammarion, 1941, page 6}}
+#* {{exemple | lang=fr
+ | Il était difficile aux juifs d’échapper à leur sort, car, étant '''serfs''' de leurs seigneurs, ils n’avaient pas le droit de se déplacer comme ils l’auraient voulu.
+ | source={{w|Léon Berman}}, ''Histoire des Juifs de France des origines à nos jours'', 1937}}
+#* {{exemple | lang=fr
+ | Les '''serfs''' travaillaient sans rémunération sur des terres appartenant à de grands propriétaires terriens.
+ | source=Louis Dubé, ''La sagesse du dalaï-lama : Préceptes et pratique du bouddhisme tibétain'', dans ''{{w|Le Québec sceptique}}'', {{n°|66}}, été 2008, page 5}}
+#* {{exemple | lang=fr
+ | Mais elles vont bientôt se courber et s’asseoir,<br />'''Serves''' du champ pénible et des vives aiguilles ;<br />Les vierges ne sont pas, dans les pauvres familles,<br />Des colombes qu’un grain nourrit de l’aube au soir.
+ | source=Sully Prudhomme, ''{{ws|Femmes/Sonnet (IV)|Sonnet}}'', Alphonse Lemerre, éditeur, s.d., page 120}}
+
+==== {{S|dérivés}} ====
+* [[servage]]
+* [[technoserf]]
+==== {{S|apparentés}} ====
+{{(}}
+* [[asservi]]
+* [[asservir]]
+* [[desservir]]
+* [[service]]
+* [[servile]]
+* [[servilité]]
+* [[servante]]
+* [[serviteur]]
+* [[servitude]]
+{{)}}
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|esclavage}}
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|de}} : {{trad-|de|Leibeigener}}
+* {{T|br}} : {{trad+|br|damsklav|m}}
+* {{T|fro}} : {{trad|fro|serf}}
+* {{T|en}} : {{trad+|en|serf}}
+* {{T|hr}} : {{trad-|hr|kmet}}
+* {{T|da}} : {{trad-|da|livegen}}
+* {{T|es}} : {{trad+|es|siervo}}
+* {{T|eo}} : {{trad-|eo|servutulo}}
+* {{T|el}} : {{trad+|el|δουλοπάροικος}}
+* {{T|hu}} : {{trad+|hu|jobbágy}}
+* {{T|it}} : {{trad+|it|servo}}
+* {{T|ja}} : {{trad+|ja|農奴|tr=nōdo}}
+* {{T|ki}} : {{trad|ki|ngombo}}
+* {{T|mk}} : {{trad-|mk|кмет|tr=kmet}}
+* {{T|xbm}} : {{trad|xbm|goas}}
+* {{T|nl}} : {{trad+|nl|horige}}
+* {{T|oc}} : {{trad+|oc|sèrv}}
+* {{T|pl}} : {{trad+|pl|kmieć}}, {{trad+|pl|niewolnik}}
+* {{T|pt}} : {{trad+|pt|servo}}
+* {{T|ru}} : {{trad+|ru|крепостной|tr=krepostnoï}}, {{trad+|ru|холоп|tr=kholop}}
+* {{T|scn}} : {{trad+|scn|servu|m}}
+* {{T|snk}} : {{trad|snk|kome}}
+* {{T|cs}} : {{trad-|cs|nevolník}}, {{trad-|cs|rab}}
+* {{T|wa}} : {{trad+|wa|sieve|mf}}
+{{trad-fin}}
+
+=== {{S|adjectif|fr}} ===
+{{fr-accord-mixte|fs=serve|pm=sɛʁf|pm2=sɛʁ|pf=sɛʁv}}
+'''serf''' {{pron|sɛʁf|sɛʁ|fr}}
+# Relatif au [[servage]].
+#* {{exemple | lang=fr
+ | Dans ce monde de pasteurs, la femme n’a nullement la vie '''serve''' qu’elle mène dans celui de chasse et de guerre.
+ | source={{w|Jules Michelet}}, ''Bible de l’Humanité'', Calmann-lévy, 1876, page 29}}
+#* {{exemple|lang=fr|Ces braves gens devaient être merveilleusement incorporés à la glèbe, et notre ancienne noblesse n’éprouvait assurément que liesse et contentement à tailler et mortailler une nature aussi débonnairement '''serve'''.|source=Alfred Laisnel de la Salle, ''Anciennes mœurs'', 2020, page 6}}
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[serf arbitre]]
+{{)}}
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|de}} : {{trad+|de|leibeigen}}
+* {{T|hr}} : {{trad-|hr|pokornički}}
+* {{T|es}} : {{trad+|es|servil}}
+* {{T|oc}} : {{trad+|oc|sèrv}}
+* {{T|ru}} : {{trad+|ru|крепостнический|tr=krepostničeskiï}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{pron-rimes|sɛʁf|fr}}
+* {{pron|sɛʁf|sɛʁ|fr}}
+: Au masculin, la prononciation {{pron|sɛʁ|fr}} est de plus en plus fréquente.
+* {{écouter|lang=fr|Suisse (canton du Valais)|audio=LL-Q150 (fra)-DSwissK-serf.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-Poslovitch-serf.wav}}
+* {{écouter|lang=fr|Suisse (Lausanne)||audio=LL-Q150 (fra)-Eihel-serf.wav}}
+
+==== {{S|homophones|fr}} ====
+: {{pron|sɛʁ|fr}} :
+* [[Cère]]
+* [[cerf]], [[cerfs]]
+* [[cerre]], [[cerres]]
+* [[Saires]]
+* [[Sère]], [[sère]], [[Sères]], [[sères]]
+* [[serre]], [[serres]]
+* [[serre]], [[serrent]], [[serres]] {{cf|lang=fr|serrer}}
+* [[Sers]]
+* [[sers]], [[sert]] {{cf|lang=fr|servir}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{WP}}
+* {{Le Dico des Ados}}
+
+=== {{S|références}} ===
+* {{R:TLFi}}
+* {{Import:DAF8}}
+
+== {{langue|fro}} ==
+=== {{S|étymologie}} ===
+: (Nom) Du {{étyl|la|fro|mot=servus}}.
+
+=== {{S|nom|fro}} ===
+'''serf''' {{pron-recons||fro}}
+# [[serf#fr|Serf]].
+#* {{exemple | lang=fro
+ | Pur tun '''serf''' David
+ | source=''Psautier d’Oxford'', [https://books.google.co.uk/books?id=gqYZAAAAYAAJ édition de Francisque Michel], circa 1100-50, page 207}}
+#* {{exemple | lang=fro
+ | Pur le franc home dix solz, et pur le '''serf''' vingt solz.
+ | source=lois de Guillaume le Conquérant}}
+
+=== {{S|verbe|fro|flexion}} ===
+'''serf''' {{pron-recons||fro}}
+# ''Première personne du singulier du présent de l’indicatif de'' {{lien|servir|fro}}.
+#* {{exemple | lang=fro
+ | Je te '''serf''' quant je puis
+ | source=''Li ABC Nostre Dame'', [[manuscrit|ms.]] 837 de la [[:w:Bibliothèque nationale de France|BnF]], f. 171r.}}
+
+=== {{S|anagrammes}} ===
+* {{lien|fres|fro}}
+
+=== {{S|références}} ===
+* {{R:Littré}}
+
+== {{langue|en}} ==
+=== {{S|étymologie}} ===
+:De l’{{étyl|fro|en|mot=serf}}.
+
+=== {{S|nom|en}} ===
+'''serf''' {{pron|sɜːf|en}}
+# {{lexique|histoire|en}} [[serf#fr|Serf]].
+
+==== {{S|synonymes}} ====
+* [[peasant]]
+* [[peon]]
+* [[villager]]
+
+==== {{S|dérivés}} ====
+* [[serfage]]
+* [[serfdom]]
+* [[serfhood]]
+* [[serfish]]
+* [[serfism]]
+
+=== {{S|prononciation}} ===
+
+* {{écouter|Sud de l'Angleterre (Royaume-Uni)||lang=en|audio=LL-Q1860 (eng)-Vealhurl-serf.wav}}
+
+==== {{S|homophones|en}} ====
+* [[surf]]
+
+=== {{S|anagrammes}} ===
+* {{lien|refs|en}}
+
+[[Catégorie:Lexique en français de l’esclavagisme]]
+[[Catégorie:Lexique en anglais de l’esclavagisme]]
+[[Catégorie:Lexique en ancien français de l’esclavagisme]]

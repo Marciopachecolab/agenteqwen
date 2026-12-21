@@ -1,0 +1,22 @@
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{cf|chevaucher}} 
+
+=== {{S|adjectif|fr}} ===
+{{fr-accord-cons|ʃə.vɔ.ʃɑ̃|pron2=ʃvɔ.ʃɑ̃|t}}
+'''chevauchant''' {{pron|ʃə.vɔ.ʃɑ̃|ʃvɔ.ʃɑ̃|fr}}
+# {{lexique|botanique|fr}} Qualifie des [[feuille]]s [[plié]]es en [[gouttière]] et [[appuyé]]es les [[un]]es [[contre]] les [[autre]]s.
+
+=== {{S|verbe|fr|flexion}} ===
+{{fr-verbe-flexion|chevaucher|ppr=oui}}
+'''chevauchant''' {{pron|ʃə.vo.ʃɑ̃|ʃvɔ.ʃɑ̃|fr}}
+# ''Participe présent de'' [[chevaucher]].
+#* {{exemple | lang=fr
+ | Êtres hybrides ou fantastiques, griffons ou génies, déesses '''chevauchant''' le dragon-crocodile ou voguant sur un bateau, peuplent ce monde imaginaire que l’anneau de Nestor, pour prendre un exemple d’authenticité contestée mais commode, illustre bien.
+ | source=''L’iconographie minoenne'', supplément 11 du Bulletin de correspondance hellénique, 1985, page 54}}
+
+=== {{S|prononciation}} ===
+* {{écouter|Lyon (France)||lang=fr|audio=LL-Q150 (fra)-Lyokoï-chevauchant.wav}}
+
+=== {{S|références}} ===
+* {{R:Rivarol}}

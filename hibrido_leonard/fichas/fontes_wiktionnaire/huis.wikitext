@@ -1,0 +1,555 @@
+{{voir|Huis}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: Du bas {{étyl|la|fr|mot=ustium|dif=ūstium}}, en latin classique ''[[ostium|ōstium]]'' (« [[ouverture]], [[porte]] »){{R|TLFi}}. Une porte complète est composée d’un [[dormant]] ''fixe'' et d’un huis ''mobile''. Le {{graphie|h}} initial, non étymologique, a été ajouté en moyen français par les clercs du Moyen Âge pour éviter la lecture ''[[vis]]'', {{graphie|u}} et {{graphie|v}} s’écrivant de la même façon dans la typographique de l’époque {{cf|lang=fr|huile|huître|huit}}.
+::* {{siècle|lang=fr|XV}} ''« Fermez-lui l’'''huis''' au visage. »'' {{source|Charles d’Orléans, 1394-1465}}
+
+=== {{S|nom|fr}} ===
+{{fr-inv|préfpron={{h muet}}|pron=ɥi}}
+'''huis''' {{h muet}}{{pron|ɥi|fr}} {{m}}
+# {{vieilli|fr}} {{littéraire|fr}} (Aujourd’hui utilisé uniquement dans les locutions figées) [[porte|Porte]] [[extérieur]]e d’une [[maison]].
+#* {{exemple | lang=fr
+ | Devant l’'''huis''' des auberges grises <br>Par les villages sans églises.
+ | source={{w|Guillaume Apollinaire}}, ''[[s:Les saltimbanques|Les saltimbanques]], {{w|Alcools, 1913}}}}
+#* {{exemple | lang=fr
+ | Il finissait à peine son récit qu’on entendit heurter violemment à l’'''huis'''.
+ | source={{w|Charles Deulin}}, ''[[s:Martin et Martine|Martin et Martine]]''}}
+#* {{exemple | lang=fr
+ | Il ''[Joris-Karl Huysmans]'' ressemblait, avec son large front ridé, à un vieux vautour, désabusé et philosophe, perché sur l’'''huis''' de la misanthropie.
+ | source={{w|Léon Daudet}}, ''{{ws|Souvenirs des milieux littéraires, politiques, artistiques et médicaux/Au temps de Judas}}'', Grasset, 1920, réédition Le Livre de Poche, page 357}}
+#* {{exemple | lang=fr
+ | Henri avait eu l'occasion […] d’observer maints individus comblés de ces dons mystérieux qui liquident toutes les difficultés et sont comme le « Sésame, ouvre-toi » devant les '''huis''' les plus récalcitrants.
+ | source={{Citation/Victor Méric/Les Compagnons de l’Escopette/1930|}}}}
+#* {{exemple | lang=fr
+ | Mon hôtel, en façade sur l'une des principales voies, a vraiment noble allure : des portiers corrects gardent son '''huis'''.
+ | source={{Citation/Ludovic Naudeau/La France se regarde/1931}}}}
+#* – Le Chevalier noir : « ''Monsieur Picsou ? Je suis au seuil de votre '''huis''', et sur un tapis fort laid, ma foi !'' » {{source|1=Keno Don Rosa, « Le retour du chevalier noir » (première parution en français en 2005) dans ''La Grande épopée de Picsou'', volume VII, 2018, page 213}}
+# {{lexique|sexualité|fr}} [[orifice|Orifice]] sexuel, [[vagin]].
+#* {{exemple | lang=fr
+ | Voici comment elles procèdent : celle qui doit rester en dessous s'étend sur le dos, allonge une jambe et replie l'autre tout en inclinant légèrement son corps sur le côté, offrant ainsi son '''huis''' largement ouvert ; l'autre cependant loge en son giron la jambe repliée, pose les lèvres de son '''huis''' entre les lèvres qu'on déploie à son intention et se met à en frotter l''''huis''' de sa compagne en un mouvement de haut en bas et de bas en haut qui met en branle tout le corps.
+ | source=''Les Délices des cœurs'', Ahmad al-Tîfâchî, traduction {{w|René R.Khawam}}, Phébus, 1981, page 260}}
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[à huis clos]]
+* [[bris-d’huis]] ''(Héraldique)''
+* [[huis clos]]
+* [[huisserie]]
+* [[huissier]]
+* [[huissière]]
+{{)}}
+
+==== {{S|hyperonymes}} ====
+* [[porte]]
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|entrée|porte}}
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|gsw-fr}} : {{trad|gsw-fr|Deer|f}}
+* {{T|de}} : {{trad+|de|Tür}}
+* {{T|en}} : {{trad+|en|door}}
+* {{T|ar}} : {{trad+|ar|باب|tr=bāb}}
+* {{T|ca}} : {{trad+|ca|porta}}
+* {{T|da}} : {{trad+|da|dør|c}}
+* {{T|es}} : {{trad+|es|puerta}}, {{trad+|es|uzo}}
+* {{T|vls}} : {{trad|vls|porte}}
+* {{T|grc}} : {{trad|grc|θύρα|f|tr=thúra}}
+* {{T|it}} : {{trad+|it|uscio}}, {{trad+|it|porta}}
+* {{T|la}} : {{trad+|la|ianua|f}}, {{trad-|la|ostium|n}}
+* {{T|nl}} : {{trad+|nl|deur}}, {{trad+|nl|buitendeur}}
+* {{T|oc}} : {{trad-|oc|uis}}
+* {{T|pt}} : {{trad+|pt|porta}}
+* {{T|tr}} : {{trad+|tr|kapı}}
+* {{T|wa}} : {{trad+|wa|ouxh|m}}
+{{trad-fin}}
+
+=== {{S|verbe|fr|flexion}} ===
+{{fr-verbe-flexion|huir|ind.p.1s=oui|ind.p.2s=oui|ind.ps.1s=oui|ind.ps.2s=oui|imp.p.2s=oui}}
+'''huis''' {{pron|ɥi|fr}}
+# ''Première personne du singulier de l’indicatif présent du verbe'' [[huir]].
+# ''Deuxième personne du singulier de l’indicatif présent du verbe'' [[huir]].
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=fr|France (Toulouse)||audio=LL-Q150 (fra)-Lepticed7-huis.wav}}
+* {{écouter|Cornimont (France)||lang=fr|audio=LL-Q150 (fra)-Poslovitch-huis.wav}}
+
+=== {{S|références}} ===
+* {{Import:DAF8}}
+{{références}}
+
+== {{langue|af}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|nl|af|mot=huis}}.
+
+=== {{S|nom|af}} ===
+'''huis''' {{pron||af}}
+# [[maison|Maison]].
+#* {{exemple|lang=af}}
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=af|Afrique du Sud (Johannesbourg)|audio=LL-Q14196 (afr)-Oesjaar-huis.wav}}
+
+== {{langue|fro}} ==
+=== {{S|nom|fro}} ===
+'''huis''' {{pron-recons||fro}} {{m}}
+# {{variante de|uis|fro}}.
+
+== {{langue|eo}} ==
+=== {{S|verbe|eo|flexion}} ===
+{{eo-verbe}}
+'''huis''' {{pron|huis|eo}}
+# ''Passé de'' [[hui#eo|hui]].
+
+=== {{S|anagrammes}} ===
+* {{lien|shui|eo}}
+
+== {{langue|nl}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|gmh|nl|mot=hūs}} issu du germanique {{recons|lang-mot-vedette=nl|χūsam}} de la racine indo-européenne {{recons|lang-mot-vedette=nl|[s]keu-|sens=entourer, couvrir}}.
+: {{cf|lang=nl}} le {{got}} {{lien|''hūs''|got}}, l’allemand {{lien|''Haus''|de}}, l’anglais {{lien|''house''|en}}, le suédois et le danois {{lien|''hus''|sv}} et le français {{lien|''hutte''|fr}}.
+
+=== {{S|nom|nl}} ===
+{{nl-nom|n.s=huis|n.pl=huizen|dim.s=huisje|dim.pl=huisjes}}
+[[Image:Niigata NCM Peasant Rice Farmers House.jpg|thumb|right|350 px|Het '''huis''' van een Japanse rijstboer.]]
+'''huis''' {{pron|hœʏs|nl}} {{n}} ({{p}} : [[huizen]] {{pron|ˈhœʏ.zə|nl}})
+# {{lexique|architecture|nl}} [[maison|Maison]], [[logement]], [[habitation]].
+#* {{exemple | lang=nl
+ | In '''huis'''.
+ | À l’intérieur.}}
+#* {{lexique|administration|nl}} {{exemple | lang=nl |
+Te zijnen '''huize'''
+ | À son domicile.}}
+# {{lexique|technique|nl}} [[logement|Logement]], [[enveloppe]], [[carter]], [[boîtier]], [[corps]], [[coffret]], [[cage]], {{term|ventilateur|nocat}} [[coquille]], [[carcasse]].
+#* {{exemple | lang=nl}}
+# {{lexique|architecture|nl}} [[cage d’escalier]]
+#* {{exemple | lang=nl}}
+
+==== {{S|synonymes}} ====
+; maison, logement, habitation
+* [[woning]]
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[aalmishuis]]
+* [[aalmoezeniershuis]]
+* [[aanloophuis]]
+* [[aanzeghuis]]
+* [[achterhuis]]
+* [[ambachtshuis]]
+* [[arbeidershuis]]
+* [[armenhuis]]
+* [[armhuis]]
+* [[baarhuis]]
+* [[babyhuis]]
+* [[badhuis]]
+* [[bakhuis]]
+* [[bankiershuis]]
+* [[bedehuis]]
+* [[beenderhuis]]
+* [[bejaardenhuis]]
+* [[belhuis]]
+* [[benedenhuis]]
+* [[berghuis]]
+* [[bestelhuis]]
+* [[bidhuis]]
+* [[bierhuis]]
+* [[bijhuis]]
+* [[binnenhuis]]
+* [[binnenshuis]]
+* [[bivakhuis]]
+* [[blijf-van-mijn-lijfhuis]]
+* [[blokhuis]]
+* [[boelhuis]]
+* [[boerenhuis]]
+* [[bolhuis]]
+* [[boomhuis]]
+* [[boothuis]]
+* [[boshuis]]
+* [[botenhuis]]
+* [[boterhuis]]
+* [[bouwhuis]]
+* [[bovenhuis]]
+* [[brillenhuis]]
+* [[broederhuis]]
+* [[broekhuis]]
+* [[broodhuis]]
+* [[brouwhuis]]
+* [[brugwachtershuis]]
+* [[buitenhuis]]
+* [[buitenshuis]]
+* [[burgerhuis]]
+* [[buurhuis]]
+* [[buurthuis]]
+* [[cellenhuis]]
+* [[clubhuis]]
+* [[cultuurhuis]]
+* [[diaconessenhuis]]
+* [[diensthuis]]
+* [[dinghuis]]
+* [[dolhuis]]
+* [[doorgangshuis]]
+* [[dorpshuis]]
+* [[douanehuis]]
+* [[driehuis]]
+* [[droomhuis]]
+* [[duifhuis]]
+* [[eenhuizig]]
+* [[eethuis]]
+* [[effectenhuis]]
+* [[erfhuis]]
+* [[evenhuis]]
+* [[familiehuis]]
+* [[filmhuis]]
+* [[fraterhuis]]
+* [[gasthuis]]
+* [[gebedshuis]]
+* {{lien|geboortehuis|nl}}
+* [[gekkenhuis]]
+* [[gemeenlandshuis]]
+* [[gemeenschapshuis]]
+* [[gemeentehuis]]
+* [[gevangenhuis]]
+* [[gezinshuis]]
+* [[gildehuis]]
+* [[godshuis]]
+* [[gokhuis]]
+* [[grachtenhuis]]
+* [[gradeerhuis]]
+* [[gravenhuis]]
+* [[greephuis]]
+* [[grotenhuis]]
+* [[gruithuis]]
+* [[hallenhuis]]
+* [[hamerhuis]]
+* [[handelshuis]]
+* [[heerenhuis]]
+* [[herenhuis]]
+* [[hoekhuis]]
+* [[hoerenhuis]]
+* [[hoerhuis]]
+* [[hondenhuis]]
+* [[hoogerhuis]]
+* [[hooihuis]]
+* [[hospicehuis]]
+* [[huis-aan-huiscollecte]]
+* [[huis-tuin-en-keukenmiddeltje]]
+* [[huis van bewaring]]
+* [[huisadres]]
+* [[huisafval]]
+* [[huisapotheek]]
+* [[huisarbeid]]
+* [[huisarchief]]
+* [[huisarrest]]
+* [[huisarts]]
+* [[huisbaas]]
+* [[huisbak]]
+* [[huisbewaarder]]
+* [[huisbezoek]]
+* [[huisblad]]
+* [[huisblas]]
+* [[huisbraak]]
+* [[huisbreker]]
+* [[huiscavia]]
+* [[huiscentrale]]
+* [[huiscollecte]]
+* [[huiscomputer]]
+* [[huiscorrectie]]
+* [[huisdealer]]
+* [[huisdeur]]
+* [[huisdier]]
+* [[huisdokter]]
+* [[huisduif]]
+* [[huiseigenaar]]
+* [[huiself]]
+* [[huiselijk]]
+* [[huisfonds]]
+* [[huisgeit]]
+* [[huisgemeente]]
+* [[huisgenoot]]
+* [[huisgezin]]
+* [[huisgod]]
+* [[huishaan]]
+* [[huisheer]]
+* [[huishond]]
+* [[huishouden]]
+* [[huishoudster]]
+* [[huisindustrie]]
+* [[huisjas]]
+* [[huiskamer]]
+* [[huiskapel]]
+* [[huiskapelaan]]
+* [[huiskat]]
+* [[huiskerk]]
+* [[huiskip]]
+* [[huiskleur]]
+* [[huisknecht]]
+* [[huiskraai]]
+* [[huiskring]]
+* [[huislijk]]
+* [[huislook]]
+* [[huisman]]
+* [[huismarter]]
+* [[huismeester]]
+* [[huismerk]]
+* [[huismiddel]]
+* [[huismiddeltje]]
+* [[huismijt]]
+* [[huismoeder]]
+* [[huismoedertje]]
+* [[huismuis]]
+* [[huismus]]
+* [[huisnaam]]
+* [[huisnijverheid]]
+* [[huisnummer]]
+* [[huisonderwijs]]
+* [[huisonderwijzer]]
+* [[huisoppas]]
+* [[huisorde]]
+* [[huisorgaan]]
+* [[huisorgel]]
+* [[huisorkest]]
+* [[huispak]]
+* [[huispersoneel]]
+* [[huispost]]
+* [[huisprelaat]]
+* [[huisraad]]
+* [[huisrat]]
+* [[huisrecht]]
+* [[huisregel]]
+* [[huisruil]]
+* [[huisschilder]]
+* [[huissleutel]]
+* [[huissloof]]
+* [[huisspin]]
+* [[huisspitsmuis]]
+* [[huisspook]]
+* [[huisstijl]]
+* [[huisstof]]
+* [[huisteelt]]
+* [[huistelefoon]]
+* [[huistiran]]
+* [[huisvader]]
+* [[huisverbod]]
+* [[huisvesten]]
+* [[huisvlieg]]
+* [[huisvlijt]]
+* [[huisvrede]]
+* [[huisvredebreuk]]
+* [[huisvriend]]
+* [[huisvrouw]]
+* [[huisvuil]]
+* [[huiswaard]]
+* [[huiswaarts]]
+* [[huiswarming]]
+* [[huiswerk]]
+* [[huiswijn]]
+* [[huiswinterkoning]]
+* [[huiszittenhuis]]
+* [[huiszoeking]]
+* [[huiszwaluw]]
+* [[huiszwam]]
+* [[huizen van bewaring]]
+* [[huizenbezitter]]
+* [[huizenblok]]
+* [[huizenhoog]]
+* [[huizenjacht]]
+* [[huizenmarkt]]
+* [[huizing]]
+* [[huurhuis]]
+* [[inloophuis]]
+* [[jachthuis]]
+* [[jeugdhuis]]
+* [[justitiehuis]]
+* [[kaartenhuis]]
+* [[kakhuis]]
+* [[kamphuis]]
+* [[kapittelhuis]]
+* [[keizershuis]]
+* [[kerkhuis]]
+* [[ketelhuis]]
+* [[kinderhuis]]
+* [[klaaghuis]]
+* [[klokhuis]]
+* [[knekelhuis]]
+* [[koelhuis]]
+* [[koetshuis]]
+* [[koffiehuis]]
+* [[kogelhuis]]
+* [[kompashuis]]
+* [[koningshuis]]
+* [[koophuis]]
+* [[kosthuis]]
+* [[kraanhuis]]
+* [[kruithuis]]
+* [[kwakhuis]]
+* [[Lagerhuis]]
+* [[landhuis]]
+* [[leemhuis]]
+* [[leerhuis]]
+* [[leprozenhuis]]
+* [[lichthuis]]
+* [[liefdehuis]]
+* [[lijkenhuis]]
+* [[lijkhuis]]
+* [[logeerhuis]]
+* [[lusthuis]]
+* [[maagdenhuis]]
+* [[meidenhuis]]
+* [[meisjeshuis]]
+* [[modehuis]]
+* [[moederhuis]]
+* [[molenhuis]]
+* [[munthuis]]
+* [[muurhuis]]
+* [[nachthuis]]
+* [[natuurvriendenhuis]]
+* [[nieuwbouwhuis]]
+* [[observatiehuis]]
+* [[omgangshuis]]
+* [[onderhuis]]
+* [[ontwenningshuis]]
+* [[operahuis]]
+* [[opvanghuis]]
+* [[oudemannenhuis]]
+* [[ouderhuis]]
+* [[ouderlijk huis]]
+* [[overhuizen]]
+* [[padhuis]]
+* [[pakhuis]]
+* [[pandhuis]]
+* [[pandjeshuis]]
+* [[pannenhuis]]
+* [[pannenkoekenhuis]]
+* [[parochiehuis]]
+* [[passantenhuis]]
+* [[passiefhuis]]
+* [[peperhuis]]
+* [[pesthuis]]
+* [[plankenhuis]]
+* [[plantagehuis]]
+* [[polderhuis]]
+* [[poppenhuis]]
+* [[posthuis]]
+* [[pothuis]]
+* [[praathuis]]
+* [[privéhuis]]
+* [[productiehuis]]
+* [[proveniershuis]]
+* [[provinciehuis]]
+* [[raadhuis]]
+* [[rasphuis]]
+* [[rechthuis]]
+* [[reformhuis]]
+* [[relaxhuis]]
+* [[rembrandthuis]]
+* [[rendez-voushuis]]
+* [[reptielenhuis]]
+* [[rijhuis]]
+* [[rijtjeshuis]]
+* [[rusthuis]]
+* [[sashuis]]
+* [[schathuis]]
+* [[schepenhuis]]
+* [[schijthuis]]
+* [[schilderhuis]]
+* [[schuitenhuis]]
+* [[seinhuis]]
+* [[sekshuis]]
+* [[slachthuis]]
+* [[slakkenhuis]]
+* [[softwarehuis]]
+* [[speelhuis]]
+* [[spinhuis]]
+* [[spookhuis]]
+* [[spottershuis]]
+* [[stadhuis]]
+* [[stadshuis]]
+* [[stamhuis]]
+* [[stapelhuis]]
+* [[steenhuis]]
+* [[sterfhuis]]
+* [[studentenhuis]]
+* [[studiehuis]]
+* [[stuurhuis]]
+* [[suikerhuis]]
+* [[systeemhuis]]
+* [[tehuis]]
+* [[theehuis]]
+* [[thuis]]
+* [[toehuis]]
+* [[tolhuis]]
+* [[toneelhuis]]
+* [[torenhuis]]
+* [[trappenhuis]]
+* [[tuchthuis]]
+* [[tuighuis]]
+* [[tuinhuis]]
+* [[tussenhuis]]
+* [[tweehuizig]]
+* [[uitgevershuis]]
+* [[uithuisplaatsing]]
+* [[uithuiszetting]]
+* [[uithuizig]]
+* [[vaderhuis]]
+* [[vakantiehuis]]
+* [[vakwerkhuis]]
+* [[veerhuis]]
+* [[veiligheidshuis]]
+* [[veilinghuis]]
+* [[veldhuis]]
+* [[venduhuis]]
+* [[verbeterhuis]]
+* [[verdiepingshuis]]
+* [[verhuizen]]
+* [[verhuizing]]
+* [[verpleeghuis]]
+* [[verzendhuis]]
+* [[verzorgingshuis]]
+* [[vleeshuis]]
+* [[vlieghuis]]
+* [[vluchthuis]]
+* [[vogelhuis]]
+* [[volkshuis]]
+* [[voorhuis]]
+* [[vorstenhuis]]
+* [[vrieshuis]]
+* [[vrouwenhuis]]
+* [[waarhuis]]
+* [[wachthuis]]
+* [[wafelhuis]]
+* [[wapenhuis]]
+* [[warenhuis]]
+* [[waterhuis]]
+* [[waterschapshuis]]
+* [[weeshuis]]
+* [[wegloophuis]]
+* [[werkhuis]]
+* [[wevershuis]]
+* [[wijnhuis]]
+* [[woonhuis]]
+* [[zaadhuis]]
+* [[zeemanshuis]]
+* [[ziekenhuis]]
+* [[zomerhuis]]
+* [[zonnehuis]]
+* [[zorghuis]]
+* [[zothuis]]
+* [[zusterhuis]]
+{{)}}
+
+=== {{S|taux de reconnaissance}} ===
+{{nl-taux|99,0|99,5|pourB=100|pourNL=99}}
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=nl|Pays-Bas|audio=Nl-huis.ogg}}
+* {{écouter|lang=nl|Pays-Bas (partie continentale) (Wijchen)|audio=LL-Q7411 (nld)-Robin van der Vliet-huis.wav}}
+
+=== {{S|références}} ===
+{{références}}
+
+[[Catégorie:Édifices en néerlandais]]
+[[Catégorie:Lexique en néerlandais de l’habitat]]
+[[Catégorie:Lexique en afrikaans de l’habitat]]

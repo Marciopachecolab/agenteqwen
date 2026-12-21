@@ -1,0 +1,132 @@
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|la|fr|melius}} qui donne ''{{lien|melz|fro}}'' en ancien français ; puis ''[[mielz]]'' mais aussi ''[[miels]]'', ''[[mialz]]'' ou ''[[mieulx]]''. ''Mieux'' est attesté dès le début du {{siècle2|XIII}} siècle. {{supplétion|bien|lang=fr}}.
+
+=== {{S|adverbe|fr}} ===
+'''mieux''' {{pron|mjø|fr}}
+# {{comparatif de|bien|fr|adv}}. D’une [[manière]] plus [[accomplir|accomplie]], d’une [[façon]] plus [[avantageuse]].
+#* {{exemple|lang=fr| Dès que quelques-uns paraissent se trouver un peu '''mieux''', on se hâte de les mettre à la porte pour faire place à d'autres, […]. |source= R.P. Paul Christoff, ''Journal du [[w:Siège d'Andrinople (1912-1913)|siège d’Andrinople]] : notes quotidiennes d’un assiégé'', Paris : chez Henri Charles-Lavauzelle, 1914, p. 189}}
+#* {{exemple | lang=fr | Ça va '''mieux''' ça va '''mieux'''<br/> Je ne pense presque plus<br/> À nous deux à nous deux<br/> Ça m'a pris du temps c'est vrai<br/> Ce n'est pas encore ça mais<br/> Ça va '''mieux''' ça va '''mieux'''. |source= {{w|Ginette Reno}}, chanson « ''Ça va mieux'' », album ''Je ne suis qu'une chanson'', 1979}}
+#* {{exemple | lang=fr | Personne n’entend '''mieux''' les affaires que lui, n’écrit '''mieux''' que lui, ne parle '''mieux''' que lui.}}
+#* {{exemple | lang=fr | Il chante '''mieux''', beaucoup '''mieux''', bien '''mieux''' qu’il ne faisait.}}
+#* {{exemple | lang=fr | Vous ne sauriez '''mieux''' faire. —  Ses affaires vont '''mieux''' que jamais.}}
+#* {{exemple | lang=fr | Il a été '''mieux''' reçu qu’il ne le croyait. — Vous seriez '''mieux''' sur ce fauteuil que sur cette chaise.}}
+# [[davantage|Davantage]] ; [[plus]] ; pour indiquer la [[préférence]].
+#* {{exemple | lang=fr
+ | Notons qu'il existe, entre les deux races, quelques exemples d'un type mixte : voici un putto couronné de lierre dont la tête fait penser à celle d'un satyreau, ou, '''mieux''' encore, un putto sur le point de se métamorphoser en satyreau, […].
+ | source=Roger Stuvéras, ''Le putto dans l'art romain'', éd. Latomus, 1969, p. 17}}
+#* {{exemple | lang=fr
+ | J’aime '''mieux''' cette étoffe que l’autre. — Il vaut '''mieux''', '''mieux''' vaut,}} Il est plus à propos, plus avantageux.
+#* {{exemple | lang=fr | Il vaut '''mieux''' attendre un peu. — '''Mieux''' vaut s’accommoder que de plaider. — Il vaudrait '''mieux''' qu’il se tût, plutôt que de parler sur ce ton.}}
+# {{parler gaga|fr}} Plus.
+#* {{exemple | lang=fr | C'est '''mieux''' cher si tu achètes à l'unité.}}
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[à qui mieux mieux]]
+* [[de mieux en mieux]]
+* [[diviser pour mieux régner]]
+* [[faire mieux de]]
+* [[mieux que rien]]
+* [[on ne peut mieux]]
+* [[si t’es mieux]] {{Normandie|nocat=1}}
+* [[tant mieux]]
+{{)}}
+
+==== {{S|phrases}} ====
+{{(}}
+* [[peut mieux faire]]
+{{)}}
+
+=== {{S|adjectif|fr}} ===
+{{fr-inv|mjø|inv_titre=Adjectif invariable}}
+'''mieux''' {{pron|mjø|fr}}
+# [[meilleur|Meilleur]].
+#* {{exemple | lang=fr | Il n’y a rien de '''mieux''', rien n’est '''mieux''' que ce que vous dites.}}
+# En meilleure [[santé]], en meilleur [[état]].
+#* {{exemple | lang=fr | Il est '''mieux''', un peu '''mieux''', beaucoup '''mieux'''.}}
+#* {{exemple | lang=fr | Il n’est guère '''mieux'''. — Il était '''mieux''' hier qu’aujourd’hui.}}
+# Qui est d’une [[figure]], d'un [[aspect]], d’un [[extérieur]] plus [[agréable]].
+#* {{exemple | lang=fr | Cette femme est '''mieux''', est beaucoup '''mieux''' que sa sœur.}}
+# Qui est d’une meilleure [[conduite]], d’un meilleur [[caractère]].
+#* {{exemple | lang=fr | Ce jeune homme s’est beaucoup corrigé : il est certainement '''mieux''' qu’il n’était autrefois.}}
+#* {{exemple | lang=fr | '''Mieux''' que tout cela.}} {{exemple | lang=fr | Il y a quelque chose de '''mieux''' à dire, à faire que ce qu’on a proposé.}}
+#* {{exemple | lang=fr | On vous conseille de plaider, de vous désister ; '''mieux''' que tout cela, offrez à votre partie adverse moitié de ce qu’elle demande.}}
+
+=== {{S|nom|fr}} ===
+{{fr-inv|mjø|inv_titre=Nom invariable}}
+'''mieux''' {{pron|mjø|fr}} {{m}} {{usage}} S’emploie avec ou sans [[article]].
+# Ce qui est [[meilleur]].
+#* {{exemple | lang=fr | Je m’attendais à '''mieux''' que cela.— Il est changé en '''mieux'''. — En attendant '''mieux'''.}}
+# {{en particulier}} Meilleure [[santé]], [[meilleur]] état.
+#* {{exemple | lang=fr
+ | Les mêmes médecins qui avaient guéri la fille menèrent la mère à '''mieux'''.
+ | source=Paul Verlaine, ''Mes prisons et autres récits autobiographiques'', Confessions ; Éditions Messein, Le Livre de Poche, Paris, 1973, page 116}}
+#* ''Il y a du '''mieux''' dans son état, il y a un '''mieux''' sensible, le '''mieux''' se maintient.
+
+==== {{S|dérivés}} ====
+{{(|colonnes=3}}
+* [[de son mieux]]
+* [[du mieux possible]]
+* [[être au mieux avec quelqu’un]]
+* [[être du dernier mieux]]
+* [[faire de son mieux]]
+* [[faute de mieux]]
+* [[le mieux]]
+{{)}}
+
+==== {{S|phrases}} ====
+* [[c’était mieux avant]]
+* [[le mieux est l’ennemi du bien]] ''(on peut gâter une bonne chose en voulant la rendre meilleure)''
+* [[le plus tôt sera le mieux]]
+* plus ça va, mieux c'est ''(l'inversion de "c'est" exprime /plus c'est mieux/ )
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|af}} : {{trad-|af|liewer}} ; {{trad+|af|sommer}} ; {{trad-|af|liewer}} ; {{trad+|af|sommer}}
+* {{T|de}} : {{trad+|de|besser}} ; {{trad-|de|am liebsten}} ; {{trad+|de|lieber}} ; {{trad+|de|lieber}}
+* {{T|en}} : {{trad+|en|better}}
+* {{T|ar}} : {{trad-|ar|أفضل|tr=ʾafḍal|dif=أَفْضَل}}, {{trad-|ar|أحسن|tr=ʾaḥsan|dif=أَحْسَن}}
+* {{T|ca}} : {{trad+|ca|millor}}, {{trad-|ca|més bé}}
+* {{T|da}} : {{trad-|da|hellere}}, {{trad-|da|hellst}}, {{trad-|da|hellere}}, {{trad-|da|bedre}}
+* {{T|es}} : {{trad+|es|mejor}}
+* {{T|eo}} : {{trad-|eo|pli bone}}
+* {{T|et}} : {{trad-|et|parem}}
+* {{T|ka}} : {{trad-|ka|უკეთ|tr=uket’}}
+* {{T|el}} : {{trad+|el|καλύτερα|tr=calýtera}}
+* {{T|grc}} : {{trad|grc|βελτίων|m|tr=beltíōn}} {{f}}, {{trad|grc|βελτίον|n|tr=beltíon}}
+* {{T|is}} : {{trad+|is|heldur}}
+* {{T|it}} : {{trad+|it|piuttosto}}
+* {{T|la}} : {{trad+|la|melior|m}} {{f}}, {{trad+|la|melius}}
+* {{T|lorrain}} : {{trad|lorrain|moye}}, {{trad|lorrain|meûye}}, {{trad|lorrain|meh}}
+* {{T|nl}} : {{trad-|nl|bij voorkeur}}, {{trad+|nl|eer}}, {{trad+|nl|liefst}}, {{trad+|nl|liever}}, {{trad+|nl|veeleer}}, {{trad+|nl|eer}}, {{trad+|nl|liever}}
+* {{T|non}} : {{trad|non|betri}}
+* {{T|oc}} : {{trad+|oc|mièlhs}}, {{trad+|oc|melhor}}
+* {{T|pln}} : {{trad|pln|mehó}}
+* {{T|pl}} : {{trad+|pl|raczej}}, {{trad+|pl|lepiej}}
+* {{T|pt}} : {{trad+|pt|melhor}}
+* {{T|rm}} : {{trad-|rm|meglier}}
+* {{T|ru}} : {{trad+|ru|лучше|tr=luc̆s̆e}}
+* {{T|se}} : {{trad|se|buorebut}}
+* {{T|sc}} : {{trad-|sc|mègius}}
+* {{T|scn}} : {{trad-|scn|mègghiu}}
+* {{T|fsl}} : {{wikisign|mieux}}
+* {{T|sv}} : {{trad+|sv|hellre}}
+* {{T|uk}} : {{trad-|uk|краще|tr=krashche}}, {{trad-|uk|ліпше|tr=lipše}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{pron-rimes|mjø|fr}}
+* {{pron|mjø|fr}}
+* {{écouter|lang=fr|France <!-- précisez svp la ville ou la région -->|mjø|audio=Fr-mieux.ogg}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-LoquaxFR-mieux.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-Poslovitch-mieux.wav}}
+* {{écouter|Lyon (France)||lang=fr|audio=LL-Q150 (fra)-WikiLucas00-mieux.wav}}
+* {{écouter|canton du Valais (Suisse)||lang=fr|audio=LL-Q150 (fra)-DSwissK-mieux.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-mieux.wav}}
+
+=== {{S|voir aussi}} ===
+* {{Annexe|Grammaire française:Comparatif et superlatif}}
+
+=== {{S|références}} ===
+* {{Import:DAF8}}

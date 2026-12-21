@@ -1,0 +1,566 @@
+[
+  {
+    "id": "2016_externe_phon_a",
+    "latin_form": "[kan-ta-re]",
+    "accent_justification": "L'accent tonique est sur la syllabe penultième (« ta ») car, dans le latin, les infinitifs en -are portent l'accent sur la syllabe penultième.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "VIe s.",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[kan-ta-er]",
+        "explanation": "Perte du suffixe -re de l'infinitif en -are (« cantare » → « chantar ») et transformation de -re en -er, comme dans d'autres verbes latins (ex. « legere » → « lèger »).",
+        "form_raw": "[kan-ta-er]"
+      },
+      {
+        "step": 2,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[kan-ta-er]",
+        "explanation": "La consonne finale -r est conservée, mais la syllabe « ta » devient « tan » en ancien français, dû à un changement de voyelle (a → an) dans le radical. Ainsi, « chantar » devient « chanter ».",
+        "form_raw": "[kan-ta-er]"
+      },
+      {
+        "step": 3,
+        "date": "XIIIe s.",
+        "period": {
+          "start": 1200,
+          "end": 1299
+        },
+        "form": "[kan-ta-er]",
+        "explanation": "La syllabe « tan » se transforme en « tan » avec un accent sur la syllabe « ta », mais la consonne « n » est réduite à un [n] faible, ce qui donne [kan-ta-er].",
+        "form_raw": "[kan-ta-er]"
+      },
+      {
+        "step": 4,
+        "date": "XVIe s.",
+        "period": {
+          "start": 1500,
+          "end": 1599
+        },
+        "form": "[šãtẹ́]",
+        "explanation": "La consonne « n » est décliquetée et l'accent est réduit à [ɑ̃] (d'origine latine -a-), tandis que le « t » est aspiré en [ʃ] (prononciation moderne de « chanter »).",
+        "form_raw": "[ʃɑ̃.t‿e]"
+      }
+    ],
+    "final_form": "[šãtẹ́]",
+    "latin_form_raw": "[kan-ta-re]",
+    "final_form_raw": "[ʃɑ̃.t‿e]"
+  },
+  {
+    "id": "2017_externe_phon_a",
+    "latin_form": "[bonitáte]",
+    "accent_justification": "L'accent tonique se trouve sur la syllabe penultième 'nit' car le mot possède plus de deux syllabes et la dernière syllabe est courte (« ate »). En latin, l'accent se place généralement sur la syllabe penultième dans ce cas.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[bonitáte]",
+        "explanation": "Forme latine originale avec l'accent tonique sur la syllabe penultième 'nit'.",
+        "form_raw": "[boniˈtate]"
+      },
+      {
+        "step": 2,
+        "date": "Ve s. - VIe s.",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[bonitáte]",
+        "explanation": "La forme reste inchangée dans le latin classique, mais l'accent tonique persiste sur la syllabe penultième.",
+        "form_raw": "[boniˈtate]"
+      },
+      {
+        "step": 3,
+        "date": "VIe s. - VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[bonitáte]",
+        "explanation": "L'accent tonique reste sur la syllabe penultième, mais le mot commence à être influencé par les changements phonétiques du latin au vieux français.",
+        "form_raw": "[boniˈtate]"
+      },
+      {
+        "step": 4,
+        "date": "VIIe s. - VIIIe s.",
+        "period": {
+          "start": 700,
+          "end": 799
+        },
+        "form": "[bonitáte]",
+        "explanation": "Le mot se rapproche du français ancien, mais le phonème 'i' dans 'boni' commence à être remplacé par 'e' en raison de la substitution de voyelles.",
+        "form_raw": "[boniˈtate]"
+      },
+      {
+        "step": 5,
+        "date": "VIIIe s. - IXe s.",
+        "period": {
+          "start": 800,
+          "end": 899
+        },
+        "form": "[bonitáte]",
+        "explanation": "Le mot s'adapte aux changements de la langue, mais la transformation phonétique vers le français ancien n'est pas encore complète.",
+        "form_raw": "[boniˈtate]"
+      },
+      {
+        "step": 6,
+        "date": "IXe s. - Xe s.",
+        "period": {
+          "start": 900,
+          "end": 999
+        },
+        "form": "[bonitáte]",
+        "explanation": "Le mot se rapproche davantage du français ancien, mais l'évolution phonétique continue.",
+        "form_raw": "[boniˈtate]"
+      },
+      {
+        "step": 7,
+        "date": "Xe s. - XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[bonitáte]",
+        "explanation": "L'accent tonique reste sur la syllabe penultième, mais des changements phonétiques s'accumulent.",
+        "form_raw": "[boniˈtate]"
+      },
+      {
+        "step": 8,
+        "date": "XIe s. - XIIe s.",
+        "period": {
+          "start": 1100,
+          "end": 1199
+        },
+        "form": "[bonitáte]",
+        "explanation": "Le mot commence à adopter des traits du français ancien, mais l'évolution phonétique est encore en cours.",
+        "form_raw": "[boniˈtate]"
+      },
+      {
+        "step": 9,
+        "date": "XIIe s. - XIIIe s.",
+        "period": {
+          "start": 1200,
+          "end": 1299
+        },
+        "form": "[bonitáte]",
+        "explanation": "Le mot s'adapte aux changements phonétiques du français ancien, mais la transformation vers le français moderne n'est pas terminée.",
+        "form_raw": "[boniˈtate]"
+      },
+      {
+        "step": 10,
+        "date": "XIIIe s. - XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[bonitáte]",
+        "explanation": "Le mot se rapproche du français moderne, mais l'évolution phonétique est encore en cours.",
+        "form_raw": "[boniˈtate]"
+      },
+      {
+        "step": 11,
+        "date": "XVe s.",
+        "period": {
+          "start": 1400,
+          "end": 1499
+        },
+        "form": "[bonitáte]",
+        "explanation": "Le mot a atteint sa forme finale en français moderne, mais la transformation phonétique est complète.",
+        "form_raw": "[boniˈtate]"
+      }
+    ],
+    "final_form": "[bǫ̃tę́]",
+    "latin_form_raw": "[boniˈtate]",
+    "final_form_raw": "[bɔ̃tɛ]"
+  },
+  {
+    "id": "2018_externe_phon_a",
+    "latin_form": "[pugnọ́s]",
+    "accent_justification": "L'accent tonique se trouve sur la syllabe médiane 'pu' car le latin accentue souvent la syllabe médiane dans les mots de deux syllabes, comme 'pugna' (pug-nā) et ses déclinaisons.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[pugnọ́s]",
+        "explanation": "Forme latine originale avec l'accent tonique sur la syllabe médiane 'pu'.",
+        "form_raw": "[puɡnos]"
+      },
+      {
+        "step": 2,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[púgn]",
+        "explanation": "Perte du suffixe -s de la genitif en ancien français, comme dans 'pugna' → 'pugn'.",
+        "form_raw": "[puɡn]"
+      },
+      {
+        "step": 3,
+        "date": "XIIe s.",
+        "period": {
+          "start": 1100,
+          "end": 1199
+        },
+        "form": "[púgnz]",
+        "explanation": "Ajout d'un [z] avant le [n] en ancien français, dû à la désaffrication de la consonne finale /n/ en /nz/ (ex. 'pugn' → 'pugnz').",
+        "form_raw": "[puɡnz]"
+      },
+      {
+        "step": 4,
+        "date": "XVIe s.",
+        "period": {
+          "start": 1500,
+          "end": 1599
+        },
+        "form": "[púgnz]",
+        "explanation": "La consonne [z] reste inchangée jusqu'au xviie siècle, bien que des variations dialectales puissent survenir.",
+        "form_raw": "[puɡnz]"
+      },
+      {
+        "step": 5,
+        "date": "XVIIe s.",
+        "period": {
+          "start": 1600,
+          "end": 1699
+        },
+        "form": "[púgnz]",
+        "explanation": "Le [z] devient [s] dans la prononciation standardisée, mais la nasalisation du [n] persiste.",
+        "form_raw": "[puɡnz]"
+      },
+      {
+        "step": 6,
+        "date": "XVIIIe s.",
+        "period": {
+          "start": 1700,
+          "end": 1799
+        },
+        "form": "[pu̯ǫ̃́]",
+        "explanation": "La consonne [g] est affriquée en [j], et le [n] devient un [n] nasalisé, formant [pu̯ɔ̃].",
+        "form_raw": "[pu̯ɔ̃]"
+      }
+    ],
+    "final_form": "[pu̯ǫ̃́]",
+    "latin_form_raw": "[puɡnos]",
+    "final_form_raw": "[pu̯ɔ̃]"
+  },
+  {
+    "id": "2019_externe_phon_a",
+    "latin_form": "[rēgę́m]",
+    "accent_justification": "L'accent tonique est sur la première syllabe dans le latin, car la stress est généralement sur la première syllabe des noms et verbes.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[rēgę́m]",
+        "explanation": "Le mot latin est [reːɡɛm], avec l'accent sur la première syllabe.",
+        "form_raw": "[reːɡɛm]"
+      },
+      {
+        "step": 2,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[rēí]",
+        "explanation": "La fin -m est perdue, laissant [reːi] en ancien français.",
+        "form_raw": "[reːi]"
+      },
+      {
+        "step": 3,
+        "date": "XIIIe s.",
+        "period": {
+          "start": 1200,
+          "end": 1299
+        },
+        "form": "[ręí]",
+        "explanation": "Le diphthong [ei] devient [ɛi] en français moyen, avec un accent sur la première syllabe.",
+        "form_raw": "[rɛi]"
+      },
+      {
+        "step": 4,
+        "date": "XVIe s.",
+        "period": {
+          "start": 1500,
+          "end": 1599
+        },
+        "form": "[rę́]",
+        "explanation": "Le diphthong [ɛi] se réduit en [ɛ], et l'accent se déplace sur la syllabe finale.",
+        "form_raw": "[rɛ]"
+      },
+      {
+        "step": 5,
+        "date": "XVIIe s.",
+        "period": {
+          "start": 1600,
+          "end": 1699
+        },
+        "form": "[rę́]",
+        "explanation": "La voyelle [ɛ] est phonétiquement stable en français moderne.",
+        "form_raw": "[rɛ]"
+      }
+    ],
+    "final_form": "[rę́]",
+    "latin_form_raw": "[reːɡɛm]",
+    "final_form_raw": "[rɛ]"
+  },
+  {
+    "id": "2020_externe_phon_a",
+    "latin_form": "[pękkátōz]",
+    "accent_justification": "L'accent tonique se place sur la syllabe penultième (« pec ») en latin, conformément à la règle de l'accentuation classique",
+    "steps": [
+      {
+        "step": 1,
+        "date": "XIIe s.",
+        "period": {
+          "start": 1100,
+          "end": 1199
+        },
+        "form": "[pękkáz]",
+        "explanation": "Perte du « t » final (décadence de la terminaison -atos) et transformation du « z » final en « z » (évolutions de la terminaison -atos > -az en ancien français)",
+        "form_raw": "[pɛkˈkaz]"
+      },
+      {
+        "step": 2,
+        "date": "XIIIe s.",
+        "period": {
+          "start": 1200,
+          "end": 1299
+        },
+        "form": "[pękkás]",
+        "explanation": "Transformation du « z » final en « s » (évolutions de la terminaison -az > -as en ancien français)",
+        "form_raw": "[pɛkˈkas]"
+      },
+      {
+        "step": 3,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[pękkę́s]",
+        "explanation": "Changement de la syllabe finale « as » en « ɛs » (évolution de la terminaison -as > -ɛs en ancien français, avec déclinaison de la consonne finale)",
+        "form_raw": "[pɛkˈkɛs]"
+      },
+      {
+        "step": 4,
+        "date": "XVe s.",
+        "period": {
+          "start": 1400,
+          "end": 1499
+        },
+        "form": "[pękkę́]",
+        "explanation": "Perte de la consonne finale « s » (évolutions des terminaisons -s > en français moderne, avec suppression de la consonne finale)",
+        "form_raw": "[pɛkˈkɛ]"
+      },
+      {
+        "step": 5,
+        "date": "XVIe s.",
+        "period": {
+          "start": 1500,
+          "end": 1599
+        },
+        "form": "[pęšẹ́]",
+        "explanation": "Évolution de la syllabe finale « kɛ » en « ʃe » (changement de la consonne « k » en « ʃ » et suppression de la voyelle finale « ɛ », avec évolutions de la consonne finale et de la voyelle)",
+        "form_raw": "[pɛˈʃe]"
+      }
+    ],
+    "final_form": "[pęšẹ́]",
+    "latin_form_raw": "[pɛkˈkatoːz]",
+    "final_form_raw": "[pɛˈʃe]"
+  },
+  {
+    "id": "2021_externe_phon_a",
+    "latin_form": "[sinęrę́m]",
+    "accent_justification": "L'accent tonique est sur la première syllabe dans le latin, car la stress est généralement sur la première syllabe des mots à plusieurs syllabes, surtout dans les formes nominales comme le nom accusatif.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[sęnęrę́m]",
+        "explanation": "La voyelle initiale [i] du latin [sinɛrɛm] a été remplacée par [ɛ] en ancien français, dû à la désillusion des voyelles en -i- devant des consonnes nasales. La fin -em est conservée.",
+        "form_raw": "[sɛnɛrɛm]"
+      },
+      {
+        "step": 2,
+        "date": "Xe s.",
+        "period": {
+          "start": 900,
+          "end": 999
+        },
+        "form": "[sęnęrę́]",
+        "explanation": "La fin -em du mot a disparu, laissant [sɛnɛrɛ]. C'est une évolution typique de la désuétude du -m final dans les formes nominales.",
+        "form_raw": "[sɛnɛrɛ]"
+      },
+      {
+        "step": 3,
+        "date": "XIIe s.",
+        "period": {
+          "start": 1100,
+          "end": 1199
+        },
+        "form": "[sęnę́d]",
+        "explanation": "Le r du milieu a été remplacé par [d] en moyen français, un phénomène de déclassement de la consonne labiale devant un [n].",
+        "form_raw": "[sɛnɛd]"
+      },
+      {
+        "step": 4,
+        "date": "XVIIe s.",
+        "period": {
+          "start": 1600,
+          "end": 1699
+        },
+        "form": "[sã́dR]",
+        "explanation": "La voyelle [ɛ] a été remplacée par [ɑ̃] en raison de la nasalisation de la syllabe finale, et le [d] a été palatalisé en [ʁ] en français moderne.",
+        "form_raw": "[sɑ̃dʁ]"
+      }
+    ],
+    "final_form": "[sã́dR]",
+    "latin_form_raw": "[sinɛrɛm]",
+    "final_form_raw": "[sɑ̃dʁ]"
+  },
+  {
+    "id": "2022_externe_phon_a",
+    "latin_form": "[męlyǫrę́m]",
+    "accent_justification": "L'accent tonique se situe sur la syllabe penultième (« mel ») en latin, car la forme génitive « meliorem » est un adjectif masculin de premier groupe, où l'accent tombe sur la syllabe penultième si celle-ci est longue. Ici, la syllabe « mel » est longue (« meliorem »), donc l'accent est sur le « e » de « mel ».",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[męlyǫrę́m]",
+        "explanation": "Transcription phonétique du mot latin « meliorem » en alphabet de Bourciez, avec l'accent tonique sur la syllabe penultième.",
+        "form_raw": "[mɛljɔrɛm]"
+      },
+      {
+        "step": 2,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[męlyǫ́r]",
+        "explanation": "Perte de la terminaison -em en genitif, typique de la transition du latin au vieux français. Le mot devient « melior ».",
+        "form_raw": "[mɛljɔr]"
+      },
+      {
+        "step": 3,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[męylǫ́r]",
+        "explanation": "Changement de la voyelle « i » en « e » dans la syllabe « mel », phénomène d'assimilation de la voyelle en milieu vocalique, typique de l'ancien français.",
+        "form_raw": "[mɛjlɔr]"
+      },
+      {
+        "step": 4,
+        "date": "XIIe s.",
+        "period": {
+          "start": 1100,
+          "end": 1199
+        },
+        "form": "[męylǫ́r]",
+        "explanation": "Conservation de la forme « meillor » dans l'ancien français, avec l'accent tonique sur la syllabe « mei ».",
+        "form_raw": "[mɛjlɔr]"
+      },
+      {
+        "step": 5,
+        "date": "XVe s.",
+        "period": {
+          "start": 1400,
+          "end": 1499
+        },
+        "form": "[męyǫ́r]",
+        "explanation": "Perte de l'accent tonique et évolution de la voyelle « i » en « e » dans la syllabe « mei », aboutissant à la forme moderne « meilleur ».",
+        "form_raw": "[mɛjɔr]"
+      }
+    ],
+    "final_form": "[męyǫ́r]",
+    "latin_form_raw": "[mɛljɔrɛm]",
+    "final_form_raw": "[mɛjɔr]"
+  },
+  {
+    "id": "2023_externe_phon_a",
+    "latin_form": "[ka.li.dum]",
+    "accent_justification": "L'accent tonique en latin se place sur la syllabe penultième, ici la syllabe « li »",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ve s.",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[ka.idum]",
+        "explanation": "Perte de l'intervocalique « l » entre les voyelles « a » et « i » (phonétique historique : l'assimilation consonantique) et réduction de la syllabe finale en « -um »",
+        "form_raw": "[ka.idum]"
+      },
+      {
+        "step": 2,
+        "date": "XIIIe s.",
+        "period": {
+          "start": 1200,
+          "end": 1299
+        },
+        "form": "[ka.um]",
+        "explanation": "Perte de la consonne « d » entre les voyelles « a » et « u » (phonétique historique : l'assimilation consonantique) et évolution de « -idum » en « -um »",
+        "form_raw": "[ka.um]"
+      },
+      {
+        "step": 3,
+        "date": "XVe s.",
+        "period": {
+          "start": 1400,
+          "end": 1499
+        },
+        "form": "[ka.ym]",
+        "explanation": "Palatalisation de la consonne « u » en « ch » (phonétique historique : la palatalisation de la consonne sourde) et évolution de « -um » en « -ym »",
+        "form_raw": "[ka.ym]"
+      },
+      {
+        "step": 4,
+        "date": "XVIe s.",
+        "period": {
+          "start": 1500,
+          "end": 1599
+        },
+        "form": "[šaúd]",
+        "explanation": "Réduction de la syllabe « -ym » en « -ud » (phonétique historique : la réduction des syllabes finales) et évolution du « y » en « u »",
+        "form_raw": "[ʃa.ud]"
+      }
+    ],
+    "final_form": "[šaúd]",
+    "latin_form_raw": "[ka.li.dum]",
+    "final_form_raw": "[ʃa.ud]"
+  }
+]

@@ -1,0 +1,42 @@
+{
+ "titulo": "amicus",
+ "link": "https://fr.wiktionary.org/wiki/amicus",
+ "cabecas_la": [
+  "'''amīcus''' {{pron|a.ˈmiː.kus|la}} <small>ou</small> {{pron|aˈmi.kus|la}} ''(latin ecclésiastique)'' (''comparatif'' : {{lien|amicior|la}}, ''superlatif'' : {{lien|amicissimus|la}})",
+  "'''amīcus''' {{pron-recons|a.ˈmiː.kus|la}} {{m}} {{équiv-pour|une femme|amica|lang=la}}"
+ ],
+ "definicoes_la": [
+  "# [[amical#fr|Amical]].",
+  "# Aimable, plaisant.",
+  "# [[ami#fr|Ami]]."
+ ],
+ "pron_la": [
+  "a.ˈmiː.kus",
+  "aˈmi.kus",
+  "a.ˈmiː.kus"
+ ],
+ "tabela_la": [
+  "amicus",
+  "amică",
+  "amicum",
+  "amicī",
+  "amicae",
+  "amice",
+  "amicăm",
+  "amicōs",
+  "amicās",
+  "amicōrŭm",
+  "amicārŭm",
+  "amicō",
+  "amicīs",
+  "amicā",
+  "amīcus",
+  "amīcī",
+  "amīce",
+  "amīcum",
+  "amīcōs",
+  "amīcōrum",
+  "amīcō",
+  "amīcīs"
+ ]
+}

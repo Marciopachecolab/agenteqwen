@@ -1,0 +1,41 @@
+{{voir|prié}}
+
+== {{langue|fr}} ==
+=== {{S|verbe|fr|flexion}} ===
+{{fr-verbe-flexion|prier|ind.p.1s=oui|ind.p.3s=oui|sub.p.1s=oui|sub.p.3s=oui|imp.p.2s=oui}}
+'''prie''' {{pron|pʁi|fr}}
+# ''Première personne du singulier de l’indicatif présent du verbe'' [[prier]].
+#* {{exemple | lang=fr
+ | Ne tourne pas de l’œil, je t’en '''prie''', ça irait très bien avec ton déshabillé vert nil et cette grâce désuète qui m’a fait oublier toutes les autres le jour béni où je t’ai trouvée dans un… Seigneur ! dans un aéroport, à Téhéran, au temps du Shah-in-Shah, au temps où tu étais aussi fauchée que moi, au temps où tu portais des bluejeans et les chemises de soie indiennes déchirées des flower children, le jour béni où tu avais perdu ton passeport et où nous avons rampé sous tous les sièges de l’aéroport pour le trouver, ce qui fut fait, donc ne tourne pas de l’œil, quant à la grâce désuète et tes yeux d’une largeur anormale, il s’est trouvé un Roberto dei Rossi pour s’en enticher et te transformer en petite marquise de plus en plus jolie, de plus en plus désuète.
+ | source=Muriel Cerf, ''La nativité à l’étoile'', 1989}}
+# ''Troisième personne du singulier de l’indicatif présent du verbe'' [[prier]].
+#* ''En ouvrant la séance, M. Hibon, président sortant, adresse ses remerciements pour le grand honneur, qui, dit-il, fut fait à un amateur de présider les travaux de la Société en 1936, puis il '''prie''' M. Allorge de lui succéder au fauteuil présidentiel. {{source|Bulletin de la Société botanique de France, tome 84, séance du 8 janvier 1937, page 1}}
+# ''Première personne du singulier du subjonctif présent du verbe'' [[prier]].
+# ''Troisième personne du singulier du subjonctif présent du verbe'' [[prier]].
+# ''Deuxième personne du singulier de l’impératif du verbe'' [[prier]].
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=fr|France (Île-de-France)|pʁi|audio=Fr-Paris--pris.ogg}}
+* {{écouter|Lyon (France)||lang=fr|audio=LL-Q150 (fra)-Lyokoï-prie.wav}}
+
+==== {{S|homophones|fr}} ====
+* [[pris]], [[prit]], [[prît]] {{cf|prendre}}
+* [[prix]]
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+== {{langue|lt}} ==
+{{ébauche|lt}}
+
+=== {{S|étymologie}} ===
+: {{ébauche-étym|lt}}
+: Apparenté au russe {{lien|при|ru}}.
+
+=== {{S|préposition|lt}} ===
+'''prie''' {{pron||lt}} (suivi du [[génitif]]) 
+# [[près de#fr|Près de]].
+# [[à#fr|À]], [[sur]].
+
+=== {{S|prononciation}} ===
+: {{ébauche-pron|lt}}

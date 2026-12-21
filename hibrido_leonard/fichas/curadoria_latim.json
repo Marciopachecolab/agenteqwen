@@ -1,0 +1,803 @@
+{
+ "_sobre": "Lema escolhido para cada forma latina de entrada. gaffiot = cabeçalho exato do verbete (\\\\entree), escolhido pelo sentido; wiktionnaire = título da página do lema. As quantidades vêm das fontes, não daqui.",
+ "palavras": [
+  {
+   "id": "SACRAMENTUM",
+   "grupo": "construcao",
+   "grafia": "sacramentum",
+   "gaffiot": "săcrāmentum",
+   "wiktionnaire": "sacramentum",
+   "nota": null,
+   "decisao": {
+    "tonica": {
+     "posicao": 6,
+     "motivo": "como está (aprovação da Fase 2, item 4)"
+    }
+   }
+  },
+  {
+   "id": "VIDERE",
+   "grupo": "construcao",
+   "grafia": "videre",
+   "gaffiot": "vĭdĕō",
+   "wiktionnaire": "video",
+   "nota": null
+  },
+  {
+   "id": "PROBAM",
+   "grupo": "construcao",
+   "grafia": "probam",
+   "gaffiot": "1 prŏba",
+   "wiktionnaire": "proba",
+   "nota": null
+  },
+  {
+   "id": "VOLERE",
+   "grupo": "construcao",
+   "grafia": "volere",
+   "gaffiot": "2 vŏlō",
+   "wiktionnaire": "volo",
+   "nota": "forma do latim popular; o Gaffiot só tem vŏlō, velle"
+  },
+  {
+   "id": "NOCTEM",
+   "grupo": "construcao",
+   "grafia": "noctem",
+   "gaffiot": "nox",
+   "wiktionnaire": "nox",
+   "nota": null
+  },
+  {
+   "id": "PLACERE",
+   "grupo": "construcao",
+   "grafia": "placere",
+   "gaffiot": "plăcĕō",
+   "wiktionnaire": "placeo",
+   "nota": null
+  },
+  {
+   "id": "POSTIUS",
+   "grupo": "construcao",
+   "grafia": "postius",
+   "gaffiot": null,
+   "wiktionnaire": null,
+   "nota": "forma do latim popular, sem verbete"
+  },
+  {
+   "id": "LOCUM",
+   "grupo": "construcao",
+   "grafia": "locum",
+   "gaffiot": "lŏcus",
+   "wiktionnaire": "locus",
+   "nota": null
+  },
+  {
+   "id": "INFANTEM",
+   "grupo": "construcao",
+   "grafia": "infantem",
+   "gaffiot": "īnfāns",
+   "wiktionnaire": "infans",
+   "nota": null,
+   "decisao": {
+    "vogais": {
+     "0": {
+      "quantidade": "breve",
+      "motivo": "ĭ da skill (p. 73) (aprovação da Fase 2, item 4)"
+     }
+    },
+    "tonica": {
+     "posicao": 3,
+     "motivo": "tônica em á: decisão do usuário (D-7, Fase 2)"
+    }
+   }
+  },
+  {
+   "id": "AMANT",
+   "grupo": "construcao",
+   "grafia": "amant",
+   "gaffiot": "ămō",
+   "wiktionnaire": "amo",
+   "nota": null
+  },
+  {
+   "id": "PUNCTUM",
+   "grupo": "construcao",
+   "grafia": "punctum",
+   "gaffiot": "pūnctum",
+   "wiktionnaire": "punctum",
+   "nota": null,
+   "decisao": {
+    "vogais": {
+     "1": {
+      "quantidade": "breve",
+      "motivo": "ŭ da skill (pp. 87–88) (aprovação da Fase 2, item 4)"
+     }
+    }
+   }
+  },
+  {
+   "id": "CASTELLOS",
+   "grupo": "construcao",
+   "grafia": "castellos",
+   "gaffiot": "castellum",
+   "wiktionnaire": "castellum",
+   "nota": null
+  },
+  {
+   "id": "OCULOS",
+   "grupo": "construcao",
+   "grafia": "oculos",
+   "gaffiot": "ŏcŭlus",
+   "wiktionnaire": "oculus",
+   "nota": null
+  },
+  {
+   "id": "MANDUCARE",
+   "grupo": "construcao",
+   "grafia": "manducare",
+   "gaffiot": "1 mandūcō",
+   "wiktionnaire": "manduco",
+   "nota": null
+  },
+  {
+   "id": "NEPOTEM",
+   "grupo": "construcao",
+   "grafia": "nepotem",
+   "gaffiot": "1 nĕpōs",
+   "wiktionnaire": "nepos",
+   "nota": null
+  },
+  {
+   "id": "AMATUM",
+   "grupo": "construcao",
+   "grafia": "amatum",
+   "gaffiot": "ămō",
+   "wiktionnaire": "amo",
+   "nota": null
+  },
+  {
+   "id": "POTET",
+   "grupo": "construcao",
+   "grafia": "potet",
+   "gaffiot": "possum",
+   "wiktionnaire": "possum",
+   "nota": "forma do latim popular (clássico potest); radical de possum, pŏtŭī"
+  },
+  {
+   "id": "AUCELLOS",
+   "grupo": "construcao",
+   "grafia": "aucellos",
+   "gaffiot": "aucellus",
+   "wiktionnaire": null,
+   "nota": "latim tardio (Gloss.)"
+  },
+  {
+   "id": "VIGILARE",
+   "grupo": "construcao",
+   "grafia": "vigilare",
+   "gaffiot": "vĭgĭlō",
+   "wiktionnaire": "vigilo",
+   "nota": null
+  },
+  {
+   "id": "SAPIATIS",
+   "grupo": "construcao",
+   "grafia": "sapiatis",
+   "gaffiot": "săpiō",
+   "wiktionnaire": "sapio",
+   "nota": null,
+   "decisao": {
+    "tonica": {
+     "posicao": 4,
+     "motivo": "tônica no a, mantida a forma da skill [sapĭắtĭs] (aprovação da Fase 2, item 4)"
+    }
+   }
+  },
+  {
+   "id": "COXAS",
+   "grupo": "construcao",
+   "grafia": "coxas",
+   "gaffiot": "coxa",
+   "wiktionnaire": "coxa",
+   "nota": null
+  },
+  {
+   "id": "NUMERUM",
+   "grupo": "construcao",
+   "grafia": "numerum",
+   "gaffiot": "nŭmĕrus",
+   "wiktionnaire": "numerus",
+   "nota": null
+  },
+  {
+   "id": "CIVITATEM",
+   "grupo": "construcao",
+   "grafia": "civitatem",
+   "gaffiot": "cīvĭtās",
+   "wiktionnaire": "civitas",
+   "nota": null
+  },
+  {
+   "id": "CONSILIUM",
+   "grupo": "construcao",
+   "grafia": "consilium",
+   "gaffiot": "cōnsĭlĭum",
+   "wiktionnaire": "consilium",
+   "nota": null
+  },
+  {
+   "id": "ADJUTARE",
+   "grupo": "validacao",
+   "grafia": "adjutare",
+   "gaffiot": "adjūtō",
+   "wiktionnaire": "adjuto",
+   "nota": null
+  },
+  {
+   "id": "AMICUM",
+   "grupo": "validacao",
+   "grafia": "amicum",
+   "gaffiot": "2 ămīcus",
+   "wiktionnaire": "amicus",
+   "nota": null
+  },
+  {
+   "id": "ANIMAM",
+   "grupo": "validacao",
+   "grafia": "animam",
+   "gaffiot": "ănĭma",
+   "wiktionnaire": "anima",
+   "nota": null
+  },
+  {
+   "id": "BASIARE",
+   "grupo": "validacao",
+   "grafia": "basiare",
+   "gaffiot": "bāsĭō",
+   "wiktionnaire": "basio",
+   "nota": null,
+   "decisao": {
+    "tonica": {
+     "posicao": 4,
+     "motivo": "tônica no 2º a (aprovação da Fase 2, item 4)"
+    }
+   }
+  },
+  {
+   "id": "BASSIARE",
+   "grupo": "validacao",
+   "grafia": "bassiare",
+   "gaffiot": "1 bassus",
+   "wiktionnaire": null,
+   "nota": "étimo reconstruído (*); radical de bassus"
+  },
+  {
+   "id": "BONUM",
+   "grupo": "validacao",
+   "grafia": "bonum",
+   "gaffiot": "bŏnus",
+   "wiktionnaire": "bonus",
+   "nota": null
+  },
+  {
+   "id": "CABALLICANTEM",
+   "grupo": "validacao",
+   "grafia": "caballicantem",
+   "gaffiot": "căballĭcō",
+   "wiktionnaire": "caballico",
+   "nota": "particípio de căballĭcō (latim tardio)"
+  },
+  {
+   "id": "CABALLOS",
+   "grupo": "validacao",
+   "grafia": "caballos",
+   "gaffiot": "1 căballus",
+   "wiktionnaire": "caballus",
+   "nota": null
+  },
+  {
+   "id": "CAELUM",
+   "grupo": "validacao",
+   "grafia": "caelum",
+   "gaffiot": "2 cælum",
+   "wiktionnaire": "caelum",
+   "nota": null
+  },
+  {
+   "id": "CAPILLOS",
+   "grupo": "validacao",
+   "grafia": "capillos",
+   "gaffiot": "căpillus",
+   "wiktionnaire": "capillus",
+   "nota": null
+  },
+  {
+   "id": "CLARITATEM",
+   "grupo": "validacao",
+   "grafia": "claritatem",
+   "gaffiot": "1 clārĭtās",
+   "wiktionnaire": "claritas",
+   "nota": null,
+   "decisao": {
+    "tonica": {
+     "posicao": 6,
+     "motivo": "como está: penúltima longa (aprovação da Fase 2, item 4)"
+    }
+   }
+  },
+  {
+   "id": "CLAVUM",
+   "grupo": "validacao",
+   "grafia": "clavum",
+   "gaffiot": "clāvus",
+   "wiktionnaire": "clavus",
+   "nota": null
+  },
+  {
+   "id": "COMMEATUM",
+   "grupo": "validacao",
+   "grafia": "commeatum",
+   "gaffiot": "commĕātŭs",
+   "wiktionnaire": "commeatus",
+   "nota": null
+  },
+  {
+   "id": "CORIUM",
+   "grupo": "validacao",
+   "grafia": "corium",
+   "gaffiot": "cŏrĭum",
+   "wiktionnaire": "corium",
+   "nota": null
+  },
+  {
+   "id": "CORRUPTIATUS",
+   "grupo": "validacao",
+   "grafia": "corruptiatus",
+   "gaffiot": "corruptus",
+   "wiktionnaire": null,
+   "nota": "étimo reconstruído (*); radical de corruptus"
+  },
+  {
+   "id": "CUNEUM",
+   "grupo": "validacao",
+   "grafia": "cuneum",
+   "gaffiot": "1 cŭnĕus",
+   "wiktionnaire": "cuneus",
+   "nota": null
+  },
+  {
+   "id": "DIURNOS",
+   "grupo": "validacao",
+   "grafia": "diurnos",
+   "gaffiot": "dĭurnus",
+   "wiktionnaire": "diurnus",
+   "nota": null
+  },
+  {
+   "id": "DULCIAM",
+   "grupo": "validacao",
+   "grafia": "dulciam",
+   "gaffiot": "dulcis",
+   "wiktionnaire": "dulcis",
+   "nota": "forma do latim popular (feminino em -a); radical de dulcis"
+  },
+  {
+   "id": "FACTUS",
+   "grupo": "validacao",
+   "grafia": "factus",
+   "gaffiot": "1 factus",
+   "wiktionnaire": "factus",
+   "nota": null,
+   "decisao": {
+    "vogais": {
+     "4": {
+      "quantidade": "breve",
+      "motivo": "-ŭs (aprovação da Fase 2, item 4)"
+     }
+    }
+   }
+  },
+  {
+   "id": "FUSIONEM",
+   "grupo": "validacao",
+   "grafia": "fusionem",
+   "gaffiot": "fūsĭō",
+   "wiktionnaire": "fusio",
+   "nota": null
+  },
+  {
+   "id": "GAMBAM",
+   "grupo": "validacao",
+   "grafia": "gambam",
+   "gaffiot": "gamba",
+   "wiktionnaire": "gamba",
+   "nota": null
+  },
+  {
+   "id": "GAUDIAM",
+   "grupo": "validacao",
+   "grafia": "gaudiam",
+   "gaffiot": "gaudĭum",
+   "wiktionnaire": "gaudium",
+   "nota": "forma do latim popular (feminino em -a); radical de gaudĭum",
+   "decisao": {
+    "tonica": {
+     "posicao": 1,
+     "motivo": "como está (aprovação da Fase 2, item 4)"
+    }
+   }
+  },
+  {
+   "id": "GENTEM",
+   "grupo": "validacao",
+   "grafia": "gentem",
+   "gaffiot": "gēns",
+   "wiktionnaire": "gens",
+   "nota": null
+  },
+  {
+   "id": "GENTILES",
+   "grupo": "validacao",
+   "grafia": "gentiles",
+   "gaffiot": "gentīlis",
+   "wiktionnaire": "gentilis",
+   "nota": null
+  },
+  {
+   "id": "GENUCULOS",
+   "grupo": "validacao",
+   "grafia": "genuculos",
+   "gaffiot": "gĕnu",
+   "wiktionnaire": null,
+   "nota": "étimo reconstruído (*); radical de gĕnu"
+  },
+  {
+   "id": "GLACIAM",
+   "grupo": "validacao",
+   "grafia": "glaciam",
+   "gaffiot": "glăcĭēs",
+   "wiktionnaire": "glacies",
+   "nota": "forma do latim popular; radical de glăcĭēs"
+  },
+  {
+   "id": "HONOREM",
+   "grupo": "validacao",
+   "grafia": "honorem",
+   "gaffiot": "hŏnŏr",
+   "wiktionnaire": "honor",
+   "nota": null
+  },
+  {
+   "id": "INSIGNIAS",
+   "grupo": "validacao",
+   "grafia": "insignias",
+   "gaffiot": "īnsignĕ",
+   "wiktionnaire": "insigne",
+   "nota": "plural neutro tomado como feminino; radical de īnsignĕ"
+  },
+  {
+   "id": "ITERUM",
+   "grupo": "validacao",
+   "grafia": "iterum",
+   "gaffiot": "ĭtĕrŭm",
+   "wiktionnaire": "iterum",
+   "nota": null
+  },
+  {
+   "id": "JOCATUM",
+   "grupo": "validacao",
+   "grafia": "jocatum",
+   "gaffiot": "jŏcor",
+   "wiktionnaire": "jocor",
+   "nota": null
+  },
+  {
+   "id": "JUXTARE",
+   "grupo": "validacao",
+   "grafia": "juxtare",
+   "gaffiot": "juxtā",
+   "wiktionnaire": "juxta",
+   "nota": "verbo do latim popular; radical de juxtā"
+  },
+  {
+   "id": "LAUDARE",
+   "grupo": "validacao",
+   "grafia": "laudare",
+   "gaffiot": "laudō",
+   "wiktionnaire": "laudo",
+   "nota": null,
+   "decisao": {
+    "tonica": {
+     "posicao": 4,
+     "motivo": "como está (aprovação da Fase 2, item 4)"
+    }
+   }
+  },
+  {
+   "id": "MACULAM",
+   "grupo": "validacao",
+   "grafia": "maculam",
+   "gaffiot": "1 măcŭla",
+   "wiktionnaire": "macula",
+   "nota": null
+  },
+  {
+   "id": "MEDIUM",
+   "grupo": "validacao",
+   "grafia": "medium",
+   "gaffiot": "mĕdĭum",
+   "wiktionnaire": "medium",
+   "nota": null
+  },
+  {
+   "id": "MELIUS",
+   "grupo": "validacao",
+   "grafia": "melius",
+   "gaffiot": "1 mĕlĭus",
+   "wiktionnaire": "melius",
+   "nota": null
+  },
+  {
+   "id": "MERCATUM",
+   "grupo": "validacao",
+   "grafia": "mercatum",
+   "gaffiot": "2 mercātŭs",
+   "wiktionnaire": "mercatus",
+   "nota": null
+  },
+  {
+   "id": "MITTERE",
+   "grupo": "validacao",
+   "grafia": "mittere",
+   "gaffiot": "mittō",
+   "wiktionnaire": "mitto",
+   "nota": null,
+   "decisao": {
+    "vogais": {
+     "4": {
+      "quantidade": "breve",
+      "motivo": "ĕ (ch01:64 e Gaffiot), não ē do reference-guide:135 (aprovação da Fase 2, item 4)"
+     }
+    }
+   }
+  },
+  {
+   "id": "MONTANEAM",
+   "grupo": "validacao",
+   "grafia": "montaneam",
+   "gaffiot": "1 montānus",
+   "wiktionnaire": "montanus",
+   "nota": "forma do latim popular; radical de montānus"
+  },
+  {
+   "id": "NAUSEAM",
+   "grupo": "validacao",
+   "grafia": "nauseam",
+   "gaffiot": "nausĕa",
+   "wiktionnaire": "nausea",
+   "nota": null,
+   "decisao": {
+    "tonica": {
+     "posicao": 1,
+     "motivo": "como está (aprovação da Fase 2, item 4)"
+    }
+   }
+  },
+  {
+   "id": "NEGARE",
+   "grupo": "validacao",
+   "grafia": "negare",
+   "gaffiot": "nĕgō",
+   "wiktionnaire": "nego",
+   "nota": null
+  },
+  {
+   "id": "NIGRUM",
+   "grupo": "validacao",
+   "grafia": "nigrum",
+   "gaffiot": "1 nĭgĕr",
+   "wiktionnaire": "niger",
+   "nota": null
+  },
+  {
+   "id": "OCULUM",
+   "grupo": "validacao",
+   "grafia": "oculum",
+   "gaffiot": "ŏcŭlus",
+   "wiktionnaire": "oculus",
+   "nota": null
+  },
+  {
+   "id": "PACARE",
+   "grupo": "validacao",
+   "grafia": "pacare",
+   "gaffiot": "1 pācō",
+   "wiktionnaire": "paco",
+   "nota": null
+  },
+  {
+   "id": "PALOS",
+   "grupo": "validacao",
+   "grafia": "palos",
+   "gaffiot": "1 pālus",
+   "wiktionnaire": "palus",
+   "nota": null
+  },
+  {
+   "id": "PAUCUM",
+   "grupo": "validacao",
+   "grafia": "paucum",
+   "gaffiot": "paucus",
+   "wiktionnaire": "paucus",
+   "nota": null
+  },
+  {
+   "id": "PAVOREM",
+   "grupo": "validacao",
+   "grafia": "pavorem",
+   "gaffiot": "1 păvŏr",
+   "wiktionnaire": "pavor",
+   "nota": null
+  },
+  {
+   "id": "PETRAM",
+   "grupo": "validacao",
+   "grafia": "petram",
+   "gaffiot": "1 pĕtra",
+   "wiktionnaire": "petra",
+   "nota": null
+  },
+  {
+   "id": "PLAGAM",
+   "grupo": "validacao",
+   "grafia": "plagam",
+   "gaffiot": "1 plāga",
+   "wiktionnaire": "plaga",
+   "nota": null
+  },
+  {
+   "id": "PRECARE",
+   "grupo": "validacao",
+   "grafia": "precare",
+   "gaffiot": "prĕcor",
+   "wiktionnaire": "precor",
+   "nota": "ativo do latim popular; o clássico é o depoente prĕcor"
+  },
+  {
+   "id": "PRECAT",
+   "grupo": "validacao",
+   "grafia": "precat",
+   "gaffiot": "prĕcor",
+   "wiktionnaire": "precor",
+   "nota": "ativo do latim popular; o clássico é o depoente prĕcor"
+  },
+  {
+   "id": "PREHENSIONEM",
+   "grupo": "validacao",
+   "grafia": "prehensionem",
+   "gaffiot": "prĕhēnsĭō",
+   "wiktionnaire": "prehensio",
+   "nota": null
+  },
+  {
+   "id": "PROPEANUM",
+   "grupo": "validacao",
+   "grafia": "propeanum",
+   "gaffiot": "prŏpĕ",
+   "wiktionnaire": null,
+   "nota": "étimo reconstruído (*); radical de prŏpĕ"
+  },
+  {
+   "id": "PUNGIT",
+   "grupo": "validacao",
+   "grafia": "pungit",
+   "gaffiot": "pungō",
+   "wiktionnaire": "pungo",
+   "nota": null
+  },
+  {
+   "id": "RATIONEM",
+   "grupo": "validacao",
+   "grafia": "rationem",
+   "gaffiot": "rătĭō",
+   "wiktionnaire": "ratio",
+   "nota": null
+  },
+  {
+   "id": "REFUSAT",
+   "grupo": "validacao",
+   "grafia": "refusat",
+   "gaffiot": "rĕfūsus",
+   "wiktionnaire": null,
+   "nota": "verbo do latim popular; radical de rĕfūsus"
+  },
+  {
+   "id": "SANCTUM",
+   "grupo": "validacao",
+   "grafia": "sanctum",
+   "gaffiot": "1 sānctus",
+   "wiktionnaire": "sanctus",
+   "nota": null
+  },
+  {
+   "id": "SERVIENTEM",
+   "grupo": "validacao",
+   "grafia": "servientem",
+   "gaffiot": "servĭō",
+   "wiktionnaire": "servio",
+   "nota": null
+  },
+  {
+   "id": "SERVUM",
+   "grupo": "validacao",
+   "grafia": "servum",
+   "gaffiot": "2 servus",
+   "wiktionnaire": "servus",
+   "nota": null
+  },
+  {
+   "id": "SUNNIU",
+   "grupo": "validacao",
+   "grafia": "sunniu",
+   "gaffiot": null,
+   "wiktionnaire": null,
+   "nota": "étimo reconstruído (*), sem verbete latino"
+  },
+  {
+   "id": "TALIATU",
+   "grupo": "validacao",
+   "grafia": "taliatu",
+   "gaffiot": "tālĕa",
+   "wiktionnaire": null,
+   "nota": "étimo reconstruído (*); radical de tālĕa"
+  },
+  {
+   "id": "UNUM",
+   "grupo": "validacao",
+   "grafia": "unum",
+   "gaffiot": "ūnus",
+   "wiktionnaire": "unus",
+   "nota": null
+  },
+  {
+   "id": "USTIUM",
+   "grupo": "validacao",
+   "grafia": "ustium",
+   "gaffiot": "1 ōstĭum",
+   "wiktionnaire": null,
+   "nota": "étimo reconstruído (*); o clássico é ōstĭum, com o, não u"
+  },
+  {
+   "id": "VICINUM",
+   "grupo": "validacao",
+   "grafia": "vicinum",
+   "gaffiot": "vīcīnus",
+   "wiktionnaire": "vicinus",
+   "nota": null
+  },
+  {
+   "id": "VIRTUTEM",
+   "grupo": "validacao",
+   "grafia": "virtutem",
+   "gaffiot": "virtūs",
+   "wiktionnaire": "virtus",
+   "nota": null
+  },
+  {
+   "id": "CAUSA",
+   "grupo": "negativo",
+   "grafia": "causa",
+   "gaffiot": "causa",
+   "wiktionnaire": "causa",
+   "nota": null,
+   "decisao": {
+    "vogais": {
+     "4": {
+      "quantidade": "breve",
+      "motivo": "-ă (aprovação da Fase 2, item 4)"
+     }
+    }
+   }
+  }
+ ]
+}

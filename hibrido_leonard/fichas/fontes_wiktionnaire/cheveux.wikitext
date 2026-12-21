@@ -1,0 +1,46 @@
+== {{langue|fr}} ==
+=== {{S|nom|fr|flexion}} ===
+{{fr-rég|ʃə.vø|pron2=ʃfø|s=cheveu|p=cheveux}}
+'''cheveux''' {{pron|ʃə.vø|fr}} <small>ou</small> {{pron|ʃfø|fr}} {{m}}
+# ''Pluriel de'' [[cheveu]].
+#* {{exemple | lang=fr
+ | Ils arrivaient à la baraque où les campagnardes échangent leurs '''cheveux''' contre des casseroles et des pièces d’étoffes.
+ | source={{w|Jean Giraudoux}}, ''{{ws|Provinciales/Le Petit Duc|Provinciales}}'', Grasset, 1922, réédition Le Livre de Poche, page 110}}
+#* {{exemple | lang=fr
+ | En retraversant la cour, Jensen se surprit à admirer les fleurs jaunes d’hibiscus et à imaginer l’effet qu’elles feraient dans les '''cheveux''' de Trudy.
+ | source=Whit {{pc|Masterson}}, ''Une nuit pour tuer'', traduction de M. {{pc|Michel-Tyl}}, Presses de la Cité, 1956, page 140}}
+#* {{exemple | lang=fr
+ | Si l’homme ressemble un peu à mon père, la femme n’est pas ma mère — ça, c’est sûr, bien qu’elle se comporte comme telle quand elle vient me voir tous les jours : elle me caresse la main, m’embrasse les '''cheveux''', me masse les pieds en suivant les instructions du physiothérapeute, et dispose des campanules et des anémones dans une cruche qu’elle a apportée ici.
+ | source={{Citation/Belinda Bauer/Cadavre 19/2015|101}}}}
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|corps humain|perruque|séchage|plogging|nœuds}}
+=== {{S|prononciation}} ===
+* {{pron|ʃə.vø|ʃfø|fr}}
+* {{écouter|France (Paris)|le ʃə.vø|titre=les cheveux|lang=fr|audio=Fr-cheveux.ogg}}
+* {{écouter||ʃə.vø|lang=fr|audio=LL-Q150 (fra)-Guilhelma-cheveux.wav}}
+* {{écouter|lang=fr|France|audio=LL-Q150 (fra)-Roll-Morton-cheveux.wav}}
+* {{écouter|lang=fr|France (Massy)|ʃə.vø|audio=LL-Q150 (fra)-X-Javier-cheveux.wav}}
+* {{écouter|lang=fr|Suisse (Genève)|ʃə.vø|audio=LL-Q150 (fra)-Nattes à chat-cheveux.wav}}
+* {{écouter|lang=fr|France (Toulouse)||audio=LL-Q150 (fra)-Lepticed7-cheveux.wav}}
+* {{écouter|lang=fr|France (Muntzenheim)|ʃə.vø|audio=LL-Q150 (fra)-0x010C-cheveux.wav}}
+* {{écouter|lang=fr|France (Vosges)|ʃə.vø|audio=LL-Q150 (fra)-Penegal-cheveux.wav}}
+* {{écouter|lang=fr|Suisse (canton du Valais)||audio=LL-Q150 (fra)-DSwissK-cheveux.wav}}
+* {{écouter|lang=fr|France (Vosges)|ʃə.vø|audio=LL-Q150 (fra)-Poslovitch-cheveux.wav}}
+* {{écouter|lang=fr|France (Paris)||audio=LL-Q150 (fra)-Ash Crow-cheveux.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-LoquaxFR-cheveux.wav}}
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-WikiLucas00-cheveux.wav}}
+* {{écouter|lang=fr||ʃə.vø|audio=LL-Q150 (fra)-Madehub-cheveux.wav}}
+* {{écouter|lang=fr|France (Hérault)|ʃə.vø|audio=LL-Q150 (fra)-T. Le Berre-cheveux.wav}}
+* {{écouter|lang=fr|Suisse (Lausanne)|ʃə.vø|audio=LL-Q150 (fra)-Eihel-cheveux.wav}}
+* {{écouter|lang=fr||ʃə.vø|audio=LL-Q150 (fra)-Kaderousse-cheveux.wav}}
+* {{écouter|lang=fr|France (Metz)|ʃə.vø|audio=LL-Q150 (fra)-val (Eavq)-cheveux.wav}}
+* {{écouter|lang=fr|France||audio=LL-Q150 (fra)-Mecanautes-cheveux.wav}}
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-Loizbec-cheveux.wav}}
+* {{écouter|lang=fr||ʃə.vø|audio=LL-Q150 (fra)-Fabe56-cheveux.wav}}
+* {{écouter|Mulhouse (France)||lang=fr|audio=LL-Q150 (fra)-Mathieu Kappler-cheveux.wav}}
+* {{écouter|||lang=fr|audio=LL-Q150 (fra)-Sagnamadr-cheveux.wav}}
+* {{écouter|Grenoble (France)||lang=fr|audio=LL-Q150 (fra)-Opsylac-cheveux.wav}}
+* {{écouter|Courmayeur (Italie)||niveau=moyen|lang=fr|audio=LL-Q150 (fra)-XANA000-cheveux.wav}}
+* {{écouter|Québec (Canada)||lang=fr|audio=LL-Q150 (fra)-Mendiaktaitsasoa-cheveux.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-cheveux.wav}}

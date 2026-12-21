@@ -1,0 +1,1198 @@
+{{voir/oeil}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{siècle|lang=fr|X}} Du {{étyl|frm|fr|oeil}}<ref>{{R:DMF|oeil}}</ref>, de l’{{étyl|fro|fr|mot=oeil}}, {{lien|''oil''|fro}}, ''{{lien|uel|fro}}'', ''{{lien|ueil|fro}}''<ref>{{R:DÉCT|ueil}}</ref> (pluriel ''{{lien|olz|fro}}'', ''{{lien|ialz|fro}}''), du {{étyl|latin populaire|fr}} {{recons|lang-mot-vedette=fr|oclus|la}}, du {{étyl|la|fr|mot=oculus|dif=ŏcŭlus}}<ref>{{R:TLFi}}</ref>, du {{étyl|proto-italique|fr}} {{recons|lang-mot-vedette=fr|[[Reconstruction:proto-germanique/*okelos|okelos]]}}, ultimement de l’indo-européen {{recons|lang-mot-vedette=fr|h₃okʷ}}, {{recons|lang-mot-vedette=fr|h₃ekʷ}} (« œil, voir »). [[cognat|Cognat]] de l’espagnol ''{{lien|ojo|es}}'', de l’italien ''{{lien|occhio|it}}'', de l’occitan ''{{lien|uèlh|oc}}'', du portugais ''{{lien|olho|pt}}''.
+: Le pluriel ''{{lien|yeux|fr}}'' représente régulièrement l’accusatif pluriel ''{{lien|oculos|la}}''.
+
+=== {{S|nom|fr|num=1}} ===
+{{fr-accord-mf|s=œil|p=yeux|ps=œj|pp=jø|pp2=zjø}}
+[[Image:Menschliches auge.jpg|thumb|'''Œil''' droit humain. (1, 2)]]
+[[Image:Eye scheme mulitlingual.svg|thumb|L''''Œil''' humain. (1, 2)]]
+[[File:Maysak seen from the ISS 3.jpg|thumb|L’'''œil''' au centre d’un cyclone. (7)]]
+[[Fichier:Tubercule de pomme de terre en coupe.svg|vignette|Coupe d’une pomme de terre montrant un '''œil'''. (13).]]
+'''œil''' {{pron|œj|fr}} {{m}}
+# {{lexique|anatomie|fr}} [[organe|Organe]] de la [[vue]].
+#* {{exemple | lang=fr
+ | Les Liméniennes ont toutes de belles couleurs, […], des '''yeux''' noirs d’une expression indéfinissable d’esprit, de fierté et de langueur.
+ | source={{w|Flora Tristan}}; ''[[s:Les Femmes de Lima|Les Femmes de Lima]]'', dans Revue de Paris, tome 32, 1836}}
+#* {{exemple | lang=fr
+ | C’est un bel homme bien en chair, élégant en effet, quoique de massive encolure, avec de larges épaules, des joues pleines, de beaux '''yeux''' noirs caressans.
+ | source=Ernest Duvergier de Hauranne, ''Huit mois en Amérique, {{w|Revue des deux mondes}}, volume 2005, 1866, page 495}}
+#* {{exemple | lang=fr
+ | M. D…, à Jarville; paralysie de la paupière supérieure gauche. Se rend à l’hôpital, où on lui fait des piqûres à la suite desquelles la paupière se soulève, mais l''''œil''' gauche était dévié de 45° vers l'extérieur.
+ | source={{w|Émile Coué}}, ''La Maîtrise de Soi-même par l’autosuggestion consciente'', 1922, édition 1935, page 41}}
+#* {{exemple | lang=fr
+ | La bouche grasse, les pommettes rouges, les '''yeux''' injectés de bourgogne, Guillaume-Adolphe Porcellet célébra la grève, la sainte grève!...
+ | source={{w|Octave Mirbeau}}, Le gamin qui cueillait les ceps'', dans ''La vache tachetée'', 1918}}
+#* {{exemple | lang=fr
+ | Je demeurai couché sur le dos, les '''yeux''' grands ouverts, fixant le plafond.
+ | source={{w|Henry Miller}}, ''L’ancien combattant alcoolique au crâne en planche à lessive'', dans ''Max et les Phagocytes'', traduction par Jean-Claude Lefaure, éditions du Chêne, 1947}}
+#* {{exemple | lang=fr
+ | Il se mit à se trémousser sur sa chaise, secoué d’un accès d’hilarité, des larmes dans les '''yeux'''.
+ | source={{Citation/Victor Méric/Les Compagnons de l’Escopette/1930|15}}}}
+#* {{exemple | lang=fr
+ | C’était bizarre. Jamalou n’éprouvait plus, devant cette face douloureuse dont les '''yeux''' révulsés, la bouche aux lèvres tuméfiées, presque noire, révélaient l’atroce agonie, aucune espèce de compassion.
+ | source={{Citation/Francis Carco/L’Homme de minuit/1938}}}}
+#* {{exemple | lang=fr
+ | Non, François ne se troublait pas. Cette jouvencelle aux '''yeux''' de paille mûre, cette blondeur capiteuse de la chevelure, cet arôme violent d’un corps en plein épanouissement, le remarquait-il ?
+ | source={{Citation/Jean Rogissart/Hurtebise aux griottes/1954|33}}}}
+#* {{exemple | lang=fr
+ | La respiration demeure calme, le cœur est encore bon, mais le sang lui dégouline du crâne sur le nez, dans les '''yeux''', poisse la chemise.
+ | source={{Citation/Jean Rogissart/Passantes d’Octobre/1958}}}}
+#* {{exemple | lang=fr
+ | Moins énergivore que les halogènes, les feux LED sont aussi bien plus puissants, avec un éclairage quasiment doublé. Une récente étude menée dans plusieurs pays européens démontre que les automobilistes sont nombreux à être éblouis par ces feux. Plus puissante et plus blanches, elles seraient plus nocives pour l’'''œil''.
+ | source = Sarah Guabsi, ''Les feux LED : un problème pour nos yeux ?'', APRR, 3 février 2024
+}}
+# {{par métonymie|fr}} {{figuré|fr}} [[organe|Organe]] d’un [[animal]], [[élément]] d’une [[machine]], [[comportant]] un [[dispositif]] [[optique]], [[composer|composant]] d’un [[système]] [[visuel]] qui permet la [[perception]] de l’[[environnement]] par l’[[analyse]] de la [[lumière]].
+#* {{exemple | lang=fr | Si tu as des '''yeux''', c’est pour voir le monde autour de toi.}}
+#* {{exemple | lang=fr | La porte automatique est commandée par un '''œil''' électrique.}}
+# {{par métonymie|fr}} (Animisme) [[observateur|Observateur]].
+#* {{exemple | lang=fr
+ | Par delà la jetée, l’'''œil''' devine des espaces incertains, des plages roses, des criques argentées, des falaises d’un bleu doux, poudrées d’embrun, si légères qu’elles semblent des vapeurs, et la mer toujours, et toujours le ciel, qui se confondent, là-bas, dans un mystérieux et poignant évanouissement des choses…
+ | source={{w|Octave Mirbeau}}, {{w|Le Calvaire}}, 1886, {{ws|Le Calvaire/IX|chapitre IX}}}}
+#* {{exemple | lang=fr
+ | Au premier regard, l’'''œil''' inexpérimenté passe sans s’arrêter. Quel intérêt pourraient bien avoir ces croûtes plus ou moins rigides et tout à fait irrégulières déposées sur des objets métalliques ?
+ | source={{Lien web |auteur=Nathaniel Herzberg |url=https://www.lemonde.fr/sciences/article/2020/08/03/l-enigme-de-la-conservation-des-textiles-antiques-dechiffree_6048063_1650684.html |titre=L’énigme de la conservation des textiles antiques déchiffrée |éditeur=''Le Monde'' |en ligne le=3 août 2020}}}}
+# {{par extension|fr}} [[regard|Regard]].
+#* {{exemple | lang=fr
+ | Celui qui, au sommet de l’Etna promène à loisir ses '''yeux''' autour de lui, est principalement affecté par l’''étendue'' et par la ''diversité'' du tableau.
+ | source={{w|Edgar Poe}}, ''Eureka'', 1848, traduction de {{w|Charles Baudelaire}}}}
+#* {{exemple | lang=fr
+ | C’est, dans un département lointain, une petite propriété que ne décore aucune boule en verre, et où l’'''œil''' le mieux exercé ne saurait rencontrer le moindre kiosque japonais, ni le prétentieux bassin de rocailles avec son amour nu en plâtre et son impudique jet d’eau qui retombe.
+ | source={{w|Octave Mirbeau}}, ''[[s:Ma chaumière|Ma chaumière]]'', dans ''Lettres de ma chaumière'', 1885}}
+#* {{exemple | lang=fr
+ | Helmy buvait ses paroles, contemplait ses '''yeux''' alternativement enflammés et tendres, et caressait lentement la main qu’elle lui abandonnait.
+ | source={{w|Out-el-Kouloub}}, ''Nazira'', dans "Trois contes de l’Amour et de la Mort", 1940}}
+#* {{exemple | lang=fr
+ | Elle ne manque pas d’allure la Porsche 912 coupé, couleur crème, millésime 1968, garée sur un boulevard parisien. Un vrai petit bijou pour collectionneurs que plusieurs passants caressent d’un '''œil''' connaisseur.
+ | source={{Lien web |auteur=Éric Béziat |url=https://www.lemonde.fr/economie/article/2019/12/17/la-france-devrait-autoriser-en-2020-la-conversion-electrique-des-vehicules-thermiques_6023128_3234.html |titre=La France devrait autoriser en 2020 la conversion électrique des véhicules thermiques |éditeur=''Le Monde'' |en ligne le=17 décembre 2019}}}}
+# {{par extension}} [[attention|Attention]] portée à [[quelque chose]].
+#* {{exemple | lang=fr
+ | Il faut que les piqueurs aient l’'''œil''' à terre dans tous les lieux où ils croiront de pouvoir en revoir, afin d’aider à leurs chiens, & s’assurer que c’est le cerf de la meute qu’ils chassent.
+ | source=Encyclopédie ou Dictionnaire universel raisonné des connoissances, tome 42, 1775, page 19}}
+#* {{exemple | lang=fr
+ | La manageuse de Madonna, Angela, exprime le souhait de suivre les répétitions depuis le car régie, pour garder un '''œil''' sur la réalisation. À la demande d’Élise, je l’accompagne.
+ | source=Mademoiselle Peppergreen, ''N'oubliez pas de tomber amoureuse à Paris'', éd. Mazarine, 2016}}
+# {{par extension}} [[jugement|Jugement]] ; [[disposition]] d’esprit.
+#* {{exemple | lang=fr
+ | Dans l'espèce humaine, la Parthénogénèse n’a été vue que par les '''yeux''' de la foi ; il n'en est pas ainsi dans les rangs inférieurs de l’animalité, et même à ce degré, la chose est si extraordinaire qu’elle a dû, au début, être accueillie par les esprits prudents avec certaines réserves, sinon même avec incrédulité.
+ | source={{w|Yves Delage}} et Marie Goldsmith, ''La Parthénogénèse naturelle et expérimentale'', Flammarion, 1913, page 2}}
+#* {{exemple | lang=fr
+ | Quand elle rentrait dans la chambre surchauffée du poêle où se mariaient des odeurs complexes de tourteaux broyés et de racines cuites pour le lécher des vaches, Finaud la regardait d'un '''œil''' mi-interrogateur, mi-narquois.
+ | source={{w|Louis Pergaud}}, ''Le retour'', dans ''{{w|Les Rustiques, nouvelles villageoises}}'', 1921}}
+#* {{exemple | lang=fr
+ | Vous pensez bien, dit-il, que la nomination d’un chanoine étranger au diocèse n’a pas été considérée d’un '''œil''' indifférent par le clergé de Chartres.
+ | source={{w|Joris-Karl Huysmans}}, ''[[s:La Cathédrale/II|La Cathédrale]]'', Plon-Nourrit, 1915}}
+#* {{exemple | lang=fr
+ | Cette fois, ce fut Damen que les soldats congratulèrent. Il revêtait désormais un prestige nouveau à leurs '''yeux''', en tant que celui dont les réflexes affûtés avaient sauvé la moitié des hommes et la totalité du vin.
+ | source=C.S. Pacat, ''Prince Captif'', tome 2 : ''Le Guerrier'', traduit de l’anglais par Louise Lafon, éditions Milady/Bragelonne, 2017, chapitre 8}}
+#* {{exemple | lang=fr
+ | Les industriels de l’exploitation forestière ne voient pas les choses de cet '''œil'''. L’invasion de scolytes est un risque pour la forêt, et donc pour l’activité économique des sylviculteurs, car l’épicéa est une essence d’arbre lucrative.
+ | source=Benjamin Larderet, ''[https://reporterre.net/Bucherons-et-coleopteres-menacent-la-derniere-foret-primaire-d-Europe Bûcherons et coléoptères menacent la dernière forêt primaire d’Europe]'', Reporterre, 10 mai 2017}}
+# {{lexique|météorologie|fr}} {{par analogie|fr}} Zone centrale d’une [[dépression]] où les [[vent]]s sont faibles.
+#* {{exemple | lang=fr
+ | Nous étions dans l''''œil''' du cyclone, là où tout est calme et silencieux.
+ | source={{w|J. M. G. Le Clézio}}, ''{{w|Le Chercheur d'or}}'', Gallimard, 1985}}
+#* {{exemple|Météo-France indiquait également qu'en entrant sur l’île ''« l’'''œil''' va se déstructurer en raison des interactions avec le relief »''. « ''Ce qui va entraîner des comportements imprévisibles'', prévenait François Bonnardot, ingénieur météorologue, ''avec des sautes de vent très violentes et des bascules de direction''. »|source=Jérôme Talpin, « L’île de La Réunion balayée par le cyclone Belal », {{w|''Le Monde''}}, 16 janvier 2024, page 6|lang=fr}}
+# {{par analogie|fr}} Ouverture, trou pratiqué dans divers articles ou [[instrument]]s.
+#* {{exemple | lang=fr | L’'''œil''' d’une aiguille.}}
+#* {{exemple | lang=fr | '''Œil''' d’une ancre </i>: orifice qui reçoit l’organeau.<i>}}
+#* {{exemple | lang=fr | '''Œil''' de dôme </i>: ouverture ronde au sommet de la coupole d’un dôme.<i>}}
+#* {{exemple | lang=fr | '''Œil''' d’une grue, d’une chèvre </i>: trou par lequel passent les câbles.<i>}}
+#* {{exemple | lang=fr | '''Œil''' d’une roue </i>: trou par où passe l’essieu.<i>}}
+#* {{exemple | lang=fr | '''Œil''' d’une voile </i>: trou par lequel passe un cordage.<i>}}
+#* {{exemple | lang=fr | '''Œil''' de volute </i>: milieu de la volute du chapiteau ionique.<i>}}
+# {{par analogie|fr}} Dispositif de visée, [[judas]].
+# Lustre des étoffes, éclat des pierreries.
+#* {{exemple | lang=fr | Ces perles n’ont pas bel '''œil'''.}}
+#* ''Un '''œil''' de poudre'' : Une légère teinte de poudre mise sur les cheveux.
+# '''''Yeux''' d’écrevisse'' : Corps [[calcaire]]s qui se trouvent dans l’[[estomac]] d’une écrevisse prête à muer et que l’ancienne médecine utilisait, réduits en poudre, comme absorbants, [[antigoutteux]] et [[antidiarrhéique]]s.
+# {{lexique|botanique|fr}} [[bouton|Bouton]], petite [[excroissance]] qui paraît sur une tige ou sur une branche d’arbre, et qui annonce une feuille, une branche, un fruit. {{en particulier}} Endroit par où sort le [[bourgeon]] de la vigne et des arbres [[fruitier]]s.
+#* {{exemple | lang=fr
+ | Dans le mois de février de la deuxième année, on coupe rez souche les sarments les plus faibles et l'on taille à un ou deux '''yeux''' le sarment le plus fort.
+ | source={{w|Jean-Marie Écorchard}}, ''Culture et taille de la vigne'', Nantes : chez L. Guéraud, 1849, page 40}}
+#* {{exemple|lang=fr|Je rattache d’un jonc tordu la vigne traînante et je retrousse la jupe de feuilles du rosier, soigneuse des '''œils''' de l’an prochain.|source={{w|Colette}}, ''La Retraite sentimentale'', 1907}}
+# {{lexique|botanique|fr}} Excroissance d’une {{lien|pomme de terre|fr|nom}} abritant des {{lien|germe|fr|nom|dif=germes}}.
+#* {{exemple |Les '''yeux''' de la pomme de terre, ainsi que certaines pommes de terre dans leur ensemble, peuvent contenir une substance toxique appelée solanine. |source={{lien web |url=https://prof-maurice.com/fr/2025/12/29/pommes-de-terre-attention-aux-yeux-et-a-la-solanine/ |auteur=HAKIZIMANA Maurice |titre=Pommes de terre : attention aux « yeux » et à la solanine |site=Eurêka Academy Studio (prof-maurice.com) |date=2026-12-29 |consulté le=2026-11-27}} |lang=fr}}
+#* {{exemple|lang=fr
+ | L’épluchage se ressentant de cette diligence, les élèves retrouvaient, à table, les '''yeux''', les parties gelées ou corrompues, et c’était, d’une compagnie à l’autre, un hypocrite et perpétuel rejet des responsabilités.
+|source={{w|Yves Gibeau}}, ''Allons z’enfants'', 1952}}
+# {{lexique|cuisine|fr}} [[bulle|Bulle]] de [[graisse]] qui nage à la surface d’un bouillon.
+#* {{exemple|lang=fr|Isabelle, tranquillement assise à table devant un potage étoilé de plus d’'''yeux''' que le corps d’Argus, accueillit son ami avec son doux sourire habituel en lui tendant sa blanche main.|source={{w|Théophile Gautier}}, ''{{w|Le capitaine Fracasse}}'', 1863}}
+#* {{exemple | lang=fr
+ | La soupe était froide, couverte d’'''yeux''' de graisse qui se figeaient.
+ | source={{w|Émile Zola}}, ''{{w|La Terre (Zola)|La Terre}}'', 1887}}
+#* {{exemple | lang=fr
+ | On l’appelle le Bouillon, quand il n’est pas là, bien sûr. On l’appelle comme ça, parce qu’il dit tout le temps : « Regardez-moi dans les '''yeux''' », et dans le bouillon il y a des '''yeux'''.
+ | source={{w|René Goscinny}}, ''{{w|Le Petit Nicolas}}'', 1956-1965, chapitre 3}}
+#* {{exemple | lang=fr
+ | La soupe allemande de guerre, partout la même, patates et je ne sais quels légumes, avec petits lambeaux de je ne sais quelle barbaque qui nagent entre deux eaux, et des '''yeux''' en surface. Des '''yeux''', ça veut dire du gras.
+ | source={{w|François Cavanna}}, ''Lune de miel'', Gallimard, 2011, collection Folio, pages 59-60}}
+# {{lexique|cuisine|fr}} Chacun des [[trou]]s qui se trouvent dans la mie de pain et dans certains fromages.
+# {{lexique|marine|fr}} '''''Œil''' d’un cordage'' : extrémité d’un [[cordage]] refermée sur elle-même par une [[épissure]].
+# {{lexique|métallurgie|fr}} [[ouverture|Ouverture]] située au bas du [[fourneau]], par laquelle la [[matière]] [[fondu]]e s’écoule.
+# {{lexique|typographie|fr}} '''''Œil''' d’une lettre'' : [[relief]] qui constitue le [[caractère]].
+
+==== {{S|variantes}} ====
+* {{lien|zœil|fr}}, {{lien|z’œil|fr}} {{familier|nocat=1}} {{par plaisanterie|nocat=1}}
+* {{lien|zyeu|fr}} {{familier|nocat=1}} {{par plaisanterie|nocat=1}}
+* {{lien|yeu|fr}} {{familier|nocat=1}} {{par plaisanterie|nocat=1}}
+
+==== {{S|synonymes}} ====
+* [[calot]] {{familier|nocat=1}}
+* [[châsses]] {{p}} {{argot|nocat=1}}
+* [[coquillard]] {{vieilli|nocat=1}}
+* [[mirette]] {{familier|nocat=1}}
+* [[neuneuil]] {{enfantin|nocat=1}}
+* [[quinquet]] {{familier|nocat=1}}
+* [[robert]] {{argot|nocat=1}}
+* [[vasistas]] {{p}} {{argot|nocat=1}}
+
+==== {{S|composés}} ====
+{{(}}
+* [[anémone œil-de-paon]]
+* [[antilope à quatre yeux]]
+* [[avoir de petits yeux]]
+* [[avoir les yeux dans la graisse de binnes]] {{Québec|nocat=1}}
+* [[avoir les yeux dans le même trou]]
+* [[avoir les yeux en couilles d’hirondelle]] {{argot|nocat=1}} {{vulgaire|nocat=1}} {{rare|nocat=1}}
+* [[avoir les yeux plus grands que la panse]]
+* [[avoir les yeux plus gros que le ventre]]
+* [[avoir plus grands yeux que grand ventre]]
+* [[busautour aux yeux blancs]]
+* [[cacatoès aux yeux bleus]]
+* [[cache-œil]]
+* [[carouge à œil clair]]
+* [[garrot à œil d’or]]
+* [[grands-yeux]]
+* [[gros-yeux commun]]
+* [[l’œil du maitre]] {{ortho1990}}
+* [[l’œil du maître]]
+* [[lépidion à grands yeux]]
+* [[merle aux yeux blancs]]
+* [[œil-de-bœuf]]
+* [[œil-de-bouc]]
+* [[œil-de-chat]]
+* [[œil de Christ]]
+* [[œil de Dieu]]
+* [[œil-de-dragon]]
+* [[œil de faisan]]
+* [[oeil de la Vierge]]
+* [[œil-de-lièvre]]
+* [[œil de paon de l’olivier]]
+* [[œil-de-perdrix]]
+* [[œil-de-pie]]
+* [[œil-de-poisson]]
+* [[œil-de-pont]] {{info lex|architecture}} ''ou'' [[œil de pont]]
+* [[œil de Sainte Lucie]]
+* [[œil-de-serpent]]
+* [[œil de Shiva]]
+* [[œil de Suzanne]]
+* [[œil-de-tigre]]
+* [[œil de Vénus]]
+* [[opossum brun à quatre yeux]]
+* [[opossum gris à quatre yeux]]
+* [[poisson-papillon à quatre yeux]]
+* [[psittacule double-œil]]
+* [[quatre-yeux]]
+* [[requin-marteau à petits yeux]]
+* [[sain comme la prunelle de mon œil]]
+* [[saxifrage œil-de-bouc]]
+* [[se faire les yeux]]
+* [[sept-œil]]
+* [[suzanne aux yeux noirs]]
+* [[tape-à-l’œil]]
+* [[tomber dans l’œil]]
+* [[tire-l’œil]]
+* [[troisième œil]]
+* [[trompe-l’œil]]
+* [[viréo aux yeux rouges]]
+{{)}}
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[à l’œil]]
+* [[à l’œil nu]]
+* [[à ses yeux]]
+* [[à vue d’œil]]
+* [[amuser l’œil]]
+* [[attention les yeux]]
+* [[attirer l’œil]]
+* [[au doigt et à l’œil]]
+* [[aux yeux de]]
+* [[aux yeux de tous]]
+* [[avec des yeux de chat qui fait dans la braise]]
+* [[avec des yeux ronds]]
+* [[avoir à l’œil]]
+* [[avoir de la merde dans les yeux]]
+* [[avoir de la peau de saucisson devant les yeux]]
+* [[avoir de la peau de sauss devant les yeux]]
+* [[avoir de l’œil]]
+* [[avoir des écailles sur les yeux]]
+* [[avoir des étoiles dans les yeux]]
+* [[avoir des mouches volantes devant les yeux]]
+* [[avoir des yeux]]
+* [[avoir des yeux autour de la tête]]
+* [[avoir des yeux de cocker]]
+* [[avoir des yeux de lapin russe]]   
+* [[avoir des yeux de lynx]]
+* [[avoir des yeux derrière la tête]]
+* [[avoir des yeux pour ne pas voir]]
+* [[avoir la larme à l’œil]]
+* [[avoir le compas dans l’œil]]
+* [[avoir le coup d’œil]]
+* [[avoir le mauvais œil]]
+* [[avoir le paradis dans les yeux]]
+* [[avoir les deux yeux dans le même trou]] {{CA|nocat=1}}
+* [[avoir les larmes aux yeux]]
+* [[avoir les yeux comme un lapin russe]]
+* [[avoir les yeux de Chimène]]
+* [[avoir les yeux en face des trous]]
+* [[avoir les yeux en fusil]]
+* [[avoir les yeux en trou de bite]]
+* [[avoir les yeux en trou de pine]]
+* [[avoir les yeux fichés sur]]
+* [[avoir les yeux gros de larmes]]
+* [[avoir les yeux plus gros que le ventre]]
+* [[avoir les yeux qui brillent]]
+* [[avoir les yeux qui pétillent]]
+* [[avoir les yeux qui saignent]]
+* [[avoir les yeux qui se croisent les bras]]
+* [[avoir les yeux qui se ferment]]
+* [[avoir les yeux qui sortent de la tête]]
+* [[avoir les yeux rivés sur]]
+* [[avoir les yeux rouges comme un lapin russe]]
+* [[avoir les yeux secs]]
+* [[avoir l’œil]]
+* [[avoir l’œil à tout]]
+* [[avoir l’œil américain]]
+* [[avoir l’œil au bois]]
+* [[avoir l’œil au guet]]
+* [[avoir l’œil critique]]
+* [[avoir l’œil sur]]
+* [[avoir l’œil terne]]
+* [[avoir plus grands yeux que grand ventre]]
+* [[avoir un bandeau sur les yeux]]
+* [[avoir un œil à Paris et l’autre à Pontoise]]
+* [[avoir un œil neuf]]
+* [[avoir un œil qui dit merde à l’autre]]
+* [[avoir un œil qui dit zut à l’autre]]
+* [[avoir un œil qui joue au billard et l’autre qui compte les points]]
+* [[avoir un voile devant les yeux]]
+* [[avoir une coquetterie dans l’œil]]
+* [[bon pied, bon œil]]
+* [[bouillon sans yeux]]
+* [[braquer les yeux sur]]
+* [[clignement d’yeux]]
+* [[cligner des yeux]]
+* [[cligner les yeux]]
+* [[clin d’œil]]
+* [[coco-bel-œil]]
+* [[coquetterie dans l’œil]]
+* [[coup d’œil]]
+* [[coûter les yeux de la tête]]
+* [[couver des yeux]]
+* [[crever les yeux]]
+* [[d’un œil neuf]]
+* [[dent de l’œil]]
+* [[dessiller les yeux]]
+* [[dévorer des yeux]]
+* [[diagramme de l’œil]]
+* [[dormir les yeux ouverts]]
+* [[du coin de l’œil]]
+* [[écarquiller les yeux]]
+* [[écrou à œil]]
+* [[en mettre plein les yeux]]
+* [[en prendre plein les yeux]]
+* [[enceinte jusqu’aux yeux]]
+* [[entre les deux yeux]]
+* [[entre quatre yeux]], <br
+/>[[entre quatre-z-yeux]], <br
+/>[[entre quat’z’yeux]]
+* [[entrœil]] {{vieilli|nocat=1}}
+* [[être sur l’œil]]
+* [[être tout yeux]]
+* [[être tout yeux tout oreilles]]
+* [[faire de l’œil]]
+* {{lien|faire des yeux blancs|fr}}
+* [[faire des yeux de basilic]]
+* [[faire des yeux de merlan frit]]
+* [[faire des yeux de velours]]
+* [[faire des yeux ronds]]
+* [[faire les gros yeux]]
+* [[faire les yeux doux]]
+* [[faire les yeux ronds]]
+* [[fermer les yeux]]
+* [[fermer les yeux de]]
+* [[fermer l’œil]]
+* [[fête pour l’œil]]
+* [[fond d’œil]]
+* [[frais comme l’œil]]
+* [[frais comme un œil]]
+* [[garder l’œil]]
+* [[jeter de la poudre aux yeux]]
+* [[jeter les yeux]]
+* [[jouer de l’œil]]
+* [[jeter un œil sur]]
+* [[jusqu’au blanc des yeux]]
+* [[l’avoir dans l’œil]]
+* [[le feu lui sort par les yeux]]
+* [[les écailles lui sont tombées des yeux]]
+* [[les yeux à terre]]
+* [[les yeux dans les yeux]]
+* [[les yeux en coulisse]]
+* [[les yeux fermés]]
+* [[les yeux lui sortent de la tête]]
+* [[les yeux ouverts]]
+* [[lever les yeux]]
+* [[lever les yeux au ciel]]
+* [[manger des yeux]]
+* [[mauvais œil]], [[jeter le mauvais œil]]
+* [[mettre sous les yeux de]]
+* [[mon œil]]
+* [[mur de l’œil]]
+* [[muscle droit interne de l’œil]]
+* [[muscle petit oblique de l’œil]]
+* [[myope comme une taupe]]
+* [[n’avoir d’yeux et d’oreilles que pour]]
+* [[n’avoir d’yeux que pour]]
+* [[n’avoir ni d’yeux ni d’oreilles]]
+* [[n’avoir plus que ses yeux pour pleurer]]
+* [[ne dormir que d’un œil]]
+* [[ne pas avoir froid aux yeux]]
+* [[ne pas avoir les yeux dans sa poche]]
+* [[ne pas avoir les yeux en face des trous]]
+* [[ne pas en croire ses yeux]]
+* [[ne pas fermer l’œil de la nuit]]
+* [[ne pas quitter des yeux]]
+* [[ne plus voir du même œil]]
+* [[ne toucher qu’avec les yeux]]
+* [[ne voir que par les yeux de]]
+* [[obéir au doigt et à l’œil]]
+* [[œil aphake]]
+* [[œil apotropaïque]]
+* [[œil au beurre noir]]
+* [[œil d’aigle]]
+* [[œil de bronze]]
+* [[œil de chat amaurotique]]
+* [[œil-de-cheval]]
+* [[œil-de-chien]]
+* [[œil-de-dragon]]
+* [[œil-de-faisan]]
+* [[œil de la Providence]]
+* [[œil-de-lièvre]]
+* [[œil de biche]]
+* [[œil de levage]]
+* [[œil de lion]]
+* [[œil de loup]]
+* [[œil de lynx]]
+* [[œil de mer]]
+* [[œil de Moscou]]
+* [[œil-de-paon]]
+* [[œil-de-vache]]
+* [[œil de velours]]
+* [[œil de verre]]
+* [[œil d’écrevisse]]
+* [[œil du cyclone]]
+* [[œil-du-Christ]]
+* [[œil-du-Diable]]
+* [[œil électronique]]
+* [[œil injecté de sang]]
+* [[œil nu]]
+* [[œil omniscient]]
+* [[œil poché]]
+* [[œillade]]
+* [[œillader]]
+* [[œillard]]
+* [[œiller]]
+* [[œillère]]
+* [[œillet]]
+* [[œilleton]]
+* [[œilletonner]]
+* [[offrir aux yeux]]
+* [[ouvrir de grands yeux]]
+* [[ouvrir des yeux ronds]]
+* [[ouvrir les yeux]]
+* [[ouvrir l’œil]] ([[ouvrir l’œil et le bon|et le bon]])
+* [[ouvrir un œil]]
+* [[par-dessus les yeux]]
+* [[petit quatre-yeux]]
+* [[piquer les yeux]]
+* [[pisser de l’œil]]
+* [[pisse-z-yeux]]
+* [[planter les yeux dans]]
+* [[poche-œil]]
+* [[poches sous les yeux]]
+* [[porter l’œil]]
+* [[poser les yeux]]
+* [[poudre aux yeux]]
+* [[pour le coup d’œil]]
+* [[pour les beaux yeux]]
+* [[prunelle de ses yeux]]
+* [[que ses yeux pour pleurer]]
+* [[regarder avec des yeux de merlan frit]]
+* [[regarder dans le blanc des yeux]]
+* [[regarder entre les yeux]]
+* [[remettre devant les yeux]]
+* [[remettre sous les yeux]]
+* [[ribouler des yeux]]
+* [[rouler des yeux]]
+* [[rouvrir l’œil]]
+* [[s’arracher les yeux]]
+* [[sans fermer l’œil]]
+* [[sauter aux yeux]]
+* [[se battre l’œil de]]
+* [[se fourrer le doigt dans l’œil]] (ou [[se mettre le doigt dans l’œil]] (jusqu'au coude))
+* [[se regarder dans le blanc des yeux]]
+* [[se rincer l’œil]]
+* [[sortir par les yeux]]
+* [[sous l’œil de]], [[sous les yeux de]]
+* [[suivre de l’œil]], des yeux
+* [[tailler à deux yeux]]
+* [[taper dans l’œil]]
+* [[tenir à l’œil]]
+* [[tenir à quelque chose comme à la prunelle de ses yeux]]
+* [[tirer les yeux]]
+* [[tirer l’œil]]
+* [[tourner de l’œil]]
+* [[tourner les yeux vers]]
+* [[voir de ses propres yeux]]
+* [[voir d’un bon œil]]
+* [[voir d’un mauvais œil]]
+* [[voir d’un œil méfiant]]
+* [[voir d’un œil sec]]
+* [[yeux apotropaïques]]
+* [[yeux bordés d’anchois]]
+* [[yeux d’Argus]]
+* [[yeux de biche]]
+* [[yeux de braise]]
+* [[yeux de bronze]]
+* [[yeux de carpe frite]]
+* [[yeux de chat]]
+* [[yeux de chien battu]]
+* [[yeux d’écrevisse]]
+* [[yeux de faisan]]
+* [[yeux de lynx]]
+* [[yeux de merlan frit]]
+* [[yeux de taupe]]
+* [[yeux en amande]]
+* [[yeux en bille de loto]]
+* [[yeux en boules de loto]]
+* [[yeux mourants]]
+* [[z’yeux]]
+* [[zieuter]], [[zyeuter]]
+{{)}}
+
+==== {{S|apparentés}} ====
+* [[binocle]]
+* [[binoculaire]]
+* [[monocle]]
+* [[oculaire]]
+* [[oculariste]]
+* [[oculiste]]
+* [[oculistique]]
+* [[oculogyre]]
+* [[oculogyrie]]
+* [[oculo-motricité]]
+* [[oculus]]
+
+==== {{S|phrases}} ====
+* [[gentil n’a qu’un œil]]
+* [[Jack n’a qu’un œil]]
+* [[loin des yeux, loin du cœur]]
+* [[les écailles lui sont tombées des yeux]]
+* [[œil pour œil, dent pour dent]]
+* [[un bon conseil vaut un œil dans la main]]
+
+==== {{S|vocabulaire}} ====
+{{(|Œil}}
+* [[⏿]] (œil observateur, U+23FF)
+* [[👀]] (U+1F440)
+* [[👁]] (U+1F441)
+* [[🧿]] (amulette de nazar, U+1F9FF)
+* [[regard]]
+* [[vue]]
+* [[visualisation]]
+* [[vision]]
+** [[vision binoculaire]]
+** [[vision chromatique]]
+** [[vision périphérique]]
+** [[vision stéréoscopique]]
+** [[vision diurne]]
+** [[vision photoscopique]]
+** [[vision nocturne]]
+** [[vision scotopique]]
+** [[vision vespérale]]
+** [[vision mésopique]]
+* [[convergence rétinienne]]
+* [[persistance rétinienne]]
+* [[photoréception]]
+* [[accommodation]]
+* [[réflexe photomoteur]]
+* [[oculogyrie]]
+* [[ophthalmogyrie]]
+* [[oculomotricité]]
+:
+* [[champ visuel]]
+* [[angle optique]]
+* [[axe visuel]]
+* [[cône optique]]
+* [[ligne de visée]]
+* [[plan de visée]]
+* [[cible]]
+* [[mire]]
+* [[point de mire]]
+* [[ligne de mire]]
+:
+* [[larme]]
+* [[chassie]]
+* [[mite]]
+:
+* [[larmoyer]]
+* [[pleurer]]
+:
+* [[observateur]]
+* [[spectateur]]
+* [[voyeur]]
+* [[mateur]]
+* [[badaud]]
+* [[témoin oculaire]]
+* [[mireur]]
+:
+* [[panorama]]
+* [[vue]]
+* [[point de vue]]
+* [[scène]]
+* [[spectacle]]
+* [[tableau]]
+:
+* [[illusion d’optique]]
+* [[mirage]]
+* [[hallucination]]
+* [[vision]]
+* [[zoopsie]]
+:
+* [[battement]]
+* [[clignement]]
+* [[clignotement]]
+* [[papillotement]]
+* [[papillotage]]
+* [[cillement]]
+:
+* [[ophtalmoiatrie]]
+* [[ophtalmologie]]
+* [[oculistique]]
+* [[optométrie]]
+* [[ophtalmométrie]]
+* [[dioptrique]]
+* [[actinophtalme]]
+:
+* [[oculaire]]
+* [[optique]]
+* [[oculiste]]
+* [[oculariste]]
+* [[ophtalmologiste]]
+* [[ophtalmologue]]
+* [[opticien]]
+* [[optométriste]]
+:
+* [[ophtalmie]]
+* [[panophtalmie]]
+* [[lagophtalmie]]
+* [[amétropie]]
+* [[astigmatisme]]
+* [[hypermétropie]]
+* [[macropsie]]
+* [[myopie]]
+* [[presbytie]]
+:
+* [[ambliopie]]
+* [[malvoyance]]
+* [[héméralopie]]
+* [[hémianopsie]]
+* [[exophorie]]
+* [[hétérophorie]]
+:
+* [[daltonisme]]
+* [[dichromatisme]]
+* [[achromatopsie]]
+* [[acyanopsie]]
+* [[deutéranopie]]
+* [[dyschromatopsie]]
+* [[érythropsie]]
+* [[photopsie]]
+* [[xanthopsie]]
+* [[nyctalopie]]
+:
+* [[vision dédoublée]]
+* [[dipoplie]]
+* [[polyopie]]
+* [[strabisme]]
+* [[strabisme convergent]]
+* [[strabisme divergent]]
+* [[loucherie]]
+* [[louchement]]
+:
+* [[agnosie visuelle]]
+* [[amaurose]]
+* [[cécité]]
+* [[cécité corticale]]
+* [[buphtalmie]]
+* [[enophtalmie]]
+* [[exophtalmie]]
+* [[kératocône]]
+* [[mydriase]]
+* [[myosis]]
+* [[cycloplégie]]
+* [[ophtalmoplégie]]
+* [[allophtalmie]]
+* [[hétérochromie]]
+* [[synchyse]]
+* [[aphakie]]
+:
+* [[cataracte]]
+* [[choroïdose]]
+* [[glaucome]]
+* [[staphylome]]
+* [[trachome]]
+:
+* [[ptérygion]]
+* [[taie]]
+* [[albugo]]
+* [[leucoma]] ou [[leucome]]
+:
+* [[conjonctivite]]
+* [[ophtalmoconiose]]
+* [[épisclérite]]
+* [[kératite]]
+* [[fovéite]]
+* [[rétinite]]
+* [[DMLA]] (Dégénérescence maculaire liée à l’âge)
+* [[larmoiement]]
+* [[cécité des neiges]]
+* [[cécité des rivières]]
+* [[onchocercose]]
+* [[chassie]]
+* [[pyophtalmie]]
+* [[pyose]]
+* [[mouches]]
+:
+* [[blépharite]]
+* [[blépharo-conjonctivite]]
+* [[blépharophtalmie]]
+* [[ptosis]]
+* [[palpéral]]
+:
+* [[chalazion]]
+* [[compère loriot]]
+* [[orgelet]]
+* [[grain d’orge]]
+:
+* [[blépharospasme]]
+* [[blépharotic]]
+:
+* [[ectropion]]
+* [[trichiasis]]
+:
+* [[énucléation]]
+* [[œdipisme]]
+:
+* [[lentilles de contact]], [[verres de contact]]
+* [[lunettes]]
+* [[verres correcteurs]]
+* [[œil de verre]]
+* [[prothèse oculaire]]
+* [[anomaloscope]]
+:
+* [[cryo-ophtalmologie]]
+* [[cryochirurgie]]
+* [[microcoagulation]]
+* [[photocoagulation]]
+* [[ophtalmoplastie]]
+* [[rétinographie]]
+* [[ophtalmoscopie]]
+* [[orthoscopie]]
+* [[skiascopie]]
+* [[fond d’œil]]
+:
+* [[gymnastique oculaire]]
+* [[orthoptie]]
+* [[contactologie]]
+* [[ophtalmomètre]]
+* [[ophtalmoscope]]
+* [[bain d’œil]]
+* [[collyre]]
+:
+* [[braille]]
+* [[anaglypte]]
+* [[cécographie]]
+:
+* [[aveugle]]
+* [[mal-voyant]]
+* [[non-voyant]]
+* [[borgne]]
+* [[monophtalme]]
+:
+* [[loucher]]
+* [[converger]]
+* [[diverger]]
+:
+* [[éborgner]]
+* [[énucléer]]
+* [[aveugler]]
+:
+* [[amétrope]]
+* [[emmétrope]]
+* [[astigmate]]
+* [[hypermétrope]]
+* [[myope]]
+* [[presbyte]]
+* [[daltonien]]
+* [[nyctalope]]
+:
+* [[strabique]]
+* [[loucheur]]
+* [[louchon]]
+* [[louche]]
+* [[louchard]]
+* [[bigle]]
+* [[bigleux]]
+* [[binoclard]]
+* [[miro]] ou [[miraud]]
+:
+* [[éraillé]]
+* [[éraillure]]
+* [[injecté]] de sang
+* [[chassieux]]
+* [[larmoyant]]
+:
+* [[aveuglément]]
+* [[à l’aveugle]]
+* [[à l’aveuglette]]
+* [[à tâtons]]
+:
+* [[Œdipe]]
+* [[Cyclope]]
+:
+* [[vairon]]
+* [[pers]]
+:
+* [[blépharo-]]
+* [[kérato-]] ou [[cérato-]]
+* [[oculo-]]
+* [[ophtalmo-]]
+* [[opto-]]
+{{)}}
+* {{voir thésaurus|fr|typographie|cheval|magie|corps humain|figure de proue|moulin|figue|œil|visage|calligraphie|monstre|zombie|lecture|vision|pieuvre|requin|poisson}}
+
+==== {{S|traductions}} ====
+{{trad-début|Organe permettant de voir|1}}
+* {{T|aas}} : {{trad|aas|illák}}, {{trad|aas|illook}}, {{trad|aas|ilaat}}, {{trad|aas|elat}}
+* {{T|kbt}} : {{trad|kbt|ijɑnɑmɑkʰɑnɑnɑ}}, {{trad|kbt|mɑkʰɑ}}
+* {{T|abx}} : {{trad|abx|mata}}
+* {{T|aa}} : {{trad-|aa|inti|f|dif=intí}}
+* {{T|af}} : {{trad+|af|oog|n}}
+* {{T|agr}} : {{trad|agr|ji}}
+* {{T|agn}} : {{trad|agn|mata}}
+* {{T|ajg}} : {{trad|ajg|ŋkuvi}}
+* {{T|sq}} : {{trad+|sq|sy|m}}
+* {{T|ale}} : {{trad|ale|dax̂}}, {{trad|ale|yax̂}}
+* {{T|de}} : {{trad+|de|Auge|n}}
+* {{T|alt}} : {{trad|alt|кӧс}}
+* {{T|am}} : {{trad-|am|ዓይን|m|tr=ʿayn}}
+* {{T|angevin}} : {{trad|angevin|voyon}}
+* {{T|en}} : {{trad+|en|eye}} (1), {{trad+|en|glyph}} (2)
+* {{T|ar}} : {{trad+|ar|عين|R=ʿayn}}, {{trad+|ar|عَيْن}}
+* {{T|hy}} : {{trad+|hy|ակն|tr=akn}}
+* {{T|ast}} : {{trad+|ast|güeyu|m}}
+* {{T|atj}} : {{trad|atj|ockicikw}}
+* {{T|ay}} : {{trad+|ay|nayra}}
+* {{T|az}} : {{trad+|az|göz}}
+* {{T|ba}} : {{trad|ba|күҙ}}
+* {{T|bm}} : {{trad-|bm|ɲɛ}}, {{trad-|bm|ɲɛkili}}
+* {{T|bjn}} : {{trad-|bjn|mata}}
+* {{T|eu}} : {{trad+|eu|begi}}
+* {{T|bar}} : {{trad|bar|Aug|n}}
+* {{T|bem}} : {{trad|bem|ilinso}}
+* {{T|bn}} : {{trad+|bn|চোখ|R=}}
+* {{T|bété}} : {{trad|bété|"ji}}
+* {{T|bi}} : {{trad-|bi|ae}}
+* {{T|be}} : {{trad+|be|вока|n|tr=vóka}}
+* {{T|my}} : {{trad+|my|မျက်စိ|tr=myakci.}}
+* {{T|bgb}} : {{trad|bgb|mata}}
+* {{T|bdg}} : {{trad|bdg|mata}}
+* {{T|bourguignon}} : {{trad|bourguignon|euil|m}}
+* {{T|br}} : {{trad+|br|lagad|m}}
+* {{T|bkz}} : {{trad|bkz|mata}}
+* {{T|rmq}} : {{trad|rmq|acai}}
+* {{T|sro}} : {{trad|sro|ogu}}
+* {{T|mlc}} : {{trad|mlc|thɑ⁴²}}
+* {{T|ca}} : {{trad+|ca|ull}}, {{trad-|ca|borró}}
+* {{T|ceb}} : {{trad|ceb|mata}}
+* {{T|shy}} : {{trad+|shy|tiṭ}}
+* {{T|chr}} : {{trad-|chr|ᎠᎦᏙᎵ|tr=agadoli}}
+* {{T|ctc}} : {{trad|ctc|naa-ghe’}}
+* {{T|zh}} : {{trad+|zh|目|R=mù}} (1), {{trad+|zh|眼睛|R=yǎnjīng}} (1)
+* {{T|shi}} : {{trad|shi|ⵜⵉⵟⵟ}}, {{trad|shi|ⵜⵉⵡⴰⵍⵍⵉⵏ}}
+* {{T|ko}} : {{trad+|ko|눈|tr=nun}}
+* {{T|kw}} : {{trad-|kw|lagas}}
+* {{T|co}} : {{trad+|co|ochju}}
+* {{T|gcf}} : {{trad|gcf|zyè}}
+* {{T|ht}} : {{trad|ht|je}}
+* {{T|rcf}} : {{trad|rcf|lozié}}
+* {{T|hr}} : {{trad+|hr|oko}}
+* {{T|dlm}} : {{trad|dlm|uaclo|m}}, {{trad|dlm|vaclo|m}}
+* {{T|dmr}} : {{trad|dmr|ˈmatano}}
+* {{T|da}} : {{trad+|da|øje}}
+* {{T|did}} : {{trad|did|hebereec}}
+* {{T|es}} : {{trad+|es|ojo|m}} (1)
+* {{T|eo}} : {{trad+|eo|okulo}}
+* {{T|et}} : {{trad+|et|silm}}
+* {{T|evn}} : {{trad|evn|эса}}
+* {{T|fo}} : {{trad+|fo|eyga}}
+* {{T|fj}} : {{trad+|fj|mata}}
+* {{T|fingalien}} : {{trad|fingalien|gollockers|p}}
+* {{T|fi}} : {{trad+|fi|silmä}}
+* {{T|fip}} : {{trad|fip|liinso}}
+* {{T|fro}} : {{trad|fro|ials}}, {{trad|fro|ueil|m}}, {{trad|fro|oeil|m}}
+* {{T|fur}} : {{trad|fur|voli|m}}
+* {{T|fy}} : {{trad+|fy|each}}
+* {{T|gd}} : {{trad-|gd|sùil|f}}
+* {{T|ga}} : {{trad+|ga|súil|f}}
+* {{T|gag}} : {{trad|gag|göz}}
+* {{T|gl}} : {{trad+|gl|ollo}}
+* {{T|gallo}} : {{trad|gallo|ail}}, {{trad|gallo|oeylh|m}}
+* {{T|cy}} : {{trad+|cy|llygad}}
+* {{T|ka}} : {{trad+|ka|თვალი|tr=t'vali}}
+* {{T|got}} : {{trad|got|𐌰𐌿𐌲𐍉|tr=áugō|n}}
+* {{T|gotique de Crimée}} : {{trad|gotique de Crimée|oeghene}}
+* {{T|el}} : {{trad+|el|μάτι|tr=máti|n}}
+* {{T|grc}} : {{trad|grc|ὄμμα|n|tr=ómma}}, {{trad|grc|ὀφθαλμός|m|tr=ophthalmós}}
+* {{T|grec marioupolitain}} : {{trad|grec marioupolitain|мат|n|tr=mat}}
+* {{T|gu}} : {{trad+|gu|આંખ}}
+* {{T|guw}} : {{trad|guw|Nūn'Kūn}}, {{trad|guw|nū'kūn (Noukoun)}}
+* {{T|haw}} : {{trad|haw|maka}}
+* {{T|he}} : {{trad+|he|עין|R=oyn}}
+* {{T|hi}} : {{trad+|hi|आंख|R=āṇkha}}
+* {{T|hu}} : {{trad+|hu|szem}}
+* {{T|hrx}} : {{trad|hrx|Au|n}}
+* {{T|sah}} : {{trad|sah|харах}}
+* {{T|io}} : {{trad+|io|okulo}}
+* {{T|id}} : {{trad+|id|mata}}
+* {{T|ia}} : {{trad+|ia|oculo}}
+* {{T|iu}} : {{trad+|iu|ᐃᔨ|R=[[iji]]}}
+* {{T|is}} : {{trad+|is|auga}}
+* {{T|ist}} : {{trad|ist|uocio}}
+* {{T|it}} : {{trad+|it|occhio|m}}
+* {{T|ja}} : {{trad+|ja|目|tr=me}}
+* {{T|jra}} : {{trad|jra|mơta}}
+* {{T|cgc}} : {{trad|cgc|mata}}
+* {{T|kl}} : {{trad-|kl|isi}}
+* {{T|kn}} : {{trad+|kn|ಕಣ್ಣು|tr=kaṇṇu}}
+* {{T|krc}} : {{trad|krc|кёз}}
+* {{T|kk}} : {{trad+|kk|көз|tr=köz}}
+* {{T|kvm}} : {{trad|kvm|nyì}}
+* {{T|kjh}} : {{trad|kjh|харах}}
+* {{T|km}} : {{trad+|km|ភ្នែក|tr=phnɛɛk}}
+* {{T|ki}} : {{trad|ki|riitho}}
+* {{T|nnb}} : {{trad|nnb|eríso}}
+* {{T|rw}} : {{trad-|rw|jisho}} (ijisho)
+* {{T|ky}} : {{trad+|ky|көз|tr=kôz}}
+* {{T|avk}} : {{trad|avk|ita}}
+* {{T|kum}} : {{trad|kum|гёз}}
+* {{T|ku}} : {{trad+|ku|çav}}
+* {{T|lac}} : {{trad|lac|ich}}
+* {{T|lo}} : {{trad+|lo|ຕາ|tr=tā}}
+* {{T|la}} : {{trad+|la|oculus}}
+* {{T|lep}} : {{trad|lep|ᰣᰦᰕᰧᰭᰶ}}
+* {{T|lv}} : {{trad+|lv|acs}}
+* {{T|ln}} : {{trad-|ln|lǐso}}
+* {{T|lt}} : {{trad+|lt|akis}}
+* {{T|lorrain}} : {{trad|lorrain|boné}}, {{trad|lorrain|eû}}
+* {{T|lb}} : {{trad+|lb|A|n}}
+* {{T|ms}} : {{trad+|ms|mata}}
+* {{T|ml}} : {{trad+|ml|കണ്ണ്|tr=kaṇṇ}}
+* {{T|mg}} : {{trad+|mg|maso}}
+* {{T|mt}} : {{trad+|mt|għajn}}
+* {{T|gv}} : {{trad-|gv|sooill}}
+* {{T|mta}} : {{trad|mta|mata}}
+* {{T|mrs}} : {{trad|mrs|mëten}}
+* {{T|mr}} : {{trad+|mr|डोळा|R=ḍhoḷā}}
+* {{T|yua}} : {{trad|yua|ich}}
+* {{T|mayennais}} : {{trad|mayennais|ouil|m}}
+* {{T|kxn}} : {{trad|kxn|matan}}
+* {{T|crg}} : {{trad|crg|zyeu}}
+* {{T|klm}} : {{trad|klm|ampatun}}
+* {{T|moh}} : {{trad|moh|okà:ra}}
+* {{T|mnw}} : {{trad+|mnw|မတ်|tr=mòt}}
+* {{T|mn}} : {{trad+|mn|нүд|tr=nüd}}
+* {{T|mvf}} : {{trad|mvf|ᠨᠢᠳᠦ}}
+* {{T|mnb}} : {{trad|mnb|mata}}
+* {{T|mwf}} : {{trad|mwf|kamarl}}
+* {{T|mye}} : {{trad|mye|inco}}
+* {{T|loh}} : {{trad|loh|kebereec}}
+* {{T|nl}} : {{trad+|nl|oog}}, {{trad+|nl|kijker}}
+* {{T|aii}} : {{trad|aii|ajna}}
+* {{T|yrl}} : {{trad|yrl|esá}}
+* {{T|niv}} : {{trad+|niv|няӽ}}
+* {{T|nog}} : {{trad|nog|коьз}}
+* {{T|normand}} : {{trad|normand|u}} ({{p}} : {{trad|normand|urs}}, {{trad|normand|uus}}), {{trad|normand|ieu}}, {{trad|normand|naquets}}
+* {{T|nb}} : {{trad+|no|øye}}
+* {{T|nn}} : {{trad+|no|auge}}
+* {{T|ngh}} : {{trad|ngh|ts’axam}}
+* {{T|oc}} : {{trad+|oc|uèlh}}, {{trad+|oc|uòlh}}, {{trad+|oc|uelh}}
+* {{T|ryu}} : {{trad|ryu|目}}, {{trad|ryu|眼}}, {{trad|ryu|みー|tr=mii}}
+* {{T|os}} : {{trad|os|цӕст|R=cæst}}, {{trad|os|цӕстӕ}}
+* {{T|uby}} : {{trad|uby|blá}}
+* {{T|ur}} : {{trad+|ur|آنکھ}}
+* {{T|pln}} : {{trad|pln|oho}}
+* {{T|pap}} : {{trad|pap|wowo}}
+* {{T|paw}} : {{trad|paw|kíriikuʼ}}
+* {{T|pa}} : {{trad+|pa|ਅੱਖ|tr=}}
+* {{T|fa}} : {{trad+|fa|چشم|tr=češm}}
+* {{T|pcd}} : {{trad|pcd|oeul}}, {{trad|pcd|uëlh}}
+* {{T|myp}} : {{trad|myp|kosi}}
+* {{T|plodarisch}} : {{trad|plodarisch|auge|n}}
+* {{T|pl}} : {{trad+|pl|oko|n}}
+* {{T|pt}} : {{trad+|pt|olho|m}}
+* {{T|qu}} : {{trad+|qu|ñawi}}
+* {{T|qya}} : {{trad|qya|hen}}
+* {{T|rom}} : {{trad|rom|jakh}}
+* {{T|ro}} : {{trad+|ro|ochi|m}}
+* {{T|ru}} : {{trad+|ru|глаз|tr=glaz|m}}, {{trad+|ru|око|n|tr=óko}}
+* {{T|rue}} : {{trad|rue|око|n|tr=óko}}
+* {{T|rsk}} : {{trad|rsk|око|n|tr=oko}}
+* {{T|salentin}} : {{trad|salentin|uècchi|m}}, {{trad|salentin|òcchiu}}
+* {{T|ssb}} : {{trad|ssb|mata}}
+* {{T|slm}} : {{trad|slm|mata}}
+* {{T|se}} : {{trad|se|čalbmi}}
+* {{T|sm}} : {{trad+|sm|mata}}
+* {{T|sg}} : {{trad+|sg|lê}}
+* {{T|sa}} : {{trad+|sa|अक्षि|R=akṣi|n}}
+* {{T|sarthois}} : {{trad|sarthois|ouil|m}}
+* {{T|szw}} : {{trad|szw|mtɔ}}
+* {{T|zdj}} : {{trad|zdj|dzitso}}
+* {{T|sn}} : {{trad-|sn|ziso}}
+* {{T|scn}} : {{trad+|scn|occhiu|m}}, {{trad+|scn|occiu|m}}
+* {{T|nso}} : {{trad|nso|leihlo}}
+* {{T|srn}} : {{trad|srn|ay}}
+* {{T|sv}} : {{trad+|sv|öga}}
+* {{T|vieux suédois}} : {{trad|vieux suédois|ögha}}
+* {{T|sux}} : {{trad|sux|𒅆|tr=igi}}
+* {{T|sw}} : {{trad+|sw|jicho}}
+* {{T|ss}} : {{trad-|ss|lî-só}}
+* {{T|tg}} : {{trad+|tg|чашм|R=čašm}}
+* {{T|tl}} : {{trad-|tl|matá}}
+* {{T|ty}} : {{trad|ty|mata|m}}
+* {{T|blt}} : {{trad|blt|ꪔꪱ}}
+* {{T|khb}} : {{trad|khb|ᦎᦱ|tr=ṫaa}}
+* {{T|ta}} : {{trad+|ta|கண்|tr=kaṇ}}
+* {{T|crh}} : {{trad|crh|köz}}
+* {{T|tt}} : {{trad+|tt|күз}}
+* {{T|tyz}} : {{trad|tyz|tha|tradi=𥃸}}
+* {{T|cs}} : {{trad+|cs|oko|n}}
+* {{T|cv}} : {{trad|cv|куç}}
+* {{T|te}} : {{trad+|te|కన్ను|tr=kannu}}
+* {{T|th}} : {{trad+|th|ตา|tr=dtaa}}
+* {{T|nod}} : {{trad|nod|ᨲᩣ}}
+* {{T|bo}} : {{trad-|bo|མིག|tr=mig}}, {{trad-|bo|སྤྱན|tr=spyan}}
+* {{T|ti}} : {{trad+|ti|ዓይኒ|tr=ʿayni}}
+* {{T|kim}} : {{trad|kim|ӄараӄ}}
+* {{T|tkn}} : {{trad|tkn|目}}, {{trad|tkn|めィー}}
+* {{T|lbw}} : {{trad|lbw|mata}}
+* {{T|tourangeau}} : {{trad|tourangeau|gieuil}}
+* {{T|tsolyáni}} : {{trad|tsolyáni|káyi-kh}} ({{p}} : {{trad|tsolyáni|káyyal}})
+* {{T|tvu}} : {{trad|tvu|məə́s|p}}
+* {{T|tpw}} : {{trad|tpw|ceçá}}, {{trad|tpw|sesá}}, {{trad|tpw|tesá}}
+* {{T|tr}} : {{trad+|tr|göz}}
+* {{T|tk}} : {{trad-|tk|göz}}
+* {{T|kcg}} : {{trad|kcg|a̱li}}
+* {{T|uk}} : {{trad+|uk|око|R=óko|n}}
+* {{T|ang}} : {{trad-|ang|eage}}
+* {{T|vi}} : {{trad+|vi|mắt}}
+* {{T|vo}} : {{trad+|vo|log}}
+* {{T|wa}} : {{trad+|wa|ouy}}, {{trad+|wa|iy}}
+* {{T|wo}} : {{trad+|wo|bët}}
+* {{T|ybo}} : {{trad|ybo|a'hap}}
+* {{T|yka}} : {{trad|yka|mata}}
+* {{T|yoi}} : {{trad|yoi|目}}, {{trad|yoi|みー}}
+* {{T|yo}} : {{trad-|yo|ojú}}
+* {{T|esu}} : {{trad|esu|ii}}
+* {{T|ess}} : {{trad|ess|ия}}
+* {{T|zu}} : {{trad+|zu|ihlo}}
+{{trad-fin}}
+
+{{trad-début|Regard}}
+* {{T|hr}} : {{trad-|hr|pogled}}
+* {{T|avk}} : {{trad|avk|disuk}}
+* {{T|nl}} : {{trad+|nl|blik|m}}
+* {{T|zdj}} : {{trad|zdj|dzitso}}
+{{trad-fin}}
+
+{{trad-début|Ouverture dans divers objets}}
+* {{T|pcd}} : {{trad|pcd|othe|m}}
+* {{T|se}} : {{trad|se|šalbmi}}
+{{trad-fin}}
+
+{{trad-début|Excroissance sur une plante}}
+* {{T|hr}} : {{trad-|hr|pup}}
+* {{T|avk}} : {{trad|avk|boyta}}
+* {{T|lb}} : {{trad+|lb|A|n}}
+* {{T|pcd}} : {{trad|pcd|péthe|m}}, {{trad|pcd|gàrnon|m}}
+* {{T|uk}} : {{trad-|uk|вічко|n}}
+{{trad-fin}}
+
+==== {{S|hyponymes}} ====
+* [[ocelle]]
+* [[œil composé]]
+* [[œil de verre]]
+* [[ommatidie]]
+
+==== {{S|méronymes}} ====
+{{(|Œil}}
+* [[arcade sourcilière]]
+* [[sourcil]]
+* [[glabelle]]
+* [[taroupe]]
+* [[paupière]]
+* [[patte d’oie]]
+* [[cil]]
+* [[muscle ciliaire]]
+* [[orbite]]
+* [[glande lacrymale]]
+* [[canal lacrymal]]
+* [[caroncule lacrymale]]
+* [[larmier]]
+* [[cerne]]
+* [[commissure]]
+* [[corps oculaire]]
+* [[globe oculaire]]
+* [[coque oculaire]]
+* [[nerf cyclomoteur]]
+* [[sclérotique]]
+* [[blanc de l’œil]]
+* [[uvée]]
+* membrane choroïde ou [[choroïde]]
+* membrane conjonctive ou [[conjonctive]]
+* [[épisclère]]
+* [[iris]]
+* [[prunelle]]
+* [[pupille]]
+* [[réseau trabéculaire]]
+* [[humeur aqueuse]]
+* [[corps ciliaire]]
+* [[procès ciliaire]]
+* [[trabéculum]]
+* [[canal de Schlemm]]
+* [[chambre de l’œil]]
+* [[chambre postérieure]]
+* [[zonule]]
+* [[corps hyaloïde]]
+* [[membrane hyaloïde]]
+* [[humeur vitrée]] ou [[corps vitré]]
+* [[cornée]]
+* [[cristallin]]
+* [[muscle orbiculaire palpéral]]
+* [[muscle releveur de la paupière]]
+* [[grand oblique supérieur]]
+* [[trochléateur]]
+* [[petit oblique inférieur]]
+* [[droit inférieur abaisseur de l’œil]]
+* [[droir supérieur releveur de l’œil]]
+* [[rétine]]
+* [[fond de l’œil]]
+* [[pourpre rétinien]]
+* [[macula]]
+* [[tache jaune]]
+* [[point aveugle]] ou [[tache aveugle]]
+* [[fovéa]]
+* [[nerf optique]]
+* [[bâtonnet]]
+* [[cône]]
+* [[tapetum lucidum]] ou [[tapis clair]]
+{{)}}
+
+=== {{S|nom|fr|num=2}} ===
+{{fr-rég|œj}}
+[[Image:Oeils de caractères.gif|thumb|200px|'''Œil''' d’un caractère : Le mot « Exemple » écrit dans le même corps avec une police à '''gros œil''' (en haut) et avec une police à '''petit œil''' (en bas). (3)]]
+'''œil''' {{pron|œj|fr}} {{m}}
+# {{lexique|typographie|fr}} Relief du [[caractère]] d’imprimerie ; partie du caractère qui laisse son [[empreinte]] au [[tirage]]. Surface de la partie imprimante en relief d'un caractère typographique<ref>{{Import:CFC}}</ref>.
+#* {{exemple | lang=fr
+ | Quelques graveurs, surtout M. Marcellin-Legrand, ont cherché et ont réussi en partie à modifier l’'''œil''' des sept chiffres grands devenus pour ainsi dire les plus petits (depuis le 3 jusqu'au 9), afin de pallier leur disparate intolérable ; […].''.
+ | source=A. Frey, ''Nouveau manuel complet de Typographie'', nouvelle édition revue, corrigée et augmentée par M.E. Bouchez, Manuels-Roret, 1857, part. 1, page 98}}
+#* {{exemple | lang=fr
+ | Après quelques essais de [[morasse]] au tampon on lançait la machine, qui trop graissée d'encre épaisse avait une lourde tendance à fermer l''''œil''' des lettres au beurre noir.
+ | source={{w|Jean-Baptiste Harang}}, ''Nos cœurs vaillants'', Paris, Grasset, 2010, page 16}}
+# Dessin représentant une [[lettre]], un caractère.
+#* {{exemple | lang=fr | Les '''œils''' de ces lettres sont étranges.}}
+# Pour une police de caractères, hauteur des [[minuscule]]s, [[jambage]]s exclus, comparée au [[corps]] de la police, c’est-à-dire à la hauteur des [[capitale]]s.
+#* {{exemple | lang=fr | Corps 24 gros '''œil'''. Corps 24 petit '''œil'''.}}
+# {{lexique|marine|fr}} [[boucle|Boucle]] à [[extrémité]] d’un [[cordage]], en l’[[épisser|épissant]] sur lui-même.
+#* {{exemple | lang=fr | L’homme sur le quai passa l’'''œil''' de l’aussière sur une bitte pour amarrer le navire.}}
+#* {{exemple|lang=fr
+| La corde, c’était un cordage de maçon, quatre mètres, avec l’'''œil''' au bout.
+|source={{w|François Cavanna}}, ''{{w|Les Ritals}}'', Belfond, 1978, page 214}}
+#* {{exemple | lang=fr
+ | Les '''œils''' épissés sont plus nets, moins encombrants que les nœuds, et on les trouve en général à l’extrémité d’une drisse (où le cordage est fixé à une manille), et à l’extrémité d’une auusière reliée à une chaîne ou une ancre.
+ | source=J. J. Isler et Peter Isler, ''La voile pour les nuls'', 2012}}
+
+=== {{S|prononciation}} ===
+* '''''œil''''', ''[[œillet]]'' et leurs dérivés constituent des exceptions au procédé [[mnémotechnique]] énonçant qu’un « œ » non suivi d’un « u » se prononce {{pron|e|fr}} ou {{pron|ɛ|fr}}. Cette exception est due au fait que le « u » étymologique issu du latin est devenu muet et n’est plus transcrit.
+* {{pron-rimes|œj|fr}}
+* {{écouter|lang=fr|France (Paris)|œj], [œ̃.n̪‿œj], [de.z‿jø|audio=Fr-œil, un œil,des yeux-fr FR-Paris.ogg|titre=œil, un œil, des yeux}}
+* {{écouter|lang=fr|France (Paris)|œj|audio=Fr-Oeil-fr-Paris.ogg|titre=œil}}
+* {{écouter|lang=fr|France|œ̃.n̪‿œj|audio=Fr-œil.ogg|titre=un œil}}
+* {{écouter||œj|lang=fr|audio=LL-Q150 (fra)-Guilhelma-œil.wav}}
+* {{écouter|lang=fr|France|œj|audio=LL-Q150 (fra)-Roll-Morton-œil.wav}}
+* {{écouter|lang=fr|France (Massy)|œj|audio=LL-Q150 (fra)-X-Javier-œil.wav}}
+* {{écouter|lang=fr|France (Paris)|œj|audio=LL-Q150 (fra)-GrandCelinien-œil.wav}}
+* {{écouter|lang=fr|Suisse (Genève)|œʝ|audio=LL-Q150 (fra)-Nattes à chat-œil.wav}}
+* {{écouter|lang=fr|France (Toulouse)|œj|audio=LL-Q150 (fra)-Lepticed7-œil.wav}}
+* {{écouter|lang=fr|France (Muntzenheim)|œj|audio=LL-Q150 (fra)-0x010C-œil.wav}}
+* {{écouter|lang=fr|France (Grenoble)|œj|audio=LL-Q150 (fra)-GAllegre-œil.wav}}
+* {{écouter|lang=fr|France (Vosges)|œj|audio=LL-Q150 (fra)-Penegal-œil.wav}}
+* {{écouter|lang=fr|Suisse (canton du Valais)|œj|audio=LL-Q150 (fra)-DSwissK-œil.wav}}
+* {{écouter|lang=fr|France (Paris)|œj|audio=LL-Q150 (fra)-Aemines1-œil.wav}}
+* {{écouter|lang=fr|France (Paris)|œj|audio=LL-Q150 (fra)-Aemines2-œil.wav}}
+* {{écouter|lang=fr|France (Paris)|œj|audio=LL-Q150 (fra)-Aemines3-œil.wav}}
+* {{écouter|lang=fr|France (Paris)|œj|audio=LL-Q150 (fra)-Aemines5-œil.wav}}
+* {{écouter|lang=fr||œj|audio=LL-Q150 (fra)-Aemines4-œil.wav}}
+* {{écouter|lang=fr|France (Paris)|œj|audio=LL-Q150 (fra)-Aemines6-œil.wav}}
+* {{écouter|lang=fr|France (Vosges)|œj|audio=LL-Q150 (fra)-Poslovitch-œil.wav}}
+* {{écouter|lang=fr|France (Paris)||audio=LL-Q150 (fra)-Ash Crow-œil.wav}}
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-WikiLucas00-œil.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Madehub-œil.wav}}
+* {{écouter|lang=fr|France (Hérault)||audio=LL-Q150 (fra)-T. Le Berre-œil.wav}}
+* {{écouter|lang=fr|Suisse (Lausanne)||audio=LL-Q150 (fra)-Eihel-œil.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Kaderousse-œil.wav}}
+* {{écouter|lang=fr|France (Metz)||audio=LL-Q150 (fra)-val (Eavq)-œil.wav}}
+* {{écouter|lang=fr|France||audio=LL-Q150 (fra)-Mecanautes-œil.wav}}
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-Loizbec-œil.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Fabe56-œil.wav}}
+* {{écouter|Mulhouse (France)||lang=fr|audio=LL-Q150 (fra)-Mathieu Kappler-œil.wav}}
+* {{écouter|||lang=fr|audio=LL-Q150 (fra)-Sagnamadr-œil.wav}}
+* {{écouter|Quimper (France)||lang=fr|audio=LL-Q150 (fra)-Llegoff29-œil.wav}}
+* {{écouter|Grenoble (France)||lang=fr|audio=LL-Q150 (fra)-Opsylac-œil.wav}}
+* {{écouter|Vosges (France)||lang=fr|audio=LL-Q150 (fra)-LoquaxFR-œil.wav}}
+* {{écouter|Valence (France)||lang=fr|audio=LL-Q150 (fra)-Johanboss-œil.wav}}
+* {{écouter|Courmayeur (Italie)||niveau=moyen|lang=fr|audio=LL-Q150 (fra)-XANA000-œil.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-œil.wav}}
+* {{écouter|Bordeaux (France)||lang=fr|audio=LL-Q150 (fra)-Bananax47-œil.wav}}
+
+==== {{S|paronymes}} ====
+* [[oïl]]
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{WP}}
+* {{Le Dico des Ados}}
+
+=== {{S|références}} ===
+{{Références}}
+* {{R:Littré}}
+* {{R:DAF8}}
+
+[[Catégorie:œ en français|oeil]]

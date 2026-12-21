@@ -1,0 +1,471 @@
+{{voir|marche}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{date|lang=fr|1694}} Du {{étyl|la|fr|mot=mercatus|sens=commerce, trafic, négoce, marché public, foire}}, dérivé de ''[[merx#la|merx]]'' (« marchandise »). 
+: {{note}} {{siècle|lang=fr|X}} En {{étyl|fro|fr|mot=marched|sens=réunion de vendeurs et d’acheteurs dans un lieu public où se débitent denrées et marchandises}}.
+
+=== {{S|nom|fr}} ===
+{{fr-rég|maʁ.ʃe}}
+[[File:Mouscron, marché hebdomadaire J1.jpg|thumb|Un '''marché''' (1) en ville.]]
+[[File:Supply-demand-equilibrium.svg|thumb|Approche [[néoclassique]] du '''marché''' (13), la [[courbe]] [[rouge]] représente la [[demande]], la courbe [[bleue]] l’[[offre]] et le point d’[[intersection]] le [[prix d’équilibre]].]]
+'''marché''' {{pron|maʁ.ʃe|fr}} {{m}}
+# {{lexique|commerce|fr}} [[lieu|Lieu]] [[public]] où s’achètent et se vendent les [[denrées]], les [[marchandises]], les [[objets]] d’[[usage]] courant. {{cf|lang=fr|marché-gare|place du marché}}
+#* {{exemple | lang=fr
+ | On n’entend plus que les cris des volailles et des porcs saignés ; les cheminées fument, tout Ramscapelle s’emplit de la joyeuse animation d’un '''marché''' oriental.
+ | source={{w|Marguerite Baulu}}, ''La Bataille de l’Yser'', Paris, Perrin & Cie, 1918, page 354}}
+#* {{exemple|lang=fr|
+Ce qui a compté dans ma vie, c'est la chaleur du soleil sur la peau, celle d'un feu de bois dans la cheminée en hiver, et surtout les '''marchés''', que ce soit à La Rochelle, à Cannes, dans le Connecticut ou ailleurs.<br
+/>L'odeur des légumes et des fruits. Le boucher tranchant dans d'énormes pièces de viande. Les poissons étalés sur des dalles de pierre.
+|source={{w|Georges Simenon}}, ''{{w|Les Petits Hommes}}'', 1976}}
+#* {{exemple | lang=fr
+ | Les charrettes et les chars étaient là dès potron-minet, voire dès la veille, car le '''marché''' était clappé dès prime ; il durait jusqu’à midi.
+ | source=Alain Derville, ''Saint-Omer : des origines au début du XIV{{e}} siècle'', Presses Universitaires Septentrion, 1995, page 189}}
+#* {{exemple | lang=fr
+ | Une petite phrase de Goscinny chante en lui, lui revient de l’époque où il lisait les épisodes du « Petit Nicolas » dans le journal ''Pilote'' : « Un '''marché''', c’est comme une cour d’école qui sentirait bon. »
+ | source={{w|Philippe Delerm}}, ''Il avait plu tout le dimanche'', Mercure de France, 1998, page 71}}
+#* {{exemple|lang=fr|Il reste le '''marché''', d’un enjouement légèrement surjoué.|source={{w|Philippe Delerm}}, ''La vie en relief'', Seuil, 2021, page 95}}
+# {{spécifiquement|fr}} {{term|société|fr}} [[place#fr|Place]] où l’on vend des [[marchandise]]s [[particulière]]s. {{cf|lang=fr|marché d’esclaves|marché aux fleurs|marché aux épices|marché aux poissons|marché aux puces}}
+#* {{exemple | lang=fr
+ | Varron n’évoque-t-il pas Éphèse comme le '''marché''' où on pourra trouver sans aucune difficulté un esclave.
+ | source=Groupe international de recherches sur l’esclavage dans l’Antiquité, Routes et marchés d’esclaves'', Presses Universitaires Franche-Comté, 2002, page 81}}
+# {{par analogie|fr}} [[Ville]], pays où l’[[activité]] [[commerciale]] est importante.
+#* {{exemple | lang=fr | Venise fut, au Moyen-Âge, le '''marché''' des épices de l’Occident.}}
+#* {{exemple | lang=fr | Dans l’Antiquité, l’île de Délos, dans les Cyclades, constituait à lépoque romaine un important '''marché''' d’esclaves.}}
+# {{par métonymie|fr}} {{lexique|architecture|fr}} [[bâtiment#fr|Bâtiment]] abritant les emplacements dédiés. {{cf|lang=fr|marché couvert|supermarché|hypermarché}}
+#* {{exemple | lang=fr
+ | Le '''marché''' construit sur les mêmes terrains et d’après les plans de M. Molinos, architecte, a été inauguré […]
+ | source=Félix Lazare, Louis Lazare, ''Dictionnaire administratif et historique des rues et monuments de Paris'', Au bureau de la revue municipale, 1855, page 410}}
+# {{par extension}} {{lexique|sociologie|fr}} [[lieu|Lieu]] d’[[échange]] social. {{cf|lang=fr|économie de marché}}
+#* {{exemple | lang=fr
+ | Entre les deux camps se trouve le souk avec tous les éléments d’un '''marché''' indigène : marchands, conteurs d'histoires, jongleurs, charmeurs de serpents, danseuses, etc.
+ | source={{w|Frédéric Weisgerber}}, ''Trois mois de campagne au Maroc : étude géographique de la région parcourue'', Paris : Ernest Leroux, 1904, page 94}}
+#* {{exemple | lang=fr
+ | Le '''marché''', comme forme urbaine et institution sociale et économique, exprimerait ainsi un système urbain disparu mais qui continuerait à informer de nombreuses pratiques […]
+ | source=''Mondes et places du marché en Méditerranée'', Karthala Éditions, 2011, page 19}}
+# {{par métonymie|fr}} Ce qu’on y [[acheter|achète]]. {{cf|lang=fr|faire son marché}}
+# {{lexique|économie|fr}} [[transaction#fr|Transaction]] entre un [[vendeur]] et un [[acheteur]]. {{cf|lang=fr|faire un marché|à bon marché}}
+#* {{exemple | lang=fr
+ | une fois conclu, le '''marché''' ne peut (plus) être suspendu ou déclaré dépourvu d’effets par l’instance de recours, quelle qu’elle soit.
+ | source=Yves Cabuy, Georges Dereau, Virginie Dor, ''Le nouveau droit des marchés publics en Belgique'', Primento, 2013, page 1746}}
+# {{par métonymie|fr}} [[espace#fr|Espace]] où se font ces transactions. {{cf|lang=fr|marché immobilier|marché financier|marché d’actions|marché de gros|marché de détail|marché de l’emploi|…}}
+#* {{exemple | lang=fr
+ | On achetait des avenues, des tours, des hôtels, des avions… Ensuite on restaurait le tout à grand frais, et on remettait l’ensemble sur le '''marché'''.
+ | source=Crésus, ''Confessions d’un banquier pourri'', Fayard, 2009, chapitre 13}}
+# {{lexique|finance|fr}} [[valeur de référence|Valeur de référence]] pour une transaction. {{cf|lang=fr|cours du marché|marché conclu}}
+#* {{exemple | lang=fr
+ | Un pareil '''marché''' implique nécessairement deux opérations opposées l’une à l’autre et appliquées à la même valeur.
+ | source=Antoine Pillet, ''La loi de conclusion du contrat dans les marchés à terme'', A. Rousseau, 1911, page 5}}
+# {{lexique|finance|fr}} Lieu où l’on fixe ces valeurs.
+#* {{exemple | lang=fr
+ | Le '''marché''' de Paris; réglementation, fonctionnement, opérations, liquidation Oscar Bloch.
+ | source=Oscar Bloch, ''La bourse de commerce : Le marché de Paris'', A. Rousseau, 1925, page 216}}
+# [[tendance#fr|Tendance]] pour l’évolution de cette valeur. {{cf|lang=fr|marché baissier|marché haussier}}
+#* {{exemple | lang=fr
+ | Il peut y avoir des pressions pour combiner des lots, ce qui mène à la création d’un '''marché''' à la hausse.
+ | source=J. D. Tracey-White, ''Marches de gros : guide de planification et conception'', Food & Agriculture Org, 1994, page 14}}
+# Espace où on applique cette valeur.
+#* {{exemple | lang=fr
+ | L’importance des politiques de prix et d’interventions sur les '''marchés''' agricoles est au cœur du débat.
+ | source=Claude Falgon, ''Politiques de Prix et d’Intervention sur les Marches'', Food & Agriculture Org., 1988, page 31}}
+# {{lexique|commerce|finance|fr}} [[état|État]] de l’[[offre]] et de la [[demande]]. {{cf|lang=fr|marché du travail}}
+#* {{exemple|La théerie {{pc|Sinagar}}, de Java, a préparé des tablettes de thé à destination du '''marché''' russe ; cette fabrication est maintenant abandonnée à Java. |source=Henri Neuville, ''Technologie du thé : composition chimique de la feuille, récolte et manipulation, procédés européens, procédés asiatiques'', Société d’éditions géographiques, maritimes et coloniales, 1926, page 263|lang=fr}}
+#* {{exemple | lang=fr
+ | Les caractéristiques des principaux produits aphicides existant actuellement sur le '''marché''' sont les suivantes : La Nicotine […].
+ | source=L. Bonnemaison, ''Les parasites animaux des plantes cultivées et des forêts'', 1953}}
+#* {{exemple | lang=fr
+ | Face à la menace japonaise pesant sur le '''marché''' des fraises dentaires en Europe, la Commission de Bruxelles prend l'initiative de réunir les Ministres, les Ambassadeurs et les Experts pour convenir d’une Directive.
+ | source=Marian Wielezynski, ''L'Agent commercial international : Négociation du contrat, mise en situation'', Éditions Polytechnica, 1991, introduction}}
+#* {{exemple | lang=fr
+ | Une forte concurrence existe sur le '''marché''' non seulement avec des entreprises occidentales mais aussi chinoises […]
+ | source=Chunyan Li, ''Réussir sur le marché chinois'', Éditions Eyrolles, 2014, page 12}}
+#* {{exemple | lang=fr
+ | Tout '''marché''' fonctionne selon le principe universel de l’offre et de la demande.
+ | source={{w|Joseph Facal}}, ''Une fausse solution à la « crise du logement »'', Le Journal de Montréal, 4 mai 2021}}
+# {{term|économie politique|fr|nocat=1}} [[convention|Convention]] [[verbal]]e ou [[écrire|écrite]], [[renfermer|renfermant]] les [[condition]]s d’une vente ou d’un échange. {{cf|lang=fr|faire un marché|marché commun|…}}
+#* {{exemple | lang=fr
+ | Voilà le '''marché''' en vertu duquel, s’il y a hausse, le spéculateur est sûr de toucher la différence de bénéfices […]
+ | source=''Annales du Sénat et du Corps législatif'', Volume 4, Moniteur universal, 1864, page 234}}
+#* {{exemple|Voici donc le marché que leur propose Charles le Simple : il leur confie la défense de Rouen d'Évreux et de Lisieux [...]
+|source=Jean-Joseph Julaud, L'Histoire de France du Moyen Age à 1789 : Pour les Nuls, FIRST, 2009, page 41
+|lang=fr}}
+# {{lexique|commerce|fr}} [[accord#fr|Accord]] réglementant l’accès à un type de vente. {{cf|lang=fr|marché de l’or|marché public|autorisation de mise sur le marché}}
+#* {{exemple | lang=fr
+ | Contrairement à la révision des prix qui est le rajustement de ceux-ci après un certain temps d’exécution du '''marché''', l’actualisation est, en effet, une nouvelle réévaluation des prix […]
+ | source=''Marchés de travaux privés'', éditions Techniques Ingénieur, page 21}}
+# {{en particulier}} Réunion des [[industriel]]s, [[producteur]]s, [[marchand]]s, [[spéculateur]]s où se [[décider|décident]] les [[prix]] d’un [[produit]] ou d’une [[denrée]], où s’en [[établir|établit]] le [[cours]].
+#* {{exemple | lang=fr
+ | Nos adversaires, les betteraviculteurs, simulent, d’un autre côté, de craindre de voir jeter sur le '''marché''', déjà bondé d’alcool d’industrie, 5 à 600.000 hectolitres d’alcool de vin, et parfois même plus, et redoutent, de ce chef, de voir s’ajouter à la crise viticole celle des alcools, par la concurrence à bas prix qu’ils viendraient leur faire; […].
+ | source=Bulletin de la ''Société industrielle et agricole d’Angers et du département de Maine-et-Loire'', tomes 76-77, 1905, page 131}}
+
+==== {{S|synonymes}} ====
+* [[échange]]
+* [[instrumentum]]
+* [[lot juridique]]
+* [[transaction]]
+
+==== {{S|dérivés}} ====
+{{(|colonnes=3}}
+* [[à bon marché]]
+* [[antimercantilisme]]
+* [[autorisation de mise sur le marché]] ou [[AMM]]
+* [[avoir bon marché]]
+* [[bon marché]]
+* [[conclure un marché]]
+* [[courir sur le marché des autres]] {{désuet|nocat=1}}
+* [[cours du marché]]
+* [[cybermarché]]
+* [[document unique de marché européen]] ([[DUME]], [[Dume]])
+* [[économie de marché]]
+* [[économie sociale de marché]]
+* [[économie socialiste de marché]]
+* [[emprise sur le marché]]
+* [[être sur le marché]] {{QC|nocat=1}}
+* [[étude de marché]]
+* [[euromarché]]
+* [[évaluation au prix de marché]]
+* [[évalué à prix de marché]]
+* [[expomarché]]
+* [[faire bon marché]]
+* [[faire marché]]
+* [[faire son marché]]
+* [[faire un marché]]
+* [[hypermarché]]
+* [[hypersupermégamarché]]
+* [[main invisible du marché]]
+* [[marché à terme]]
+* [[marché à terme d’instruments financiers]] ou [[MATIF]]
+* [[marché au comptant]]
+* [[marché aux épices]]
+* [[marché aux fleurs]]
+* [[marché aux poissons]]
+* [[marché aux puces]]
+* [[marché baissier]]
+* [[marché boursier]]
+* [[marché commun]]
+* [[marché conclu]]
+* [[marché couvert]]
+* [[marché d’actions]]
+* [[marché de l’art]]
+* [[marché de l’or]]
+* [[marché d’esclaves]]
+* [[marché de contrats à terme]]
+* [[marché de détail]]
+* [[marché de dupe]]
+* [[marché de gros]]
+* [[marché de partenariat]]
+* [[marché des transferts]] ou [[MDT]] {{info lex|sport}}
+* [[marché du travail]]
+* [[marché fait]]
+* [[marché financier]]
+* [[marché-gare]]
+* [[marché global]]
+* [[marché gris]]
+* [[marché haussier]]
+* [[marché immobilier]]
+* [[marché monétaire]]
+* [[marché noir]]
+* [[marché obligataire]]
+* [[marché pilote]]
+* [[marché primaire]]
+* [[marché public]] ou [[MP]]
+* [[marché secondaire]]
+* [[marché subséquent]]
+* [[marché unique]]
+* [[marchéage]]
+* [[marchéisation]]
+* [[meilleur marché]]
+* [[mercantile]]
+* [[mercantilisme]]
+* [[mercantiliste]]
+* [[metteur sur le marché]]
+* [[mettre le marché à la main]]
+* [[mettre le marché en main]]
+* [[mettre sur le marché]]
+* [[micromarché]]
+* [[mise sur le marché]]
+* [[ne pas durer aussi longtemps que le marché de Villefranche]]
+* [[opérateur de marché]]
+* [[opératrice de marché]]
+* [[par-dessus le marché]]
+* [[part de marché]]
+* [[passer un marché]]
+* [[place du marché]]
+* [[placement hors marché]]
+* [[placement hors marché dans une société cotée]]
+* [[plan de marchéage]]
+* [[pouvoir de marché]]
+* [[prix de marché]]
+* [[salle de marché]]
+* [[salle des marchés]]
+* [[site de marché]]
+* [[suivi de marché]]
+* [[supermarché]]
+* [[système inter-agent de marché]]
+* [[télémarché]]
+* [[temps de mise sur le marché]] ou [[TMM]]
+* [[teneur de marché]]
+* [[valeur de marché créée]]
+* [[veille au marché]]
+* [[vivre à bon marché]]
+{{)}}
+
+==== {{S|apparentés}} ====
+* [[marchand]]
+*: [[marchandise]]
+* [[mercatique]]
+* [[mercato]] {{info lex|sport}} (cognat en italien)
+* [[marketing]] (''market'' étant un cognat en anglais)
+
+==== {{S|phrases}} ====
+* [[bon marché, c’est mauvais marché]]
+* [[on n’a jamais bon marché de mauvaise marchandise]]
+* [[les bons marchés ruinent]]
+
+==== {{S|vocabulaire}} ====
+* {{Thésaurus|fr|marché}}
+* {{voir thésaurus|fr|légume|Union européenne|capitalisme|carotte|héraldique|marché|microéconomie}}
+
+==== {{S|traductions}} ====
+{{trad-début|Lieu public où l’on vend les choses|1}}
+* {{T|agq}} : {{trad|agq|bekewə̄n}}
+* {{T|sq}} : {{trad+|sq|treg}}
+* {{T|gsw}} : {{trad|gsw|märt}}, {{trad|gsw|mäss}}
+* {{T|alq}} : {{trad|alq|adàwàning}}
+* {{T|de}} : {{trad+|de|Markt}} ; {{trad+|de|Basar}} ; {{trad+|de|Marktplatz}} ; {{trad+|de|Warenhaus}} ; {{trad-|de|Verkaufshalle}} ; {{trad+|de|Kaufhaus}}
+* {{T|en}} : {{trad+|en|market}} ; {{trad+|en|marketplace}}
+* {{T|ar}} : {{trad-|ar|سُوقٌ|tr=sûqũ}}
+* {{T|hy}} : {{trad+|hy|շուկա|tr=šuka}}
+* {{T|az}} : {{trad+|az|bazar}}
+* {{T|bm}} : {{trad-|bm|sugu}}
+* {{T|eu}} : {{trad-|eu|azoka}}
+* {{T|bété}} : {{trad|bété|"pɛlʋ}}
+* {{T|be}} : {{trad-|be|рынак|tr=rynak}}, {{trad-|be|базар|tr=bazar}}
+* {{T|bum}} : {{trad|bum|ébun}}
+* {{T|brabançon}} : {{trad|brabançon|met}}, {{trad|brabançon|mèt}}
+* {{T|br}} : {{trad+|br|marcʼhad}}
+* {{T|bg}} : {{trad+|bg|пазар|tr=pazar}}
+* {{T|ca}} : {{trad+|ca|mercat}}
+* {{T|zh}} : {{trad+|zh|市场|tr=shìchǎng|tradi=市場}}
+* {{T|ko}} : {{trad+|ko|시장|tr=sijang|tradi=市場}}
+* {{T|co}} : {{trad-|co|marcatu}}
+* {{T|hr}} : {{trad+|hr|trg}}
+* {{T|da}} : {{trad+|da|marked}}, {{trad+|da|torv}}
+* {{T|es}} : {{trad+|es|mercado}}, {{trad+|es|feria}}
+* {{T|eo}} : {{trad-|eo|bazaro}}, {{trad+|eo|foiro}}
+* {{T|et}} : {{trad-|et|turg}}
+* {{T|fi}} : {{trad+|fi|markkinat}}
+* {{T|fc}} : {{trad|fc|mairtchie}}
+* {{T|ga}} : {{trad-|ga|margadh}}
+* {{T|gl}} : {{trad+|gl|mercado}}
+* {{T|ka}} : {{trad+|ka|ბაზარი|tr=bazari}}
+* {{T|el|trier}} : {{trad+|el|αγορά|tr=agorá}} ; {{trad+|el|παζάρι|tr=pazári}}
+* {{T|el}} : {{trad+|el|αγορά|tr=agorá}}
+* {{T|grc}} : {{trad|grc|ἀγορά|f|tr=agorá}}, {{trad|grc|πωλητήριον|n|tr=pōlētḗrion}}, {{trad|grc|πρατήριον|n|tr=pratḗrion}}
+* {{T|he}} : {{trad+|he|יריד}}
+* {{T|hu}} : {{trad+|hu|piac}}, {{trad+|hu|vásár}}
+* {{T|io}} : {{trad+|io|merkato}}
+* {{T|id}} : {{trad+|id|pasar}}
+* {{T|ia}} : {{trad+|ia|mercato}}
+* {{T|is}} : {{trad+|is|markaður}}
+* {{T|it}} : {{trad+|it|mercato}}
+* {{T|ja}} : {{trad+|ja|市場|tr=ichiba}}
+* {{T|kk}} : {{trad-|kk|базар|tr=bazar}}
+* {{T|ken}} : {{trad|ken|ɛ̌syɛ́}}
+* {{T|avk}} : {{trad|avk|kazaxo}}
+* {{T|la}} : {{trad-|la|mercatus}}
+* {{T|lep}} : {{trad|lep|ᰝ᰷ᰥᰨᰮ}}
+* {{T|lv}} : {{trad+|lv|tirgus}}
+* {{T|lt}} : {{trad+|lt|turgus}}, {{trad+|lt|rinka}}
+* {{T|lb}} : {{trad-|lb|Maart}}
+* {{T|mk}} : {{trad+|mk|пазар|tr=pazar}}
+* {{T|ms}} : {{trad+|ms|pasar}}
+* {{T|mg}} : {{trad+|mg|tsena}}
+* {{T|mt}} : {{trad+|mt|suq}}
+* {{T|mcn}} : {{trad|mcn|lùmítà}}
+* {{T|crg}} : {{trad|crg|magazaen}}
+* {{T|mn}} : {{trad+|mn|зах|tr=zakh}}
+* {{T|nl}} : {{trad+|nl|markt}} ; {{trad+|nl|bazaar}} ; {{trad+|nl|marktplaats}} ; {{trad+|nl|marktplein}} ; {{trad+|nl|afzetgebied}}
+* {{T|normand}} : {{trad|normand|marchi}}
+* {{T|no}} : {{trad+|no|torg}}
+* {{T|oc}} : {{trad+|oc|mercat}}, {{trad-|oc|mercadial}}
+* {{T|ps}} : {{trad+|ps|بازار‎|tr=bāzār}}
+* {{T|fa}} : {{trad+|fa|بازار‎|tr=bâzâr}}
+* {{T|pcd}} : {{trad|pcd|marké}}
+* {{T|pl}} : {{trad+|pl|rynek}}, {{trad+|pl|targ}}
+* {{T|pt}} : {{trad+|pt|mercado}}
+* {{T|kek}} : {{trad|kek|cʼayil}}
+* {{T|ro}} : {{trad+|ro|piață}}, {{trad-|ro|targ}}
+* {{T|ru}} : {{trad+|ru|рынок|tr=rynok}}, {{trad+|ru|базар|tr=bazar}}
+* {{T|se}} : {{trad|se|márkan}}
+* {{T|sr}} : {{trad+|sr|трг}}
+* {{T|swb}} : {{trad|swb|ɓazari|tr=bazari}}
+* {{T|zdj}} : {{trad|zdj|shinɗo}}
+* {{T|scn}} : {{trad+|scn|vuccirìa}}, {{trad-|scn|’ucciarìa}}
+* {{T|sk}} : {{trad-|sk|tržnica}}, {{trad-|sk|trh}}, {{trad-|sk|trhovisko|n}}
+* {{T|sl}} : {{trad+|sl|trg}}
+* {{T|sv}} : {{trad+|sv|marknad}}, {{trad+|sv|torg}}
+* {{T|sw}} : {{trad+|sw|soko}}
+* {{T|cs}} : {{trad+|cs|tržiště}}, {{trad+|cs|trh}}
+* {{T|th}} : {{trad+|th|ตลาด|tr=dtà-làat}}
+* {{T|tyv}} : {{trad|tyv|базаар}}
+* {{T|tr}} : {{trad+|tr|pazar}}
+* {{T|uk}} : {{trad+|uk|ринок|tr=rynok}}, {{trad+|uk|базар|tr=bazar}}
+* {{T|wo}} : {{trad-|wo|marse}}
+* {{T|zza}} : {{trad|zza|market}}, {{trad|zza|bazar}}, {{trad|zza|bedesten}}
+{{trad-fin}}
+
+{{trad-début|Réunion de ceux qui vendent et qui achètent dans ce lieu|2}}
+* {{T|de}} : {{trad+|de|Markt}} ; {{trad+|de|Basar}}
+* {{T|en}} : {{trad+|en|market}}
+* {{T|bm}} : {{trad-|bm|sugu}}
+* {{T|ca}} : {{trad+|ca|mercat}}
+* {{T|da}} : {{trad+|da|marked}} ; {{trad+|da|basar}} ; {{trad+|da|torv}} ; {{trad-|da|stabelplads}}, {{trad-|da|torveplads|c}}
+* {{T|es}} : {{trad+|es|mercado}}
+* {{T|eo}} : {{trad-|eo|vendoplaco}}
+* {{T|fc}} : {{trad|fc|mairtchie}}
+* {{T|gl}} : {{trad+|gl|mercado}}
+* {{T|el}} : {{trad+|el|αγορά|tr=agorá}} ; {{trad+|el|παζάρι|n|tr=pazári}}
+* {{T|grc}} : {{trad|grc|ἀλορά|f|tr=alorá}}
+* {{T|hu}} : {{trad+|hu|árus}}, {{trad+|hu|kofa}}, {{trad+|hu|adó-vevő}}, {{trad-|hu|vevő (acheteur)}}
+* {{T|io}} : {{trad+|io|merkato}}
+* {{T|ia}} : {{trad+|ia|mercato}}
+* {{T|it}} : {{trad+|it|mercato}}
+* {{T|avk}} : {{trad|avk|dolexo}}
+* {{T|ln}} : {{trad-|ln|nzando}}
+* {{T|lb}} : {{trad-|lb|Maart}}
+* {{T|mn}} : {{trad+|mn|зах|tr=zakh}}
+* {{T|no}} : {{trad-|no|markmad}}
+* {{T|oc}} : {{trad+|oc|mercat}}
+* {{T|pt}} : {{trad+|pt|mercado}}
+* {{T|se}} : {{trad|se|márkan}}
+* {{T|sk}} : {{trad-|sk|trh|m}}
+* {{T|sv}} : {{trad+|sv|marknad}}
+* {{T|cs}} : {{trad+|cs|trh}}
+{{trad-fin}}
+
+{{trad-début|Concept économique pour parler de l’échange de produits|3}}
+* {{T|de}} : {{trad+|de|Markt}} ; {{trad+|de|Kauf}} ; {{trad+|de|Einkauf}}, {{trad+|de|Märkte}}
+* {{T|en}} : {{trad+|en|market}}
+* {{T|ar}} : {{trad-|ar|سُوقٌ|tr=sûqũ}}
+* {{T|bm}} : {{trad-|bm|sugu}}
+* {{T|ca}} : {{trad+|ca|mercat}}
+* {{T|zh}} : {{trad+|zh|市场|tr=shìchǎng|tradi=市場}}
+* {{T|ko}} : {{trad+|ko|시장|tr=sijang|tradi=市場}}
+* {{T|da}} : {{trad+|da|marked}} ; {{trad-|da|omsætning}} ; {{trad-|da|afsætning}}
+* {{T|es}} : {{trad+|es|mercado}}
+* {{T|eo}} : {{trad-|eo|merkato}}
+* {{T|fc}} : {{trad|fc|mairtchie}}
+* {{T|gl}} : {{trad+|gl|mercado}}
+* {{T|el|trier}} : {{trad+|el|αγορά|tr=agorá}}
+* {{T|hu}} : {{trad-|hu|~piac}}, {{trad-|hu|~vásár}}
+* {{T|io}} : {{trad+|io|merkato}}
+* {{T|ia}} : {{trad+|ia|mercato}}
+* {{T|it}} : {{trad+|it|mercato}}
+* {{T|ja}} : {{trad+|ja|市場|tr=shijō}}
+* {{T|kk}} : {{trad-|kk|нарық|tr=narıq}}
+* {{T|avk}} : {{trad|avk|dolebela}}
+* {{T|lb}} : {{trad-|lb|Maart}}
+* {{T|nl}} : {{trad+|nl|markt|mf}} ; {{trad+|nl|aanschaf}} ; {{trad+|nl|afname}}
+* {{T|no}} : {{trad-|no|markmad}}
+* {{T|oc}} : {{trad+|oc|mercat}}
+* {{T|pl}} : {{trad+|pl|rynek}}
+* {{T|pt}} : {{trad+|pt|mercado}} ; {{trad+|pt|compra}}
+* {{T|sk}} : {{trad-|sk|trh|m}}
+* {{T|sv}} : {{trad+|sv|marknad}}
+* {{T|cs}} : {{trad+|cs|trh}}
+{{trad-fin}}
+
+{{trad-début|Convention écrite ou verbale d'une vente|4}}
+* {{T|hr}} : {{trad-|hr|pravni posao}}, {{trad-|hr|negotium}}
+* {{T|grc}} : {{trad|grc|συμβολαῖον|n|tr=sumbolaîon}}, {{trad|grc|συνθήκη|f|tr=sunthḗkē}}
+* {{T|hu}} : {{trad+|hu|adásvétel}}
+{{trad-fin}}
+
+===== {{S|traductions à trier}} =====
+{{trad-début}}
+* {{T|abx|trier}} : {{trad|abx|merkado}}
+* {{T|af|trier}} : {{trad+|af|mark}} ; {{trad-|af|aankoop}} ; {{trad-|af|inkoop}} ; {{trad-|af|afsetgebied}} ; {{trad+|af|basaar}} ; {{trad-|af|bazaar}}
+* {{T|sq|trier}} : {{trad+|sq|pazar}}
+* {{T|en|trier}} : {{trad+|en|deal}}
+* {{T|ang|trier}} : {{trad-|ang|ceapstow}}
+* {{T|ast|trier}} : {{trad+|ast|mercáu}}
+* {{T|ay|trier}} : {{trad-|ay|qhatu}}
+* {{T|eu|trier}} : {{trad-|eu|merkatu}}
+* {{T|br|trier}} : {{trad+|br|marcʼhad}} ; {{trad+|br|nevid}}
+* {{T|bg|trier}} : {{trad+|bg|пазар|tr=pazar}} (pazar)
+* {{T|ceb|trier}} : {{trad|ceb|merkado}}
+* {{T|zh|trier}} : {{trad+|zh|市场|tr=shìchǎng|tradi=市場}}
+* {{T|eo|trier}} : {{trad-|eo|aĉeto}}
+* {{T|fo|trier}} : {{trad-|fo|marknaður}}
+* {{T|fi|trier}} : {{trad+|fi|markkinat}}
+* {{T|fy|trier}} : {{trad-|fy|merk}} ; {{trad+|fy|keap}}
+* {{T|he|trier}} : {{trad+|he|יריד}} ; {{trad-|he|לשוק}}
+* {{T|hi|trier}} : {{trad+|hi|बाज़ार}}
+* {{T|hu|trier}} : {{trad+|hu|piac}} ; {{trad+|hu|vásárlás}} ; {{trad+|hu|bazár}}, {{trad+|hu|vásár}}, {{trad+|hu|vétel}}, {{trad-|hu|eladás (vente)}}, {{trad+|hu|cserebere}}
+* {{T|id|trier}} : {{trad+|id|pasar}}
+* {{T|is|trier}} : {{trad+|is|kaup}}
+* {{T|it|trier}} : {{trad+|it|acquisto}} ; {{trad+|it|compra}} ; {{trad+|it|mercato}} ; {{trad+|it|sbocco}} ; {{trad+|it|bazar}} ; {{trad+|it|mercato}}
+* {{T|ja|trier}} : {{trad+|ja|市場}}; {{trad+|ja|販路}}
+* {{T|lad|trier}} : {{trad|lad|merkado}}
+* {{T|ln|trier}} : {{trad-|ln|zándo}} ; {{trad-|ln|wɛnzɛ}}
+* {{T|ms|trier}} : {{trad+|ms|pasar}}
+* {{T|nl|trier}} : {{trad+|nl|aankoop}} ; {{trad+|nl|inkoop}} ; {{trad+|nl|overname}}
+* {{T|pap|trier}} : {{trad|pap|marshe}} ; {{trad|pap|merkado}} ; {{trad|pap|bazar}} ; {{trad|pap|plasa}} ; {{trad|pap|kompra}}
+* {{T|fa|trier}} : {{trad+|fa|بازار}}
+* {{T|pl|trier}} : {{trad+|pl|kupno}} ; {{trad+|pl|zakup}}
+* {{T|pt|trier}} : {{trad+|pt|bazar}} ; {{trad+|pt|feira}}
+* {{T|rm|trier}} : {{trad-|rm|martgà}}
+* {{T|rom|trier}} : {{trad|rom|kurkô}}
+* {{T|sr|trier}} : {{trad+|sr|тржиште}} (tržište)
+* {{T|ses|trier}} : {{trad|ses|hebu}}
+* {{T|srn|trier}} : {{trad|srn|wowoyo}}
+* {{T|sv|trier}} : {{trad+|sv|anskaffning}} ; {{trad+|sv|inköp}} ; {{trad+|sv|köp}} ; {{trad-|sv|krambod}}
+* {{T|sw|trier}} : {{trad+|sw|soko}}
+* {{T|tl|trier}} : {{trad-|tl|paléngke}}
+* {{T|tet|trier}} : {{trad|tet|merkado}}
+* {{T|tr|trier}} : {{trad+|tr|çarşı}}
+* {{T|vi|trier}} : {{trad+|vi|chợ}}
+{{trad-fin}}
+
+=== {{S|verbe|fr|flexion}} ===
+{{fr-verbe-flexion|marcher|pp=oui}}
+'''marché''' {{pron|maʁ.ʃe|fr}}
+# ''Participe passé masculin singulier de'' [[marcher]].
+#* {{exemple | lang=fr
+ | Le feuillage de quelques arbustes froissés retentit dans le silence, comme le murmure d’une onde agitée ; mais quoiqu’ils prêtassent l’oreille pour saisir quelques nouveaux sons, la terre resta silencieuse et garda le secret des pas de l’inconnue, si toutefois elle avait '''marché'''.
+ | source=Honoré de Balzac, ''Adieu'', 1830}}
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=fr|France <!-- précisez svp la ville ou la région -->|maʁ.ʃe|audio=Fr-marché.ogg}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-Poslovitch-marché.wav}}
+* {{écouter|lang=fr|France (Brétigny-sur-Orge)||audio=LL-Q150 (fra)-Pamputt-marché.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-LoquaxFR-marché.wav}}
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-WikiLucas00-marché.wav}}
+* {{écouter|lang=fr|France (Cesseras)||audio=LL-Q150 (fra)-Guilhelma-marché.wav}}
+* {{écouter|Céret (France)|maʁ.ʃe|lang=fr|audio=LL-Q150 (fra)-Fabricio Cardenas (Culex)-marché.wav}}
+* {{écouter|Somain (France)||lang=fr|audio=LL-Q150 (fra)-Jérémy-Günther-Heinz Jähnick-marché.wav}}
+* {{écouter|Belgique||lang=fr|audio=LL-Q150 (fra)-mmtn (Mathsou)-marché.wav}}
+* {{écouter|Tournai (Belgique)||lang=fr|audio=LL-Q150 (fra)-Mathé23323 (Mathsou)-marché.wav}}
+* {{écouter|Belgique||lang=fr|audio=LL-Q150 (fra)-Mona (Mathsou)-marché.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-marché.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{WP}}
+* {{Wikiquote}}
+
+=== {{S|références}} ===
+* {{R:TLFi}}
+* {{R:DAF8}}
+* {{R:DAF9}}
+
+[[Catégorie:Lexique en français du commerce]]
+
+== {{langue|es}} ==
+=== {{S|verbe|es|flexion}} ===
+{{es-verbe-flexion|marchar|ind.ps.1s=oui}}
+'''marché''' {{pron|maɾˈt͡ʃe|es}}
+# ''Première personne du singulier du passé simple de l’indicatif de ''[[marchar#es|marchar]]''.''

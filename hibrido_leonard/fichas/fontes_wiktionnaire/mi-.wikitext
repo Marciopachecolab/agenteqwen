@@ -1,0 +1,143 @@
+{{voir/mi}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: Du latin ''[[medius]]''. Il est [[apparenté]] aux [[mots]] français « [[moitié]], [[demi]] », etc.
+
+=== {{S|préfixe|fr}} ===
+'''mi-''' {{pron|mi|fr}}
+# Préfixe nominal qui se joint à plusieurs autres mots et qui sert à marquer soit le partage d’une chose en deux portions égales, soit l’endroit où la chose peut être partagée de la sorte. — {{note}} Lorsque ''mi-'' est joint au mot ''[[carême]]'' ou aux noms de mois, ces mots reçoivent l’article féminin.
+#* {{exemple | lang=fr
+ | […], et quand elle rentrait dans la chambre surchauffée du poêle où se mariaient des odeurs complexes de tourteaux broyés et de racines cuites pour le lécher des vaches, Finaud la regardait d'un œil '''mi-'''interrogateur, '''mi-'''narquois, […].
+ | source={{w|Louis Pergaud}}, ''Le retour'', dans ''{{w|Les Rustiques, nouvelles villageoises}}'', 1921}}
+#* {{exemple | lang=fr
+ | Celle-ci était une litorne. Que venait-elle faire si prématurément dans les héez ? D'ordinaire, on ne les attend que vers la '''mi-'''octobre.
+ | source={{Citation/Jean Rogissart/Passantes d’Octobre/1958}}}}
+#* {{exemple | lang=fr | Cela arriva vers la '''mi-'''carême.}}
+# Sert à marquer l’[[endroit]] ou l’[[instant]] où une chose peut être partagée en deux portions égales, lorsqu’il se joint à des noms.
+#* {{exemple | lang=fr | '''Mi-'''chemin.}}
+#* {{exemple | lang=fr | '''Mi-'''jambe.}}
+# Forme un certain nombre de locutions avec la préposition ''à''.
+#* ''À '''mi-'''corps, à '''mi-'''jambes,'' etc.
+#* ''Jusqu’à '''mi-'''chemin, jusqu’à '''mi-'''hauteur,'', ''[[largeur à mi-hauteur|largeur à '''mi'''-hauteur]]'' etc.
+# Forme une locution adverbiale indiquant le [[résultat]] d’un partage par moitié des fruits, des productions d’une propriété agricole.
+#* {{exemple | lang=fr | À '''mi-'''fruit.}}
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[à mi-côte]]
+* [[à mi-hauteur]]
+* [[à mi-pente]]
+* [[mi-août]]
+* [[mi-aout]]
+* [[mi-avril]]
+* [[mi-bas]]
+* [[mi-bis]]
+* [[mi-carême]]
+* [[mi-chair]]
+* [[mi-chemin]]
+* [[mi-cinquantaine]]
+* [[mi-clos]]
+* [[mi-corps]]
+* [[mi-cousine]]
+* [[mi-cuisse]]
+* [[mi-cuit]]
+* [[mi-décembre]]
+* [[mi-dizaine]]
+* [[mi-fermé]]
+* [[mi-février]]
+* [[mi-figue mi-raisin]]
+* [[mi-fin]]
+* [[mi-jambe]]
+* [[mi-janvier]]
+* [[mi-journée]]
+* [[mi-juillet]]
+* [[mi-juin]]
+* [[mi-long]]
+* [[mi-lourd]]
+* [[mi-mai]]
+* [[mi-mars]]
+* [[mi-mouche]]
+* [[mi-moyen]]
+* [[mi-novembre]]
+* [[mi-octobre]]
+* [[mi-ombre]]
+* [[mi-ouvert]]
+* [[mi-parcours]]
+* [[mi-parti]]
+* [[mi-quarantaine]]
+* [[mi-septembre]]
+* [[mi-soixantaine]]
+* [[mi-scientifique]]
+* [[mi-temps]]
+* [[mi-terme]]
+* [[mi-trentaine]]
+* [[mi-vingtaine]]
+* [[mi-voix]]
+* [[midi]]
+* [[milieu]]
+* [[minuit]]
+{{)}}
+
+==== {{S|traductions}} ====
+{{trad-début|marque l’endroit ou l’instant où une chose peut être partagée en deux portions}}
+* {{T|en}} : {{trad+|en|mid}}
+* {{T|br}} : {{trad+|br|hanter-}}, {{trad-|br|kreiz-}}, {{trad-|br|-kreiz}}, {{trad-|br|rez-}}, {{trad-|br|-rez}}
+* {{T|gallo}} : {{trad|gallo|më-}}, {{trad|gallo|mi-}}
+{{trad-fin}}
+
+===== {{S|traductions à trier}} =====
+* {{T|de}} : {{trad+|de|Mitte|f}}
+
+=== {{S|prononciation}} ===
+==== {{S|homophones|fr}} ====
+* [[mie]], [[mies]]
+* [[mis]], [[mit]], [[mît]] {{cf|lang=fr|mettre}}
+* [[mye]], [[myes]]
+
+=== {{S|anagrammes}} ===
+* [[im-]]
+
+=== {{S|références}} ===
+* {{Import:DAF8}}
+
+== {{langue|gallo}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|gallo}}
+
+=== {{S|préfixe|gallo}} ===
+'''mi-''' {{pron||gallo}} {{gallo-graphie|ABCD}}
+# {{variante de|më-|gallo}}.
+
+=== {{S|références}} ===
+* {{Ouvrage|prénom1=Régis|nom1=Auffray|titre=Le petit Matao|éditeur=Rue des Scribes|isbn=978-2-906064-64-5|passage=55|année=2007}}
+
+== {{langue|tsolyáni}} ==
+=== {{S|préfixe|tsolyáni}} ===
+'''mi-''' {{pron|mi|tsolyáni}}
+# {{littéraire|tsolyáni}} Préfixe d’attitude verbale signifiant « agir de façon divine, comme le font les dieux ».
+#* ''mikólum'' (''mi-'' + ''[[kólum]]'') : régner divinement {{cf|lang=tsolyáni|mítlan}}, « dieu »
+
+==== {{S|vocabulaire}} ====
+* [[kho-]] : agir noblement
+* [[kol-]] : agir royalement, impérialement
+
+== {{langue|vo}} ==
+
+=== {{S|étymologie}} ===
+: {{ébauche-étym|vo}}
+
+=== {{S|préfixe|vo}} ===
+'''mi-''' {{pron||vo}}
+# [[préfixe|Préfixe]] qui forme le contraire de l'idée exprimée par le radical. — {{note}}'' Il correspond aux préfixes français'' [[mé-]]'' et'' [[dé-]].
+#* {{exemple|lang=vo}}
+
+==== {{S|composés}} ====
+* [[mikonfid]]'', la méfiance, de ''[[konfid]]'', la confiance''.
+* [[migebön]]'', abuser, de ''[[gebön]]'', user''.
+* [[miplidön]]'', déplaire, de ''[[plidön]]'', plaire''.
+
+=== {{S|références}} ===
+* {{w|Auguste Kerckhoffs}}, ''Cours complet de Volapük, contenant thèmes et versions, avec corrigés et un vocabulaire de 2500 mots'', Paris : librairie H. Le Soudier, {{6e|éd.}}, 1886, page 75
+
+{{clé de tri|mi}}

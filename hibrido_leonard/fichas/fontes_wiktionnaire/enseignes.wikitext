@@ -1,0 +1,27 @@
+{{voir|enseignés}}
+
+== {{langue|fr}} ==
+=== {{S|nom|fr|flexion|num=1}} ===
+{{fr-rég|ɑ̃.sɛɲ|s=enseigne}}
+'''enseignes''' {{pron|ɑ̃.sɛɲ|fr}} {{f}}
+# ''Pluriel de'' [[enseigne]].
+#* {{exemple | lang=fr
+ | Cet événement est d’autant plus rare que cette maman tortue est venue pondre, la nuit, sur une plage « assez hostile », ultrafréquentée la journée, cernée par les réverbères et les '''enseignes''' lumineuses.
+ | source=journal ''20 minutes'', édition Paris-IDF, 31 août 2022, page 7}}
+
+=== {{S|nom|fr|flexion|num=2}} ===
+{{fr-rég|ɑ̃.sɛɲ|s=enseigne|mf=oui}}
+'''enseignes''' {{pron|ɑ̃.sɛɲ|fr}} {{mf}}
+# ''Pluriel de'' [[enseigne]].
+
+=== {{S|verbe|fr|flexion}} ===
+{{fr-verbe-flexion|enseigner|ind.p.2s=oui|sub.p.2s=oui|'=oui}}
+'''enseignes''' {{pron|ɑ̃.sɛɲ|fr}}
+# ''Deuxième personne du singulier du présent de l’indicatif de'' [[enseigner]].
+# ''Deuxième personne du singulier du présent du subjonctif de'' [[enseigner]].
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=fr|Suisse (Lausanne)||audio=LL-Q150 (fra)-Eihel-enseignes.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}

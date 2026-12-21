@@ -1,0 +1,21 @@
+== {{langue|fr}} ==
+=== {{S|nom|fr|flexion}} ===
+{{fr-rég-x|ʒə.nu|s=genou}}
+'''genoux''' {{pron|ʒə.nu|fr}} {{m}}
+# ''Pluriel de'' [[genou]].
+#* {{exemple | lang=fr
+ | Il balbutia quelques mots, puis tira son couteau de sa poche, un eustache à manche de corne, coupa son pain par le milieu et en mit la moitié sur les '''genoux''' de la jeune mère, qui regarda étonnée ; mais il avait déjà tourné le coin de la rue.
+ | source=Anatole France, ''Les dieux ont soif'', Calmann-Lévy, 1912, chapitre 6}}
+#* {{exemple | lang=fr
+ | Devant la porte, étaient réunies à '''genoux''' vingt-quatre jeunes filles, appartenant aux familles les plus distinguées de Verrières.
+ | source={{w|Stendhal}}, ''{{w|Le Rouge et le Noir}}'', 1830}}
+
+==== {{S|notes}} ====
+{{note-fr-nom-oux}}
+
+=== {{S|prononciation}} ===
+* {{pron|ʒə.nu|fr}}
+* {{écouter|lang=fr|France (Île-de-France)|ʒə.nu|audio=Fr-Paris--genou.ogg}}
+* {{écouter|Alsace (France)||lang=fr|audio=LL-Q150 (fra)-Le Commissaire-genoux.wav}}
+
+[[Catégorie:Pluriels irréguliers en français]]

@@ -1,0 +1,49 @@
+{{voir|doucé}}
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{date||lang=fr}} {{composé de|doux|-ce|lang=fr|m=1}}.
+
+=== {{S|nom|fr}} ===
+{{fr-rég|dus}}
+'''douce''' {{pron|dus|fr}} {{f}}
+# {{affectueux|fr}} Terme [[affectueux]] souvent utilisé pour une personne de genre [[féminin]].
+#* {{exemple | lang=fr | Ma '''douce''', tu es le bonheur de ma vie.}}
+
+==== {{S|dérivés}} ====
+* [[doucelette]]
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|fromage|voix}}
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|en}} : {{trad+|en|darling}}
+{{trad-fin}}
+
+=== {{S|adjectif|fr|flexion}} ===
+{{fr-accord-oux|d|d}}
+'''douce''' {{pron|dus|fr}}
+# ''Féminin singulier de'' [[doux]].
+#* {{exemple | lang=fr
+ | La voix du courlieu, '''douce''' et triste, semble une note sortie d’une flûte; la grande bécassine ventriloquise son chant en volant d’une façon désordonnée au-dessus de son nid.
+ | source=''Magasin d’éducation et de récréation'', 1873}}
+#* {{exemple|J’ai quitté ma maison '''douce''', sur le coteau ; elle dort maintenant délaissée.|lang=fr|source={{w|Marguerite Burnat-Provins}}, ''{{WS|Le Livre pour toi}}'', [https://fr.wikisource.org/wiki/Le_Livre_pour_toi/J%E2%80%99ai_quitt%C3%A9_ma_maison_douce,_sur_le_coteau LXVIII. « J’ai quitté ma maison douce, sur le coteau »], E. Sansot et Cie, 1907, page 139}}
+#* {{exemple | lang=fr
+ | La fatalité est une sorte d’habit que l’on endosse avec une '''douce''' soumission.
+ | source=François Simon, ''Dans ma bouche'', 2012}}
+
+=== {{S|prononciation}} ===
+* {{pron-rimes|dus|fr}}
+* {{écouter|France (Île-de-France)|dus|lang=fr|audio=Fr-Paris--douce.ogg}}
+* {{écouter|France (Brétigny-sur-Orge)||lang=fr|audio=LL-Q150 (fra)-Pamputt-douce.wav}}
+* {{écouter|Mulhouse (France)||lang=fr|audio=LL-Q150 (fra)-Mathieu Kappler-douce.wav}}
+* {{écouter|Saint-Laurent-de-Cerdans (France)||lang=fr|audio=LL-Q150 (fra)-Helenou66-douce.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-douce.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|références}} ===
+* {{R:TLFi}}
+
+[[Catégorie:Mots affectueux en français]]

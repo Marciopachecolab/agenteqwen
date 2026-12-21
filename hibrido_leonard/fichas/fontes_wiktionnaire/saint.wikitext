@@ -1,0 +1,464 @@
+{{voir/saint}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{siècle|lang=fr|X}}{{R|TLFi}} Du {{étyl|la|fr|mot=sanctus}}{{R|Littré}}.
+
+=== {{S|adjectif|fr}} ===
+{{fr-accord-cons|sɛ̃|t}}
+'''saint''' {{pron|sɛ̃|fr}}
+# [[pur|Pur]], [[souverainement]] [[parfait]] et [[bienheureux]].
+#* {{exemple | lang=fr | La '''sainte''' Trinité.}}
+#* {{exemple | lang=fr | La '''sainte''' Vierge.}}
+#* {{exemple | lang=fr | La '''sainte''' famille.}}
+# [[inspirer|Inspiré]] par l’[[amour]] de [[Dieu]], par la [[piété]].
+#* {{exemple | lang=fr
+ | C’est une montagne très vénérée […]. Elle est habitée, paraît-il, par de '''saints''' anachorètes, qui y vivent dans des cavernes, à peine vêtus, priant, se mortifiant et laissant aux pieux pèlerins le soin de pourvoir à leurs besoins matériels.
+ | source={{w|Frédéric Weisgerber}}, ''Trois mois de campagne au Maroc : étude géographique de la région parcourue'', Paris : Ernest Leroux, 1904, page 155}}
+# [[appartenir|Appartenant]] à la [[religion]], se [[rapporter|rapportant]] à [[Dieu]], [[dédié]], [[consacré]] à Dieu, ou servant à quelque usage [[sacré]].
+#* {{exemple | lang=fr
+ | Ai-je cru vraiment, à cette époque ? Il me semble que j’ai marché dans la chose de la '''sainte''' religion, comme dans les images d’Épinal, ou dans mes bouquins de contes de fées à tranches dorées.
+ | source={{Citation/Victor Méric/Les Compagnons de l’Escopette/1930|247}}}}
+# {{par extension|fr}} [[digne|Digne]] d’un [[grand]] [[respect]], d’une [[vénération]] [[particulière]].
+#* {{exemple | lang=fr
+ | La Convention , au milieu de sa lutte terrible contre le monde, contre la France qu’elle sauvait malgré elle, parmi les dangers personnels qu’elle courait, assassinée en détail, décimée et mutilée, elle ne lâcha pas prise, elle poursuivit obstinément ce sujet '''saint''' et sacré de l’éducation populaire; […].
+ | source={{w|Jules Michelet}}, ''Le Peuple''}}
+#* {{exemple | lang=fr
+ | Et cependant, ô '''sainte''' République,<br>Quoique aujourd’hui de ton pain noir nourri,<br>Chacun de nous pour ta gloire eût péri<br>Et mourrait encor sans réplique.
+ | source={{w|Pierre Dupont}}, ''[[s:Le Chant des transportés|Le Chant des transportés]]'', 1848}}
+#* {{exemple | lang=fr
+ | La bouche grasse, les pommettes rouges, les yeux injectés de bourgogne, Guillaume-Adolphe Porcellet célébra la grève, la '''sainte''' grève !... Avec une rare éloquence, il parla des exploiteurs de peuples, des affameurs de pauvres.
+ | source={{w|Octave Mirbeau}}, ''Le gamin qui cueillait les ceps'', dans ''La vache tachetée'', 1918}}
+# Qui [[inspirer|est inspiré]] par de hauts [[sentiment]]s [[moraux]].
+#* {{exemple | lang=fr
+ | Qu’avez-vous donc ? demanda Coconnas à La Mole, qui, arrêté à la vue du vieux château, regardait avec un '''saint''' respect ces ponts-levis, ces fenêtres étroites et ces clochetons aigus qui se présentaient tout à coup à ses yeux.
+ | source={{Citation/Alexandre Dumas/La Reine Margot/1886|I|V}}}}
+# [[extrême|Extrême]].
+#* {{exemple|lang=fr|
+Je me souviens d’avoir eu de '''saintes''' colères en trouvant bouleversés par des enfants certains recoins que j’espérais conserver vierges de dégâts. Je m’indignais contre l’esprit de dévastation de l’enfance.
+| source={{w|George Sand}}, ''Journal d'un voyageur pendant la guerre'', 1871, page 127}}
+#* {{exemple|lang=fr|
+L'humour lui inspirait une '''sainte''' horreur.
+|source={{w|Edmonde Charles-Roux}}, ''{{w|Oublier Palerme (roman)|Oublier Palerme}}'', Grasset, 1966}}
+# {{lexique|Bible|fr}} [[qualificatif|Qualificatif]] [[divin]].
+#* {{exemple | lang=fr
+ | Dans la Bible, Dieu est le Saint par excellence, c'est pourquoi il est dit trois fois '''saint'''.
+ | source=cf. Is 6 - source à préciser}}
+
+==== {{S|notes}} ====
+: {{info lex|grammaire}} L’adjectif placé devant un nom propre s’écrit avec une [[minuscule]] quand il s’agit d’un [[qualificatif]]{{réf|1}} :
+:* ''le roi '''saint''' Louis.''
+: Au contraire, il prend une [[majuscule]] et se joint par un trait d’union au nom qu’il modifie quand il s’agit d’une [[date]], d’un [[toponyme]] et dans tous les autres cas :
+:* ''la '''Saint'''-Jean est le jour où l’on célèbre la fête de '''saint''' Jean.''
+:* ''L’église '''Saint'''-Germain ou, par élision, '''Saint'''-Germain est l’église consacrée à '''saint''' Germain.''
+:* ''La ville de '''Saint'''-Germain-en-Laye'' ou absolument '''''Saint'''-Germain-en-Laye.''
+
+==== {{S|abréviations}} ====
+* [[S.]]
+* [[Ss]] {{p}}
+* [[St]] {{m}}
+* [[Ste]] {{f}}
+
+==== {{S|synonymes}} ====
+* [[sacré]]
+* [[vénéré]]
+
+==== {{S|dérivés}} ====
+; les innombrables noms de localités commençant par ''Saint-'' ou ''Sainte-'' ne sont pas repris ici
+{{(}}
+* [[année sainte]] 
+* [[au nom de tous les saints]] !
+* [[bonne sainte Anne]] !
+* [[découvrir saint Pierre pour couvrir saint Paul]] ''(remédier à un inconvénient, à un mal par un autre)''
+* [[Esprit-Saint]]
+* [[guerre sainte]]
+* [[histoire sainte]]
+* [[lieux saints]] ''(lieux où se sont opérés les principaux mystères de la rédemption)''
+* [[lundi saint]]
+* [[mardi saint]]
+* [[mercredi saint]]
+* [[jeudi saint]]
+* [[Œuvre de la Sainte-Enfance]]
+* [[par tous les saints]] !
+* [[sacrosaint]], [[sacro-saint]]
+* être ou ne pas être un [[saint de sa dévotion]]
+* [[sainteté]]
+* [[saint-crépin]]
+* [[saint-cyrien]]
+* [[Saint-Empire romain germanique]] ; [[Saint-Empire]]
+* [[Saint-Esprit]]
+* [[Saint Lundi]]
+* [[Saint-Office]] ; [[saint-office]]
+* [[saint patron]]
+* [[saint Paul]]
+* [[Saint-Père]] ; [[saint-père]]
+* [[saint Pierre]]
+* [[saint-pierre]]
+* [[Saint-Sépulcre]] ; [[saint-sépulcre]]
+* [[Saint-Siège]]
+* [[saint-simonien]]
+* [[sainte colère]]
+* [[Sainte Face]]
+* [[sainte famille]]
+* [[Sainte Mère des Anges]] !
+* [[sainte nitouche]]
+* [[saints de glace]]
+* [[saintement]]
+* [[samedi saint]]
+* [[semaine sainte]]
+* [[terre sainte]]
+* [[Terre sainte]]
+* [[toussaint]]
+* [[toute la sainte journée]]
+* [[vendredi saint]]
+* [[ville sainte]]
+* [[ville trois fois sainte]]
+{{)}}
+
+==== {{S|phrases}} ====
+* [[c’est saint Roch et son chien]] ''(se dit de deux personnes qu’on voit toujours ensemble)''
+
+==== {{S|apparentés}} ====
+* [[sanctifier]], [[sanction]], [[sanctionner]], [[sanctuaire]]
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|calendrier|religion chrétienne}}
+* [[aura]]
+* [[auréole]]
+* [[canoniser]]
+* [[canonisation]]
+* [[dulie]]
+* [[hagio-]]
+* [[relique]]
+
+==== {{S|traductions}} ====
+{{trad-début|Pur et souverainement parfait.|1}}
+* {{T|de}} : {{trad+|de|heilig}}
+* {{T|en}} : {{trad+|en|holy}}
+* {{T|eu}} : {{trad-|eu|deun}}
+* {{T|ca}} : {{trad+|ca|sant}}
+* {{T|zh}} : {{trad+|zh|圣|tr=shèng|tradi=聖}}
+* {{T|hr}} : {{trad-|hr|svet}}
+* {{T|ia}} : {{trad-|ia|sancte}}
+* {{T|avk}} : {{trad|avk|tumtaf}}
+* {{T|oc}} : {{trad+|oc|sant}}, {{trad+|oc|sent}}
+* {{T|zdj}} : {{trad|zdj|-tukufu}}
+* {{T|solrésol}} : {{trad|solrésol|dos'olsi}}
+{{trad-fin}}
+
+{{trad-début|Inspiré par l’amour de Dieu, par la piété.|2}}
+* {{T|en}} : {{trad+|en|holy}}, {{trad+|en|sainted}} {{populaire|nocat=1}}
+* {{T|ca}} : {{trad+|ca|sant}}
+* {{T|hr}} : {{trad-|hr|svet}}
+* {{T|avk}} : {{trad|avk|tumtaf}}
+* {{T|solrésol}} : {{trad|solrésol|dos'olsi}}
+{{trad-fin}}
+
+{{trad-début|Appartenant à la religion, se rapportant à Dieu, dédié, consacré à Dieu, ou servant à quelque usage sacré.|3}}
+* {{T|de}} : {{trad+|de|heilig}}
+* {{T|en}} : {{trad+|en|holy}}
+* {{T|ca}} : {{trad+|ca|sant}}
+* {{T|zh}} : {{trad+|zh|圣|tr=shèng|tradi=聖}}
+* {{T|hr}} : {{trad-|hr|svet}}
+* {{T|ia}} : {{trad-|ia|sacre}}
+* {{T|it}} : {{trad+|it|sacro}}
+* {{T|avk}} : {{trad|avk|tumtaf}}
+* {{T|se}} : {{trad|se|bassi}}
+* {{T|zdj}} : {{trad|zdj|-tukufu}}
+* {{T|solrésol}} : {{trad|solrésol|dos'olsi}}
+{{trad-fin}}
+
+{{trad-début|{{par extension|nocat=1}} Digne d’un grand respect, d’une vénération particulière.|4}}
+* {{T|en}} : {{trad+|en|holy}}, {{trad+|en|hallowed}} ; {{trad+|en|saintly|dif=saintly (person)}}
+* {{T|ca}} : {{trad+|ca|sant}}
+* {{T|hr}} : {{trad-|hr|svet}}
+{{trad-fin}}
+
+{{trad-début|Qui est inspiré par de hauts sentiments moraux.|5}}
+* {{T|ca}} : {{trad+|ca|sant}}
+{{trad-fin}}
+
+{{trad-début|{{lexique|Bible|fr}} Qualificatif divin.|6}}
+* {{T|ca}} : {{trad+|ca|sant}}
+{{trad-fin}}
+
+===== {{S|traductions à trier}} =====
+{{trad-début}}
+* {{T|sq|trier}} : {{trad+|sq|shenjtë}}
+* {{T|de|trier}} : {{trad+|de|heilig}}
+* {{T|am|trier}} : {{trad-|am|ቅዱስ}}
+* {{T|ang|trier}} : {{trad-|ang|halig}}
+* {{T|ar|trier}} : {{trad-|ar|مُقَدَّسٌ|tr=muqad²asũ}}
+* {{T|hy|trier}} : {{trad+|hy|սուրբ|tr=sourb}}
+* {{T|az}} : {{trad-|az|müqəddəs}}
+* {{T|be|trier}} : {{trad-|be|святы|tr=sviatý}}
+* {{T|br|trier}} : {{trad+|br|santel}}
+* {{T|bg|trier}} : {{trad+|bg|свят|tr=sviat}}
+* {{T|ca|trier}} : {{trad+|ca|sagrat}}, {{trad+|ca|sant}}
+* {{T|zh|trier}} : {{trad+|zh|神圣|tr=shénshèng|tradi=神聖}}, {{trad+|zh|圣|tr=shèng|tradi=聖}}
+* {{T|ko|trier}} : {{trad-|ko|거룩한|tr=georukhan}}, {{trad-|ko|신성한|tr=sinseonghan}}
+* {{T|hr|trier}} : {{trad-|hr|svet}}
+* {{T|da|trier}} : {{trad-|da|hellig}}
+* {{T|es|trier}} : {{trad+|es|santo}}, {{trad+|es|sagrado}}
+* {{T|eo|trier}} : {{trad-|eo|sankta}}
+* {{T|et|trier}} : {{trad-|et|puhä}}
+* {{T|fo|trier}} : {{trad-|fo|heilagur}}, {{trad-|fo|halgur}}
+* {{T|fi|trier}} : {{trad+|fi|pyhä}}
+* {{T|vls}} : {{trad|vls|geilig}}
+* {{T|francique mosellan}} : {{trad|francique mosellan|Heelich}}
+* {{T|fy|trier}} : {{trad-|fy|hillich}}
+* {{T|fud|trier}} : {{trad|fud|sagato}}
+* {{T|gl|trier}} : {{trad+|gl|santo}}
+* {{T|ka|trier}} : {{trad-|ka|წმინდა|tr=c'minda}}
+* {{T|el|trier}} : {{trad+|el|άγιος|R=áyios}}
+* {{T|he|trier}} : {{trad+|he|קדוש|tr=qa'dosh}}
+* {{T|hu|trier}} : {{trad+|hu|szent}}
+* {{T|io|trier}} : {{trad+|io|santa}}
+* {{T|id|trier}} : {{trad+|id|kudus}}, {{trad+|id|keramat}}
+* {{T|is|trier}} : {{trad+|is|heilagur}}
+* {{T|it|trier}} : {{trad+|it|santo}}
+* {{T|ja|trier}} : {{trad+|ja|神聖|tr=shinsei}}
+* {{T|la|trier}} : {{trad+|la|sacer}}, {{trad-|la|sacratus}}, {{trad+|la|sanctus}}
+* {{T|lv|trier}} : {{trad+|lv|svēts}}
+* {{T|ln|trier}} : {{trad-|ln|santu}}
+* {{T|lt|trier}} : {{trad-|lt|šventas}}
+* {{T|mk|trier}} : {{trad-|mk|свет|tr=svet}}
+* {{T|ms|trier}} : {{trad+|ms|suci}}
+* {{T|nl|trier}} : {{trad+|nl|gewijd}}, {{trad+|nl|heilig}}, {{trad+|nl|geheiligd}}, {{trad+|nl|sacraal}}
+* {{T|normand}} : {{trad|normand|sant|m}}, {{trad|normand|sante|f}}
+* {{T|no|trier}} : {{trad+|no|hellig}}
+* {{T|pap|trier}} : {{trad|pap|dibino}}, {{trad|pap|sagrado}}, {{trad|pap|santo}}, {{trad|pap|santu}}
+* {{T|fa|trier}} : {{trad+|fa|مقدس}}
+* {{T|pl|trier}} : {{trad+|pl|święty}}, {{trad+|pl|św.}}
+* {{T|pt|trier}} : {{trad+|pt|sacro}}, {{trad+|pt|sagrado}}, {{trad+|pt|santo}}
+* {{T|qya|trier}} : {{trad|qya|airëa}}
+* {{T|ro|trier}} : {{trad+|ro|sfânt}}
+* {{T|ru|trier}} : {{trad+|ru|святой|tr=sviatói}}
+* {{T|sr|trier}} : {{trad+|sr|свет|tr=svet}}
+* {{T|sk|trier}} : {{trad-|sk|svätý}}
+* {{T|sl|trier}} : {{trad+|sl|svet}}
+* {{T|srn|trier}} : {{trad|srn|santa}}
+* {{T|sv|trier}} : {{trad+|sv|helig}}
+* {{T|sw}} : {{trad+|sw|mtakatifu}}
+* {{T|cs|trier}} : {{trad+|cs|svatý}}
+* {{T|th|trier}} : {{trad+|th|ศักดิ์สิทธิ์|tr=sàk sìt}}
+* {{T|tr|trier}} : {{trad+|tr|kutsal}}
+* {{T|uk|trier}} : {{trad-|uk|святий|tr=sviatýi}}
+* {{T|vi|trier}} : {{trad+|vi|thánh}}, {{trad+|vi|thần thánh}}
+* {{T|wls|trier}} : {{trad|wls|sagato}}
+{{trad-fin}}
+
+=== {{S|nom|fr}} ===
+{{fr-rég|sɛ̃}}
+[[Fichier:David Teniers after Dosso Dossi - Saint Jerome 198L12034 6GBTL.jpg|vignette|Représentation de '''Saint''' Jérôme ''(sens 1 et 2)'']]
+[[Fichier:Blason ville fr Cipières (Alpes-Maritimes).svg|vignette|120px|Armoiries avec un '''saint''' ''(sens héraldique)'']]
+'''saint''' {{pron|sɛ̃|fr}} {{m}} {{équiv-pour|une femme|sainte|lang=fr}}
+# [[personne|Personne]] [[vivre|ayant vécu]] une [[vie]] [[pur]]e, [[souverainement]] [[parfait]]e et [[bienheureuse]], et [[généralement]] [[reconnue]] comme [[telle]] par une [[religion]].
+#* {{exemple | lang=fr
+ | […] à l'ombre bienfaisante du mausolée du grand '''saint''' Moulay Idris enterré au cœur même de la cité qu'il a fondée et qu'il protège toujours en étendant sur elle sa bénédiction, sa ''baraka'' toute puissante.
+ | source={{w|Maurice de Périgny}}, ''Au Maroc : Fès, la capitale du Nord'', Paris : chez Pierre Roger & C{{e|ie}}, 1917, page 9}}
+#* {{exemple | lang=fr
+ | La statue du '''saint''' est placée sur un meneau divisant en deux parties la porte du portail principal.
+ | source={{w|Gustave Fraipont}}, ''Les Vosges'', 1895}}
+#* {{exemple | lang=fr
+ | Mais c'est tout au long de l'année que des gens viennent prier au marabout et demander santé et baraka au '''saint''' Sidi Rami.
+ | source=Frédéric Damgaard, ''Couleurs berbères d’Essaoura à Agadir'', Éditions La Croisée des Chemins, 2009, page 112}}
+#* {{exemple | lang=fr
+ | Le '''saint''', humble et pétri de bonté, vit dans l'amour de l'autre en s'oubliant lui-même.
+ | source={{w|Christine Michaud}} et {{w|Thomas De Koninck}}, ''Le Petit Prince est toujours vivant'', Gallimard/Édito, 2020, page 187}}
+# [[image|Image]] ou [[représentation]] d’un saint.
+#* {{exemple | lang=fr
+ | En vain, j’avais cherché un ru, […], ou bien une source, […], une petite source qui dort dans sa niche de terre moussue, pareille aux niches où nichent les '''saints''' campagnards.
+ | source={{w|Octave Mirbeau}}, ''[[s:Le Père Nicolas|Le Père Nicolas]]'', dans ''Lettres de ma chaumière'', 1885}}
+#* {{exemple | lang=fr
+ | Ces '''saints''' et ces saintes ont tous une auréole en disque, à leur nom, qui s'accorde avec les médailles décoratives (hagiographiques et non antiquisantes) placées sur les montants du premier étage ; […].
+ | source=André Chastel, ''Histoire du retable italien des origines à 1500'', Liana Levi, 2012}}
+#* {{exemple | lang=fr
+ | Sous les pieds partaient des amorces<br>On promenait un '''saint''' doré<br>Ce qui tournait au tour de force<br>Dans les ombres démesurées.
+ | source={{w|Louis Aragon}}; ''Après l’amour'' dans ''Le roman inachevé''}}
+# {{par extension|fr}} [[personne|Personne]] d’une [[haut]]e [[valeur]] [[moral]]e, [[vivre|vivant]] de [[manière]] [[exemplaire]] et [[reconnu]]e comme [[telle]] par la [[société]].
+#* {{exemple | lang=fr
+ | Je ne puis parler d’Ostrovski qu’avec le plus profond respect. Si nous n’étions en U.R.S.S. je dirais : c’est un '''saint'''. La religion n’a pas formé de figures plus belles.
+ | source={{w|André Gide}}, ''Ostrovski'', en annexe de ''Retour de l’U.R.S.S.'', 1936}}
+# {{meubles héraldiques|fr}} [[meuble|Meuble]] représentant l’être du même nom dans les [[armoiries]]. Il existe un grand nombre de saints utilisés en héraldique, on doit donc toujours précisé son nom dans le [[blasonnement]]. Il est généralement représenté [[de front]], vêtu, avec une auréole, les mains jointes en prière ou tenant quelque autre meuble aidant parfois son identification. À rapprocher de [[ange]], [[angelot]], [[archange]] et [[chérubin]].
+#* ''D’argent à '''Saint''' Mayeul sous l’apparence d’un moine de carnation, habillé de sable, nimbé d’or, la main senestre sur son cœur, la dextre tenant une crosse du même, qui est de la commune de Cipières des Alpes-Maritimes'' {{cf|lang=fr}} illustration « armoiries avec un saint »
+
+==== {{S|vocabulaire}} ====
+* [[bienheureux]]
+* [[serviteur de Dieu]]
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[communion des saints]] ''(la société des fidèles, ou vivant encore sur la terre, ou jouissant déjà de la béatitude, ou l’attendant dans le purgatoire)''
+* [[ne pas savoir à quel saint se vouer]]
+* [[petit saint]] ''(se dit ironiquement et familièrement d’une personne qui veut se faire passer pour innocente, droite, pure)''
+* [[prêcher pour son saint]]
+* [[saint des saints]]
+* [[se recommander à tous les saints du paradis]]
+{{)}}
+
+==== {{S|phrases}} ====
+* [[comme on connaît les saints on les honore]] ''(on traite les gens suivant ce qu’on sait d’eux)''
+* [[il vaut mieux s’adresser à Dieu qu’à ses saints]] ''(il vaut mieux s’adresser à un homme puissant qu’à ses subalternes)''
+* [[il vaut mieux s’adresser au Bon Dieu qu’à ses saints]]
+* [[la fête passée, adieu le saint]] ''(on oublie facilement ce qui vous a procuré quelque plaisir, quelque avantage)''
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|sq}} : {{trad-|sq|shenjtori}}
+* {{T|de}} : {{trad+|de|Heiliger|m}}, {{trad+|de|Heilige|f}}
+* {{T|en}} : {{trad+|en|saint}}
+* {{T|ar}} : {{trad-|ar|قَدِيسٌ|tr=qadîsũ}}
+* {{T|hy}} : {{trad+|hy|սուրբ|tr=sourb}}
+* {{T|eu}} : {{trad-|eu|santu}}
+* {{T|be}} : {{trad-|be|святы|tr=sviatý}}
+* {{T|br}} : {{trad+|br|sant}}
+* {{T|bg}} : {{trad+|bg|светец|tr=svetets}}
+* {{T|ca}} : {{trad+|ca|sant}}
+* {{T|zh}} : {{trad+|zh|圣人|tr=shèngrén|tradi=聖人}}
+* {{T|shi}} : {{trad|shi|ⴰⴳⵯⵔⵔⴰⵎ}}
+* {{T|hr}} : {{trad-|hr|svetac}}
+* {{T|da}} : {{trad-|da|helgen}}
+* {{T|es}} : {{trad+|es|san}}, {{trad+|es|santo}}
+* {{T|eo}} : {{trad-|eo|sanktulo}}
+* {{T|fi}} : {{trad+|fi|pyhimys}}
+* {{T|fud}} : {{trad|fud|sagato}}
+* {{T|gd}} : {{trad-|gd|naobh}}, {{trad-|gd|naomh}}
+* {{T|ga}} : {{trad-|ga|naoibh}}, {{trad-|ga|naomh}}
+* {{T|gl}} : {{trad+|gl|santo}}
+* {{T|cy}} : {{trad-|cy|sant}}
+* {{T|ka}} : {{trad-|ka|წმინდანი|tr=c'mindani}}
+* {{T|el}} : {{trad+|el|άγιος|tr=ágios}}
+* {{T|hu}} : {{trad+|hu|szent}}
+* {{T|ia}} : {{trad-|ia|sancto}}
+* {{T|it}} : {{trad+|it|santo}}, {{trad-|it|san}}
+* {{T|kk}} : {{trad-|kk|әулие|tr=äwliye (1)}}
+* {{T|avk}} : {{trad|avk|tumtik}}
+* {{T|lv}} : {{trad+|lv|svēts}}
+* {{T|lt}} : {{trad-|lt|šventasis}}
+* {{T|crg}} : {{trad|crg|saent}}
+* {{T|nl}} : {{trad+|nl|heilige}}
+* {{T|normand}} : {{trad|normand|sant|m}}
+* {{T|no}} : {{trad+|no|helgen}}
+* {{T|pl}} : {{trad+|pl|święty}}
+* {{T|pt}} : {{trad+|pt|santo}}
+* {{T|ro}} : {{trad+|ro|sfânt}}
+* {{T|ru}} : {{trad+|ru|святой|tr=sviatoi}}
+* {{T|sr}} : {{trad+|sr|светац|tr=svetac}}
+* {{T|sk}} : {{trad-|sk|svätec}}
+* {{T|sl}} : {{trad+|sl|svetnik}}
+* {{T|solrésol}} : {{trad|solrésol|d'osolsi}}
+* {{T|ses}} : {{trad|ses|alwaliiji}}, {{trad|ses|alwali}}
+* {{T|sv}} : {{trad+|sv|helgon}}
+* {{T|tl}} : {{trad+|tl|santo}}
+* {{T|cs}} : {{trad+|cs|svatý}}
+* {{T|tr}} : {{trad-|tr|azîz}}
+* {{T|uk}} : {{trad-|uk|святий|tr=sviatii}}
+* {{T|wls}} : {{trad|wls|sagato}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=fr|France|sɛ̃|audio=Fr-saint.ogg}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-saint.wav}}
+==== {{S|homophones|fr}} ====
+* [[ceins]], [[ceint]], [[ceints]] (formes du verbe [[ceindre]])
+* [[cinq]] (qui se prononce aussi (et surtout) {{phon|sɛ̃k|fr}})
+* [[sain]]
+* [[sein]]
+* [[seing]]
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{Annexe|Glossaire de l’Église catholique en français}}
+* {{WP}}
+* {{Thésaurus|fr|héraldique}}
+* {{WP|Liste des meubles héraldiques}}
+
+=== {{S|références}} ===
+* {{RÉF|1}} ''Lexique des règles typographiques en usage à l’Imprimerie nationale'', Imprimerie nationale, 1990, ''s v.'' « Saint »
+* {{R:DAF8}}
+{{Références}}
+
+== {{langue|fro}} ==
+=== {{S|étymologie}} ===
+: {{date|lang=fro|vers 980}} ''{{lien|sanct|fro}}'', ''{{lien|sancta|fro}}'' (féminin singulier). Du {{étyl|la|fro|sanctus}}.
+
+=== {{S|adjectif|fro}} ===
+{{fro-adj|mss=sainz|mrp=sainz}}
+'''saint''' {{pron-recons||fro}} {{m}}
+# [[saint#fr|Saint]].
+#* {{exemple | lang=fro
+ | '''Sanct''' Pedre
+ | source=''La Passion du Christ'', anonyme, vers 980}}
+
+=== {{S|nom|fro}} ===
+{{fro-nom-m|ss=sainz|rp=sainz}}
+'''saint''' {{pron-recons||fro}} {{m}}
+# [[saint#fr|Saint]].
+
+==== {{S|variantes}} ====
+{{(}}
+* {{lien|sain|fro}} ''(rare)''
+* {{lien|sainct|fro}} ''(surtout en ancien français tardif)''
+* {{lien|sant|fro}} ''(surtout avant 1100)''
+* {{lien|sanct|fro}} ''(surtout avant 1100)''
+* {{lien|seint|fro}} ''(répandu)''
+* {{lien|sent|fro}} ''(rare)''
+* {{lien|s’|fro}} ''(abréviation)''
+{{)}}
+
+==== {{S|dérivés autres langues}} ====
+* {{L|en}} : {{lien|saint|en}}
+* {{L|fr}} : {{lien|saint|fr}}
+
+=== {{S|références}} ===
+* {{R:Godefroy|complément=1}}
+
+== {{langue|en}} ==
+=== {{S|étymologie}} ===
+: De l’{{étyl|fro|en|mot=saint}} du {{étyl|la|en|sanctus}}, a remplacé ou modifié le vieil anglais {{l|''sanct''|ang}}, venant directement du latin ''sanctus''.
+
+=== {{S|nom|en}} ===
+{{en-nom-rég|seɪnt|s=s}}
+'''saint''' {{pron|seɪnt|en}}
+# {{lexique|religion|en}} [[saint#fr|Saint]].
+#* {{exemple|lang=en}}
+
+==== {{S|notes}} ====
+* Le mot s’écrit avec une majuscule quand il est un titre : '''''Saint''' James''.
+
+==== {{S|abréviations}} ====
+* [[St.]] ou [[St]]
+* [[SS]] {{p}}
+
+==== {{S|synonymes}} ====
+* [[holy#en|holy]]
+
+==== {{S|dérivés}} ====
+* [[sainted#en|sainted]] {{populaire|nocat=1}}
+* [[sanctify#en|sanctify]]
+* [[Saint#en|Saint]]
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=en|États-Unis|seɪnt|audio=En-us-saint.ogg}}
+* {{écouter|Connecticut (États-Unis)||lang=en|audio=LL-Q1860 (eng)-Grendelkhan-saint.wav}}
+
+==== {{S|homophones|en}} ====
+* [[Saint#en|Saint]]
+
+=== {{S|anagrammes}} ===
+* {{lien|satin|en}}
+* {{lien|stain|en}}
+* {{lien|tians|en}}
+
+== {{langue|cy}} ==
+=== {{S|nom|cy|flexion}} ===
+{{cy-nom-sp|sant|saint|seintiau}}
+'''saint''' {{pron|sai̯nt|cy}} {{m}}
+# ''Pluriel de'' {{lien|sant|cy}}.
+
+[[Catégorie:Lexique en français de la religion]]
+[[Catégorie:Lexique en ancien français de la religion]]
+[[Catégorie:Lexique en gallois de la religion]]

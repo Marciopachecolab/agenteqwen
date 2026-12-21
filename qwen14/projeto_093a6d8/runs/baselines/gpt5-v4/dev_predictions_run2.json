@@ -1,0 +1,852 @@
+[
+  {
+    "id": "2016_externe_phon_a",
+    "latin_form": "[kantáre]",
+    "accent_justification": "En latin classique, l’accent porte sur l’avant-dernière syllabe si celle-ci est lourde. Dans cantáre, la pénultième -tā- est lourde (voyelle longue ā), d’où l’accent sur ta.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "VIe s.",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[kantár]",
+        "explanation": "Apocope de la voyelle finale atone -e du suffixe infinitif -re (> -r) en gallo-roman.",
+        "form_raw": "[kantár]"
+      },
+      {
+        "step": 2,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[t∫antár]",
+        "explanation": "Palatalisation de k > t∫ devant a en gallo-roman septentrional (type capra > t∫avra > ∫avra), ici en position initiale : ka- > t∫a-.",
+        "form_raw": "[t∫antár]"
+      },
+      {
+        "step": 3,
+        "date": "IXe s.",
+        "period": {
+          "start": 800,
+          "end": 899
+        },
+        "form": "[t∫antér]",
+        "explanation": "Élévation de la voyelle thématique atone du 1er thème : -ar > -er (latin -āre > gallo-roman -er).",
+        "form_raw": "[t∫antér]"
+      },
+      {
+        "step": 4,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[∫antér]",
+        "explanation": "Désaffrication de t∫ > ∫ en ancien français (chanter est alors prononcé avec ∫- initial).",
+        "form_raw": "[∫antér]"
+      },
+      {
+        "step": 5,
+        "date": "XIIIe s.",
+        "period": {
+          "start": 1200,
+          "end": 1299
+        },
+        "form": "[∫ãnter]",
+        "explanation": "Début de la nasalisation de a devant n + consonne en position interne : an > ãn avec maintien de [n].",
+        "form_raw": "[∫ãnter]"
+      },
+      {
+        "step": 6,
+        "date": "XVe s.",
+        "period": {
+          "start": 1400,
+          "end": 1499
+        },
+        "form": "[∫ãter]",
+        "explanation": "Chute de n préconsonantique avec nasalisation compensatoire de la voyelle : ãn t > ã t.",
+        "form_raw": "[∫ãter]"
+      },
+      {
+        "step": 7,
+        "date": "XVIe s.",
+        "period": {
+          "start": 1500,
+          "end": 1599
+        },
+        "form": "[∫ãté]",
+        "explanation": "Amuïssement du -r final de l’infinitif en français central : -ér > -é (chanter > [∫ãté]).",
+        "form_raw": "[∫ãté]"
+      }
+    ],
+    "final_form": "[∫ãté]",
+    "latin_form_raw": "[kantáre]",
+    "final_form_raw": "[∫ãté]"
+  },
+  {
+    "id": "2017_externe_phon_a",
+    "latin_form": "[boni'tātem]",
+    "accent_justification": "En latin, l’accent porte sur l’avant-dernière syllabe si celle-ci est lourde. Dans bonitātem, la pénultième contient ā long (suffixe -tā-), donc l’accent tombe sur -tā- : bo-ni-'tā-tem.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IVe s.",
+        "period": {
+          "start": 300,
+          "end": 399
+        },
+        "form": "[boni'tāte]",
+        "explanation": "Chute de -m final en latin tardif dans l’accusatif singulier : -m n’est plus prononcé.",
+        "form_raw": "[boni'tāte]"
+      },
+      {
+        "step": 2,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[boni'tate]",
+        "explanation": "Neutralisation des quantités vocaliques en latin vulgaire : la longueur de ā n’est plus distinctive (l’accent reste sur la même syllabe).",
+        "form_raw": "[boni'tate]"
+      },
+      {
+        "step": 3,
+        "date": "VIe s.",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[bon'tate]",
+        "explanation": "Réduction analogique du suffixe -itāte > -tate (le -i- appartient au suffixe -itāt- et se perd régulièrement en roman : bon-itāte(m) > bon-tate).",
+        "form_raw": "[bon'tate]"
+      },
+      {
+        "step": 4,
+        "date": "VIIe–VIIIe s.",
+        "period": {
+          "start": 600,
+          "end": 799
+        },
+        "form": "[bon'téte]",
+        "explanation": "Évolution gallo-romane du a tonique en syllabe ouverte > é (fermé) : -tate > -téte. La syllabe accentuée est ouverte (t se rattache à la suivante).",
+        "form_raw": "[bon'téte]"
+      },
+      {
+        "step": 5,
+        "date": "IXe–Xe s.",
+        "period": {
+          "start": 800,
+          "end": 999
+        },
+        "form": "[bon'té]",
+        "explanation": "Apocope du -e final atone et contraction du groupe final : -téte > -té. C’est la formation régulière du suffixe abstrait français -té (< -tāte). Forme d’ancien français : bonté.",
+        "form_raw": "[bon'té]"
+      },
+      {
+        "step": 6,
+        "date": "XIIIe s.",
+        "period": {
+          "start": 1200,
+          "end": 1299
+        },
+        "form": "[bõn'té]",
+        "explanation": "Début de la nasalisation des voyelles devant n + consonne en syllabe fermée : on > õn (nasalisation de o devant -nt).",
+        "form_raw": "[bõn'té]"
+      },
+      {
+        "step": 7,
+        "date": "XVIIe s.",
+        "period": {
+          "start": 1600,
+          "end": 1699
+        },
+        "form": "[bõ'té]",
+        "explanation": "Chute de la nasale devant consonne obstruante avec maintien de la nasalité vocalique : õn t > õ t. Le t reste prononcé : bonté [bõ'té].",
+        "form_raw": "[bõ'té]"
+      }
+    ],
+    "final_form": "[bõ'té]",
+    "latin_form_raw": "[boni'tātem]",
+    "final_form_raw": "[bõ'té]"
+  },
+  {
+    "id": "2018_externe_phon_a",
+    "latin_form": "[púgnōs]",
+    "accent_justification": "Mot latin dissyllabique : l’accent tombe sur la pénultième. Dans un dissyllabe, la pénultième est initiale : on a donc púg-nōs.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[pognōs]",
+        "explanation": "Évolution gallo-romane de ŭ tonique devant nasale/occlusive vélaire : ŭ > o (cf. pŭnctum > point, mŭndum > monde). Ici pŭg- > pog-.",
+        "form_raw": "[pognōs]"
+      },
+      {
+        "step": 2,
+        "date": "VIe–VIIe s.",
+        "period": {
+          "start": 500,
+          "end": 699
+        },
+        "form": "[poños]",
+        "explanation": "Palatalisation de -gn- > -ñ- en gallo-roman. Le groupe vélaire + nasale se palatalise en une nasale palatale.",
+        "form_raw": "[poños]"
+      },
+      {
+        "step": 3,
+        "date": "VIIIe s.",
+        "period": {
+          "start": 700,
+          "end": 799
+        },
+        "form": "[poinos]",
+        "explanation": "Diphthongaison du o tonique devant consonne palatale (yod secondaire de -ñ-) : o > oi (type poindre, point).",
+        "form_raw": "[poinos]"
+      },
+      {
+        "step": 4,
+        "date": "VIIe–VIIIe s.",
+        "period": {
+          "start": 600,
+          "end": 799
+        },
+        "form": "[poins]",
+        "explanation": "Apocope de la voyelle finale atone : -os > -s en gallo-roman.",
+        "form_raw": "[poins]"
+      },
+      {
+        "step": 5,
+        "date": "XIIe s.",
+        "period": {
+          "start": 1100,
+          "end": 1199
+        },
+        "form": "[poinz]",
+        "explanation": "Ancien français : la finale -s (souvent réalisée [s] > [ts] en position finale) est fréquemment notée -z dans la graphie; forme attestée poinz (pluriel). Phonétiquement, on a alors [poins] ~ [points].",
+        "form_raw": "[poinz]"
+      },
+      {
+        "step": 6,
+        "date": "XIIIe–XIVe s.",
+        "period": {
+          "start": 1200,
+          "end": 1399
+        },
+        "form": "[pwens]",
+        "explanation": "Changement de timbre de oi en ancien/moyen français : oi > we. Le groupe donne [pwen-] avec n encore consonantique, -s final encore sonore.",
+        "form_raw": "[pwens]"
+      },
+      {
+        "step": 7,
+        "date": "XIVe–XVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1499
+        },
+        "form": "[pwen]",
+        "explanation": "Chute de la consonne finale -s (d’abord en pause, puis généralisation) : -s final devient muet.",
+        "form_raw": "[pwen]"
+      },
+      {
+        "step": 8,
+        "date": "XVIe s.",
+        "period": {
+          "start": 1500,
+          "end": 1599
+        },
+        "form": "[pwèn]",
+        "explanation": "Ouverture du second élément de oi: we > wè en français de la Renaissance.",
+        "form_raw": "[pwèn]"
+      },
+      {
+        "step": 9,
+        "date": "XVIe–XVIIe s.",
+        "period": {
+          "start": 1500,
+          "end": 1699
+        },
+        "form": "[pwẽ]",
+        "explanation": "Nasalisation avec chute de n final en coda : -en > voyelle nasale; ici -en > ẽ. Résultat moderne pour poing/poings, identique au singulier et au pluriel.",
+        "form_raw": "[pwẽ]"
+      }
+    ],
+    "final_form": "[pwẽ]",
+    "latin_form_raw": "[púgnōs]",
+    "final_form_raw": "[pwẽ]"
+  },
+  {
+    "id": "2019_externe_phon_a",
+    "latin_form": "[ré̄gem]",
+    "accent_justification": "Mot latin bisyllabique : par la loi de l’accent latin, l’accent tombe sur la pénultième quand elle est lourde ou, dans un mot de deux syllabes, de toute façon sur la première. Ici ré- (rē-) porte une voyelle longue (base rēg- « rēx »), la pénultième est donc lourde et accentuée : ré-.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[ré̄ge]",
+        "explanation": "Chute du -m final en latin tardif (> gallo-roman) : -m final s’affaiblit puis disparaît en position absolue.",
+        "form_raw": "[ré̄ge]"
+      },
+      {
+        "step": 2,
+        "date": "VIe–VIIe s.",
+        "period": {
+          "start": 500,
+          "end": 699
+        },
+        "form": "[ré̄ye]",
+        "explanation": "Palatalisation de g intervocalique devant e en gallo-roman : ge > je (yod), sous l’influence de la voyelle antérieure.",
+        "form_raw": "[ré̄je]"
+      },
+      {
+        "step": 3,
+        "date": "VIIIe–IXe s.",
+        "period": {
+          "start": 700,
+          "end": 899
+        },
+        "form": "[réy]",
+        "explanation": "Apocope de -e final atone en proto-français : la voyelle finale non accentuée tombe en position absolue.",
+        "form_raw": "[réj]"
+      },
+      {
+        "step": 4,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[réi]",
+        "explanation": "Vocalisation de -j final en glide i̯ et formation d’une diphtongue tonique avec la voyelle précédente : réj > réi (ancien français rei).",
+        "form_raw": "[réi]"
+      },
+      {
+        "step": 5,
+        "date": "XIIe s.",
+        "period": {
+          "start": 1100,
+          "end": 1199
+        },
+        "form": "[rói]",
+        "explanation": "Évolution septentrionale caractéristique : ei > oi en syllabe tonique (cf. lei > loi, rei > roi), d’où la graphie roi.",
+        "form_raw": "[rói]"
+      },
+      {
+        "step": 6,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[ru̯é]",
+        "explanation": "Réinterprétation de oi comme diphtongue ascendante : oi > u̯e (développement d’une semi-voyelle labiale initiale).",
+        "form_raw": "[ru̯é]"
+      },
+      {
+        "step": 7,
+        "date": "XVIe s.",
+        "period": {
+          "start": 1500,
+          "end": 1599
+        },
+        "form": "[ru̯è]",
+        "explanation": "Ouverture du second élément de la diphtongue : u̯e > u̯è (valeur commune de oi à la Renaissance ≈ [wɛ]).",
+        "form_raw": "[ru̯è]"
+      },
+      {
+        "step": 8,
+        "date": "XVIIIe s.",
+        "period": {
+          "start": 1700,
+          "end": 1799
+        },
+        "form": "[ru̯a]",
+        "explanation": "Évolution générale du français moderne : oi > u̯a (valeur actuelle de oi ≈ [wa]).",
+        "form_raw": "[ru̯a]"
+      }
+    ],
+    "final_form": "[ru̯a]",
+    "latin_form_raw": "[ré̄gem]",
+    "final_form_raw": "[ru̯a]"
+  },
+  {
+    "id": "2020_externe_phon_a",
+    "latin_form": "[pĕkkatós]",
+    "accent_justification": "Accent latin sur la pénultième, car la pénultième est lourde (ō long dans -tōs) : peccatós.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ve–VIe s.",
+        "period": {
+          "start": 400,
+          "end": 599
+        },
+        "form": "[pĕkkátum]",
+        "explanation": "Réinterprétation morphologique vers le cas oblique singulier (peccātum), base des continuateurs gallo-romans; c’est de -ātum que procède régulièrement le français (péché).",
+        "form_raw": "[pĕkkátum]"
+      },
+      {
+        "step": 2,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[pĕkkátu]",
+        "explanation": "Chute de -m final en latin tardif en finale absolue.",
+        "form_raw": "[pĕkkátu]"
+      },
+      {
+        "step": 3,
+        "date": "Ve–VIe s.",
+        "period": {
+          "start": 400,
+          "end": 599
+        },
+        "form": "[pĕkátu]",
+        "explanation": "Dégémination des occlusives en gallo-roman : kk > k.",
+        "form_raw": "[pĕkátu]"
+      },
+      {
+        "step": 4,
+        "date": "VIe–VIIe s.",
+        "period": {
+          "start": 500,
+          "end": 699
+        },
+        "form": "[pĕké]",
+        "explanation": "Aboutissement gallo-roman de -ĀTU(M) > -é (type cantātum > chanté, peccātum > péché) : chute de -t et fermeture de la voyelle finale en [é].",
+        "form_raw": "[pĕké]"
+      },
+      {
+        "step": 5,
+        "date": "VIIe–VIIIe s.",
+        "period": {
+          "start": 600,
+          "end": 799
+        },
+        "form": "[pĕtšé]",
+        "explanation": "Palatalisation de k devant une voyelle antérieure fermée : k + é > tš (stade affriqué noté tš, futur ch).",
+        "form_raw": "[pĕtšé]"
+      },
+      {
+        "step": 6,
+        "date": "XIe–XIIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1199
+        },
+        "form": "[pĕtšyé]",
+        "explanation": "Développement d’un yod après l’affriquée palatale devant é (liaison palatale), correspondant aux graphies anciennes en -chié.",
+        "form_raw": "[pĕtšjé]"
+      },
+      {
+        "step": 7,
+        "date": "XIe–XIIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1199
+        },
+        "form": "[pĕtšyéts]",
+        "explanation": "Cas sujet (‑s) conservé et souvent réalisé en -ts en finale, noté graphiquement -z : d’où la forme écrite pechiez en ancien français.",
+        "form_raw": "[pĕtšjéts]"
+      },
+      {
+        "step": 8,
+        "date": "XIIIe s.",
+        "period": {
+          "start": 1200,
+          "end": 1299
+        },
+        "form": "[pĕšyéts]",
+        "explanation": "Désaffrication régulière de tš > š (ch moderne).",
+        "form_raw": "[pĕšjéts]"
+      },
+      {
+        "step": 9,
+        "date": "XIVe–XVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1499
+        },
+        "form": "[pĕšéts]",
+        "explanation": "Simplification du groupe šj > š devant é (perte du yod parasitaire).",
+        "form_raw": "[pĕšéts]"
+      },
+      {
+        "step": 10,
+        "date": "XIVe–XVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1499
+        },
+        "form": "[pĕšé]",
+        "explanation": "Perte de la désinence casuelle finale : chute de -ts/-s en finale absolue (fin des cas et des consonnes finales dans ce type).",
+        "form_raw": "[pĕšé]"
+      },
+      {
+        "step": 11,
+        "date": "XVIIe–XXe s.",
+        "period": {
+          "start": 1600,
+          "end": 1999
+        },
+        "form": "[péšé]",
+        "explanation": "Stabilisation du timbre fermé [é] en syllabe tonique finale et fermeture du prétonique initial (étym. ĕ) en [é] dans l’usage standard : péché.",
+        "form_raw": "[péšé]"
+      }
+    ],
+    "final_form": "[péšé]",
+    "latin_form_raw": "[pĕkkatós]",
+    "final_form_raw": "[péšé]"
+  },
+  {
+    "id": "2021_externe_phon_a",
+    "latin_form": "[cínĕrem]",
+    "accent_justification": "Mot trisyllabique ci-ne-rem : la pénultième -ne- est fermée par une seule consonne et contient ĕ bref, donc syllabe légère; par la loi de l’accent latin, l’accent porte sur l’antépénultième : cí-.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[cínĕre]",
+        "explanation": "Perte régulière de -m final en latin tardif (-em > -e).",
+        "form_raw": "[cínĕre]"
+      },
+      {
+        "step": 2,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[cénere]",
+        "explanation": "Abaissement de ĭ tonique en syllabe ouverte en gallo-roman (> e).",
+        "form_raw": "[cénere]"
+      },
+      {
+        "step": 3,
+        "date": "VIe s.",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[tsénere]",
+        "explanation": "Palatalisation de [k] devant voyelle antérieure (e, i) en position initiale, aboutissant à l’affriquée alvéolaire [ts].",
+        "form_raw": "[tsénere]"
+      },
+      {
+        "step": 4,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[tsénre]",
+        "explanation": "Syncope de la voyelle posttonique interne (-e-), fréquente en gallo-roman, créant le groupe -nr-.",
+        "form_raw": "[tsénre]"
+      },
+      {
+        "step": 5,
+        "date": "VIIIe s.",
+        "period": {
+          "start": 700,
+          "end": 799
+        },
+        "form": "[tséndre]",
+        "explanation": "Épenthèse de -d- dans le groupe -nr- (> -ndr-), évolution régulière en gallo-roman pour faciliter l’articulation.",
+        "form_raw": "[tséndre]"
+      },
+      {
+        "step": 6,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[tséndre̥]",
+        "explanation": "Ancien français attesté cendre : maintien du e caduc final [ǝ] et conservation de l’affriquée initiale.",
+        "form_raw": "[tséndrə]"
+      },
+      {
+        "step": 7,
+        "date": "XIIIe s.",
+        "period": {
+          "start": 1200,
+          "end": 1299
+        },
+        "form": "[séndre̥]",
+        "explanation": "Désaffrication de l’initiale [ts] > [s] en ancien français central.",
+        "form_raw": "[séndrə]"
+      },
+      {
+        "step": 8,
+        "date": "XIVe–XVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1499
+        },
+        "form": "[sẽndrǝ]",
+        "explanation": "Début de la nasalisation du e tonique devant n + obstruante + liquide; la voyelle prend un timbre nasal (ẽ).",
+        "form_raw": "[sẽndrǝ]"
+      },
+      {
+        "step": 9,
+        "date": "XVIe s.",
+        "period": {
+          "start": 1500,
+          "end": 1599
+        },
+        "form": "[sẽdrǝ]",
+        "explanation": "Chute de n devant consonne avec nasalisation compensatoire de la voyelle (phonologisation de la voyelle nasale).",
+        "form_raw": "[sẽdrǝ]"
+      },
+      {
+        "step": 10,
+        "date": "XVIe–XVIIe s.",
+        "period": {
+          "start": 1500,
+          "end": 1699
+        },
+        "form": "[sãdrǝ]",
+        "explanation": "Abaissement et recul de la voyelle nasale antérieure ẽ > ã en français central.",
+        "form_raw": "[sãdrǝ]"
+      },
+      {
+        "step": 11,
+        "date": "XVIIIe s. →",
+        "period": {
+          "start": 1700,
+          "end": 1799
+        },
+        "form": "[sãdr]",
+        "explanation": "Chute du e caduc final en finale absolue; réalisation moderne sans [ǝ] en position isolée.",
+        "form_raw": "[sãdr]"
+      }
+    ],
+    "final_form": "[sãdr]",
+    "latin_form_raw": "[cínĕrem]",
+    "final_form_raw": "[sãdr]"
+  },
+  {
+    "id": "2022_externe_phon_a",
+    "latin_form": "[mĕliórem]",
+    "accent_justification": "Règle latine de l’accent: l’accent porte sur l’avant-dernière syllabe si elle est lourde. Ici, la pénultième -lio- forme une syllabe lourde (hiatus contracté en diphtongue ascendante li̯o), d’où l’accent sur -ió-.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[mĕliore]",
+        "explanation": "Perte du -m final en latin vulgaire (apocope de -m), phénomène général en position absolue.",
+        "form_raw": "[mĕliore]"
+      },
+      {
+        "step": 2,
+        "date": "IVe s.",
+        "period": {
+          "start": 300,
+          "end": 399
+        },
+        "form": "[mĕlyorẹ́]",
+        "explanation": "Consonantisation de i devant voyelle (i > j), donnant le groupe -lj- (melius > melj-), règle générale en latin tardif.",
+        "form_raw": "[mĕljore]"
+      },
+      {
+        "step": 3,
+        "date": "VIe–VIIe s.",
+        "period": {
+          "start": 500,
+          "end": 699
+        },
+        "form": "[mel̮orẹ́]",
+        "explanation": "Palatalisation du groupe -lj- > palatale latérale ʎ en gallo-roman; en même temps, neutralisation des quantités vocaliques (perte des brèves/longues).",
+        "form_raw": "[meʎore]"
+      },
+      {
+        "step": 4,
+        "date": "Xe s.",
+        "period": {
+          "start": 900,
+          "end": 999
+        },
+        "form": "[mel̮ọ́r]",
+        "explanation": "Apocope de la voyelle finale atone en proto-ancien français: -e final > ∅, d’où -or final conservé.",
+        "form_raw": "[meʎor]"
+      },
+      {
+        "step": 5,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[meil̮ọ́r]",
+        "explanation": "Diphthongaison conditionnée devant palatale: e > ei au contact de ʎ/yod (anticipation de la palatalité), d’où la forme d’ancien français attestée meillor.",
+        "form_raw": "[meiʎor]"
+      },
+      {
+        "step": 6,
+        "date": "XIIe–XIIIe s.",
+        "period": {
+          "start": 1100,
+          "end": 1299
+        },
+        "form": "[meil̮œ́r]",
+        "explanation": "Évolution gallo-romane de -ōr > -œr (eu): comme florem > fleur, ainsi -or (< -ōr) > -œr devant r final.",
+        "form_raw": "[meiʎœr]"
+      },
+      {
+        "step": 7,
+        "date": "XIVe s.",
+        "period": {
+          "start": 1300,
+          "end": 1399
+        },
+        "form": "[meiyœ́r]",
+        "explanation": "Vocalisation/simplification de la latérale palatale: ʎ > j en français central; les suites -eʎ-/-eiʎ- > -ej-.",
+        "form_raw": "[meijœr]"
+      },
+      {
+        "step": 8,
+        "date": "XVe–XVIe s.",
+        "period": {
+          "start": 1400,
+          "end": 1599
+        },
+        "form": "[mèyœ́r]",
+        "explanation": "Monophthongaison de la diphtongue ei en syllabe non finale fermée par yod: ei > è devant j; la voyelle devient ouverte (fermeture syllabique par la semi‑voyelle).",
+        "form_raw": "[mèjœr]"
+      }
+    ],
+    "final_form": "[mèyœ́r]",
+    "latin_form_raw": "[mĕliórem]",
+    "final_form_raw": "[mèjœr]"
+  },
+  {
+    "id": "2023_externe_phon_a",
+    "latin_form": "[kálidum]",
+    "accent_justification": "Mot latin trisyllabique; la pénulti -li- est brève (voyelle brève suivie d’une seule consonne), donc l’accent recule sur l’antépénulti selon la règle latine: cá-li-dum.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IVe s.",
+        "period": {
+          "start": 300,
+          "end": 399
+        },
+        "form": "[kálidu]",
+        "explanation": "Chute de -m final en latin tardif (amuïssement régulier en finale absolue).",
+        "form_raw": "[kálidu]"
+      },
+      {
+        "step": 2,
+        "date": "VIe s.",
+        "period": {
+          "start": 500,
+          "end": 599
+        },
+        "form": "[čálidu]",
+        "explanation": "Palatalisation de c- devant a par attraction de l’i posttonique (palatalisation à distance propre au gallo-roman): k- > č- en contexte ca- … i.",
+        "form_raw": "[čálidu]"
+      },
+      {
+        "step": 3,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[čáldu]",
+        "explanation": "Syncope de la voyelle posttonique -i- en position interne (affaiblissement des atones en latin vulgaire/gallo-roman): calidu > caldu.",
+        "form_raw": "[čáldu]"
+      },
+      {
+        "step": 4,
+        "date": "VIIIe s.",
+        "period": {
+          "start": 700,
+          "end": 799
+        },
+        "form": "[čáld]",
+        "explanation": "Apocope de la voyelle finale -u (désinence) en position finale absolue.",
+        "form_raw": "[čáld]"
+      },
+      {
+        "step": 5,
+        "date": "IXe s.",
+        "period": {
+          "start": 800,
+          "end": 899
+        },
+        "form": "[čáwd]",
+        "explanation": "Vocalisation de l en position coda devant dentale: al + d > awd (cf. alter > autre, saltare > sauter).",
+        "form_raw": "[čáwd]"
+      },
+      {
+        "step": 6,
+        "date": "Xe s.",
+        "period": {
+          "start": 900,
+          "end": 999
+        },
+        "form": "[šáwd]",
+        "explanation": "Fricativation de l’affriquée palatale: č > š en ancien français.",
+        "form_raw": "[šáwd]"
+      },
+      {
+        "step": 7,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[šáwt]",
+        "explanation": "Désonorisation des obstruantes finales en ancien français: d > t en finale absolue (graphie chaut).",
+        "form_raw": "[šáwt]"
+      },
+      {
+        "step": 8,
+        "date": "XIIIe s.",
+        "period": {
+          "start": 1200,
+          "end": 1299
+        },
+        "form": "[šót]",
+        "explanation": "Monophtongaison de aw > o en syllabe fermée (devant t/d) en moyen français.",
+        "form_raw": "[šót]"
+      },
+      {
+        "step": 9,
+        "date": "XVIe s.",
+        "period": {
+          "start": 1500,
+          "end": 1599
+        },
+        "form": "[šó]",
+        "explanation": "Amuïssement de la consonne finale en français moderne; en liaison, revoisement analogique d d’après la forme féminine (chaude), mais chute en finale isolée.",
+        "form_raw": "[šó]"
+      }
+    ],
+    "final_form": "[šó]",
+    "latin_form_raw": "[kálidum]",
+    "final_form_raw": "[šó]"
+  }
+]

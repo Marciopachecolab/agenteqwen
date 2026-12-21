@@ -1,0 +1,594 @@
+{
+ "fonte": "https://gaffiot.fr/ (Gaffiot 2016, texto embutido no aplicativo)",
+ "sha256_app_js": "d2384ca1c3a8efe0a5a34b574f2cbb024d576bfaaa1176f2642b1245805e50ba",
+ "verbetes": {
+  "1 bassus": {
+   "entree": "1 bassus",
+   "des": "a, um,",
+   "cabeca": " \\\\des{a, um,} qui a de l'embonpoint",
+   "substantivo": false,
+   "inicio": " a, um, qui a de l'embonpoint : Gloss. "
+  },
+  "1 clārĭtās": {
+   "entree": "1 clārĭtās",
+   "des": "ātis,",
+   "cabeca": " \\\\des{ātis,} ",
+   "substantivo": true,
+   "inicio": " ātis, f. (clarus), 1 clarté, éclat, netteté lumineuse : claritas matutina Plin. 9, 107, la clarté du matin ; asparagi oculis claritatem afferunt Plin. 20, 108,"
+  },
+  "1 căballus": {
+   "entree": "1 căballus",
+   "des": "ī,",
+   "cabeca": " \\\\des{ī,} ",
+   "substantivo": true,
+   "inicio": " ī, m., cheval hongre : Gloss. 5, 51, 5 ; Mart. 1, 41, 20 || cheval de fatigue, bidet : Hor. Ep. 1, 7, 88 ; Sen. Ep. 87, 10 ; Petr. 117, 12. "
+  },
+  "1 cŭnĕus": {
+   "entree": "1 cŭnĕus",
+   "des": "ī,",
+   "cabeca": " \\\\des{ī,} ",
+   "substantivo": true,
+   "inicio": " ī, m., 1 coin [à fendre, ou à caler] : Cato Agr. 10, 3 ; Cic. Tusc. 2, 23 ; Virg. G. 1, 144 ; [cunei = les chevilles, les jointures dans un vaisseau] Ov. M. 11"
+  },
+  "1 factus": {
+   "entree": "1 factus",
+   "des": "a, um,",
+   "cabeca": " \\\\des{a, um,} de \\\\etyml{facio ;} adj\\\\up{t} \\\\cl{factius nilo facit} \\\\aut{Pl.} \\\\oeuv{Trin.} \\\\refch{397,} il ne fait en rien du mieux fait, il perd sa peine",
+   "substantivo": false,
+   "inicio": " a, um, de facio ; adjt factius nilo facit Pl. Trin. 397, il ne fait en rien du mieux fait, il perd sa peine. "
+  },
+  "1 mandūcō": {
+   "entree": "1 mandūcō",
+   "des": "āvī, ātum, āre",
+   "cabeca": " \\\\des{āvī, ātum, āre} \\\\etyml{(mando 2),} tr., mâcher",
+   "substantivo": false,
+   "inicio": " āvī, ātum, āre (mando 2), tr., mâcher : Varro R. 3, 7 ; Sen. Ep. 95, 27 || manger : Suet. Aug. 76, cf. Schol. Pers. 1, 4. "
+  },
+  "1 montānus": {
+   "entree": "1 montānus",
+   "des": "a, um",
+   "cabeca": " \\\\des{a, um} \\\\etyml{(mons),} relatif à la montagne, de montagne",
+   "substantivo": false,
+   "inicio": " a, um (mons), relatif à la montagne, de montagne : Cic. Agr. 2, 95 ; Cæs. C. 1, 57, 3 ; Virg. En. 2, 305 ; loca montana Liv. 39, 1, 50, régions montagneuses ||"
+  },
+  "1 măcŭla": {
+   "entree": "1 măcŭla",
+   "des": "æ,",
+   "cabeca": " \\\\des{æ,} ",
+   "substantivo": true,
+   "inicio": " æ, f., 1 tache, marque, point : Virg. G. 3, 56 ; Cic. Rep. 6, 19 2 maille d'un filet : Varro R. 3, 11, 3 ; Col. Rust. 8, 15, 1 ; Cic. Verr. 2, 5, 27 3 tache, s"
+  },
+  "1 mĕlĭus": {
+   "entree": "1 mĕlĭus",
+   "des": "",
+   "cabeca": " ",
+   "substantivo": false,
+   "inicio": " 1 comp. n. de bonus 2 adv., comp. de bene, mieux, v. bene || [expr.] di melius faciant Pl. Cas. 813, les dieux m'en préservent ; di melius Sen. Ep. 47, 8, just"
+  },
+  "1 nĕpōs": {
+   "entree": "1 nĕpōs",
+   "des": "ōtis,",
+   "cabeca": " \\\\des{ōtis,} ",
+   "substantivo": true,
+   "inicio": " ōtis, m., 1 petit-fils : Pompei ex filia Cic. Br. 263, petit-fils de Pompée par sa mère : Tac. Ann. 4, 44 || [en gén., poét.] nepotes, descendants, postérité, "
+  },
+  "1 nĭgĕr": {
+   "entree": "1 nĭgĕr",
+   "des": "gra, grum,",
+   "cabeca": " \\\\des{gra, grum,} ",
+   "substantivo": false,
+   "inicio": " gra, grum, 1 noir [diff\\\\kern0.1emt de ater, v. ce mot], sombre : quæ alba sint, quæ nigra dicere Cic. Div. 2, 9, dire ce qui est blanc, ce qui est noir || de "
+  },
+  "1 plāga": {
+   "entree": "1 plāga",
+   "des": "æ,",
+   "cabeca": " \\\\des{æ,} ",
+   "substantivo": true,
+   "inicio": " æ, f. (plango, cf. \\\\grec{πληγή}), coup, blessure [pr. et fig.] : verbera et plagas repræsentare Suet. Vitell. 10, montrer les coups de fouet et de bâton dont "
+  },
+  "1 prŏba": {
+   "entree": "1 prŏba",
+   "des": "æ,",
+   "cabeca": " \\\\des{æ,} ",
+   "substantivo": true,
+   "inicio": " æ, f. (probo), épreuve, essai : Amm. 21, 16, 21. "
+  },
+  "1 pācō": {
+   "entree": "1 pācō",
+   "des": "āvī, ātum, āre",
+   "cabeca": " \\\\des{āvī, ātum, āre} \\\\etyml{(pax),} tr., pacifier [après avoir vaincu, dompté, soumis]",
+   "substantivo": false,
+   "inicio": " āvī, ātum, āre (pax), tr., pacifier [après avoir vaincu, dompté, soumis] : Cic. Fam. 15, 4, 8 ; Cæs. G. 1, 6, 2 ; 7, 65, 4, etc. || [fig.] incultæ pacantur vom"
+  },
+  "1 pālus": {
+   "entree": "1 pālus",
+   "des": "ī,",
+   "cabeca": " \\\\des{ī,} ",
+   "substantivo": true,
+   "inicio": " ī, m., poteau : ad palum adligare Cic. Verr. 2, 5, 11, attacher au poteau ; ad palum exerceri Veg. Mil. 1, 11 ; 2, 23, faire l'exercice du poteau [s'escrimer c"
+  },
+  "1 păvŏr": {
+   "entree": "1 păvŏr",
+   "des": "ōris,",
+   "cabeca": " \\\\des{ōris,} ",
+   "substantivo": true,
+   "inicio": " ōris, m. (paveo), 1 émotion qui trouble, qui saisit, qui peut faire perdre le sang-froid : [en parl. de courses de chars ou de régates] exsultantia haurit cord"
+  },
+  "1 pĕtra": {
+   "entree": "1 pĕtra",
+   "des": "æ,",
+   "cabeca": " \\\\des{æ,} ",
+   "substantivo": true,
+   "inicio": " æ, f. (\\\\grec{πέτρα),} roche, roc, rocher : Plin. 10, 91 ; Curt. 7, 11, 1. "
+  },
+  "1 sānctus": {
+   "entree": "1 sānctus",
+   "des": "a, um.",
+   "cabeca": " \\\\des{a, um.} \\\\rub{I} part. de \\\\latp{sancio}. \\\\rub{II} adj\\\\up{t}, ",
+   "substantivo": false,
+   "inicio": " a, um. I part. de sancio. II adjt, 1 sacré, inviolable [en parl. des choses et des pers.], cf. Dig. 1, 8, 8 ; 1, 8, 9 ; officium sanctum Cic. Quinct. 26, un de"
+  },
+  "1 ōstĭum": {
+   "entree": "1 ōstĭum",
+   "des": "ĭī,",
+   "cabeca": " \\\\des{ĭī,} ",
+   "substantivo": true,
+   "inicio": " ĭī, n. (os 1), entrée ; porte [de maison] : Pl., Ter. ; rectum ostium Pl. Mil. 329, porte de devant ; ostium posticum Pl. St. 450, porte de derrière ; Cic. Tus"
+  },
+  "2 cælum": {
+   "entree": "2 cælum",
+   "des": "ī,",
+   "cabeca": " \\\\des{ī,} ",
+   "substantivo": true,
+   "inicio": " ī, n., ciel 1 ciel, voûte céleste : rotundum ut cælum terraque ut media sit... sol ut circumferatur Cic. de Or. 3, 178, à savoir que le ciel soit rond, que la "
+  },
+  "2 mercātŭs": {
+   "entree": "2 mercātŭs",
+   "des": "ūs,",
+   "cabeca": " \\\\des{ūs,} ",
+   "substantivo": true,
+   "inicio": " ūs, m., commerce, trafic, négoce : Cic. Phil. 2, 6 || place du marché, marché : Pl. Most. 971 || marché public, marché, foire : Cic. Verr. 2, 2, 133 ; Rep. 2, "
+  },
+  "2 servus": {
+   "entree": "2 servus",
+   "des": "ī,",
+   "cabeca": " \\\\des{ī,} ",
+   "substantivo": true,
+   "inicio": " ī, m., esclave : Pl., Ter., Cic. etc. || [fig.] cupiditatum Cic. Verr. 2, 1, 58, esclave des passions, cf. Cic. Verr. 2, 4, 112 ; Cæl. 79. "
+  },
+  "2 vŏlō": {
+   "entree": "2 vŏlō",
+   "des": "vīs, vult, vŏlŭī, velle,",
+   "cabeca": " \\\\des{vīs, vult, vŏlŭī, velle,} tr., \\\\rub{I} vouloir, désirer, souhaiter",
+   "substantivo": false,
+   "inicio": " vīs, vult, vŏlŭī, velle, tr., I vouloir, désirer, souhaiter : 1 [abst] (mulieres) nolunt ubi velis Ter. Eun. 813, (les femmes) ne veulent pas quand tu veux, cf"
+  },
+  "2 ămīcus": {
+   "entree": "2 ămīcus",
+   "des": "ī,",
+   "cabeca": " \\\\des{ī,} ",
+   "substantivo": true,
+   "inicio": " ī, m., ami : paria amicorum Cic. Læl. 15, paires (couples) d'amis ; amicus bonus Cic. Fam. 2, 15, 3 ; firmus, fidelis Cic. Cæl. 14 ; verus Cic. Læl. 23 ; intim"
+  },
+  "adjūtō": {
+   "entree": "adjūtō",
+   "des": "āre,",
+   "cabeca": " \\\\des{āre,} aider, soulager, \\\\lat{aliquem,} qqn",
+   "substantivo": false,
+   "inicio": " āre, aider, soulager, aliquem, qqn : Pl. Cas. 579 ; Truc. 559 || aliquem aliquid, qqn en qqch. : Ter. Eun. 150 ; Haut. 416 || [avec dat.] alicui Pacuv. 98, don"
+  },
+  "aucellus": {
+   "entree": "aucellus",
+   "des": "ī,",
+   "cabeca": " \\\\des{ī,} ",
+   "substantivo": true,
+   "inicio": " ī, m., c. le préc.: Gloss. "
+  },
+  "bāsĭō": {
+   "entree": "bāsĭō",
+   "des": "āvī, ātum, āre",
+   "cabeca": " \\\\des{āvī, ātum, āre} \\\\etyml{(basium),} tr., baiser, donner un baiser",
+   "substantivo": false,
+   "inicio": " āvī, ātum, āre (basium), tr., baiser, donner un baiser : quem basiabis ? Catul. 8, 18, à qui tes baisers ? cf. 48, 2 ; Petr. 18, 4 ; Mart. 1, 94, 2 || [av. acc"
+  },
+  "bŏnus": {
+   "entree": "bŏnus",
+   "des": "a, um",
+   "cabeca": " \\\\des{a, um} (anc. lat. \\\\lat{duonus, duenos}) ; comp. \\\\lat{melior.,} superl. \\\\lat{optimus,} ",
+   "substantivo": false,
+   "inicio": " a, um (anc. lat. duonus, duenos) ; comp. melior., superl. optimus, 1 [en parl. des pers.] bon, [au sens le plus général du mot] : bonus imperator Cic. Verr. 2,"
+  },
+  "castellum": {
+   "entree": "castellum",
+   "des": "ī,",
+   "cabeca": " \\\\des{ī,} ",
+   "substantivo": true,
+   "inicio": " ī, n. (castrum), 1 château fort, redoute : castella communire Cæs. G. 1, 8, 2, élever des redoutes || [fig.] asile, repaire : castellum latrocinii Cic. Pis. 11"
+  },
+  "causa": {
+   "entree": "causa",
+   "des": "æ,",
+   "cabeca": " \\\\es{(caussa),} \\\\des{æ,} ",
+   "substantivo": true,
+   "inicio": " (caussa), æ, f., I 1 cause [v. une définition Cic. Fato 34] : quicquid oritur, qualecumque est, causam habeat a natura necesse est..., si nullam reperies, illu"
+  },
+  "clāvus": {
+   "entree": "clāvus",
+   "des": "ī,",
+   "cabeca": " \\\\des{ī,} ",
+   "substantivo": true,
+   "inicio": " ī, m., 1 clou : clavis religare Cæs. C. 2, 10, 2, attacher (fixer) avec des clous ; trabali clavo figere aliquid Cic. Verr. 2, 5, 53, fixer qqch. avec un clou "
+  },
+  "commĕātŭs": {
+   "entree": "commĕātŭs",
+   "des": "ūs,",
+   "cabeca": " \\\\des{ūs,} ",
+   "substantivo": true,
+   "inicio": " ūs, m. (commeo), 1 passage (par où on peut aller et venir) : Pl. Mil. 142 ; 468 ; St. 452 2 permission d'aller et de venir ; [d'où] congé militaire, permission"
+  },
+  "corruptus": {
+   "entree": "corruptus",
+   "des": "a, um,",
+   "cabeca": " \\\\des{a, um,} ",
+   "substantivo": false,
+   "inicio": " a, um, 1 part. de corrumpo ; adjt, avec comp. Hor., Curt., Sen. etc. ; sup. Sall., Tac., etc. 2 = correptus (de corripio) : Ps. Paul. Sent. 5, 4, 13. "
+  },
+  "coxa": {
+   "entree": "coxa",
+   "des": "æ,",
+   "cabeca": " \\\\des{æ,} ",
+   "substantivo": true,
+   "inicio": " æ, f., 1 os de la hanche ; hanche, cuisse : Cels. Med. 4, 22 ; Plin. Min. Ep. 2, 1, 5 || râble : Mart. 7, 20, 5 2 angle rentrant : Grom. 139, 16. "
+  },
+  "căballĭcō": {
+   "entree": "căballĭcō",
+   "des": "āre",
+   "cabeca": " \\\\des{āre} \\\\etyml{(caballus),} intr., chevaucher, aller à cheval",
+   "substantivo": false,
+   "inicio": " āre (caballus), intr., chevaucher, aller à cheval : Anthim. præf. p.~8, 13. "
+  },
+  "căpillus": {
+   "entree": "căpillus",
+   "des": "ī,",
+   "cabeca": " \\\\des{ī,} ",
+   "substantivo": true,
+   "inicio": " ī, m., cheveu, chevelure : [sing. collectif] capillus promissus Cæs. G. 5, 14, cheveux longs ; [pl.] compti capilli Cic. Pis. 25, cheveux bien peignés || poil "
+  },
+  "cīvĭtās": {
+   "entree": "cīvĭtās",
+   "des": "ātis,",
+   "cabeca": " \\\\des{ātis,} ",
+   "substantivo": true,
+   "inicio": " ātis, f. (civis), 1 ensemble des citoyens qui constituent une ville, un État ; cité, État : conventicula hominum quæ postea civitates nominatæ sunt, domicilia "
+  },
+  "cōnsĭlĭum": {
+   "entree": "cōnsĭlĭum",
+   "des": "ĭī,",
+   "cabeca": " \\\\des{ĭī,} ",
+   "substantivo": true,
+   "inicio": " ĭī, n. (consulo). I 1 délibération, consultation : cum aliquo consilia conferre Cic. Phil. 2, 38, échanger des vues avec qqn, tenir conseil avec qqn ; adhibere"
+  },
+  "cŏrĭum": {
+   "entree": "cŏrĭum",
+   "des": "ĭī,",
+   "cabeca": " \\\\des{ĭī,} ",
+   "substantivo": true,
+   "inicio": " ĭī, n. (κόριον), 1 peau (cuir, robe) des animaux : Cato Agr. 135, 3 ; Cic. Nat. 2, 121 2 peau de l'homme : corium concidere alicui Pl. Amph. 85 ; corium petere"
+  },
+  "dulcis": {
+   "entree": "dulcis",
+   "des": "e,",
+   "cabeca": " \\\\des{e,} (cf. \\\\grec{γλυκύς}), doux, agréable",
+   "substantivo": false,
+   "inicio": " e, (cf. γλυκύς), doux, agréable : [saveur] Pl. Cist. 70 ; Lucr. 1, 958 ; Cic. Nat. 3, 32 ; Fin. 3, 34 ; [sons] Cic. Or. 157 ; [voix] Cic. Off. 1, 133 ; [style,"
+  },
+  "dĭurnus": {
+   "entree": "dĭurnus",
+   "des": "a, um",
+   "cabeca": " \\\\des{a, um} \\\\etyml{(*diusnus, dius 2),} ",
+   "substantivo": false,
+   "inicio": " a, um (*diusnus, dius 2), 1 de jour, diurne [opp. nocturnus, de nuit] : diurnum nocturnumve spatium Cic. Inv. 1, 39, espace d'un jour ou d'une nuit ; labores d"
+  },
+  "fūsĭō": {
+   "entree": "fūsĭō",
+   "des": "ōnis,",
+   "cabeca": " \\\\des{ōnis,} ",
+   "substantivo": true,
+   "inicio": " ōnis, f. (fundo 2), 1 action de répandre, diffusion : Cic. Nat. 1, 39 ; stellarum Vitr. Arch. 9, 7, suite d'étoiles || faculté de se répandre, de s'épancher : "
+  },
+  "gamba": {
+   "entree": "gamba",
+   "des": "æ",
+   "cabeca": " \\\\des{æ} (\\\\grec{καμπή}), ",
+   "substantivo": true,
+   "inicio": " æ (καμπή), f., jarret [des quadrupèdes] : Veg. Mul. 1, 56, 38. "
+  },
+  "gaudĭum": {
+   "entree": "gaudĭum",
+   "des": "ĭī,",
+   "cabeca": " \\\\des{ĭī,} ",
+   "substantivo": true,
+   "inicio": " ĭī, n. (gaudeo), 1 contentement, satisfaction, aise, plaisir, joie [plus retenue que lætitia, v. gaudeo § 1] : cum ratione animus movetur placide atque constan"
+  },
+  "gentīlis": {
+   "entree": "gentīlis",
+   "des": "e",
+   "cabeca": " \\\\des{e} \\\\etyml{(gens),} ",
+   "substantivo": false,
+   "inicio": " e (gens), 1 qui appartient à une famille (à une gens), propre à une famille : gentile nomen Suet. Nero 41, nom de famille || subst. m., parent [en ligne collat"
+  },
+  "glăcĭēs": {
+   "entree": "glăcĭēs",
+   "des": "ēī,",
+   "cabeca": " \\\\des{ēī,} ",
+   "substantivo": true,
+   "inicio": " ēī, f. (cf. gelu), glace, glaçon : Lucr. 6, 963 ; Virg. B. 10, 49 ; Liv. 21, 36, 7 || [fig.] dureté, rigidité [de l'airain] : Lucr. 1, 493. "
+  },
+  "gēns": {
+   "entree": "gēns",
+   "des": "gentis,",
+   "cabeca": " \\\\des{gentis,} ",
+   "substantivo": true,
+   "inicio": " gentis, f., (geno), 1 race, souche ; [en part. et surtout] famille [pouvant comprendre plusieurs branches] : vir patriciæ gentis Sall. J. 95, 3, homme de race "
+  },
+  "gĕnu": {
+   "entree": "gĕnu",
+   "des": "ūs,",
+   "cabeca": " \\\\des{ūs,} ",
+   "substantivo": true,
+   "inicio": " ūs, n. (cf. γόνυ), genou : genu terram tangere Cic. Tusc. 2, 57, toucher la terre du genou ; genuum orbis Ov. M. 8, 809, la rotule ; genua advolvi Tac. Ann. 1,"
+  },
+  "hŏnŏr": {
+   "entree": "hŏnŏr",
+   "des": "ōris,",
+   "cabeca": " et \\\\es{hŏnōs,} \\\\des{ōris,} ",
+   "substantivo": true,
+   "inicio": " et hŏnōs, ōris, m., 1 honneur, témoignage de considération et d'estime, hommage : honorem alicui habere, exhibere, tribuere Cic. Verr. 2, 4, 25 ; Rep. 5, 9 ; d"
+  },
+  "juxtā": {
+   "entree": "juxtā",
+   "des": "",
+   "cabeca": " (cf. \\\\latv{jungo}), adv. et prép. \\\\rub{I} adv., ",
+   "substantivo": false,
+   "inicio": " (cf. jungo), adv. et prép. I adv., 1 côte à côte, à proximité l'un de l'autre : Plin. 36, 117 2 tout près : legio, quæ juxta constiterat Cæs. G. 2, 26, 1, légi"
+  },
+  "jŏcor": {
+   "entree": "jŏcor",
+   "des": "ātus sum, ārī",
+   "cabeca": " \\\\des{ātus sum, ārī} \\\\etyml{(jocus),} ",
+   "substantivo": false,
+   "inicio": " ātus sum, ārī (jocus), 1 intr., plaisanter, badiner : Cic. Nat. 2, 46 ; Div. 2, 25 ; 2, 40, etc. ; jocansne an ita sentiens ? Cic. Ac. 2, 63, est-ce en plaisan"
+  },
+  "laudō": {
+   "entree": "laudō",
+   "des": "āvī, ātum, āre",
+   "cabeca": " \\\\des{āvī, ātum, āre} \\\\etyml{(laus),} tr., ",
+   "substantivo": false,
+   "inicio": " āvī, ātum, āre (laus), tr., 1 louer, approuver, prôner, vanter : Cic. Fam. 5, 20, 4 ; Sest. 74 ; Phil. 4, 6 ; [avec quod] louer qqn de ce que, de : Cic. Off. 2"
+  },
+  "lŏcus": {
+   "entree": "lŏcus",
+   "des": "ī,",
+   "cabeca": " \\\\des{ī,} ",
+   "substantivo": true,
+   "inicio": " ī, m. ; au pl. loci, m., lieux isolés, particuliers ; loca, n., emplacements, pays, contrée, région [mais parfois emploi indistinct] ; 1 lieu, endroit, place :"
+  },
+  "mittō": {
+   "entree": "mittō",
+   "des": "mīsī, missum, ĕre,",
+   "cabeca": " \\\\des{mīsī, missum, ĕre,} tr., deux sens principaux suivant qu'il y a ou non activité du sujet",
+   "substantivo": false,
+   "inicio": " mīsī, missum, ĕre, tr., deux sens principaux suivant qu'il y a ou non activité du sujet : faire aller, partir, etc., ou laisser aller, partir, etc. I 1 envoyer"
+  },
+  "mĕdĭum": {
+   "entree": "mĕdĭum",
+   "des": "ĭī,",
+   "cabeca": " \\\\des{ĭī,} ",
+   "substantivo": true,
+   "inicio": " ĭī, n. (medius), 1 milieu, centre : in medio ædium Liv. 1, 57, 9, au milieu de la maison ; in agmine in primis modo, modo in postremis, sæpe in medio adesse Sa"
+  },
+  "nausĕa": {
+   "entree": "nausĕa",
+   "des": "æ,",
+   "cabeca": " (qqf. \\\\es{-ĭa}), \\\\des{æ,} ",
+   "substantivo": true,
+   "inicio": " (qqf. -ĭa), æ, f. (ναυτία), mal de mer : Cic. Fam. 16, 11, 1 ; Att. 5, 13, 1 || nausée, envie de vomir : Sen. Ep. 53, 3 ; Plin. 26, 112 || [fig.] dégoût : Mart"
+  },
+  "nox": {
+   "entree": "nox",
+   "des": "noctis,",
+   "cabeca": " \\\\des{noctis,} ",
+   "substantivo": true,
+   "inicio": " noctis, f. (νύξ), 1 nuit : noctem efficere Cic. Nat. 2, 49, produire la huit ; die et nocte Cic. Nat. 2, 24, de jour et de nuit ; media nocte Cic. Att. 4, 3, 4"
+  },
+  "nĕgō": {
+   "entree": "nĕgō",
+   "des": "āvī, ātum, āre,",
+   "cabeca": " \\\\des{āvī, ātum, āre,} intr. et tr. \\\\rub{I} intr., ",
+   "substantivo": false,
+   "inicio": " āvī, ātum, āre, intr. et tr. I intr., 1 dire non : Diogenes ait, Antipater negat Cic. Off. 3, 91, Diogène dit oui, Antipater dit non, cf. Ter. Eun. 252 2 alicu"
+  },
+  "nŭmĕrus": {
+   "entree": "nŭmĕrus",
+   "des": "ī,",
+   "cabeca": " \\\\des{ī,} ",
+   "substantivo": true,
+   "inicio": " ī, m., 1 nombre : quoad is numerus effectus esset, quem ad numerum in provincias mitti oporteret S.~C. d. Cæl. d. Cic. Fam. 8, 8, 8, jusqu'à ce que fût réalisé"
+  },
+  "paucus": {
+   "entree": "paucus",
+   "des": "a, um",
+   "cabeca": " \\\\des{a, um} (cf. \\\\grec{παῦρος}), ",
+   "substantivo": false,
+   "inicio": " a, um (cf. παῦρος), 1 [sing. rare] peu nombreux : foramine pauco Hor. P. 203, avec peu de trous || peu abondant : uti pauco sermone Her. 4, 45, user de peu de "
+  },
+  "plăcĕō": {
+   "entree": "plăcĕō",
+   "des": "ŭī, ĭtum, ēre,",
+   "cabeca": " \\\\des{ŭī, ĭtum, ēre,} intr., ",
+   "substantivo": false,
+   "inicio": " ŭī, ĭtum, ēre, intr., 1 plaire, être agréable, agréer : non dubito quin mihi placitura sit Cic. Q. 3, 1, 13, je suis sûr qu'elle me plaira ; sibi placere Cic. "
+  },
+  "possum": {
+   "entree": "possum",
+   "des": "pŏtŭī, posse",
+   "cabeca": " \\\\des{pŏtŭī, posse} \\\\etyml{(*potsum,} cf. \\\\latv{potis, pote),} ",
+   "substantivo": false,
+   "inicio": " pŏtŭī, posse (*potsum, cf. potis, pote), 1 pouvoir, être capable de ; a) [avec inf.] timor igitur ab iis ægritudinem potuit repellere, ratio non poterit ? Cic."
+  },
+  "prĕcor": {
+   "entree": "prĕcor",
+   "des": "prĕcātus sum, ārī,",
+   "cabeca": " \\\\des{prĕcātus sum, ārī,} tr., ",
+   "substantivo": false,
+   "inicio": " prĕcātus sum, ārī, tr., 1 prier, supplier : a) un dieu, qqn : Jovem, deos Cic. Verr. 2, 4, 71 ; Cat. 2, 29, prier Jupiter, les dieux ; pro aliquo Plin. Min. Ep"
+  },
+  "prĕhēnsĭō": {
+   "entree": "prĕhēnsĭō",
+   "des": "ōnis,",
+   "cabeca": " \\\\es{(prēnsiō),} \\\\des{ōnis,} ",
+   "substantivo": true,
+   "inicio": " (prēnsiō), ōnis, f., action d'appréhender au corps : prensionem habere Varr. d. Gell. 13, 12, 4, avoir le droit d'arrêter. "
+  },
+  "prŏpĕ": {
+   "entree": "prŏpĕ",
+   "des": "propius, proxime.",
+   "cabeca": " \\\\des{propius, proxime.} \\\\rub{I} adv., ",
+   "substantivo": false,
+   "inicio": " propius, proxime. I adv., 1 [lieu] près, au près : prope alicubi esse Cic. Fam. 9, 7, 1, être qq. part à proximité ; prope a Sicilia Cic. Verr. 2, 5, 6, près d"
+  },
+  "pungō": {
+   "entree": "pungō",
+   "des": "pŭpŭgī, pūnctum, ĕre,",
+   "cabeca": " \\\\des{pŭpŭgī, pūnctum, ĕre,} tr., ",
+   "substantivo": false,
+   "inicio": " pŭpŭgī, pūnctum, ĕre, tr., 1 piquer : aliquem Cic. Sest. 24, piquer qqn || faire en piquant : vulnus acu punctum Cic. Mil. 65, blessure faite par une piqûre d'"
+  },
+  "pūnctum": {
+   "entree": "pūnctum",
+   "des": "ī,",
+   "cabeca": " \\\\des{ī,} ",
+   "substantivo": true,
+   "inicio": " ī, n. (pungo), 1 piqûre : Plin. 11, 100 ; 29, 131 || stigmate [au fer rouge] : Plin. Min. Pan. 35 2 petit trou fait par une piqûre, piqûre : Mart. 11, 45, 6 3 "
+  },
+  "rătĭō": {
+   "entree": "rătĭō",
+   "des": "ōnis,",
+   "cabeca": " \\\\des{ōnis,} ",
+   "substantivo": true,
+   "inicio": " ōnis, f. (reor). \\\\Rub{A} I 1 calcul, supputation : digitis rationem computare Pl. Mil. 204, compter sur ses doigts ; rationem puta Pl. Most. 297, compte, calc"
+  },
+  "rĕfūsus": {
+   "entree": "rĕfūsus",
+   "des": "a, um,",
+   "cabeca": " \\\\des{a, um,} part. p. de \\\\latp{refundo}. ",
+   "substantivo": false,
+   "inicio": " a, um, part. p. de refundo. "
+  },
+  "servĭō": {
+   "entree": "servĭō",
+   "des": "īvī",
+   "cabeca": " \\\\des{īvī} et \\\\des{ĭī,} \\\\des{ītum, īre} \\\\etyml{(servus),} intr., ",
+   "substantivo": false,
+   "inicio": " īvī et ĭī, ītum, īre (servus), intr., 1 être esclave, vivre dans la servitude : Cic. Rep. 3, 28 ; Phil. 6, 19 || alicui Cic. Rep. 1, 50, être esclave de qqn, ê"
+  },
+  "săcrāmentum": {
+   "entree": "săcrāmentum",
+   "des": "ī,",
+   "cabeca": " \\\\des{ī,} ",
+   "substantivo": true,
+   "inicio": " ī, n. (sacro), 1 enjeu [consigné entre les mains des Pontifes par les parties qui plaidaient (procédure per sacramentum) ; l'enjeu du perdant était employé au "
+  },
+  "săpiō": {
+   "entree": "săpiō",
+   "des": "ĭī, ĕre,",
+   "cabeca": " \\\\des{ĭī, ĕre,} intr. et tr. \\\\Rub{A} intr., avec parfois acc. de l'objet intérieur \\\\rub{I} avoir du goût",
+   "substantivo": false,
+   "inicio": " ĭī, ĕre, intr. et tr. \\\\Rub{A} intr., avec parfois acc. de l'objet intérieur I avoir du goût : oleum male sapit Cato Agr. 66, 1, l'huile a un mauvais goût ; me"
+  },
+  "tālĕa": {
+   "entree": "tālĕa",
+   "des": "æ,",
+   "cabeca": " \\\\des{æ,} ",
+   "substantivo": true,
+   "inicio": " æ, f., 1 pieu, piquet : Cæs. G. 7, 73, 9 2 bouture, rejeton : Cato Agr. 45 ; Varro R. 1, 40, 4 || solive, tenon pour retenir deux murs ensemble : Vitr. Arch. 1"
+  },
+  "virtūs": {
+   "entree": "virtūs",
+   "des": "ūtis,",
+   "cabeca": " \\\\des{ūtis,} ",
+   "substantivo": true,
+   "inicio": " ūtis, f. (vir), qualités qui font la valeur de l'homme moralt et physt ; 1 caractère distinctif de l'homme, [et en gén.] qualité distinctive, mérite essentiel,"
+  },
+  "vīcīnus": {
+   "entree": "vīcīnus",
+   "des": "a, um",
+   "cabeca": " \\\\des{a, um} \\\\etyml{(vicus),} ",
+   "substantivo": false,
+   "inicio": " a, um (vicus), 1 voisin, qui est à proximité : Hor. Ep. 1, 14, 24 ; P. 66 ; Virg. G. 1, 510 ; vicinum bellum Liv. 1, 14, 6, guerre dans un pays voisin || [avec"
+  },
+  "vĭdĕō": {
+   "entree": "vĭdĕō",
+   "des": "vīdī, vīsum, ēre",
+   "cabeca": " \\\\des{vīdī, vīsum, ēre} (cf. \\\\grec{εἶδον}), ",
+   "substantivo": false,
+   "inicio": " vīdī, vīsum, ēre (cf. εἶδον), 1 voir ; a) [abst] = percevoir par la vue : videndi delectatio Cic. Off. 1, 105, le plaisir de voir ; o rem visu fœdam ! Cic. Phi"
+  },
+  "vĭgĭlō": {
+   "entree": "vĭgĭlō",
+   "des": "āvī, ātum, āre",
+   "cabeca": " \\\\des{āvī, ātum, āre} \\\\etyml{(vigil),} \\\\rub{I} intr., ",
+   "substantivo": false,
+   "inicio": " āvī, ātum, āre (vigil), I intr., 1 veiller, être éveillé : Cic. Cat. 3, 6 ; Rep. 6, 10 ; Pis. 43 ; vigilias vigilare Gell. præf. 19, passer des veilles ; vigil"
+  },
+  "ămō": {
+   "entree": "ămō",
+   "des": "āvī, ātum, āre,",
+   "cabeca": " \\\\des{āvī, ātum, āre,} tr., ",
+   "substantivo": false,
+   "inicio": " āvī, ātum, āre, tr., 1 aimer, avoir de l'affection pour [amo, sens plus fort que diligo, v. Non. 421 ; Isid. Diff. 1, 17 ; cf. Cic. Fam. 9, 7, 1 ; Att. 14, 17,"
+  },
+  "ănĭma": {
+   "entree": "ănĭma",
+   "des": "æ,",
+   "cabeca": " \\\\des{æ,} ",
+   "substantivo": true,
+   "inicio": " æ, f. (cf. animus), souffle, 1 air : quæ spiritu in pulmones anima ducitur Cic. Nat. 2, 138, l'air que la respiration amène dans les poumons ; (animus) ex infl"
+  },
+  "īnfāns": {
+   "entree": "īnfāns",
+   "des": "tis",
+   "cabeca": " \\\\des{tis} \\\\etyml{(in,} \\\\etyml{fari),} ",
+   "substantivo": false,
+   "inicio": " tis (in, fari), 1 qui ne parle pas : Cic. Div. 1, 121 ; Gell. 5, 9, 1 || incapable de parler, sans éloquence : Cic. Br. 278 ; Or. 76 ; -tior Cic. Q. 3, 4, 1 ; "
+  },
+  "īnsignĕ": {
+   "entree": "īnsignĕ",
+   "des": "is,",
+   "cabeca": " \\\\des{is,} ",
+   "substantivo": true,
+   "inicio": " is, n. (insignis), 1 marque, signe, marque distinctive : Cic. Att. 1, 4, 3 ; Verr. 2, 1, 152 ; insigne veri Cic. Ac. 2, 36, la marque de la vérité, le critériu"
+  },
+  "ĭtĕrŭm": {
+   "entree": "ĭtĕrŭm",
+   "des": "",
+   "cabeca": " adv., ",
+   "substantivo": false,
+   "inicio": " adv., 1 pour la seconde fois, derechef : C. Flaminius consul iterum Cic. Div. 1, 77, C. Flaminius, consul pour la seconde fois, cf. Cic. Br. 71, etc. ; iterum "
+  },
+  "ŏcŭlus": {
+   "entree": "ŏcŭlus",
+   "des": "ī,",
+   "cabeca": " \\\\des{ī,} ",
+   "substantivo": true,
+   "inicio": " ī, m., œil : 1 ut eum quoque oculum, quo bene videret, amitteret Cic. Div. 1, 48, qu'il perdît aussi l'œil, dont il voyait bien ; altero oculo capitur Liv. 22,"
+  },
+  "ūnus": {
+   "entree": "ūnus",
+   "des": "a, um,",
+   "cabeca": " \\\\des{a, um,} gén. \\\\des{ūnīus,} dat. \\\\des{ūnī,} ",
+   "substantivo": false,
+   "inicio": " a, um, gén. ūnīus, dat. ūnī, 1 adj. numéral, un, une ; a) d'ord. au sing. ou avec le pluriel des subst. qui n'ont pas de sing. : una castra, un camp : [poét.] "
+  }
+ }
+}

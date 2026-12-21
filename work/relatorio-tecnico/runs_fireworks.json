@@ -1,0 +1,2529 @@
+[
+ {
+  "versao": "Loop6-FW",
+  "run": "20261220_224126_724790_qwen3_8b_fireworks_thinking_desligado_1palavras",
+  "stamp": "20261220_224126",
+  "modelo": "8B",
+  "thinking": "desligado",
+  "pedidas": 1,
+  "sem_avaliacao": true
+ },
+ {
+  "versao": "Loop6-FW",
+  "run": "20261220_224228_629265_qwen3_14b_fireworks_thinking_desligado_1palavras",
+  "stamp": "20261220_224228",
+  "modelo": "14B",
+  "thinking": "desligado",
+  "pedidas": 1,
+  "sem_avaliacao": true
+ },
+ {
+  "versao": "Loop6-FW",
+  "run": "20261220_224442_252440_qwen3_8b_fireworks_thinking_desligado_1palavras",
+  "stamp": "20261220_224442",
+  "modelo": "8B",
+  "thinking": "desligado",
+  "pedidas": 1,
+  "entries_total": 1,
+  "entries_scored": 1,
+  "final_form_correct": 0,
+  "etymon_correct": null,
+  "exact_recall": 0.0,
+  "exact_precision": 0.0,
+  "recall": 0.0,
+  "precision": 0.0,
+  "palavras": [
+   {
+    "w": "cantare",
+    "final": 0.0,
+    "rec": 0.0
+   }
+  ]
+ },
+ {
+  "versao": "Loop6-FW",
+  "run": "20261220_224832_119822_qwen3_14b_fireworks_thinking_desligado_1palavras",
+  "stamp": "20261220_224832",
+  "modelo": "14B",
+  "thinking": "desligado",
+  "pedidas": 1,
+  "entries_total": 1,
+  "entries_scored": 1,
+  "final_form_correct": 0,
+  "etymon_correct": null,
+  "exact_recall": 0.0,
+  "exact_precision": 0.0,
+  "recall": 0.0,
+  "precision": 0.0,
+  "palavras": [
+   {
+    "w": "cantare",
+    "final": 0.0,
+    "rec": 0.0
+   }
+  ]
+ },
+ {
+  "versao": "Loop6-FW",
+  "run": "20261220_225243_962682_qwen3_8b_fireworks_thinking_ligado_8palavras",
+  "stamp": "20261220_225243",
+  "modelo": "8B",
+  "thinking": "ligado",
+  "pedidas": 8,
+  "entries_total": 8,
+  "entries_scored": 8,
+  "final_form_correct": 0,
+  "etymon_correct": null,
+  "exact_recall": 0.045,
+  "exact_precision": 0.217,
+  "recall": 0.045,
+  "precision": 0.217,
+  "palavras": [
+   {
+    "w": "cantare",
+    "final": 0.0,
+    "rec": 0.0769
+   },
+   {
+    "w": "bonitate",
+    "final": 0.0,
+    "rec": 0.1333
+   },
+   {
+    "w": "pugnos",
+    "final": 0.0,
+    "rec": 0.0588
+   },
+   {
+    "w": "regem",
+    "final": 0.0,
+    "rec": 0.0909
+   },
+   {
+    "w": "peccatos",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "cinerem",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "meliorem",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "calidum",
+    "final": 0.0,
+    "rec": 0.0
+   }
+  ]
+ },
+ {
+  "versao": "Loop6-FW",
+  "run": "20261220_225717_378925_qwen3_8b_fireworks_thinking_desligado_8palavras",
+  "stamp": "20261220_225717",
+  "modelo": "8B",
+  "thinking": "desligado",
+  "pedidas": 8,
+  "sem_avaliacao": true
+ },
+ {
+  "versao": "Loop6-FW",
+  "run": "20261220_230001_655739_qwen3_14b_fireworks_thinking_ligado_8palavras",
+  "stamp": "20261220_230001",
+  "modelo": "14B",
+  "thinking": "ligado",
+  "pedidas": 8,
+  "entries_total": 8,
+  "entries_scored": 8,
+  "final_form_correct": 0,
+  "etymon_correct": null,
+  "exact_recall": 0.011,
+  "exact_precision": 0.062,
+  "recall": 0.011,
+  "precision": 0.062,
+  "palavras": [
+   {
+    "w": "cantare",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "bonitate",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "pugnos",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "regem",
+    "final": 0.0,
+    "rec": 0.0909
+   },
+   {
+    "w": "peccatos",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "cinerem",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "meliorem",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "calidum",
+    "final": 0.0,
+    "rec": 0.0
+   }
+  ]
+ },
+ {
+  "versao": "Loop6-FW",
+  "run": "20261220_230216_412922_qwen3_14b_fireworks_thinking_desligado_8palavras",
+  "stamp": "20261220_230216",
+  "modelo": "14B",
+  "thinking": "desligado",
+  "pedidas": 8,
+  "entries_total": 8,
+  "entries_scored": 7,
+  "final_form_correct": 0,
+  "etymon_correct": null,
+  "exact_recall": 0.0,
+  "exact_precision": 0.0,
+  "recall": 0.0,
+  "precision": 0.0,
+  "palavras": [
+   {
+    "w": "cantare",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "bonitate",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "regem",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "peccatos",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "cinerem",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "meliorem",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "calidum",
+    "final": 0.0,
+    "rec": 0.0
+   }
+  ]
+ },
+ {
+  "versao": "Loop6-FW",
+  "run": "20261220_230901_736794_qwen3_8b_fireworks_thinking_desligado_8palavras",
+  "stamp": "20261220_230901",
+  "modelo": "8B",
+  "thinking": "desligado",
+  "pedidas": 8,
+  "entries_total": 8,
+  "entries_scored": 7,
+  "final_form_correct": 0,
+  "etymon_correct": null,
+  "exact_recall": 0.013,
+  "exact_precision": 0.071,
+  "recall": 0.013,
+  "precision": 0.071,
+  "palavras": [
+   {
+    "w": "cantare",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "bonitate",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "pugnos",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "regem",
+    "final": 0.0,
+    "rec": 0.0909
+   },
+   {
+    "w": "cinerem",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "meliorem",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "calidum",
+    "final": 0.0,
+    "rec": 0.0
+   }
+  ]
+ },
+ {
+  "versao": "Loop6-FW",
+  "run": "20261220_231038_287347_qwen3_8b_fireworks_thinking_ligado_8palavras",
+  "stamp": "20261220_231038",
+  "modelo": "8B",
+  "thinking": "ligado",
+  "pedidas": 8,
+  "sem_avaliacao": true
+ },
+ {
+  "versao": "V2",
+  "run": "20261221_000950_330392_qwen3_8b_V2fireworks_thinking_ligado_2palavras",
+  "stamp": "20261221_000950",
+  "modelo": "8B",
+  "thinking": "ligado",
+  "pedidas": 2,
+  "dur_s": 5.566236200276762,
+  "api_calls": 2,
+  "turnos": null,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "duration_seconds",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "sem_avaliacao": true
+ },
+ {
+  "versao": "V2",
+  "run": "20261221_001334_785414_qwen3_8b_V2fireworks_thinking_ligado_2palavras",
+  "stamp": "20261221_001334",
+  "modelo": "8B",
+  "thinking": "ligado",
+  "pedidas": 2,
+  "dur_s": 673.6296149999835,
+  "api_calls": 85,
+  "turnos": null,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "duration_seconds",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 2,
+  "entries_scored": 2,
+  "final_form_correct": 2,
+  "etymon_correct": null,
+  "exact_recall": 0.512,
+  "exact_precision": 0.495,
+  "recall": 0.559,
+  "precision": 0.584,
+  "palavras": [
+   {
+    "w": "cantare",
+    "final": 1.0,
+    "rec": 0.4615
+   },
+   {
+    "w": "calidum",
+    "final": 1.0,
+    "rec": 0.5625
+   }
+  ]
+ },
+ {
+  "versao": "V2",
+  "run": "20261221_001520_328583_qwen3_8b_V2fireworks_thinking_ligado_8palavras",
+  "stamp": "20261221_001520",
+  "modelo": "8B",
+  "thinking": "ligado",
+  "pedidas": 8,
+  "dur_s": 1976.9855386000127,
+  "api_calls": 320,
+  "turnos": null,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "duration_seconds",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 8,
+  "entries_scored": 8,
+  "final_form_correct": 0,
+  "etymon_correct": null,
+  "exact_recall": 0.403,
+  "exact_precision": 0.449,
+  "recall": 0.411,
+  "precision": 0.466,
+  "palavras": [
+   {
+    "w": "cantare",
+    "final": 0.0,
+    "rec": 0.3846
+   },
+   {
+    "w": "bonitate",
+    "final": 0.0,
+    "rec": 0.8
+   },
+   {
+    "w": "pugnos",
+    "final": 0.0,
+    "rec": 0.3529
+   },
+   {
+    "w": "regem",
+    "final": 0.0,
+    "rec": 0.5455
+   },
+   {
+    "w": "peccatos",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "cinerem",
+    "final": 0.0,
+    "rec": 0.6
+   },
+   {
+    "w": "meliorem",
+    "final": 0.0,
+    "rec": 0.1667
+   },
+   {
+    "w": "calidum",
+    "final": 0.0,
+    "rec": 0.375
+   }
+  ]
+ },
+ {
+  "versao": "V2",
+  "run": "20261221_001619_607522_qwen3_8b_V2fireworks_thinking_desligado_8palavras",
+  "stamp": "20261221_001619",
+  "modelo": "8B",
+  "thinking": "desligado",
+  "pedidas": 8,
+  "dur_s": 345.7645899001509,
+  "api_calls": 320,
+  "turnos": null,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "duration_seconds",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 8,
+  "entries_scored": 8,
+  "final_form_correct": 0,
+  "etymon_correct": null,
+  "exact_recall": 0.109,
+  "exact_precision": 0.271,
+  "recall": 0.109,
+  "precision": 0.271,
+  "palavras": [
+   {
+    "w": "cantare",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "bonitate",
+    "final": 0.0,
+    "rec": 0.4
+   },
+   {
+    "w": "pugnos",
+    "final": 0.0,
+    "rec": 0.1176
+   },
+   {
+    "w": "regem",
+    "final": 0.0,
+    "rec": 0.2727
+   },
+   {
+    "w": "peccatos",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "cinerem",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "meliorem",
+    "final": 0.0,
+    "rec": 0.0833
+   },
+   {
+    "w": "calidum",
+    "final": 0.0,
+    "rec": 0.0
+   }
+  ]
+ },
+ {
+  "versao": "V2",
+  "run": "20261221_001809_990476_qwen3_14b_V2fireworks_thinking_ligado_8palavras",
+  "stamp": "20261221_001809",
+  "modelo": "14B",
+  "thinking": "ligado",
+  "pedidas": 8,
+  "dur_s": 1861.1742648002692,
+  "api_calls": 266,
+  "turnos": null,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "duration_seconds",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 8,
+  "entries_scored": 8,
+  "final_form_correct": 3,
+  "etymon_correct": null,
+  "exact_recall": 0.279,
+  "exact_precision": 0.263,
+  "recall": 0.279,
+  "precision": 0.263,
+  "palavras": [
+   {
+    "w": "cantare",
+    "final": 1.0,
+    "rec": 0.3846
+   },
+   {
+    "w": "bonitate",
+    "final": 0.0,
+    "rec": 0.1333
+   },
+   {
+    "w": "pugnos",
+    "final": 0.0,
+    "rec": 0.5294
+   },
+   {
+    "w": "regem",
+    "final": 1.0,
+    "rec": 0.7273
+   },
+   {
+    "w": "peccatos",
+    "final": 0.0,
+    "rec": 0.125
+   },
+   {
+    "w": "cinerem",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "meliorem",
+    "final": 1.0,
+    "rec": 0.3333
+   },
+   {
+    "w": "calidum",
+    "final": 0.0,
+    "rec": 0.0
+   }
+  ]
+ },
+ {
+  "versao": "V2",
+  "run": "20261221_001831_429446_qwen3_14b_V2fireworks_thinking_desligado_8palavras",
+  "stamp": "20261221_001831",
+  "modelo": "14B",
+  "thinking": "desligado",
+  "pedidas": 8,
+  "dur_s": 566.319534599781,
+  "api_calls": 311,
+  "turnos": null,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "duration_seconds",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 8,
+  "entries_scored": 8,
+  "final_form_correct": 0,
+  "etymon_correct": null,
+  "exact_recall": 0.336,
+  "exact_precision": 0.406,
+  "recall": 0.34,
+  "precision": 0.417,
+  "palavras": [
+   {
+    "w": "cantare",
+    "final": 0.0,
+    "rec": 0.1538
+   },
+   {
+    "w": "bonitate",
+    "final": 0.0,
+    "rec": 0.6667
+   },
+   {
+    "w": "pugnos",
+    "final": 0.0,
+    "rec": 0.3529
+   },
+   {
+    "w": "regem",
+    "final": 0.0,
+    "rec": 0.6364
+   },
+   {
+    "w": "peccatos",
+    "final": 0.0,
+    "rec": 0.0
+   },
+   {
+    "w": "cinerem",
+    "final": 0.0,
+    "rec": 0.4
+   },
+   {
+    "w": "meliorem",
+    "final": 0.0,
+    "rec": 0.1667
+   },
+   {
+    "w": "calidum",
+    "final": 0.0,
+    "rec": 0.3125
+   }
+  ]
+ },
+ {
+  "versao": "V2",
+  "run": "20261221_002746_248563_qwen3_8b_V2fireworks_thinking_ligado_2palavras",
+  "stamp": "20261221_002746",
+  "modelo": "8B",
+  "thinking": "ligado",
+  "pedidas": 2,
+  "dur_s": 458.07088699983433,
+  "api_calls": 80,
+  "turnos": null,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "duration_seconds",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 2,
+  "entries_scored": 2,
+  "final_form_correct": 1,
+  "etymon_correct": null,
+  "exact_recall": 0.702,
+  "exact_precision": 0.808,
+  "recall": 0.702,
+  "precision": 0.808,
+  "palavras": [
+   {
+    "w": "bonitate",
+    "final": 1.0,
+    "rec": 0.9333
+   },
+   {
+    "w": "pugnos",
+    "final": 0.0,
+    "rec": 0.4706
+   }
+  ]
+ },
+ {
+  "versao": "V2",
+  "run": "20261221_003201_241350_qwen3_8b_V2fireworks_thinking_ligado_1palavras",
+  "stamp": "20261221_003201",
+  "modelo": "8B",
+  "thinking": "ligado",
+  "pedidas": 1,
+  "dur_s": 127.29465640010312,
+  "api_calls": 18,
+  "turnos": null,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "duration_seconds",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 1,
+  "entries_scored": 1,
+  "final_form_correct": 0,
+  "etymon_correct": null,
+  "exact_recall": 0.0,
+  "exact_precision": 0.0,
+  "recall": 0.0,
+  "precision": 0.0,
+  "palavras": [
+   {
+    "w": "calidum",
+    "final": 0.0,
+    "rec": 0.0
+   }
+  ]
+ },
+ {
+  "versao": "V2",
+  "run": "20261221_003439_573909_qwen3_8b_V2fireworks_thinking_ligado_8palavras",
+  "stamp": "20261221_003439",
+  "modelo": "8B",
+  "thinking": "ligado",
+  "pedidas": 8,
+  "dur_s": 1231.5628872001544,
+  "api_calls": 201,
+  "turnos": null,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "duration_seconds",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 8,
+  "entries_scored": 5,
+  "final_form_correct": 1,
+  "etymon_correct": null,
+  "exact_recall": 0.343,
+  "exact_precision": 0.327,
+  "recall": 0.343,
+  "precision": 0.327,
+  "palavras": [
+   {
+    "w": "cantare",
+    "final": 0.0,
+    "rec": 0.3846
+   },
+   {
+    "w": "bonitate",
+    "final": 0.0,
+    "rec": 0.1333
+   },
+   {
+    "w": "pugnos",
+    "final": 0.0,
+    "rec": 0.4706
+   },
+   {
+    "w": "regem",
+    "final": 1.0,
+    "rec": 0.7273
+   },
+   {
+    "w": "peccatos",
+    "final": 0.0,
+    "rec": 0.0
+   }
+  ]
+ },
+ {
+  "versao": "V2",
+  "run": "20261221_004120_204685_qwen3_8b_V2fireworks_thinking_ligado_2palavras",
+  "stamp": "20261221_004120",
+  "modelo": "8B",
+  "thinking": "ligado",
+  "pedidas": 2,
+  "dur_s": 703.7671559001319,
+  "api_calls": 106,
+  "turnos": null,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "duration_seconds",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 2,
+  "entries_scored": 2,
+  "final_form_correct": 0,
+  "etymon_correct": null,
+  "exact_recall": 0.269,
+  "exact_precision": 0.269,
+  "recall": 0.269,
+  "precision": 0.269,
+  "palavras": [
+   {
+    "w": "bonitate",
+    "final": 0.0,
+    "rec": 0.0667
+   },
+   {
+    "w": "pugnos",
+    "final": 0.0,
+    "rec": 0.4706
+   }
+  ]
+ },
+ {
+  "versao": "V2.1",
+  "run": "20261221_005911_597987_qwen3_14b_V2.1Fireworks_thinking_ligado_2palavras",
+  "stamp": "20261221_005911",
+  "modelo": "14B",
+  "thinking": "ligado",
+  "pedidas": 2,
+  "dur_s": 175.8137893998064,
+  "api_calls": 37,
+  "turnos": 37,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 2,
+  "entries_scored": 2,
+  "final_form_correct": 0,
+  "etymon_correct": null,
+  "exact_recall": 0.331,
+  "exact_precision": 0.331,
+  "recall": 0.331,
+  "precision": 0.331,
+  "palavras": [
+   {
+    "w": "bonitate",
+    "final": 0.0,
+    "rec": 0.1333
+   },
+   {
+    "w": "pugnos",
+    "final": 0.0,
+    "rec": 0.5294
+   }
+  ]
+ },
+ {
+  "versao": "V2.1",
+  "run": "20261221_005938_439559_qwen3_8b_V2.1Fireworks_thinking_ligado_2palavras",
+  "stamp": "20261221_005938",
+  "modelo": "8B",
+  "thinking": "ligado",
+  "pedidas": 2,
+  "dur_s": 276.67401499999687,
+  "api_calls": 43,
+  "turnos": 37,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 2,
+  "entries_scored": 2,
+  "final_form_correct": 1,
+  "etymon_correct": null,
+  "exact_recall": 0.698,
+  "exact_precision": 0.698,
+  "recall": 0.698,
+  "precision": 0.698,
+  "palavras": [
+   {
+    "w": "bonitate",
+    "final": 1.0,
+    "rec": 0.8667
+   },
+   {
+    "w": "pugnos",
+    "final": 0.0,
+    "rec": 0.5294
+   }
+  ]
+ },
+ {
+  "versao": "V2.1",
+  "run": "20261221_010256_049774_qwen3_8b_V2.1Fireworks_thinking_ligado_8palavras",
+  "stamp": "20261221_010256",
+  "modelo": "8B",
+  "thinking": "ligado",
+  "pedidas": 8,
+  "dur_s": 686.0370383001864,
+  "api_calls": 149,
+  "turnos": 149,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 8,
+  "entries_scored": 8,
+  "final_form_correct": 7,
+  "etymon_correct": null,
+  "exact_recall": 0.565,
+  "exact_precision": 0.488,
+  "recall": 0.579,
+  "precision": 0.517,
+  "palavras": [
+   {
+    "w": "cantare",
+    "final": 1.0,
+    "rec": 0.3846
+   },
+   {
+    "w": "bonitate",
+    "final": 1.0,
+    "rec": 1.0
+   },
+   {
+    "w": "pugnos",
+    "final": 0.0,
+    "rec": 0.5294
+   },
+   {
+    "w": "regem",
+    "final": 1.0,
+    "rec": 0.7273
+   },
+   {
+    "w": "peccatos",
+    "final": 1.0,
+    "rec": 0.0
+   },
+   {
+    "w": "cinerem",
+    "final": 1.0,
+    "rec": 0.9
+   },
+   {
+    "w": "meliorem",
+    "final": 1.0,
+    "rec": 0.4167
+   },
+   {
+    "w": "calidum",
+    "final": 1.0,
+    "rec": 0.5625
+   }
+  ]
+ },
+ {
+  "versao": "V2.1",
+  "run": "20261221_010321_182658_qwen3_14b_V2.1Fireworks_thinking_ligado_8palavras",
+  "stamp": "20261221_010321",
+  "modelo": "14B",
+  "thinking": "ligado",
+  "pedidas": 8,
+  "dur_s": 779.498630200047,
+  "api_calls": 151,
+  "turnos": 151,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 8,
+  "entries_scored": 8,
+  "final_form_correct": 6,
+  "etymon_correct": null,
+  "exact_recall": 0.584,
+  "exact_precision": 0.508,
+  "recall": 0.595,
+  "precision": 0.53,
+  "palavras": [
+   {
+    "w": "cantare",
+    "final": 1.0,
+    "rec": 0.3846
+   },
+   {
+    "w": "bonitate",
+    "final": 1.0,
+    "rec": 0.9333
+   },
+   {
+    "w": "pugnos",
+    "final": 0.0,
+    "rec": 0.5294
+   },
+   {
+    "w": "regem",
+    "final": 1.0,
+    "rec": 0.8182
+   },
+   {
+    "w": "peccatos",
+    "final": 0.0,
+    "rec": 0.125
+   },
+   {
+    "w": "cinerem",
+    "final": 1.0,
+    "rec": 0.9
+   },
+   {
+    "w": "meliorem",
+    "final": 1.0,
+    "rec": 0.4167
+   },
+   {
+    "w": "calidum",
+    "final": 1.0,
+    "rec": 0.5625
+   }
+  ]
+ },
+ {
+  "versao": "V2.1",
+  "run": "20261221_010347_705274_qwen3_8b_V2.1Fireworks_thinking_desligado_8palavras",
+  "stamp": "20261221_010347",
+  "modelo": "8B",
+  "thinking": "desligado",
+  "pedidas": 8,
+  "dur_s": 165.07460869988427,
+  "api_calls": 148,
+  "turnos": 148,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 8,
+  "entries_scored": 8,
+  "final_form_correct": 4,
+  "etymon_correct": null,
+  "exact_recall": 0.4,
+  "exact_precision": 0.333,
+  "recall": 0.402,
+  "precision": 0.339,
+  "palavras": [
+   {
+    "w": "cantare",
+    "final": 1.0,
+    "rec": 0.3846
+   },
+   {
+    "w": "bonitate",
+    "final": 0.0,
+    "rec": 0.1333
+   },
+   {
+    "w": "pugnos",
+    "final": 0.0,
+    "rec": 0.2941
+   },
+   {
+    "w": "regem",
+    "final": 1.0,
+    "rec": 0.8182
+   },
+   {
+    "w": "peccatos",
+    "final": 0.0,
+    "rec": 0.25
+   },
+   {
+    "w": "cinerem",
+    "final": 1.0,
+    "rec": 0.9
+   },
+   {
+    "w": "meliorem",
+    "final": 1.0,
+    "rec": 0.4167
+   },
+   {
+    "w": "calidum",
+    "final": 0.0,
+    "rec": 0.0
+   }
+  ]
+ },
+ {
+  "versao": "V2.1",
+  "run": "20261221_010555_846159_qwen3_14b_V2.1Fireworks_thinking_ligado_2palavras",
+  "stamp": "20261221_010555",
+  "modelo": "14B",
+  "thinking": "ligado",
+  "pedidas": 2,
+  "dur_s": 184.56799469981343,
+  "api_calls": 37,
+  "turnos": 37,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 2,
+  "entries_scored": 2,
+  "final_form_correct": 0,
+  "etymon_correct": null,
+  "exact_recall": 0.331,
+  "exact_precision": 0.331,
+  "recall": 0.331,
+  "precision": 0.331,
+  "palavras": [
+   {
+    "w": "bonitate",
+    "final": 0.0,
+    "rec": 0.1333
+   },
+   {
+    "w": "pugnos",
+    "final": 0.0,
+    "rec": 0.5294
+   }
+  ]
+ },
+ {
+  "versao": "V2.1",
+  "run": "20261221_010614_579547_qwen3_8b_V2.1Fireworks_thinking_ligado_2palavras",
+  "stamp": "20261221_010614",
+  "modelo": "8B",
+  "thinking": "ligado",
+  "pedidas": 2,
+  "dur_s": 193.43403630005196,
+  "api_calls": 37,
+  "turnos": 37,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 2,
+  "entries_scored": 2,
+  "final_form_correct": 0,
+  "etymon_correct": null,
+  "exact_recall": 0.302,
+  "exact_precision": 0.302,
+  "recall": 0.302,
+  "precision": 0.302,
+  "palavras": [
+   {
+    "w": "bonitate",
+    "final": 0.0,
+    "rec": 0.1333
+   },
+   {
+    "w": "pugnos",
+    "final": 0.0,
+    "rec": 0.4706
+   }
+  ]
+ },
+ {
+  "versao": "V2.1",
+  "run": "20261221_010923_287968_qwen3_14b_V2.1Fireworks_thinking_ligado_2palavras",
+  "stamp": "20261221_010923",
+  "modelo": "14B",
+  "thinking": "ligado",
+  "pedidas": 2,
+  "dur_s": 197.5147486999631,
+  "api_calls": 37,
+  "turnos": 37,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 2,
+  "entries_scored": 2,
+  "final_form_correct": 1,
+  "etymon_correct": null,
+  "exact_recall": 0.631,
+  "exact_precision": 0.631,
+  "recall": 0.631,
+  "precision": 0.631,
+  "palavras": [
+   {
+    "w": "bonitate",
+    "final": 1.0,
+    "rec": 0.7333
+   },
+   {
+    "w": "pugnos",
+    "final": 0.0,
+    "rec": 0.5294
+   }
+  ]
+ },
+ {
+  "versao": "V2.1",
+  "run": "20261221_011009_366511_qwen3_8b_V2.1Fireworks_thinking_desligado_8palavras",
+  "stamp": "20261221_011009",
+  "modelo": "8B",
+  "thinking": "desligado",
+  "pedidas": 8,
+  "dur_s": 166.28137830039486,
+  "api_calls": 150,
+  "turnos": 150,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 8,
+  "entries_scored": 8,
+  "final_form_correct": 4,
+  "etymon_correct": null,
+  "exact_recall": 0.414,
+  "exact_precision": 0.345,
+  "recall": 0.417,
+  "precision": 0.352,
+  "palavras": [
+   {
+    "w": "cantare",
+    "final": 1.0,
+    "rec": 0.3846
+   },
+   {
+    "w": "bonitate",
+    "final": 0.0,
+    "rec": 0.1333
+   },
+   {
+    "w": "pugnos",
+    "final": 0.0,
+    "rec": 0.4118
+   },
+   {
+    "w": "regem",
+    "final": 1.0,
+    "rec": 0.8182
+   },
+   {
+    "w": "peccatos",
+    "final": 0.0,
+    "rec": 0.25
+   },
+   {
+    "w": "cinerem",
+    "final": 1.0,
+    "rec": 0.9
+   },
+   {
+    "w": "meliorem",
+    "final": 1.0,
+    "rec": 0.4167
+   },
+   {
+    "w": "calidum",
+    "final": 0.0,
+    "rec": 0.0
+   }
+  ]
+ },
+ {
+  "versao": "V2.1",
+  "run": "20261221_011046_533369_qwen3_8b_V2.1Fireworks_thinking_ligado_2palavras",
+  "stamp": "20261221_011046",
+  "modelo": "8B",
+  "thinking": "ligado",
+  "pedidas": 2,
+  "dur_s": 218.2495827996172,
+  "api_calls": 37,
+  "turnos": 37,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 2,
+  "entries_scored": 2,
+  "final_form_correct": 0,
+  "etymon_correct": null,
+  "exact_recall": 0.298,
+  "exact_precision": 0.298,
+  "recall": 0.298,
+  "precision": 0.298,
+  "palavras": [
+   {
+    "w": "bonitate",
+    "final": 0.0,
+    "rec": 0.0667
+   },
+   {
+    "w": "pugnos",
+    "final": 0.0,
+    "rec": 0.5294
+   }
+  ]
+ },
+ {
+  "versao": "V2.1",
+  "run": "20261221_011333_319882_qwen3_8b_V2.1Fireworks_thinking_desligado_8palavras",
+  "stamp": "20261221_011333",
+  "modelo": "8B",
+  "thinking": "desligado",
+  "pedidas": 8,
+  "dur_s": 157.24699829984456,
+  "api_calls": 148,
+  "turnos": 148,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 8,
+  "entries_scored": 8,
+  "final_form_correct": 5,
+  "etymon_correct": null,
+  "exact_recall": 0.491,
+  "exact_precision": 0.425,
+  "recall": 0.494,
+  "precision": 0.431,
+  "palavras": [
+   {
+    "w": "cantare",
+    "final": 1.0,
+    "rec": 0.3846
+   },
+   {
+    "w": "bonitate",
+    "final": 1.0,
+    "rec": 0.8667
+   },
+   {
+    "w": "pugnos",
+    "final": 0.0,
+    "rec": 0.2941
+   },
+   {
+    "w": "regem",
+    "final": 1.0,
+    "rec": 0.8182
+   },
+   {
+    "w": "peccatos",
+    "final": 0.0,
+    "rec": 0.25
+   },
+   {
+    "w": "cinerem",
+    "final": 1.0,
+    "rec": 0.9
+   },
+   {
+    "w": "meliorem",
+    "final": 1.0,
+    "rec": 0.4167
+   },
+   {
+    "w": "calidum",
+    "final": 0.0,
+    "rec": 0.0
+   }
+  ]
+ },
+ {
+  "versao": "V2.1",
+  "run": "20261221_011406_901967_qwen3_14b_V2.1Fireworks_thinking_ligado_2palavras",
+  "stamp": "20261221_011406",
+  "modelo": "14B",
+  "thinking": "ligado",
+  "pedidas": 2,
+  "dur_s": 198.6012459998019,
+  "api_calls": 37,
+  "turnos": 37,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 2,
+  "entries_scored": 2,
+  "final_form_correct": 1,
+  "etymon_correct": null,
+  "exact_recall": 0.598,
+  "exact_precision": 0.598,
+  "recall": 0.598,
+  "precision": 0.598,
+  "palavras": [
+   {
+    "w": "bonitate",
+    "final": 1.0,
+    "rec": 0.6667
+   },
+   {
+    "w": "pugnos",
+    "final": 0.0,
+    "rec": 0.5294
+   }
+  ]
+ },
+ {
+  "versao": "V2.1",
+  "run": "20261221_011904_694532_qwen3_14b_V2.1Fireworks_thinking_desligado_8palavras",
+  "stamp": "20261221_011904",
+  "modelo": "14B",
+  "thinking": "desligado",
+  "pedidas": 8,
+  "dur_s": 149.9176791002974,
+  "api_calls": 152,
+  "turnos": 152,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 8,
+  "entries_scored": 8,
+  "final_form_correct": 6,
+  "etymon_correct": null,
+  "exact_recall": 0.516,
+  "exact_precision": 0.451,
+  "recall": 0.528,
+  "precision": 0.473,
+  "palavras": [
+   {
+    "w": "cantare",
+    "final": 1.0,
+    "rec": 0.3846
+   },
+   {
+    "w": "bonitate",
+    "final": 1.0,
+    "rec": 0.8
+   },
+   {
+    "w": "pugnos",
+    "final": 0.0,
+    "rec": 0.4118
+   },
+   {
+    "w": "regem",
+    "final": 1.0,
+    "rec": 0.7273
+   },
+   {
+    "w": "peccatos",
+    "final": 0.0,
+    "rec": 0.125
+   },
+   {
+    "w": "cinerem",
+    "final": 1.0,
+    "rec": 0.7
+   },
+   {
+    "w": "meliorem",
+    "final": 1.0,
+    "rec": 0.4167
+   },
+   {
+    "w": "calidum",
+    "final": 1.0,
+    "rec": 0.5625
+   }
+  ]
+ },
+ {
+  "versao": "V2.2",
+  "run": "20261221_012645_956591_qwen3_8b_V2.2Fireworks_thinking_ligado_2palavras",
+  "stamp": "20261221_012645",
+  "modelo": "8B",
+  "thinking": "ligado",
+  "pedidas": 2,
+  "dur_s": 339.4444547998719,
+  "api_calls": 45,
+  "turnos": 39,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "historical_review_required",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 2,
+  "entries_scored": 2,
+  "final_form_correct": 1,
+  "etymon_correct": null,
+  "exact_recall": 0.361,
+  "exact_precision": 0.361,
+  "recall": 0.375,
+  "precision": 0.39,
+  "palavras": [
+   {
+    "w": "bonitate",
+    "final": 0.0,
+    "rec": 0.1333
+   },
+   {
+    "w": "pugnos",
+    "final": 1.0,
+    "rec": 0.5882
+   }
+  ]
+ },
+ {
+  "versao": "V2.2",
+  "run": "20261221_012711_393359_qwen3_14b_V2.2Fireworks_thinking_ligado_2palavras",
+  "stamp": "20261221_012711",
+  "modelo": "14B",
+  "thinking": "ligado",
+  "pedidas": 2,
+  "dur_s": 155.1026847003959,
+  "api_calls": 13,
+  "turnos": 6,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "historical_review_required",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 2,
+  "entries_scored": 1,
+  "final_form_correct": 0,
+  "etymon_correct": null,
+  "exact_recall": 0.118,
+  "exact_precision": 1.0,
+  "recall": 0.118,
+  "precision": 1.0,
+  "palavras": [
+   {
+    "w": "pugnos",
+    "final": 0.0,
+    "rec": 0.1176
+   }
+  ]
+ },
+ {
+  "versao": "V2.2",
+  "run": "20261221_012748_262630_qwen3_8b_V2.2Fireworks_thinking_ligado_8palavras",
+  "stamp": "20261221_012748",
+  "modelo": "8B",
+  "thinking": "ligado",
+  "pedidas": 8,
+  "dur_s": 810.7561429999769,
+  "api_calls": 154,
+  "turnos": 150,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "historical_review_required",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 8,
+  "entries_scored": 8,
+  "final_form_correct": 7,
+  "etymon_correct": null,
+  "exact_recall": 0.554,
+  "exact_precision": 0.489,
+  "recall": 0.569,
+  "precision": 0.519,
+  "palavras": [
+   {
+    "w": "cantare",
+    "final": 1.0,
+    "rec": 0.3846
+   },
+   {
+    "w": "bonitate",
+    "final": 1.0,
+    "rec": 0.8
+   },
+   {
+    "w": "pugnos",
+    "final": 1.0,
+    "rec": 0.5882
+   },
+   {
+    "w": "regem",
+    "final": 1.0,
+    "rec": 0.8182
+   },
+   {
+    "w": "peccatos",
+    "final": 0.0,
+    "rec": 0.1667
+   },
+   {
+    "w": "cinerem",
+    "final": 1.0,
+    "rec": 0.9
+   },
+   {
+    "w": "meliorem",
+    "final": 1.0,
+    "rec": 0.3333
+   },
+   {
+    "w": "calidum",
+    "final": 1.0,
+    "rec": 0.4375
+   }
+  ]
+ },
+ {
+  "versao": "V2.2",
+  "run": "20261221_012817_399922_qwen3_14b_V2.2Fireworks_thinking_ligado_8palavras",
+  "stamp": "20261221_012817",
+  "modelo": "14B",
+  "thinking": "ligado",
+  "pedidas": 8,
+  "dur_s": 843.046881900169,
+  "api_calls": 157,
+  "turnos": 152,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "historical_review_required",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 8,
+  "entries_scored": 8,
+  "final_form_correct": 6,
+  "etymon_correct": null,
+  "exact_recall": 0.514,
+  "exact_precision": 0.439,
+  "recall": 0.529,
+  "precision": 0.468,
+  "palavras": [
+   {
+    "w": "cantare",
+    "final": 1.0,
+    "rec": 0.4615
+   },
+   {
+    "w": "bonitate",
+    "final": 0.0,
+    "rec": 0.1333
+   },
+   {
+    "w": "pugnos",
+    "final": 1.0,
+    "rec": 0.5882
+   },
+   {
+    "w": "regem",
+    "final": 1.0,
+    "rec": 0.8182
+   },
+   {
+    "w": "peccatos",
+    "final": 0.0,
+    "rec": 0.125
+   },
+   {
+    "w": "cinerem",
+    "final": 1.0,
+    "rec": 0.9
+   },
+   {
+    "w": "meliorem",
+    "final": 1.0,
+    "rec": 0.3333
+   },
+   {
+    "w": "calidum",
+    "final": 1.0,
+    "rec": 0.75
+   }
+  ]
+ },
+ {
+  "versao": "V2.2",
+  "run": "20261221_012845_975028_qwen3_14b_V2.2Fireworks_thinking_desligado_8palavras",
+  "stamp": "20261221_012845",
+  "modelo": "14B",
+  "thinking": "desligado",
+  "pedidas": 8,
+  "dur_s": 242.7586265001446,
+  "api_calls": 155,
+  "turnos": 151,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "historical_review_required",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 8,
+  "entries_scored": 8,
+  "final_form_correct": 7,
+  "etymon_correct": null,
+  "exact_recall": 0.576,
+  "exact_precision": 0.508,
+  "recall": 0.592,
+  "precision": 0.538,
+  "palavras": [
+   {
+    "w": "cantare",
+    "final": 1.0,
+    "rec": 0.3846
+   },
+   {
+    "w": "bonitate",
+    "final": 1.0,
+    "rec": 1.0
+   },
+   {
+    "w": "pugnos",
+    "final": 1.0,
+    "rec": 0.5882
+   },
+   {
+    "w": "regem",
+    "final": 1.0,
+    "rec": 0.8182
+   },
+   {
+    "w": "peccatos",
+    "final": 0.0,
+    "rec": 0.125
+   },
+   {
+    "w": "cinerem",
+    "final": 1.0,
+    "rec": 0.8
+   },
+   {
+    "w": "meliorem",
+    "final": 1.0,
+    "rec": 0.3333
+   },
+   {
+    "w": "calidum",
+    "final": 1.0,
+    "rec": 0.5625
+   }
+  ]
+ },
+ {
+  "versao": "V2.2",
+  "run": "20261221_013015_010920_qwen3_14b_V2.2Fireworks_thinking_ligado_2palavras",
+  "stamp": "20261221_013015",
+  "modelo": "14B",
+  "thinking": "ligado",
+  "pedidas": 2,
+  "dur_s": 198.11223430000246,
+  "api_calls": 37,
+  "turnos": 37,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "historical_review_required",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 2,
+  "entries_scored": 2,
+  "final_form_correct": 2,
+  "etymon_correct": null,
+  "exact_recall": 0.794,
+  "exact_precision": 0.794,
+  "recall": 0.809,
+  "precision": 0.824,
+  "palavras": [
+   {
+    "w": "bonitate",
+    "final": 1.0,
+    "rec": 1.0
+   },
+   {
+    "w": "pugnos",
+    "final": 1.0,
+    "rec": 0.5882
+   }
+  ]
+ },
+ {
+  "versao": "V2.2",
+  "run": "20261221_013320_990380_qwen3_8b_V2.2Fireworks_thinking_ligado_2palavras",
+  "stamp": "20261221_013320",
+  "modelo": "8B",
+  "thinking": "ligado",
+  "pedidas": 2,
+  "dur_s": 163.61608450021595,
+  "api_calls": 36,
+  "turnos": 36,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "historical_review_required",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 2,
+  "entries_scored": 2,
+  "final_form_correct": 2,
+  "etymon_correct": null,
+  "exact_recall": 0.661,
+  "exact_precision": 0.687,
+  "recall": 0.675,
+  "precision": 0.716,
+  "palavras": [
+   {
+    "w": "bonitate",
+    "final": 1.0,
+    "rec": 0.7333
+   },
+   {
+    "w": "pugnos",
+    "final": 1.0,
+    "rec": 0.5882
+   }
+  ]
+ },
+ {
+  "versao": "V2.2",
+  "run": "20261221_013350_288946_qwen3_8b_V2.2Fireworks_thinking_desligado_8palavras",
+  "stamp": "20261221_013350",
+  "modelo": "8B",
+  "thinking": "desligado",
+  "pedidas": 8,
+  "dur_s": 160.38025279995054,
+  "api_calls": 150,
+  "turnos": 150,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "historical_review_required",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 8,
+  "entries_scored": 8,
+  "final_form_correct": 5,
+  "etymon_correct": null,
+  "exact_recall": 0.43,
+  "exact_precision": 0.363,
+  "recall": 0.434,
+  "precision": 0.37,
+  "palavras": [
+   {
+    "w": "cantare",
+    "final": 1.0,
+    "rec": 0.4615
+   },
+   {
+    "w": "bonitate",
+    "final": 0.0,
+    "rec": 0.1333
+   },
+   {
+    "w": "pugnos",
+    "final": 1.0,
+    "rec": 0.5882
+   },
+   {
+    "w": "regem",
+    "final": 1.0,
+    "rec": 0.8182
+   },
+   {
+    "w": "peccatos",
+    "final": 0.0,
+    "rec": 0.2083
+   },
+   {
+    "w": "cinerem",
+    "final": 1.0,
+    "rec": 0.9
+   },
+   {
+    "w": "meliorem",
+    "final": 1.0,
+    "rec": 0.3333
+   },
+   {
+    "w": "calidum",
+    "final": 0.0,
+    "rec": 0.0
+   }
+  ]
+ },
+ {
+  "versao": "V2.2",
+  "run": "20261221_013444_692331_qwen3_14b_V2.2Fireworks_thinking_ligado_2palavras",
+  "stamp": "20261221_013444",
+  "modelo": "14B",
+  "thinking": "ligado",
+  "pedidas": 2,
+  "dur_s": 181.7973886001855,
+  "api_calls": 37,
+  "turnos": 37,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "historical_review_required",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 2,
+  "entries_scored": 2,
+  "final_form_correct": 2,
+  "etymon_correct": null,
+  "exact_recall": 0.794,
+  "exact_precision": 0.794,
+  "recall": 0.809,
+  "precision": 0.824,
+  "palavras": [
+   {
+    "w": "bonitate",
+    "final": 1.0,
+    "rec": 1.0
+   },
+   {
+    "w": "pugnos",
+    "final": 1.0,
+    "rec": 0.5882
+   }
+  ]
+ },
+ {
+  "versao": "V2.2",
+  "run": "20261221_013742_468837_qwen3_8b_V2.2Fireworks_thinking_desligado_8palavras",
+  "stamp": "20261221_013742",
+  "modelo": "8B",
+  "thinking": "desligado",
+  "pedidas": 8,
+  "dur_s": 155.52358009992167,
+  "api_calls": 150,
+  "turnos": 150,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "historical_review_required",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 8,
+  "entries_scored": 8,
+  "final_form_correct": 5,
+  "etymon_correct": null,
+  "exact_recall": 0.43,
+  "exact_precision": 0.363,
+  "recall": 0.434,
+  "precision": 0.37,
+  "palavras": [
+   {
+    "w": "cantare",
+    "final": 1.0,
+    "rec": 0.4615
+   },
+   {
+    "w": "bonitate",
+    "final": 0.0,
+    "rec": 0.1333
+   },
+   {
+    "w": "pugnos",
+    "final": 1.0,
+    "rec": 0.5882
+   },
+   {
+    "w": "regem",
+    "final": 1.0,
+    "rec": 0.8182
+   },
+   {
+    "w": "peccatos",
+    "final": 0.0,
+    "rec": 0.2083
+   },
+   {
+    "w": "cinerem",
+    "final": 1.0,
+    "rec": 0.9
+   },
+   {
+    "w": "meliorem",
+    "final": 1.0,
+    "rec": 0.3333
+   },
+   {
+    "w": "calidum",
+    "final": 0.0,
+    "rec": 0.0
+   }
+  ]
+ },
+ {
+  "versao": "V2.2",
+  "run": "20261221_013942_069279_qwen3_8b_V2.2Fireworks_thinking_ligado_2palavras",
+  "stamp": "20261221_013942",
+  "modelo": "8B",
+  "thinking": "ligado",
+  "pedidas": 2,
+  "dur_s": 158.88996380008757,
+  "api_calls": 38,
+  "turnos": 38,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "historical_review_required",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 2,
+  "entries_scored": 2,
+  "final_form_correct": 1,
+  "etymon_correct": null,
+  "exact_recall": 0.361,
+  "exact_precision": 0.361,
+  "recall": 0.375,
+  "precision": 0.39,
+  "palavras": [
+   {
+    "w": "bonitate",
+    "final": 0.0,
+    "rec": 0.1333
+   },
+   {
+    "w": "pugnos",
+    "final": 1.0,
+    "rec": 0.5882
+   }
+  ]
+ },
+ {
+  "versao": "V2.2",
+  "run": "20261221_014000_278539_qwen3_14b_V2.2Fireworks_thinking_ligado_2palavras",
+  "stamp": "20261221_014000",
+  "modelo": "14B",
+  "thinking": "ligado",
+  "pedidas": 2,
+  "dur_s": 173.53853739984334,
+  "api_calls": 37,
+  "turnos": 37,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "historical_review_required",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 2,
+  "entries_scored": 2,
+  "final_form_correct": 2,
+  "etymon_correct": null,
+  "exact_recall": 0.727,
+  "exact_precision": 0.727,
+  "recall": 0.742,
+  "precision": 0.757,
+  "palavras": [
+   {
+    "w": "bonitate",
+    "final": 1.0,
+    "rec": 0.8667
+   },
+   {
+    "w": "pugnos",
+    "final": 1.0,
+    "rec": 0.5882
+   }
+  ]
+ },
+ {
+  "versao": "V2.2",
+  "run": "20261221_014112_143921_qwen3_14b_V2.2Fireworks_thinking_desligado_8palavras",
+  "stamp": "20261221_014112",
+  "modelo": "14B",
+  "thinking": "desligado",
+  "pedidas": 8,
+  "dur_s": 155.21275299973786,
+  "api_calls": 151,
+  "turnos": 151,
+  "status_keys": [
+   "requested",
+   "completed",
+   "partial",
+   "failed",
+   "pending",
+   "missing_predictions",
+   "completion_means",
+   "api_calls",
+   "usage_all_attempts",
+   "calls_without_reported_usage",
+   "responses_with_reasoning",
+   "counters_all_attempts",
+   "model_turns_all_attempts",
+   "duration_seconds",
+   "historical_review_required",
+   "evaluations",
+   "final_correct_over_requested"
+  ],
+  "entries_total": 8,
+  "entries_scored": 8,
+  "final_form_correct": 7,
+  "etymon_correct": null,
+  "exact_recall": 0.576,
+  "exact_precision": 0.508,
+  "recall": 0.592,
+  "precision": 0.538,
+  "palavras": [
+   {
+    "w": "cantare",
+    "final": 1.0,
+    "rec": 0.3846
+   },
+   {
+    "w": "bonitate",
+    "final": 1.0,
+    "rec": 1.0
+   },
+   {
+    "w": "pugnos",
+    "final": 1.0,
+    "rec": 0.5882
+   },
+   {
+    "w": "regem",
+    "final": 1.0,
+    "rec": 0.8182
+   },
+   {
+    "w": "peccatos",
+    "final": 0.0,
+    "rec": 0.125
+   },
+   {
+    "w": "cinerem",
+    "final": 1.0,
+    "rec": 0.8
+   },
+   {
+    "w": "meliorem",
+    "final": 1.0,
+    "rec": 0.3333
+   },
+   {
+    "w": "calidum",
+    "final": 1.0,
+    "rec": 0.5625
+   }
+  ]
+ }
+]

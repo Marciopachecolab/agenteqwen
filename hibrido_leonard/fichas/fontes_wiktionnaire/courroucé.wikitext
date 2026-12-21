@@ -1,0 +1,31 @@
+{{voir|courrouce}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+:Du latin ''[[corrumpo]]''. {{refnec|lang=fr}}
+
+=== {{S|adjectif|fr}} ===
+{{fr-accord-rég|ku.ʁu.se}}
+[[Fichier:Angry woman.jpg|vignette|Une personne '''courroucée'''.]]
+'''courroucé''' {{pron|ku.ʁu.se|fr}}
+# [[fâché|Fâché]] contre quelqu'un ou quelque chose.
+#* {{exemple | lang=fr
+ | La caisse sur les genoux, le gardien passa en revue le répertoire à sa disposition devant le regard '''courroucé''' du chauffeur.
+ | source=Jean-Paul Didierlaurent, ''Le liseur de 6h27'', Au Diable Vauvert, 2014, page 42}}
+#* {{exemple | lang=fr
+ | Je nous ai vus '''courroucés''' devant ces gens, heureux dans leur imbécillité, qui crient «fake pandémie!» avec l’impudence de traiter de moutons ceux qui font simplement attention à leur prochain.
+ | source={{w|Claude Villeneuve}}, ''J’aimerais mieux faire le bilan de 2021'', Le journal de Québec, 30 décembre 2020}}
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|en}} : {{trad+|en|wrathful}}, {{trad+|en|irate}}
+* {{T|nl}} : {{trad+|nl|verbolgen}}
+{{trad-fin}}
+
+=== {{S|verbe|fr|flexion}} ===
+{{fr-verbe-flexion|courroucer|pp=oui}}
+'''courroucé''' {{pron|ku.ʁu.se|fr}}
+# ''Participe passé masculin singulier de'' [[courroucer]].
+
+=== {{S|prononciation}} ===
+* {{écouter|Lyon (France)||lang=fr|audio=LL-Q150 (fra)-Lyokoï-courroucé.wav}}

@@ -1,0 +1,439 @@
+{{voir/pierre}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{date|lang=fr|vers 980}} Du {{étyl|frm|fr|pierre}}, de l’{{étyl|fro|fr|pierre}} {{date|lang=fr|1100}}, ''{{lien|peddre|fro}}'', ''{{lien|pedra|fro}}'', du {{étyl|la|fr|mot=petra|dif=pĕtra|sens=roche, rocher}}, du {{étyl|grc|fr|mot=πέτρα|tr=pétra}}, qui a supplanté {{lien|''lapis''|la}} en [[latin populaire]].
+
+=== {{S|nom|fr}} ===
+{{fr-rég|pjɛʁ}}
+[[Image:Granites for CONSTRUCTION1INDIAtamilwords28.1.jpg|thumb|Des '''pierres''' de construction. (2)]]
+[[Fichier:Headstones at Prästtorp graveyard, Brastad.jpg|vignette|Des '''pierres''' tombales]]
+[[Fichier:Stones go.jpg|vignette|Des '''pierres''' de go]]
+[[File:Curling stones yellow.jpg|vignette|Des '''pierres''' de curling]]
+'''pierre''' {{pron|pjɛʁ|fr}} {{f}}
+# {{courant|fr}} [[roche|Roche]] solide et plus ou moins [[dur]]e, qui [[constituer|constitue]] une masse [[compact]]e dans le [[sol]] ou qui affleure à la [[surface]].
+#* {{exemple | lang=fr | Tirer de la '''pierre''' d’une carrière.}}
+#* {{exemple | lang=fr | Sculpter la '''pierre'''.}}
+#* {{exemple | lang=fr | Escalier, pont de '''pierre'''.}}
+#* {{exemple | lang=fr | L'âge de '''pierre'''.}}
+# [[bloc|Bloc]] de [[roche]] employé dans la [[construction]] des [[édifice]]s.
+#* {{exemple | lang=fr
+ | Or, cette surélévation est construite en '''pierres''' avec bossages, les créneaux sont plus espacés, l’appareil beaucoup plus soigné que dans la partie inférieure […].
+ | source={{w|Eugène Viollet-le-Duc}}, ''[[s:La Cité de Carcassonne/éd. 1888/Histoire|La Cité de Carcassonne]], 1888''}}
+#* {{exemple | lang=fr | Poser, mettre la première '''pierre''' à un bâtiment.}}
+#* {{exemple | lang=fr | Un tailleur de '''pierre''''' ou ''de '''pierres'''.}}
+#* {{exemple | lang=fr | Une assise de '''pierres'''.}}
+#* '''''Pierre''' faite'' : entièrement taillée et prête à être mise en place.
+# {{en particulier}} Différentes sortes de pierres qui servent à divers [[usage]]s :
+#* '''''Pierre''' taillée, '''pierre''' polie, '''pierre''' éclatée'' : Noms donnés à différentes sortes d’armes ou d’outils primitifs, qui étaient faits en pierre.
+#* {{exemple | lang=fr | '''Pierre''' à bâtir, de taille.}}
+#* '' N’embrasse pas les morts : car ils étouffent les vivants.<br
+/>Aie pour les choses mortes le respect qu’on doit aux '''pierres à bâtir'''.'' {{source|{{w|Marcel Schwob}}, ''{{ws|La Lampe de Psyché/Le Livre de Monelle|Le Livre de Monelle}}'', Mercure de France, 1895}}
+#* Pierre à feu.
+#* {{exemple|lang=fr|
+« Ne bougez pas, il faut mettre des '''pierres''' neuves à vos fusils. Demain matin, nous en aurons besoin, tenez-vous prêts ! »
+|source={{w|Jean-Roch Coignet}}, ''Les cahiers du capitaine Coignet (1799-1815)'', Hachette, 1899, page 172}}
+#* {{exemple|Où est mon briquet ? […] Zut ! Plus de '''pierre'''… Je vais en mettre une…|source=Franquin, ''Gaston — Gala de gaffes à gogo'', éditions J.Dupuis Fils, 1973, page 48|lang=fr}}
+# {{figuré|fr}} Symbole de la [[dureté]].
+#* ''Une âme, un cœur de '''pierre''''' : Une personne dure, insensible, que rien ne peut [[émouvoir]].
+# [[bloc|Bloc]] de taille [[variable]] ; [[quartier]] de [[roche]], [[caillou]].
+#* {{exemple | lang=fr
+ | On a cru voir dans ce bas-relief une représentation de la mort de Simon de Montfort, tué devant les murs de Toulouse par la '''pierre''' d’un engin servi par des femmes, sur la place de Saint-Sernin.
+ | source={{w|Eugène Viollet-le-Duc}}, ''[[s:La Cité de Carcassonne/éd. 1888/Église Saint-Nazaire|La Cité de Carcassonne]], 1888''}}
+#* {{exemple | lang=fr | Jeter une '''pierre''' dans un puits.}}
+#* {{exemple | lang=fr | Trébucher sur une '''pierre'''.}}
+#* {{exemple | lang=fr | Se battre à coups de '''pierres'''.}}
+# {{en particulier}} [[gemme|Gemme]].
+#* {{exemple | lang=fr
+ | Les peuples préhistoriques ont eu des conventions monétaires, de coquillages, '''pierres''', pépites ou lingots de métaux précieux, de valeur intrinsèque relative constante, pour acheter des objets moins portatifs dont le possesseur était titulaire. C'était des constitutions financières démocratiques de l'âge d'or.
+ | source=Géo, ''Démocratie Européenne'', Saint-Nazaire : Imprimerie ouvrière, 1924, non paginé : {{3e|page}}}}
+#* '''''Pierres''' gravées'' : Pierres fines ou compositions imitant les pierres fines, sur lesquelles on a gravé des figures en creux ou en relief.
+# {{ellipse|fr}} [[pierre précieuse|Pierre précieuse]], en particulier [[diamant]].
+#* {{exemple | lang=fr | Voilà une belle '''pierre'''.}}
+# {{ellipse|fr}} [[pierre tombale|Pierre tombale]], [[dalle]] recouvrant la [[tombe]] d’un [[mort]].
+#* {{exemple | lang=fr | Personne ne vient prier sur sa '''pierre'''.}}
+#* {{exemple | lang=fr | On ne mit point d’inscription sur sa '''pierre'''.}}
+# {{par métonymie|fr}} Bien immobilier.
+#* {{exemple | lang=fr
+ | Dans un contexte d’incertitudes économiques, la '''pierre''' reste une valeur refuge pour les investisseurs.
+ | source={{Lien web |auteur=Béatrice Madeline |url=https://www.lemonde.fr/economie/article/2020/08/10/le-risque-de-bulle-immobiliere-est-loin-d-etre-ecarte_6048578_3234.html |titre=Le risque de bulle immobilière est loin d’être écarté |éditeur=''Le Monde'' |en ligne le=10 août 2020}}}}
+# {{désuet|fr}} [[calcul|Calcul]], [[concrétion]] qui se forme dans les [[rein]]s, dans la [[vésicule]] ou ailleurs dans le [[corps]].
+#* {{exemple | lang=fr
+ | Trois mois après le malade pissa un calcul d’acide urique qu’on jugea le noyau d’une '''pierre''' plus volumineuse qui avait été usée et dissoute.
+ | source=D{{e|r}} Petit, ''Traitement médical des calculs urinaires par les eaux de Vichy'', dans ''Revue Médicale française & étrangère'', juin 1838, en collection dans l’''Encyclographie des sciences médicales'', Bruxelles, 1838, page 107}}
+# [[dureté|Dureté]] ou sorte de gravier qui se [[trouver|trouve]] dans quelques [[fruit]]s.
+#* ''Ces poires ont beaucoup de '''pierres'''''.
+# {{lexique|go|fr}} [[jeton|Jeton]] utilisé au [[jeu de go]].
+#* {{exemple | lang=fr | Le jeu de go oppose deux adversaires qui placent à tour de rôle des '''pierres''' noires et blanches sur un tablier.}}
+# {{lexique|curling|fr}} [[objet|Objet]] [[sphérique]] en [[granite]] et muni d’une [[poignée]] servant à jouer au [[curling]]
+#* {{exemple | lang=fr
+ | Les équipes jouent alternativement et chaque joueur envoie à son tour 2 '''pierres''' de 19,6 kg avec style dans un ordre immuable, quelle que soit la situation et les points en place.
+ | source=www.curling-lyon.fr, Curling Club Lyon, ''Tout savoir sur le curling'', 2019}}
+# {{vieilli|fr}} [[pierre à eau#fr|Pierre à eau]], [[ancêtre]] de l’[[évier]] en [[faïence]], dans laquelle les ménagères faisaient la vaisselle et tous les lavages relatifs à la préparation de la cuisine.
+# ''(Afrique francophone)'' {{argot|nocat}} [[argent|Argent]], monnaie.
+==== {{S|dérivés}} ====
+{{(}}
+* [[à un jet de pierre]]
+* [[âge de pierre]]
+* [[ajouter une pierre à l’édifice]]
+* [[avoir des mots de pierre]]
+* [[avoir un cœur de pierre]]
+* [[avoir une pierre à la place du cœur]]
+* [[bateau de pierre]]
+* [[bourdon des pierres]]
+* [[carton-pierre]]
+* [[casse-pierre]]
+* [[chasse-pierre]]
+* [[dépierrer]]
+* [[désempierrer]]
+* [[deux pierres]]
+* [[empierré]]
+* [[empierrer]]
+* [[épierrer]]
+* [[être comme une pierre dans un mur]]
+* [[faire d’une pierre deux coups]]
+* [[faire rire des pierres]]
+* [[geler à pierre fendre]]
+* [[gratte-pierre]]
+* [[hache de pierre]]
+* [[investir dans la pierre]]
+* [[jeter la pierre]]
+* [[jeter la pierre et cacher le bras]]
+* [[jeter des pierres dans le jardin de]]
+* [[jeter une pierre dans le jardin de]]
+* [[lance-pierre]]
+* [[lancer la pierre]]
+* [[maladie de la pierre]]
+* [[malheureux comme les pierres]]
+* [[marquer d’une pierre blanche]]
+* [[monnaie de pierre]]
+* [[mouche de pierre]]
+* [[ne pas laisser pierre sur pierre]]
+* [[passe-pierre]]
+* [[perce-pierre]]
+* [[perron]]
+* [[pierrade]]
+* [[pierraille]]
+* [[Pierre]]
+* [[pierre à aiguiser]]
+* [[pierre à bâtir]]
+* [[pierre à broyer]]
+* [[pierre à brunir]]
+* [[pierre à cerfs]]
+* [[pierre à chaux]]
+* [[pierre à détacher]]
+* [[pierre à évier]]
+* [[pierre à fusil]]
+* [[pierre à glissade]]
+* [[pierre à laver]]
+* [[pierre à lécher]]
+* [[pierre à plâtre]]
+* [[pierre à sel]]
+* [[pierre angulaire]]
+* [[pierre blanche]]
+* [[pierre calcaire]]
+* [[pierre carrée]]
+* [[pierre coquillière]]
+* [[pierre d’achoppement]]
+* [[pierre d’aigle]]
+* [[pierre d’aimant]]
+* [[pierre d’alun]]
+* [[pierre d’attente]]
+* [[pierre d’autel]]
+* [[pierre d’estomac]]
+* [[pierre d’évier]]
+* [[pierre de bézoard]]
+* [[pierre de Caen]]
+* [[pierre de couleur]]
+* [[pierre de croix]]
+* [[pierre de fondation]]
+* [[pierre de jade]]
+* [[pierre de la faim]]
+* [[pierre de lance]]
+* [[pierre de latte]]
+* [[pierre de lave]]
+* [[pierre de lecture]]
+* [[pierre de lynx]]
+* [[pierre de lune]]
+* [[pierre de mine]]
+* [[pierre de meule]]
+* [[pierre de Naples]]
+* [[pierre de Pontijou]]
+* [[pierre de Pontlevoy]]
+* [[pierre de Rosette]]
+* [[pierre de taille]]
+* [[pierre de touche]]
+* [[pierre de scandale]]
+* [[pierre de Sassenage]]
+* [[pierre de sel]]
+* [[pierre de soleil]]
+* [[pierre de verre]]
+* [[pierre de Volvic]]
+* [[pierre des morts]]
+* [[pierre du Rhin]]
+* [[pierre du Vésuve]]
+* [[pierre dure]]
+* [[pierre fausse]]
+* [[pierre-feuille-ciseaux]]
+* [[pierre fine]]
+* [[pierre fromentaire]]
+* [[pierre gélive]]
+* [[pierre gypseuse]]
+* [[pierre infernale]]
+* [[pierre levée]]
+* [[pierre lithographique]]
+* [[pierre lunaire]]
+* [[pierre meulière]]
+* [[pierre miel]]
+* [[pierre milliaire]]
+* [[pierre moyeuse]]
+* [[pierre-papier-ciseaux]]
+* [[pierre noire]]
+* [[pierre organique]]
+* [[pierre par pierre]]
+* [[pierre polie]]
+* [[pierre perdue]]
+* [[pierre philosophale]]
+* [[pierre ponce]]
+* [[pierre précieuse]]
+* [[pierre sèche]]
+* [[pierre semiprécieuse]], [[pierre semi-précieuse]]
+* [[pierre sonnante]]
+* [[pierre sonore]]
+* [[pierre spéculaire]]
+* [[pierre taillée]]
+* [[pierre tendre]]
+* [[pierre tombale]]
+* [[pierre tremblante]]
+* [[pierre vitrescible]]
+* [[pierre vitrifiable]]
+* [[pierrer]]
+* [[pierreries]]
+* [[pierrette]]
+* [[pierreuse]]
+* [[pierreux]]
+* [[pierrier]]
+* [[perrière]]
+* [[pierriste]]
+* [[pierrot]]
+* [[pierrure]]
+* [[poisson-pierre]]
+* [[porte-pierre]]
+* [[pose de la première pierre]]
+* [[première pierre]]
+* [[réempierrer]]
+* [[saint-pierre]]
+* [[sucre en pierre]]
+* [[tailleur de pierre]]
+* [[tailleuse de pierre]]
+* [[tas de pierres]]
+* [[tirer à pierre]]
+* [[trouver des pierres dans son chemin]]
+{{)}}
+
+==== {{S|phrases}} ====
+* [[il arrive que le diable porte pierre]]
+* [[le diable porte pierre]]
+* [[on ne lance pas de pierre quand on vit dans une maison de verre]]
+* [[pierre qui roule n’amasse pas mousse]] ''(celui qui change souvent de condition ou de profession n’acquiert pas de bien)''
+
+==== {{S|vocabulaire}} ====
+{{(}}
+* [[aimant]]
+* [[coquillier]]
+* [[épaufrer]]
+* [[épaufrure]]
+* [[gélif]]
+* [[glyptothèque]]
+* [[jade]]
+* [[litho-]]
+* [[-lithe]]
+{{)}}
+* {{voir thésaurus|fr|maison|champignon|urine|go|tuf|dessin|estampe|maçonnerie|saphir|rubis|émeraude|jade|topaze|mur|perle|lapis lazuli|diamant|jaspe|opale|écriture|table (mobilier)|archive}}
+
+==== {{S|traductions}} ====
+{{trad-début|roche}}
+* {{T|abx}} : {{trad|abx|bato}}
+* {{T|af}} : {{trad+|af|klip}}
+* {{T|agr}} : {{trad|agr|kaya}}
+* {{T|nfl}} : {{trad|nfl|nyiivä}}, {{trad|nfl|teväivä}}, {{trad|nfl|väivä}}
+* {{T|sq}} : {{trad+|sq|gur}}
+* {{T|de}} : {{trad+|de|Stein}}, {{trad+|de|Gestein|m}}
+* {{T|zgh}} : {{trad|zgh|ⴰⵣⵔⵄⵓ}}
+* {{T|en}} : {{trad+|en|stone}}
+* {{T|ar}} : {{trad+|ar|حجر|tr=ḥajar}}
+* {{T|yud}} : {{trad|yud|ḥžəṛ}}
+* {{T|az}} : {{trad+|az|daş}}
+* {{T|vbb}} : {{trad|vbb|ˈwaxai}}
+* {{T|ba}} : {{trad|ba|таш}}
+* {{T|bm}} : {{trad-|bm|fara}}
+* {{T|nds}} : {{trad+|nds|Steen|m}}
+* {{T|eu}} : {{trad-|eu|harri}}
+* {{T|bar}} : {{trad|bar|Stoa|m}}
+* {{T|bété}} : {{trad|bété|'kpiyi}}
+* {{T|bua}} : {{trad|bua|шулуун}}
+* {{T|br}} : {{trad+|br|maen}}
+* {{T|bg}} : {{trad+|bg|камък|tr=kamyk}}
+* {{T|ca}} : {{trad+|ca|pedra|f}}
+* {{T|shy}} : {{trad+|shy|abennay}}, {{trad+|shy|azru}}
+* {{T|ctc}} : {{trad|ctc|see}}
+* {{T|zh}} : {{trad+|zh|石|tr=shí}}, {{trad+|zh|石头|tr=shítou|tradi=石頭}}
+* {{T|shi}} : {{trad|shi|ⴰⵥⵕⵓ}}
+* {{T|ko}} : {{trad+|ko|돌|tr=dol}}
+* {{T|kw}} : {{trad-|kw|men}}
+* {{T|co}} : {{trad+|co|petra}}
+* {{T|hr}} : {{trad+|hr|kamen}}
+* {{T|dmr}} : {{trad|dmr|ˈwatu}}
+* {{T|da}} : {{trad+|da|sten|c}}
+* {{T|es}} : {{trad+|es|piedra}}
+* {{T|eo}} : {{trad+|eo|ŝtono}}
+* {{T|fo}} : {{trad+|fo|steinur}}
+* {{T|fi}} : {{trad+|fi|kivi}}
+* {{T|vls}} : {{trad|vls|stain}}
+* {{T|fy}} : {{trad+|fy|stien}}
+* {{T|gd}} : {{trad-|gd|clach}}
+* {{T|gallo-italique de Sicile}} : {{trad|gallo-italique de Sicile|prèja}}
+* {{T|cy}} : {{trad+|cy|maen}}
+* {{T|gaulois}} : {{trad|gaulois|acaunon}}, {{trad|gaulois|artos}}
+* {{T|got}} : {{trad|got|𐍃𐍄𐌰𐌹𐌽𐍃|R=stáins|m}}
+* {{T|el}} : {{trad+|el|λίθος|m}}, {{trad+|el|πέτρα|f}}
+* {{T|hbo}} : {{trad|hbo|אבן|dif=אֶבֶן|f}}
+* {{T|mww}} : {{trad|mww|poj zeb}}
+* {{T|hu}} : {{trad+|hu|kő}}
+* {{T|sah}} : {{trad|sah|таас}}
+* {{T|io}} : {{trad+|io|petro}}, {{trad+|io|stono}}
+* {{T|id}} : {{trad+|id|batu}}
+* {{T|ia}} : {{trad-|ia|petra}}
+* {{T|iu}} : {{trad-|iu|ᐅᔭᕋᖅ|R=[[ujaraq]]}}
+* {{T|is}} : {{trad+|is|steinn}}
+* {{T|it}} : {{trad+|it|pietra}}, {{trad-|it|pierra}}
+* {{T|ja}} : {{trad+|ja|石|tr=いし}} (ishi)
+* {{T|kab}} : {{trad|kab|aẓṛu}}
+* {{T|xal}} : {{trad|xal|чолун}}
+* {{T|kdr}} : {{trad|kdr|тас}}, {{trad|kdr|таш}}
+* {{T|krc}} : {{trad|krc|таш}}
+* {{T|kk}} : {{trad+|kk|тас|tr=tas}}
+* {{T|krk}} : {{trad|krk|ukkuŋa}}
+* {{T|kjh}} : {{trad|kjh|тас}}
+* {{T|ki}} : {{trad|ki|ihiga}}
+* {{T|ky}} : {{trad+|ky|таш|tr=taš}}
+* {{T|avk}} : {{trad|avk|rapor}}
+* {{T|kum}} : {{trad|kum|таш}}
+* {{T|koy}} : {{trad|koy|leʼone}}
+* {{T|la}} : {{trad+|la|lapis}}
+* {{T|leq}} : {{trad|leq|ana}}
+* {{T|lv}} : {{trad+|lv|akmens}}
+* {{T|ms}} : {{trad+|ms|batu}}
+* {{T|ml}} : {{trad+|ml|കല്ല്|tr=kall}}
+* {{T|gv}} : {{trad-|gv|clagh|f}}
+* {{T|mi}} : {{trad-|mi|whatu}}
+* {{T|yua}} : {{trad|yua|tuunich}}
+* {{T|crg}} : {{trad|crg|rosh}}
+* {{T|mn}} : {{trad+|mn|чулуу}}
+* {{T|nl}} : {{trad+|nl|steen}}
+* {{T|aii}} : {{trad|aii|kipə}}
+* {{T|nio}} : {{trad|nio|хуалә}}
+* {{T|niv}} : {{trad|niv|паӽ}}
+* {{T|nog}} : {{trad|nog|тас}}
+* {{T|normand}} : {{trad|normand|pyirre}}
+* {{T|no}} : {{trad+|no|stein}}
+* {{T|ngh}} : {{trad|ngh|ǃao}}
+* {{T|oc}} : {{trad+|oc|pèira}}, {{trad+|oc|clap}}, {{trad+|oc|ròc}}
+* {{T|oia}} : {{trad|oia|war}}, {{trad|oia|waraha}}
+* {{T|ryu}} : {{trad|ryu|石}}, {{trad|ryu|いし|tr=ishi}}
+* {{T|pln}} : {{trad|pln|piedra}}
+* {{T|pap}} : {{trad|pap|pieda}}, {{trad|pap|piedra}}
+* {{T|fa}} : {{trad+|fa|سنگ}}
+* {{T|myp}} : {{trad|myp|xaxái}}
+* {{T|poitevin-saintongeais}} : {{trad|poitevin-saintongeais|pàere}}
+* {{T|pl}} : {{trad+|pl|kamień}}
+* {{T|pt}} : {{trad+|pt|pedra}}
+* {{T|ro}} : {{trad+|ro|piatră}}
+* {{T|ru}} : {{trad+|ru|камень|tr=kamenʹ}}
+* {{T|se}} : {{trad|se|geađgi}}
+* {{T|sr}} : {{trad+|sr|камен|tr=kamen}}
+* {{T|sh}} : {{trad+|sh|kamen}}
+* {{T|zdj}} : {{trad|zdj|ɓwe|tr=bwe}}
+* {{T|solrésol}} : {{trad|solrésol|solsollado}}, {{trad|solrésol|s'olsollado}}
+* {{T|srn}} : {{trad|srn|ston}}
+* {{T|sv}} : {{trad+|sv|sten}}
+* {{T|sw}} : {{trad+|sw|jiwe}}
+* {{T|tl}} : {{trad-|tl|bató}}
+* {{T|ty}} : {{trad+|ty|ʻōfaʻi}}
+* {{T|ta}} : {{trad+|ta|கல்|tr=kal}}
+* {{T|crh}} : {{trad|crh|taş}}
+* {{T|tt}} : {{trad+|tt|таш}}
+* {{T|cs}} : {{trad+|cs|kámen}}
+* {{T|cv}} : {{trad|cv|чул}}
+* {{T|te}} : {{trad+|te|రాయి}}
+* {{T|tox}} : {{trad|tox|vusivus}}
+* {{T|tok}} : {{trad|tok|kiwen}}
+* {{T|tourangeau}} : {{trad|tourangeau|piarre}}
+* {{T|tyv}} : {{trad|tyv|даш}}
+* {{T|tsu}} : {{trad|tsu|fatu}}
+* {{T|tpw}} : {{trad|tpw|itá}}
+* {{T|tr}} : {{trad+|tr|taş}}
+* {{T|tk}} : {{trad-|tk|daş}}
+* {{T|uk}} : {{trad+|uk|камінь}}
+* {{T|ang}} : {{trad-|ang|han}}, {{trad-|ang|stan}}
+* {{T|wa}} : {{trad+|wa|pire}}
+* {{T|woe}} : {{trad|woe|faiu}}
+* {{T|rys}} : {{trad|rys|石}}, {{trad|rys|いし|tr=ishi}}
+* {{T|yoi}} : {{trad|yoi|石}}, {{trad|yoi|いち|tr=ichi}}
+{{trad-fin}}
+
+=== {{S|verbe|fr|flexion}} ===
+{{fr-verbe-flexion|ind.p.1s=oui|ind.p.3s=oui|sub.p.1s=oui|sub.p.3s=oui|imp.p.2s=oui|pierrer}}
+'''pierre''' {{pron|pjɛʁ|fr}}
+# ''Première personne du singulier du présent de l’indicatif de'' [[pierrer]].
+# ''Troisième personne du singulier du présent de l’indicatif de'' [[pierrer]].
+# ''Première personne du singulier du présent du subjonctif de'' [[pierrer]].
+# ''Troisième personne du singulier du présent du subjonctif de'' [[pierrer]].
+# ''Deuxième personne du singulier de l’impératif présent de'' [[pierrer]].
+
+=== {{S|prononciation}} ===
+* {{pron-rimes|pj.ɛʁ|fr}}
+** {{écouter|France (Paris)|yn̪ pjɛʁ̥|audio=Fr-pierre.ogg|titre=une pierre|lang=fr}}
+** {{écouter|lang=fr|France|pjɛʁ̥|audio=LL-Q150 (fra)-Roll-Morton-pierre.wav}}
+** {{écouter|lang=fr|France (Toulouse)|ˈpçjɛ.ʁə̰̃|audio=LL-Q150 (fra)-Lepticed7-pierre.wav}}
+** {{écouter|lang=fr|France (Vosges)|pjɛːʁ̥|audio=LL-Q150 (fra)-Poslovitch-pierre.wav}}
+** {{écouter|lang=fr|France (Paris)|pjɛːʁ̥|audio=LL-Q150 (fra)-Ash Crow-pierre.wav}}
+** {{écouter|lang=fr|France (Vosges)|pjɛʁ̥|audio=LL-Q150 (fra)-LoquaxFR-pierre.wav}}
+** {{écouter|lang=fr|France (Lyon)|pjɛʁ̥|audio=LL-Q150 (fra)-WikiLucas00-pierre.wav}}
+** Belgique (Namur)
+*** {{écouter|lang=fr|Articulé|pjɛːʀə|audio=LL-Q150 (fra)-Ʃouer-pierre (attentif).wav}}
+*** {{écouter|lang=fr|Commun|pçjɛːʀ̥|audio=LL-Q150 (fra)-Ʃouer-pierre (commun).wav}}
+*** {{écouter|lang=fr|Innovant|pçɛʀ̥͡χː|audio=LL-Q150 (fra)-Ʃouer-pierre (innovant).wav}}
+* Français méridional : {{pron|ˈpjɛ.ʁə|fr}}
+* Canada : {{pron|pjɛːʁ|fr}}, {{phon|pjaɛ̯ʁ|fr}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Madehub-pierre.wav}}
+* {{écouter|lang=fr|France (Hérault)||audio=LL-Q150 (fra)-T. Le Berre-pierre.wav}}
+* {{écouter|lang=fr|Suisse (Lausanne)||audio=LL-Q150 (fra)-Eihel-pierre.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Kaderousse-pierre.wav}}
+* {{écouter|lang=fr|France (Metz)||audio=LL-Q150 (fra)-val (Eavq)-pierre.wav}}
+* {{écouter|lang=fr|France (Cesseras)||audio=LL-Q150 (fra)-Guilhelma-pierre.wav}}
+* {{écouter|lang=fr|France||audio=LL-Q150 (fra)-Mecanautes-pierre.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Fabe56-pierre.wav}}
+* {{écouter|Strasbourg (France)||lang=fr|audio=LL-Q150 (fra)-Visiteuse JEP (Madehub)-pierre.wav}}
+* {{écouter|canton du Valais (Suisse)||lang=fr|audio=LL-Q150 (fra)-Vampiro (ClasseNoes)-pierre.wav}}
+* {{écouter|Mulhouse (France)||lang=fr|audio=LL-Q150 (fra)-Mathieu Kappler-pierre.wav}}
+* {{écouter|||lang=fr|audio=LL-Q150 (fra)-Sagnamadr-pierre.wav}}
+* {{écouter|Évreux (France)||lang=fr|audio=LL-Q150 (fra)-X-Javier-pierre.wav}}
+* {{écouter|Grenoble (France)||lang=fr|audio=LL-Q150 (fra)-Opsylac-pierre.wav}}
+* {{écouter|canton du Valais (Suisse)||lang=fr|audio=LL-Q150 (fra)-LuneMarine (DSwissK)-pierre.wav}}
+* {{écouter|Courmayeur (Italie)||niveau=moyen|lang=fr|audio=LL-Q150 (fra)-XANA000-pierre.wav}}
+* {{écouter|Québec (Canada)||lang=fr|audio=LL-Q150 (fra)-Mendiaktaitsasoa-pierre.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-pierre.wav}}
+==== {{S|homophones|fr}} ====
+* [[Pierre]]
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{WP}}
+* Traduction en langue des signes française : {{wikisign|pierre}}
+
+=== {{S|références}} ===
+* {{R:TLFi}}
+* {{R:DAF8}}

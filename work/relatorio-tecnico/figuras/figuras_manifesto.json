@@ -1,0 +1,84 @@
+[
+ {
+  "figura": "fig1_matriz_responsabilidade",
+  "descricao": "Quem toma cada decisão da derivação em cada arquitetura estudada.",
+  "fontes": [
+   "qwen14/projeto_093a6d8/configs/*.json (campo change)",
+   "qwen14/projeto_093a6d8/src/agent.py",
+   "qwen14/projeto_093a6d8/src/agent_steps.py",
+   "src/agent_boost_v3_writer.py",
+   "docs/adr/0001-v3-pipeline-fixo.md",
+   "V2fireworks/controlado.py",
+   "V21Fireworks/controlado.py",
+   "V22Fireworks/controlado.py",
+   "V22Fireworks/historical.py"
+  ],
+  "transformacoes": [
+   "classificação manual a partir da leitura do código; não é métrica"
+  ]
+ },
+ {
+  "figura": "fig2_desempenho_por_arquitetura",
+  "descricao": "Recall exato e formas finais corretas de todas as arquiteturas e modelos no conjunto dev de 8 palavras.",
+  "fontes": [
+   "qwen14/projeto_093a6d8/runs/comparison_dev.md",
+   "work/analise-v22/remote-summaries.json",
+   "runs/agent/qwen8b_boost_v3_writer/*/dev_evaluation*.json",
+   "*/execucoes/*/runs/**/dev_*evaluation.json"
+  ],
+  "transformacoes": [
+   "média (marcador), mínimo–máximo (linha) e corridas individuais (pontos pequenos) quando disponíveis",
+   "comparison_dev.md só traz média e faixa: sem pontos individuais nessas linhas",
+   "excluídas: 20261221_003439 (HTTP 404) e corridas sem avaliação"
+  ]
+ },
+ {
+  "figura": "fig3_espaco_de_decisao",
+  "descricao": "Chamadas ao modelo por palavra e quantas delas oferecem escolha real, na linhagem Fireworks.",
+  "fontes": [
+   "fireworks/execucoes (213 e 93 chamadas, registradas na sessão Codex)",
+   "V2fireworks/execucoes/*/status.json (api_calls)",
+   "V21Fireworks e V22Fireworks: dev_attempts.jsonl (trace[].pending_rule_ids)"
+  ],
+  "transformacoes": [
+   "Loop6 e V2: chamadas HTTP por palavra, incluindo retries; todas tratadas como decisões livres",
+   "V2.1/V2.2: média por palavra da última tentativa; forçado = turno com exatamente 1 regra pendente"
+  ]
+ },
+ {
+  "figura": "fig4_terminacao",
+  "descricao": "Motivo de término de cada palavra nas corridas de 8 palavras da linhagem Fireworks.",
+  "fontes": [
+   "fireworks/execucoes/*/runs/**/*.json* (campo finish)",
+   "V2*/execucoes/*/runs/*/dev_attempts.jsonl (campo finish)"
+  ],
+  "transformacoes": [
+   "última tentativa de cada palavra",
+   "V2.1 8B off: primeira de três corridas; V2.2 off: primeira de duas corridas idênticas"
+  ]
+ },
+ {
+  "figura": "fig5_variabilidade",
+  "descricao": "Recall de cada repetição com a mesma configuração e as mesmas palavras.",
+  "fontes": [
+   "V2*/execucoes/*_2palavras (bonitate, pugnos)",
+   "work/analise-v22/remote-summaries.json",
+   "runs/agent/qwen8b_boost_v3_writer/*/dev_evaluation*.json",
+   "V21Fireworks e V22Fireworks *_8palavras"
+  ],
+  "transformacoes": [
+   "cada ponto é uma corrida; pontos iguais deslocados só para ficarem visíveis",
+   "excluída: 20261221_012711 (piloto 14B incompleto)"
+  ]
+ },
+ {
+  "figura": "fig6_juiz_llm",
+  "descricao": "Percentual de etapas julgadas totalmente corretas (mudança, condições e aplicação) por configuração.",
+  "fontes": [
+   "qwen14/projeto_093a6d8/runs/judge_dev.md"
+  ],
+  "transformacoes": [
+   "coluna '3. and applied right' do relatório do juiz; sem recálculo"
+  ]
+ }
+]

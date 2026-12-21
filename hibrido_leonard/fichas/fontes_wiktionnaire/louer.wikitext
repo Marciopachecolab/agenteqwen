@@ -1,0 +1,238 @@
+{{voir|Louer}}
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: (''[[#fr-verb-1|Verbe 1]]'') Du {{étyl|frm|fr}}, l’{{étyl|fro|fr|luer}}, {{lien|''loier''|fro}}, {{lien|''loer''|fro}} {{cf|loyer}}, du {{étyl|la|fr|loco|dif=locāre}}.
+: (''[[#fr-verb-2|Verbe 2]]'') Du {{étyl|frm|fr|louer}}, de l’{{étyl|fro|fr|laudar}}, du {{étyl|la|fr|laudo|dif=laudāre}}.
+
+=== {{S|verbe|fr|num=1}} ===
+'''louer''' {{pron|lwe|lu.e|fr}} {{t|fr}} {{conjugaison|fr|grp=1}} {{lien pronominal}}
+# {{lexique|droit de propriété|fr}} [[donner|Donner]] à [[louage]] ou à [[loyer]].
+#* {{exemple | lang=fr
+ | On voit, dit-il en goguenardant, que ces Messieurs arrivent de province. À Paris, la mode est passée de massacrer les aubergistes qui refusent de '''louer''' leurs chambres.
+ | source={{Citation/Alexandre Dumas/La Reine Margot/1886|I|IV}}}}
+#* {{exemple | lang=fr
+ | Le penn-ty est un journalier à qui un propriétaire '''loue''', ou bien à qui un fermier sous-loue une petite maison et quelques terres. À celui qui, ainsi, lui a fourni le moyen de subsister, le penn-ty doit une partie de son labeur.
+ | source={{Citation/Ludovic Naudeau/La France se regarde/1931}}}}
+#* {{exemple | lang=fr
+ | Et voilà pourquoi, depuis deux mois, […], Cacaine ne trouvait personne qui consentît à lui '''louer''', même en payant d’avance et à un taux certes fort élevé pour le canton, la chambre qu’il sollicitait.
+ | source={{w|Louis Pergaud}}, ''[[s:Un petit logement|Un petit logement]]'', dans ''{{w|Les Rustiques, nouvelles villageoises}}'', 1921}}
+#* {{exemple | lang=fr | Un tapissier qui '''loue''' des meubles. — '''Louer''' des automobiles, des chevaux.}}
+# {{lexique|droit de propriété|fr}} [[prendre|Prendre]] à louage ou à loyer.
+#* {{exemple | lang=fr
+ | Les troupeaux transhumants appartiennent tantôt à de riches propriétaires ou capitalistes, tantôt à de petits cultivateurs de Provence, qui les confient à un ''bayle'' ou berger chef qui, à ses risques et périls, conduit les troupeaux, '''loue''' les pâturages, etc., en un mot se charge de l'estivage moyennant une redevance.
+ | source=Marchand (Garde général des forêts), « ''Le pâturage dans les Alpes'' », dans la ''Revue des eaux et forêts: annales forestières'', tome 11, Paris, 1872, page 14}}
+#* {{exemple | lang=fr | Il va quitter sa maison, il en a '''loué''' une autre. — '''Louer''' un cheval. '''Louer''' un ameublement. — '''Louer''' une automobile, un piano.}}
+# {{pronl|fr}} {{cf|se louer}}
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[louable]]
+* [[relouer]]
+* [[sous-louer]]
+* [[surlouer]]
+* [[ventre à louer]]
+{{)}}
+
+==== {{S|apparentés}} ====
+* [[coloc]]
+* [[colocataire]]
+* [[colocation]]
+* [[locataire]]
+* [[location]]
+* [[loyer]]
+
+==== {{S|traductions}} ====
+{{trad-début|Donner à louage ou à loyer|1}}
+* {{T|de}} : {{trad+|de|vermieten}}, {{trad+|de|verpachten}}, {{trad-|de|austun}}
+* {{T|en}} : {{trad+|en|rent}}, {{trad+|en|rent out}}
+* {{T|ary}} : {{trad|ary|سير}}
+* {{T|br}} : {{trad+|br|feurmiñ}}
+* {{T|ca}} : {{trad+|ca|llogar}}, {{trad+|ca|arrendar}}
+* {{T|gcf}} : {{trad|gcf|lwé}}
+* {{T|da}} : {{trad-|da|udleje}}
+* {{T|es}} : {{trad+|es|alquilar}}, {{trad+|es|arrendar}} (des terres)
+* {{T|eo}} : {{trad-|eo|luigi}}
+* {{T|gallo}} : {{trad|gallo|afermer}}, {{trad|gallo|louer}}, {{trad|gallo|leouer}}, {{trad|gallo|arenter}}
+* {{T|grc}} : {{trad|grc|δανείζω|tr=danéidzô}}
+* {{T|ha}} : {{trad-|ha|yaba}}, {{trad-|ha|girmama}}
+* {{T|hu}} : {{trad+|hu|kiad}}, {{trad+|hu|bérbe ad}}
+* {{T|id}} : {{trad+|id|menyewakan}}
+* {{T|it}} : {{trad+|it|affittare}}
+* {{T|kk}} : {{trad-|kk|жалға беру|tr=jalğa berüw}}
+* {{T|avk}} : {{trad|avk|lizukedá}}
+* {{T|nl}} : {{trad+|nl|verhuren}}
+* {{T|oc}} : {{trad+|oc|logar}}
+* {{T|pdt}} : {{trad|pdt|vepachten}}
+* {{T|pl}} : {{trad+|pl|wynajmować}}
+* {{T|pt}} : {{trad+|pt|alugar}}
+* {{T|ro}} : {{trad-|ro|da în chirie}}
+* {{T|ru}} : {{trad+|ru|арендовать|tr=arendovatʹ}}, {{trad-|ru|сдавать в аренду|tr=sdavatʹ v arendu}}
+* {{T|se}} : {{trad|se|láigohit}}
+* {{T|zdj}} : {{trad|zdj|-wadjirisa|dif=uwadjirisa}}
+* {{T|solrésol}} : {{trad|solrésol|remifasol}}
+* {{T|sw}} : {{trad-|sw|-kodisha}}
+* {{T|vi}} : {{trad-|vi|co thuê}}
+{{trad-fin}}
+
+{{trad-début|Prendre à louage ou à loyer|2}}
+* {{T|de}} : {{trad+|de|mieten}}
+* {{T|en}} : {{trad+|en|rent}}, {{trad+|en|hire}}
+* {{T|br}} : {{trad+|br|feurmiñ}}
+* {{T|ca}} : {{trad+|ca|llogar}}, {{trad+|ca|arrendar}}
+* {{T|da}} : {{trad-|da|leje}}, {{trad-|da|hyre}}
+* {{T|es}} : {{trad+|es|alquilar}}, {{trad+|es|arrendar}} (des terres)
+* {{T|eo}} : {{trad-|eo|lui}}
+* {{T|gallo}} : {{trad|gallo|afromer}}, {{trad|gallo|leouer}}, {{trad|gallo|louer}}, {{trad|gallo|arenter}}
+* {{T|hu}} : {{trad+|hu|kiad}}, {{trad+|hu|kibérel}}, {{trad+|hu|felbérel}}, {{trad-|hu|bérbe vesz}}
+* {{T|id}} : {{trad+|id|menyewa}}
+* {{T|it}} : {{trad-|it|prendere in affitto}}, {{trad+|it|affittare}}
+* {{T|kk}} : {{trad-|kk|жалға алу|tr=jalğa aluw}}, {{trad-|kk|жалдау|tr=jaldaw}}
+* {{T|avk}} : {{trad|avk|lizukedú}}
+* {{T|nl}} : {{trad+|nl|huren}}
+* {{T|oc}} : {{trad+|oc|logar}}
+* {{T|pdt}} : {{trad|pdt|renten}}
+* {{T|pl}} : {{trad+|pl|wynajmować}}
+* {{T|ro}} : {{trad+|ro|închiria}}
+* {{T|ru}} : {{trad+|ru|арендовать|tr=arendovatʹ}}, {{trad-|ru|брать в аренду|tr=bratʹ v arendu}}
+* {{T|se}} : {{trad|se|láigohit}}
+* {{T|swb}} : {{trad|swb|uadjiri}}
+* {{T|zdj}} : {{trad|zdj|-wadjiri|dif=uwadjiri}}
+* {{T|solrésol}} : {{trad|solrésol|remifasol}}
+* {{T|sv}} : {{trad+|sv|hyra}}
+* {{T|sw}} : {{trad-|sw|-kodi}}
+* {{T|vi}} : {{trad+|vi|thuê}}
+{{trad-fin}}
+
+===== {{S|traductions à trier}} =====
+{{trad-début|Traductions à trier suivant le sens}}
+* {{T|af}} : {{trad-|af|huur}}
+* {{T|fo}} : {{trad-|fo|leiga}}
+* {{T|fi}} : {{trad+|fi|vuokrata}}
+* {{T|fy}} : {{trad+|fy|hiere}}
+* {{T|el}} : {{trad+|el|νοικιάζω}}, {{trad+|el|αγκαζάρω|tr=ankazáro}}
+* {{T|hbo}} : {{trad|hbo|הלל|m}}
+* {{T|hu}} : {{trad-|hu|bérbe ad valakinek}}, {{trad-|hu|bérbe vesz valakitől}}, {{trad-|hu|kibérel valamit}}, {{trad-|hu|felbérel valakit}}
+* {{T|io}} : {{trad+|io|laudar}}
+* {{T|is}} : {{trad+|is|leigja}}
+* {{T|no}} : {{trad+|no|leie}}
+* {{T|pap}} : {{trad|pap|hür}}
+* {{T|pt}} : {{trad+|pt|alugar}}, {{trad+|pt|fretar}}
+* {{T|ro}} : {{trad+|ro|închiria}}
+* {{T|sr}} : {{trad-|sr|изнајмити}}
+* {{T|srn}} : {{trad|srn|yuru}}
+* {{T|sv}} : {{trad+|sv|leja}}
+* {{T|tsolyáni}} : {{trad|tsolyáni|káfa}}
+* {{T|zu}} : {{trad-|zu|-qasha}}
+{{trad-fin}}
+
+=== {{S|verbe|fr|num=2}} ===
+'''louer''' {{pron|lwe|lu.e|fr}} {{t|fr}} {{conjugaison|fr|grp=1}}
+# [[manifester#fr|Manifester]] son [[admiration]] pour quelque chose ou quelqu’un.
+#* {{exemple | lang=fr
+ | Le vin rouge succéda au vin blanc et '''fut loué''' congrûment lui aussi, puis le blanc refit de nouveau son apparition, mais cette fois sous la forme d’une bouteille cachetée.
+ | source={{w|Louis Pergaud}}, ''[[s:Joséphine est enceinte (suite et fin)|Joséphine est enceinte]]'', dans ''{{w|Les Rustiques, nouvelles villageoises}}'', 1921}}
+#* {{exemple | lang=fr
+ | Aujourd’hui, il '''loue''' ces jeux vidéo qui l’ont aidé à ''« canaliser les mauvaises énergies »''.
+ | source={{Lien web |auteur=William Audureau |url=https://www.lemonde.fr/pixels/article/2018/11/13/13-novembre-rescapes-de-l-attaque-au-bataclan-ils-se-reconstruisent-avec-le-jeu-video_5382892_4408996.html |titre=13-Novembre : rescapés de l’attaque au Bataclan, ils se reconstruisent avec le jeu vidéo |éditeur=''Le Monde'' |en ligne le=13 novembre 2018}}}}
+#* {{exemple | lang=fr
+ | Olivier Rousteing, chez Balmain, '''est loué''' pour « son style ultraglamour et flamboyant » qui lui a assuré le succès auprès d’un public jeune, international et connecté.
+ | source=Emmanuelle Retaillaud, ''La Parisienne'', 2020}}
+
+==== {{S|synonymes}} ====
+* [[louanger]]
+
+==== {{S|apparentés}} ====
+* [[louange]]
+
+==== {{S|phrases}} ====
+* [[celui louer devons, de qui le pain mangeons]]
+* [[chaque prêtre loue ses reliques]]
+* [[Dieu soit loué]]
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|de}} : {{trad+|de|loben}}
+* {{T|en}} : {{trad+|en|praise}}
+* {{T|eu}} : {{trad-|eu|goretsi}}
+* {{T|ca}} : {{trad+|ca|afalagar}}, {{trad+|ca|lloar}}, {{trad+|ca|enaltir}}, {{trad+|ca|altificar}}
+* {{T|rcf}} : {{trad|rcf|alé di partou}}
+* {{T|es}} : {{trad+|es|alabar}}, {{trad+|es|halagar}}, {{trad+|es|loar}}
+* {{T|eo}} : {{trad-|eo|laŭdi}}
+* {{T|gallo}} : {{trad|gallo|aleûzer}}, {{trad|gallo|alôzer}}, {{trad|gallo|alouzer}}
+* {{T|el}} : {{trad+|el|επαινώ}}, {{trad+|el|δοξάζω|tr=dhoxázo}}
+* {{T|grc}} : {{trad|grc|ἐπαινέω|tr=épainéô}}
+* {{T|hu}} : {{trad+|hu|dicsőít}}
+* {{T|id}} : {{trad+|id|menyanjung}}
+* {{T|it}} : {{trad+|it|lodare}}, {{trad+|it|encomiare}}
+* {{T|ja}} : {{trad+|ja|褒める}}, {{trad+|ja|称える|tr=tataeru}}
+* {{T|avk}} : {{trad|avk|siské}}
+* {{T|la}} : {{trad+|la|laudare}}
+* {{T|lep}} : {{trad|lep|ᰀᰥᰤᰩᰵ}}
+* {{T|nl}} : {{trad+|nl|loven}}, {{trad+|nl|prijzen}}
+* {{T|swb}} : {{trad|swb|uhimidia}}, {{trad|swb|usifu}}
+* {{T|no}} : {{trad-|no|lovprise}}
+* {{T|ngh}} : {{trad|ngh|kx’u ǂhuu}}
+* {{T|oc}} : {{trad+|oc|lausar}}
+* {{T|pln}} : {{trad|pln|alabá}}
+* {{T|plodarisch}} : {{trad|plodarisch|loubm}}
+* {{T|pt}} : {{trad+|pt|louvar}}
+* {{T|ru}} : {{trad+|ru|хвалить|tr=khvalit'}}
+* {{T|se}} : {{trad|se|rámidit}}, {{trad|se|rápmostit}}, {{trad|se|rápmot}}, {{trad|se|máidnut}}
+* {{T|sr}} : {{trad-|sr|хвалити}}
+* {{T|zdj}} : {{trad|zdj|uswifu}}, {{trad|zdj|-himiɗia|tr=uhimidia|dif=uhimiɗia}}
+* {{T|ses}} : {{trad|ses|zanzaŋ}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{pron|lu.e|fr}}{{R|Morphalou}} ou {{pron|lwe|fr}}{{R|TLFi}}
+* {{écouter|lang=fr|France|lu.e|audio=Fr-louer.ogg}}
+* {{écouter|lang=fr|Suisse (canton du Valais)|audio=LL-Q150 (fra)-DSwissK-louer.wav}}
+* {{écouter|Cornimont (France)||lang=fr|audio=LL-Q150 (fra)-Poslovitch-louer.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-louer.wav}}
+* {{écouter|Saint-Laurent-de-Cerdans (France)||lang=fr|audio=LL-Q150 (fra)-Helenou66-louer.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{WP}}
+* {{Le Dico des Ados}}
+
+=== {{S|références}} ===
+* {{Import:DAF8}}
+{{Références}}
+
+[[Catégorie:Mots ayant deux sens antonymes en français]]
+[[Catégorie:Verbes de parole en français]]
+
+== {{langue|gallo}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|gallo}}
+
+=== {{S|verbe|gallo}} ===
+'''louer''' {{pron||gallo}} {{t|gallo}}, {{conjugaison|gallo|groupe=1}} {{gallo-graphie|ABCD}}
+# [[louer#fr|Louer]].
+
+==== {{S|variantes}} ====
+* {{lien|leouer|gallo}}
+
+=== {{S|références}} ===
+* {{Ouvrage|prénom1=Régis|nom1=Auffray|titre=Le petit Matao|éditeur=Rue des Scribes|isbn=978-2-906064-64-5|passage=|année=2007}}
+* {{Ouvrage|prénom1=Régis|nom1=Auffray|titre=Chapè Chapiao|format=Broché|jour=2|mois=novembre|année=2007|éditeur=Rue des Scribes|isbn=9782906064683|passage=136}}
+
+== {{langue|frm}} ==
+=== {{S|étymologie}} ===
+: De l’{{étyl|fro|frm|loer}}.
+
+=== {{S|nom|frm}} ===
+'''louer''' {{pron||frm}} {{conj|frm|grp=1}}
+# [[louer#fr|Louer]] (manifester son admiration).
+
+==== {{S|variantes}} ====
+* {{lien|loer|frm}}
+
+==== {{S|dérivés autres langues}} ====
+* {{L|fr}} : {{lien|louer|fr}}
+
+=== {{S|références}} ===
+* {{R:DMF}}

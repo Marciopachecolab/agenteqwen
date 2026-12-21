@@ -1,0 +1,412 @@
+{{voir/montagne}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+:{{date|lang=fr|1080}}<ref>{{R:RobertDHLF}}</ref> Du {{étyl|bas latin|fr|mot=montanea}}, féminin substantivé de l’adjectif {{recons|lang-mot-vedette=fr|montaneus}}, altération du {{étyl|la|fr}} classique {{lien|''montanus''|la|sens=relatif à la montagne}}, du {{étyl|la|fr|mot=mons|sens=mont}}.
+: Ce mot a remplacé ''[[mont]]'' dans la plupart de ses [[emploi]]s, à l'exception notable de la [[chiromancie]] et de l'[[anatomie]] [[féminine]]<ref>{{R:RobertDHLF}}</ref>.
+
+=== {{S|nom|fr}} ===
+{{fr-rég|mɔ̃.taɲ}}
+[[Fichier:Bernina Sunrise.jpg|thumb|right|300px|Le sommet enneigé d’une '''montagne''' : le [[Piz Bernina]], en [[Suisse]].]]
+'''montagne''' {{pron|mɔ̃.taɲ|fr}} {{f}}
+# {{lexique|géographie physique|géomorphologie|fr}} [[relief|Relief]] [[topographique]] présentant des [[versant]]s [[prononcé]]s (par opposition à « [[haut plateau]] » situé en [[altitude]] mais ne présentant pas le caractère [[montagneux]]).
+#* {{exemple | lang=fr
+ | La plupart des '''montagnes''' de Walachie sont garnies de bois composés de poiriers, de cerisiers, d'abricotiers et autres arbres fruitiers qui donnent aux forêts l'aspect d'immenses vergers.
+ | source={{w|Edme Mentelle}} et {{w|Conrad Malte-Brun}}, ''Géographie mathématique, physique & politique de toutes les parties du monde'', volume 16, 1803, page 272}}
+#* {{exemple | lang=fr
+ | Nous profitons de la clarté pour faire l’ascension d'une '''montagne''' de 400 mètres de hauteur qui domine Thorshavn.
+ | source=Jules Leclercq, ''La Terre de glace, Féroë, Islande, les geysers, le mont Hékla'', Paris : E. Plon & Cie, 1883, page 35}}
+#* {{exemple | lang=fr
+ | Mahomet, on le sait, commanda un jour à une '''montagne''' de venir au-devant de lui; la '''montagne''', naturellement, ne bougea pas d'un pouce. Ce que voyant, le prophète musulman ne trouva rien de mieux que de se rendre jusqu'à elle.
+ | source={{w|Rodolphe Girard}}, ''{{w|Marie Calumet}}'', Montréal, 1904, chapitre XII}}
+#* {{exemple | lang=fr
+ | Mais nous sommes déjà dans les faubourgs. Les maisons s’espacent, se reculent, s’adossent à la rivière ou à la '''montagne'''.
+ | source={{w|Jean Giraudoux}}, ''Retour d'Alsace - Août 1914'', 1916}}
+#* {{exemple | lang=fr
+ | Ce jour-là, précisément, Étienne Lecourt, par le sentier abrupt, hérissé de rochers et bordé de déclivités dangereuses, qui serpente au flanc de la '''montagne''', avait grimpé jusqu’à Cornabeuf […].
+ | source={{w|Louis Pergaud}}, ''[[s:La Disparition mystérieuse|La Disparition mystérieuse]]'', dans ''{{w|Les Rustiques, nouvelles villageoises}}'', 1921}}
+#* {{exemple | lang=fr
+ | Les '''montagnes''' s’élevant à des hauteurs majestueuses formaient une espèce de cirque, d’immense amphithéâtre naturel autour du bassin qu’ la rade […].
+ | source={{w|Alain Gerbault}}, ''À la poursuite du soleil''; tome 1 : ''De New-York à Tahiti'', 1929}}
+#* {{exemple | lang=fr
+ | Rainie adorait ces '''montagnes'''. […]. Elle pensait que la nature se devait d'être grandiose, une présence suffisamment majestueuse pour faire trembler dans leurs bottes les simples mortels.
+ | source={{w|Lisa Gardner}}, ''Disparue'', traduit de l'américain par Cécile Deniard, Éditions Albin Michel, 2008, chapitre 10}}
+#* {{proverbial|fr}} ''La '''montagne''' a enfanté une souris,'' se dit lorsque de grands projets n’aboutissent à rien.
+#* {{proverbial|fr}} ''Il ferait battre des '''montagnes''','' se dit de quelqu’un qui réussit à semer partout la discorde.
+# {{lexique|agriculture|fr}} [[prairie|Prairie]] d'[[altitude]], [[alpage]].
+#* {{exemple|La pénurie de foin en hiver limite les cheptels, alors qu'en été la '''montagne''' produit d'importantes quantités de matières végétales consommables mais difficiles à récolter et à conserver.|source=La Margeride, la montagne, les hommes, INRA, 1983, page 702|lang=fr}}
+# [[région|Région]] en [[altitude]] où l’on [[séjourner|séjourne]] pour son [[plaisir]] ou pour sa [[santé]].
+#* {{exemple | lang=fr | Aller à la '''montagne'''.}}
+#* {{exemple | lang=fr | Passer plusieurs mois à la '''montagne'''.}}
+#* {{exemple | lang=fr | On lui a ordonné l’air de la '''montagne'''.}}
+# {{lexique|histoire|fr}} {{FR|fr}} Sous la [[Convention]], les [[banc]]s les plus [[élever|élevés]] de l’[[assemblée]], {{par métonymie|fr}} le [[parti]] [[démocrate]] qui y siégeait. Par allusion, se dit quelquefois du parti qui, dans une assemblée parlementaire, représente les opinions les plus avancées.
+#* {{exemple | lang=fr | Il siégeait sur la '''montagne'''.}}
+#* {{exemple | lang=fr | Il appartenait à la '''montagne'''.}}
+# {{figuré|fr}} {{par extension|fr}} [[amas|Amas]] [[considérable]].
+#* {{exemple | lang=fr
+ | Les cheminées et les toits de chaume, à droite et à gauche de la route, dépassaient à peine les '''montagnes''' de neige, […].
+ | source={{w|Erckmann-Chatrian}}, ''[[s:Histoire d’un conscrit de 1813/2|Histoire d’un conscrit de 1813]]'', J. Hetzel, 1864}}
+#* {{exemple | lang=fr | J’ai une '''montagne''' de paperasse sur mon bureau.}}
+# {{figuré|fr}} {{par analogie|fr}} Grande [[difficulté]].
+#* {{exemple | lang=fr
+ | Les exercices consistaient par exemple à aborder des inconnus dans la rue pour demander son chemin, à solliciter des conseils dans une pharmacie… Des échanges sociaux naturels pour la plupart des gens, parfois une '''montagne''' pour des personnes avec des troubles cognitifs.
+ | source={{Lien web |auteur=Sandrine Cabut |url=https://www.lemonde.fr/sciences/article/2019/10/30/schizophrenie-des-soignants-accompagnants-qui-bousculent-les-codes_6017398_1650684.html |titre=« On amène les gens à faire des expériences » : contre la schizophrénie, des soignants-accompagnants bousculent les codes |éditeur=''Le Monde'' |en ligne le=30 octobre 2019}}}}
+#* ''Se faire une '''montagne''' d’une chose,'' s’exagérer l’importance, la difficulté d’une chose.
+# Grand [[nombre]], grande [[quantité]].
+#* {{exemple | lang=fr
+ | Sans surprise, le comportement de Donald Trump depuis l’élection du 3 novembre, et surtout depuis l’annonce de la victoire de Joe Biden samedi dernier, a donné à Daniel Drezner l’occasion d’ajouter à la '''montagne''' de preuves à l’appui de la thèse du « Bambin en Chef ».
+ | source={{w|Pierre Martin}}, « La colère malsaine du “Bambin en Chef” », ''Le Journal de Montréal'', 13 novembre 2020}}
+#* {{exemple | lang=fr
+ | La '''montagne''' de difficultés que j'allais devoir affronter une deuxième fois se dressa aussitôt devant moi : reprendre ce travail ingrat, pour ne pas dire infâme, [...].
+ | source={{w|Olivier Mannoni}}, ''Traduire Hitler'', éd. Héloïse d'Ormesson, 2022, page 35}}
+# [[Fichier:Blason ville fr Moncel sur Seille (54).svg|vignette|120px|Armoiries avec une '''montagne''' ''(sens héraldique)'']] {{meubles héraldiques|fr}} [[meuble|Meuble]] représentant le {{lien|relief|fr}} du même nom dans les {{lien|armoiries|fr}}. Elle est généralement [[mouvant]]e de la {{lien|pointe|fr}} ou d’une {{lien|partition|fr}}. On doit {{lien|blasonner|fr}} le nombre de {{lien|pics|fr}} quand il y en a plusieurs. À rapprocher de {{lien|colline|fr}} et {{lien|mont|fr}}.
+#* ''D’azur, au faucon pèlerin de gueules, becqué et membré d’or posé sur une '''montagne''' de sinople et brochant sur une fasce ondée d’argent, qui est de la commune de Moncel-sur-Seille de Meurthe-et-Moselle'' {{cf|lang=fr}} illustration « armoiries avec une montagne »
+
+==== {{S|synonymes}} ====
+* [[aiguille]]
+* [[cime]]
+* [[mont]]
+* [[pic]]
+* [[sommet]]
+* [[⛰]] (U+26F0)
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[ache de montagne]]
+* [[angélique des montagnes]]
+* [[arnica des montagnes]]
+* [[arnique des montagnes]]
+* [[basse montagne]]
+* [[bleu de montagne]]
+* [[bouleau de montagne]] 
+* [[Bourg-la-Montagne]]
+* [[Bourg-la-Montagne-sur-Cogieux]]
+* [[calament de montagne]]
+* [[castor de montagne]]
+* [[chaine de montagnes]] {{ortho1990}}
+* [[chaîne de montagnes]]
+* [[chien de montagne de l’Atlas]]
+* [[chien de montagne des Pyrénées]]
+* [[chien de montagne du Tibet]]
+* [[clématite des montagnes]]
+* [[déplacer des montagnes]]
+* [[Deux-Montagnes]]
+* [[diable de montagne]]
+* [[en faire une montagne]]
+* [[étape de montagne]]
+* [[faire battre des montagnes]]
+* [[faire battre les montagnes]]
+* [[faire une montagne de]]
+* [[fenouil de montagne]]
+* [[gesse des montagnes]]
+* [[haute montagne]]
+* [[inule des montagnes]]
+* [[jaune nuageux de montagne]] ''(Espèce de papillon)''
+* [[joubarbe des montagnes]]
+* [[La Montagne-Chérie]]
+* [[lac de montagne]]
+* [[laurier des montagnes]]
+* [[lion des montagnes]]
+* [[mal des montagnes]]
+* [[merle de montagne]]
+* [[montagnais]]
+* [[montagnard]]
+* [[montagne à vaches]]
+* [[montagne de glace]]
+* [[montagne hiémale]]
+* [[montagne Noire]]
+* [[montagnes Rocheuses]]
+* [[montagnes russes]]
+* [[montagneux]]
+* [[montagnol]]
+* [[moyenne montagne]]
+* [[musaraigne des montagnes]]
+* [[passe-montagne]]
+* [[perruche des montagnes]]
+* [[Pont-la-Montagne]]
+* [[pouliot de montagne]]
+* [[pulsatille des montagnes]]
+* [[renoncule des montagnes]]
+* [[riz de montagne]]
+* [[salamandre de montagne]]
+* [[sarriette des montagnes]]
+* [[sauge des montagnes]]
+* [[Sermon sur la montagne]]
+* [[souris de montagne]]
+* [[tachetée des montagnes du Ennstal]] ''(Race de vache)''
+* [[temple-montagne]]
+* [[tranche-montagne]]
+* [[vélo de montagne]]
+* [[Vieux de la Montagne]]
+* [[zèbre des montagnes]]
+{{)}}
+
+==== {{S|phrases}} ====
+* [[il n’y a pas de montagnes sans vallée]]
+* [[la foi soulève des montagnes]]
+* [[la foi transporte les montagnes]]
+* [[la montagne a accouché d’une souris]]
+* [[la montagne accouche d’une souris]] 
+* [[si la montagne ne va pas à toi, va à la montagne]]
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|sport d’hiver|montagne|camping|groupe|grotte|tunnel|escalade|châtaigne|héraldique}}
+* [[orophyte]]
+
+==== {{S|hyponymes}} ====
+* [[🏔]] (cime enneigée, U+1F3D4)
+* [[🗻]] (mont Fuji, U+1F5FB)
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|abx}} : {{trad|abx|tagudtod}}
+* {{T|af}} : {{trad+|af|berg}}
+* {{T|ack}} : {{trad|ack|buruing}}
+* {{T|sq}} : {{trad+|sq|bjeshkë}}, {{trad+|sq|mal}}
+* {{T|de}} : {{trad+|de|Berg|m}}, {{trad+|de|Gebirge|n}}
+* {{T|nds}} : {{trad+|nds|Barg}}, {{trad+|nds|barg}}, {{trad+|nds|Berg}}, {{trad+|nds|Bärg}}, {{trad+|nds|Biärg}}, {{trad+|nds|Biarig}}
+* {{T|alt}} : {{trad|alt|кыр}}
+* {{T|am}} : {{trad-|am|ተራራ}}
+* {{T|en}} : {{trad+|en|mountain}}, {{trad+|en|highlands}}, {{trad+|en|fell}}
+* {{T|ang}} : {{trad-|ang|beorg}}, {{trad-|ang|beorh}}
+* {{T|ar}} : {{trad-|ar|جبل|tr=djabal}}
+* {{T|arc}} : {{trad|arc|ܛܘܪܐ|tr=ṭūrāʾ}}, {{trad|arc|ܛܘܪ|tr=ṭūr}}
+* {{T|hy}} : {{trad+|hy|լեռ|tr=lerr}}, {{trad+|hy|սար|tr=sar}}
+* {{T|xcl}} : {{trad|xcl|լեառն}}
+* {{T|ast}} : {{trad+|ast|monte}}
+* {{T|ay}} : {{trad-|ay|jachʼaqollo}}
+* {{T|az}} : {{trad+|az|dağ}}
+* {{T|vbb}} : {{trad|vbb|ˈwor}}
+* {{T|ba}} : {{trad|ba|тау}}
+* {{T|pkc}} : {{trad|pkc|ムレ}}, {{trad|pkc|ムラ}}, {{trad|pkc|モラ}}
+* {{T|eu}} : {{trad+|eu|mendi}}
+* {{T|bem}} : {{trad|bem|ulupili}}
+* {{T|bété}} : {{trad|bété|"kïkë}}, {{trad|bété|"kpɩ}}
+* {{T|bth}} : {{trad|bth|dərŭd}}
+* {{T|be}} : {{trad+|be|гара|tr=hara}}
+* {{T|br}} : {{trad+|br|menez}}
+* {{T|bg}} : {{trad+|bg|планина|tr=planina}}
+* {{T|ca}} : {{trad+|ca|muntanya}}, {{trad+|ca|mont}}, {{trad+|ca|serra}}
+* {{T|ceb}} : {{trad|ceb|bukid}}
+* {{T|ch}} : {{trad-|ch|sabana}}
+* {{T|shy}} : {{trad+|shy|adrar}}
+* {{T|zh}} : {{trad+|zh|山|R=shān}}
+* {{T|shi}} : {{trad|shi|ⴰⴷⵔⴰⵔ}}
+* {{T|cst-cho}} : {{trad|cst-cho|hujja}}
+* {{T|cjs}} : {{trad|cjs|таг}}
+* {{T|cim}} : {{trad|cim|pèrge}}
+* {{T|cop}} : {{trad|cop|ⲧⲟⲟⲩ|tr=toou}}, {{trad|cop|ⲧⲱⲟⲩ|tr=tōou}}, {{trad|cop|ⲧⲁⲩ|tr=tau}}
+* {{T|ko}} : {{trad+|ko|산|tradi=山|tr=san}}
+* {{T|kw}} : {{trad-|kw|meneth}}
+* {{T|gcf}} : {{trad|gcf|montangn}}
+* {{T|ht}} : {{trad|ht|montay}}
+* {{T|hr}} : {{trad-|hr|planina}}, {{trad-|hr|gora}}, {{trad+|hr|brdo}}
+* {{T|dmr}} : {{trad|dmr|ˈuhu}}
+* {{T|da}} : {{trad+|da|bjerg|n}}
+* {{T|did}} : {{trad|did|horom}}
+* {{T|egy}} : {{trad|egy|ḏw}}
+* {{T|es}} : {{trad+|es|montaña}}, {{trad+|es|monte}}, {{trad+|es|sierra}}
+* {{T|eo}} : {{trad+|eo|monto}}, {{trad-|eo|montaro}}
+* {{T|fo}} : {{trad-|fo|fjalla}}; {{trad-|fo|fjøll}}
+* {{T|fj}} : {{trad-|fj|ulunivanua}}
+* {{T|fi}} : (un mont) {{trad+|fi|vuori}}, (un massif) {{trad+|fi|vuoristo}}
+* {{T|fc}} : {{trad|fc|montaigne}}
+* {{T|fro}} : {{trad|fro|montaigne|f}}
+* {{T|frm}} : {{trad|frm|montaigne|f}}
+* {{T|frp}} : {{trad|frp|montanǐi|f}}, {{trad|frp|montagni|f}}, {{trad|frp|mont|m}}
+* {{T|fy}} : {{trad+|fy|berch}}, {{trad-|fy|berchte}}
+* {{T|stq}} : {{trad|stq|Bierich}}, {{trad|stq|Bäirch}}
+* {{T|frr}} : {{trad|frr|bärj}}, {{trad|frr|berig}}
+* {{T|gd}} : {{trad-|gd|beinn}}
+* {{T|ga}} : {{trad+|ga|sliabh}}
+* {{T|gag}} : {{trad|gag|bayır}}
+* {{T|gl}} : {{trad+|gl|montaña}}
+* {{T|gallo}} : {{trad|gallo|montaèyn}}
+* {{T|cy}} : {{trad+|cy|mynydd}}
+* {{T|ka}} : {{trad+|ka|მთა|tr=mt’a}}
+* {{T|gdo}} : {{trad|gdo|бе̄л}}
+* {{T|el}} : {{trad+|el|όρος|tr=óros}}, {{trad+|el|βουνό|tr=vouró}}
+* {{T|grc}} : {{trad|grc|ὄρος|tr=óros}}
+* {{T|gu}} : {{trad-|gu|પહાડ|R=pahāḍa}}
+* {{T|haw}} : {{trad|haw|kuahiwi}}
+* {{T|he}} : {{trad+|he|הר|tr=har}}
+* {{T|hi}} : {{trad+|hi|पर्वत|tr=parvata}}, {{trad+|hi|पहाड़|tr=pahāṛ}}
+* {{T|mww}} : {{trad|mww|roob}}
+* {{T|hoi}} : {{trad|hoi|sith}}
+* {{T|hu}} : {{trad+|hu|hegy}}
+* {{T|sah}} : {{trad|sah|хайа}}
+* {{T|id}} : {{trad+|id|gunung}}
+* {{T|ia}} : {{trad-|ia|montania}}
+* {{T|iu}} : {{trad-|iu|ᖃᖅᑲ|R=[[qaqqa]]}}, {{trad-|iu|ᑭᙵᖅ|R=[[kinngaq]]}}
+* {{T|is}} : {{trad-|is|fjalla}}
+* {{T|it}} : {{trad+|it|montagna|f}}, {{trad+|it|monte}}, {{trad+|it|montagne}}
+* {{T|ja}} : {{trad+|ja|山|tr=yama}}
+* {{T|car}} : {{trad|car|wypy}}
+* {{T|kdr}} : {{trad|kdr|таў}}, {{trad|kdr|тав}}
+* {{T|kk}} : {{trad+|kk|тау|tr=taw}}
+* {{T|kjh}} : {{trad|kjh|тағ}}
+* {{T|km}} : {{trad+|km|ភ្នំ|tr=phnum}}, {{trad-|km|បព្វតា}}
+* {{T|kg}} : {{trad|kg|mongo}}
+* {{T|rw}} : {{trad-|rw|sozi}} (umusozi)
+* {{T|ky}} : {{trad+|ky|тоо|tr=too}}
+* {{T|kog}} : {{trad|kog|gáxa}}
+* {{T|avk}} : {{trad|avk|meftava}}
+* {{T|kum}} : {{trad|kum|тав}}
+* {{T|koy}} : {{trad|koy|dleł}}
+* {{T|las}} : {{trad|las|wυ}}
+* {{T|la}} : {{trad+|la|mons}}
+* {{T|leq}} : {{trad|leq|sau}}
+* {{T|lv}} : {{trad+|lv|kalns}}
+* {{T|lt}} : {{trad+|lt|kalnas}}
+* {{T|lorrain}} : {{trad|lorrain|mantèye|f}}, {{trad|lorrain|montèye|f}}
+* {{T|lb}} : {{trad+|lb|Bierg}}
+* {{T|mk}} : {{trad+|mk|планина|tr=planina}}, {{trad-|mk|гора|tr=gora}}
+* {{T|ms}} : {{trad+|ms|jabal}}, {{trad+|ms|gunung}}
+* {{T|mg}} : {{trad+|mg|vohitra}}, {{trad+|mg|tendrombohitra}}, {{trad+|mg|bongo}}, {{trad+|mg|tanety}}
+* {{T|mt}} : {{trad-|mt|muntanja}}
+* {{T|gv}} : {{trad-|gv|slieau}}
+* {{T|mi}} : {{trad+|mi|maunga}}
+* {{T|mr}} : {{trad-|mr|पर्वत|tr=parvat}}
+* {{T|crg}} : {{trad|crg|moontaayng}}
+* {{T|mnb}} : {{trad|mnb|kabhawo}}
+* {{T|nci}} : {{trad|nci|tepetl}}
+* {{T|nl}} : {{trad+|nl|berg}}, {{trad+|nl|gebergte}}
+* {{T|ne}} : {{trad-|ne|पहाड|tr=pahāḍa}}
+* {{T|niu}} : {{trad|niu|mouga}}
+* {{T|niv}} : {{trad|niv|пал}}, {{trad|niv|чир̌}}
+* {{T|nog}} : {{trad|nog|тав}}
+* {{T|normand}} : {{trad|normand|mountane}}
+* {{T|non}} : {{trad|non|berg}}
+* {{T|no}} : {{trad+|no|berg}}; {{trad+|no|fjell}}
+* {{T|ngh}} : {{trad|ngh|ǃao}}
+* {{T|oc}} : {{trad+|oc|montanha}}, {{trad+|oc|sèrra}}
+* {{T|okn}} : {{trad|okn|山}}, {{trad|okn|やま}}
+* {{T|ryu}} : {{trad|ryu|山}}, {{trad|ryu|やま|tr=yama}}, {{trad|ryu|さん|tr=san}}, {{trad|ryu|牟礼}}, {{trad|ryu|むい|tr=mui}}
+* {{T|uz}} : {{trad+|uz|tog‘}}
+* {{T|pap}} : {{trad|pap|sero}} (''aussi'' {{trad|pap|seru}})
+* {{T|pa}} : {{trad-|pa|ਪਰਬਤ|tr=parabata}}
+* {{T|fa}} : {{trad+|fa|کوه|tr=kuh}}
+* {{T|pcd}} : {{trad|pcd|montanne}}
+* {{T|poitevin-saintongeais}} : {{trad|poitevin-saintongeais|muntagne}}
+* {{T|pl}} : {{trad+|pl|góra}}
+* {{T|pt}} : {{trad+|pt|montanha}}, {{trad+|pt|monte}}, {{trad-|pt|cadeia de montanhasl}}, {{trad+|pt|serra}}
+* {{T|qya}} : {{trad|qya|oron}}
+* {{T|rap}} : {{trad|rap|maʻuŋa}}
+* {{T|rm}} : {{trad-|rm|muntogna}}
+* {{T|ro}} : {{trad+|ro|munte}}
+* {{T|ru}} : {{trad+|ru|гора|tr=gora}}
+* {{T|se}} : {{trad|se|várri}}
+* {{T|sm}} : {{trad-|sm|mauga}}
+* {{T|sa}} : {{trad+|sa|पर्वत|tr=parvat}}
+* {{T|sr}} : {{trad+|sr|планина|tr=planina}}, {{trad+|sr|гора|tr=gora}}
+* {{T|sn}} : {{trad-|sn|gomo}}
+* {{T|scn}} : {{trad+|scn|munti}}
+* {{T|sjn}} : {{trad|sjn|amon}}
+* {{T|sk}} : {{trad+|sk|hora}}
+* {{T|sl}} : {{trad+|sl|gora}}
+* {{T|slovince}} : {{trad|slovince|góura}}
+* {{T|solrésol}} : {{trad|solrésol|fadomido}}, {{trad|solrésol|f'adomido}}
+* {{T|dsb}} : {{trad|dsb|góra}}
+* {{T|hsb}} : {{trad-|hsb|hora}}
+* {{T|nso}} : {{trad|nso|thaba}}
+* {{T|srn}} : {{trad|srn|bergi}}
+* {{T|sv}} : {{trad+|sv|berg}}, {{trad+|sv|berg}}
+* {{T|sw}} : {{trad+|sw|mlima}}
+* {{T|ss}} : {{trad-|ss|ín-tsaba}}
+* {{T|tg}} : {{trad+|tg|кӯҳ|tr=küh}}
+* {{T|tl}} : {{trad-|tl|bundók}}
+* {{T|ty}} : {{trad|ty|mouʼa}}
+* {{T|ta}} : {{trad+|ta|மலை|R=malai}}
+* {{T|taa}} : {{trad|taa|ddheł}}
+* {{T|mrs}} : {{trad|mrs|nëkhës}}
+* {{T|klm}} : {{trad|klm|pul}}
+* {{T|crh}} : {{trad|crh|dağ}}
+* {{T|tt}} : {{trad-|tt|тау|tr=tau}}
+* {{T|cs}} : {{trad+|cs|hora}}
+* {{T|th}} : {{trad+|th|ภู|tr=pou}}, {{trad+|th|เขา|tr=kăo}}
+* {{T|kim}} : {{trad|kim|дағ}}
+* {{T|tpi}} : {{trad+|tpi|maunten}}
+* {{T|to}} : {{trad-|to|moʻunga}}
+* {{T|tyv}} : {{trad|tyv|даг|tr=dag}}
+* {{T|tvu}} : {{trad|tvu|omá}}
+* {{T|tr}} : {{trad+|tr|dağ}}, {{trad+|tr|dağlar}}
+* {{T|tk}} : {{trad-|tk|dag}}
+* {{T|uk}} : {{trad+|uk|гора|tr=hora}}
+* {{T|uum}} : {{trad|uum|даг|tr=dag}}
+* {{T|vi}} : {{trad+|vi|núi}}
+* {{T|ii}} : {{trad|ii|ꁧ}}
+* {{T|yoi}} : {{trad|yoi|山}}, {{trad|yoi|だま}}
+* {{T|yo}} : {{trad-|yo|òkè}}, {{trad-|yo|òkìtì}}
+* {{T|esu}} : {{trad|esu|ingriq}}
+* {{T|zu}} : {{trad+|zu|intaba}}
+* {{T|zun}} : {{trad|zun|yala}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=fr|France (Paris)|yn mɔ̃.tanj|audio=Fr-montagne.ogg|titre=une montagne}}
+* {{écouter|lang=fr|France|audio=LL-Q150 (fra)-Roll-Morton-montagne.wav}}
+* {{écouter|lang=fr|France (Massy)|audio=LL-Q150 (fra)-X-Javier-montagne.wav}}
+* {{écouter|lang=fr|France|audio=LL-Q150 (fra)-Fhala.K-montagne.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-GrandCelinien-montagne.wav}}
+* {{écouter|lang=fr|France (Toulouse)|audio=LL-Q150 (fra)-Lepticed7-montagne.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines1-montagne.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines2-montagne.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines3-montagne.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines5-montagne.wav}}
+* {{écouter|lang=fr||audio=LL-Q150 (fra)-Aemines4-montagne.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines6-montagne.wav}}
+* {{écouter|lang=fr|France (Vosges)|audio=LL-Q150 (fra)-Poslovitch-montagne.wav}}
+* {{écouter|lang=fr|France (Paris)||audio=LL-Q150 (fra)-Ash Crow-montagne.wav}}
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-WikiLucas00-montagne.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-LoquaxFR-montagne.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Madehub-montagne.wav}}
+* {{écouter|lang=fr|France (Hérault)||audio=LL-Q150 (fra)-T. Le Berre-montagne.wav}}
+* {{écouter|lang=fr|Suisse (Lausanne)||audio=LL-Q150 (fra)-Eihel-montagne.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Kaderousse-montagne.wav}}
+* {{écouter|lang=fr|France (Metz)||audio=LL-Q150 (fra)-val (Eavq)-montagne.wav}}
+* {{écouter|lang=fr|France (Cesseras)||audio=LL-Q150 (fra)-Guilhelma-montagne.wav}}
+* {{écouter|lang=fr|Canada (Shawinigan)||audio=LL-Q150 (fra)-DenisdeShawi-montagne.wav}}
+* {{écouter|lang=fr|France||audio=LL-Q150 (fra)-Mecanautes-montagne.wav}}
+* {{écouter|lang=fr|France (Fontainebleau)||audio=LL-Q150 (fra)-Baidax-montagne.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Fabe56-montagne.wav}}
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-Demo2021-montagne.wav}}
+* {{écouter|Mulhouse (France)||lang=fr|audio=LL-Q150 (fra)-Mathieu Kappler-montagne.wav}}
+* {{écouter|||lang=fr|audio=LL-Q150 (fra)-Sagnamadr-montagne.wav}}
+* {{écouter|Grenoble (France)||lang=fr|audio=LL-Q150 (fra)-Opsylac-montagne.wav}}
+* {{écouter|canton du Valais (Suisse)||lang=fr|audio=LL-Q150 (fra)-LuneMarine (DSwissK)-montagne.wav}}
+* {{écouter|Canet-en-Roussillon (France)|mɔ̃.tanj|lang=fr|audio=LL-Q150 (fra)-Damian B. (BiblioCanet66)-montagne.wav}}
+* {{écouter|Courmayeur (Italie)||niveau=moyen|lang=fr|audio=LL-Q150 (fra)-XANA000-montagne.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-montagne.wav}}
+* {{écouter|Québec (Canada)||lang=fr|audio=LL-Q150 (fra)-Mendiaktaitsasoa-montagne.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{WP}}
+* {{Wikiquote}}
+* {{thésaurus|fr|héraldique}}
+* {{WP|Liste des meubles héraldiques}}
+* {{Commons|Category:Mountains in heraldry|Montagnes en héraldique}}
+
+=== {{S|références}} ===
+* {{Import:DAF8}}
+* {{R:TLFi}}
+
+==== {{S|sources}} ====
+{{références}}
+
+[[Catégorie:Montagnes en français|*]]
+
+== {{langue|it}} ==
+=== {{S|nom|it|flexion}} ===
+{{it-flexion|mon.ˈtaɲ.ɲ|f=ae}}
+'''montagne''' {{pron|mon.ˈtaɲ.ɲe|it}} {{f}}
+# ''Pluriel de'' {{lien|montagna|it}}.
+
+==== {{S|dérivés}} ====
+* {{lien|Montagne Rocciose|it|sens=montagnes Rocheuses}}
+* {{lien|spostare le montagne|it|sens=déplacer les montagnes}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|it}}

@@ -1,0 +1,324 @@
+[
+  {
+    "id": "2016_externe_phon_a",
+    "latin_form": "[kantā́rĕ]",
+    "accent_justification": "L'accent tonique est placé sur la première syllabe de l'infinitif présent actif, car le latin classique place l'accent sur la syllabe suivant la syllabe médiane (en l'absence de voyelle longue), et le",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IIe s. ; ā, ă > a IIe–Ve s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[kantā́rę]",
+        "explanation": "bouleversement vocalique (boulev_voc_e_o) : voyelle finale atone bouleversée",
+        "form_raw": "[kantā́rę]"
+      },
+      {
+        "step": 2,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[kantā́rē]",
+        "explanation": "bouleversement quantitatif (boulev_quant) : voyelle tonique libre en syllabe ouverte, bouleversement quantitatif",
+        "form_raw": "[kantā́rē]"
+      },
+      {
+        "step": 3,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[k̮antā́rē]",
+        "explanation": "palatalisation (palat_ka) : palatalisation de k devant a en position forte",
+        "form_raw": "[k̮antā́rē]"
+      },
+      {
+        "step": 4,
+        "date": "XIe s.",
+        "period": {
+          "start": 1000,
+          "end": 1099
+        },
+        "form": "[k̮ãntā́rē]",
+        "explanation": "nasalisation (nasal_a) : nasalisation de la voyelle a devant n",
+        "form_raw": "[k̮ãntā́rē]"
+      }
+    ],
+    "final_form": "[k̮ãntā́rē]",
+    "latin_form_raw": "[kantā́rĕ]",
+    "final_form_raw": "[k̮ãntā́rē]"
+  },
+  {
+    "id": "2017_externe_phon_a",
+    "latin_form": "[bŏnĭtā́tĕ]",
+    "accent_justification": "L'accent tonique est placé sur le dernier syllabe de l'ablatif singulier de bonitas, car le latin classique place l'accent tonique sur le dernier syllabe de l'ablatif singulier.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[bŏnĭtā́t]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : voyelle finale atone supprimée",
+        "form_raw": "[bŏnĭtā́t]"
+      }
+    ],
+    "final_form": "[bŏnĭtā́t]",
+    "latin_form_raw": "[bŏnĭtā́tĕ]",
+    "final_form_raw": "[bŏnĭtā́t]"
+  },
+  {
+    "id": "2018_externe_phon_a",
+    "latin_form": "[púṅnōs]",
+    "accent_justification": "L'accent tonique est placé sur le premier syllabe de l'accent tonique du latin, qui est le premier syllabe de l'accent tonique du latin, car le latin a un accent tonique sur le premier syllabe de l'ac",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[púṅnās]",
+        "explanation": "bouleversement quantitatif (boulev_quant) : voyelle tonique entravée, donc pas de changement",
+        "form_raw": "[púṅnās]"
+      }
+    ],
+    "final_form": "[púṅnās]",
+    "latin_form_raw": "[púṅnōs]",
+    "final_form_raw": "[púṅnās]"
+  },
+  {
+    "id": "2019_externe_phon_a",
+    "latin_form": "[Rḗgĕm]",
+    "accent_justification": "L'accent tonique est sur le premier syllabe car le mot est un accusatif singulier de 'Rex' en latin, et le latin a un accent tonique sur la première syllabe dans les noms propres et les formes nominau",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ier s. av. J.-C.",
+        "period": {
+          "start": -100,
+          "end": -1
+        },
+        "form": "[Rḗgĕ]",
+        "explanation": "amuïssement de la consonne finale (amuis_m_final) : consonne finale muette supprimée",
+        "form_raw": "[Rḗgĕ]"
+      },
+      {
+        "step": 2,
+        "date": "IIe s. ; ā, ă > a IIe–Ve s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[Rḗgę]",
+        "explanation": "bouleversement vocalique (boulev_voc_e_o) : vowel lengthening in the final syllable",
+        "form_raw": "[Rḗgę]"
+      },
+      {
+        "step": 3,
+        "date": "fin IVe s.",
+        "period": {
+          "start": 350,
+          "end": 399
+        },
+        "form": "[Rḗgẹ]",
+        "explanation": "fermeture de la voyelle initiale atone (init_fermeture) : fermeture de la voyelle initiale atone",
+        "form_raw": "[Rḗgẹ]"
+      },
+      {
+        "step": 4,
+        "date": "1re moitié du Ve s.",
+        "period": {
+          "start": 400,
+          "end": 449
+        },
+        "form": "[Rḗγẹ]",
+        "explanation": "fausse palatalisation (g_a_y) : g > γ devant e (voyelle libre)",
+        "form_raw": "[Rḗγẹ]"
+      },
+      {
+        "step": 5,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[Rḗγ]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : voyelle finale atone supprimée",
+        "form_raw": "[Rḗγ]"
+      }
+    ],
+    "final_form": "[Rḗγ]",
+    "latin_form_raw": "[Rḗgĕm]",
+    "final_form_raw": "[Rḗγ]"
+  },
+  {
+    "id": "2020_externe_phon_a",
+    "latin_form": "[pekkā́tōs]",
+    "accent_justification": "L'accent tonique est sur le premier syllabe, car le participe parfait passif latin a un accent tonique sur le premier syllabe (ex. peccātus), et la forme accusative plurielle masculine est formée par",
+    "steps": [
+      {
+        "step": 1,
+        "date": "XIIIe s.",
+        "period": {
+          "start": 1200,
+          "end": 1299
+        },
+        "form": "[pekkā́tō]",
+        "explanation": "amuïssement de la consonne finale (s_final) : consonne finale supprimée",
+        "form_raw": "[pekkā́tō]"
+      }
+    ],
+    "final_form": "[pekkā́tō]",
+    "latin_form_raw": "[pekkā́tōs]",
+    "final_form_raw": "[pekkā́tō]"
+  },
+  {
+    "id": "2021_externe_phon_a",
+    "latin_form": "[kĭ́nĕrĕm]",
+    "accent_justification": "L'accent tonique est placé sur le premier syllabe, car le mot est un accusatif singulier en -erem, où le ton est porté par le premier syllabe en latin.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "IIIe s.",
+        "period": {
+          "start": 200,
+          "end": 299
+        },
+        "form": "[kẹ́nĕrĕm]",
+        "explanation": "bouleversement vocalique (boulev_voc_i) : bouleversement vocalique ĭ > ẹ",
+        "form_raw": "[kẹ́nĕrĕm]"
+      },
+      {
+        "step": 2,
+        "date": "XVIIe s.",
+        "period": {
+          "start": 1600,
+          "end": 1699
+        },
+        "form": "[kẹ́nĕRĕm]",
+        "explanation": "changement d’articulation de [r] (r_uvulaire) : r apical transformé en R dorso-uvulaire",
+        "form_raw": "[kẹ́nĕRĕm]"
+      }
+    ],
+    "final_form": "[kẹ́nĕRĕm]",
+    "latin_form_raw": "[kĭ́nĕrĕm]",
+    "final_form_raw": "[kẹ́nĕRĕm]"
+  },
+  {
+    "id": "2022_externe_phon_a",
+    "latin_form": "[mĕlĭṓrĕm]",
+    "accent_justification": "L'accent tonique est placé sur le dernier syllabe du mot, car il s'agit d'un comparatif de l'adjectif 'bonus' (mâle), qui est un mot de type 1 (mâle) avec un accent sur la dernière syllabe.",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ier s. av. J.-C.",
+        "period": {
+          "start": -100,
+          "end": -1
+        },
+        "form": "[mĕlĭṓrĕ]",
+        "explanation": "amuïssement de la consonne finale (amuis_m_final) : consonne finale supprimée",
+        "form_raw": "[mĕlĭṓrĕ]"
+      },
+      {
+        "step": 2,
+        "date": "fin du Ier s. av. J.-C.",
+        "period": {
+          "start": -50,
+          "end": -1
+        },
+        "form": "[mĕlyṓrĕ]",
+        "explanation": "consonification (hiatus_y_w) : hiatus résolu par consonification",
+        "form_raw": "[mĕlyṓrĕ]"
+      },
+      {
+        "step": 3,
+        "date": "IIe s.",
+        "period": {
+          "start": 100,
+          "end": 199
+        },
+        "form": "[mĕl̮yṓrĕ]",
+        "explanation": "palatalisation (palat_ly) : palatalisation de l devant yod",
+        "form_raw": "[mĕl̮yṓrĕ]"
+      },
+      {
+        "step": 4,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[mĕl̮yṓr]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : voyelle finale atone supprimée",
+        "form_raw": "[mĕl̮yṓr]"
+      }
+    ],
+    "final_form": "[mĕl̮yṓr]",
+    "latin_form_raw": "[mĕlĭṓrĕm]",
+    "final_form_raw": "[mĕl̮yṓr]"
+  },
+  {
+    "id": "2023_externe_phon_a",
+    "latin_form": "[kālī́dŭm]",
+    "accent_justification": "L'accent tonique est placé sur le premier syllabe du mot, car le mot est un accusatif masculin singulier (calidus) et l'accent tonique en latin est placé sur le dernier syllabe du radical, qui est ici",
+    "steps": [
+      {
+        "step": 1,
+        "date": "Ier s. av. J.-C.",
+        "period": {
+          "start": -100,
+          "end": -1
+        },
+        "form": "[kālī́dŭ]",
+        "explanation": "amuïssement de la consonne finale (amuis_m_final) : consonne finale muette supprimée",
+        "form_raw": "[kālī́dŭ]"
+      },
+      {
+        "step": 2,
+        "date": "IVe s.",
+        "period": {
+          "start": 300,
+          "end": 399
+        },
+        "form": "[kālī́dọ]",
+        "explanation": "bouleversement vocalique (boulev_voc_u) : bouleversement vocalique ŭ > ọ",
+        "form_raw": "[kālī́dọ]"
+      },
+      {
+        "step": 3,
+        "date": "Ve s.",
+        "period": {
+          "start": 400,
+          "end": 499
+        },
+        "form": "[k̮ālī́dọ]",
+        "explanation": "palatalisation (palat_ka) : palatalisation de k devant a",
+        "form_raw": "[k̮ālī́dọ]"
+      },
+      {
+        "step": 4,
+        "date": "VIIe s.",
+        "period": {
+          "start": 600,
+          "end": 699
+        },
+        "form": "[k̮ālī́d]",
+        "explanation": "amuïssement de la voyelle finale (amuis_fin) : voyelle finale atone supprimée",
+        "form_raw": "[k̮ālī́d]"
+      }
+    ],
+    "final_form": "[k̮ālī́d]",
+    "latin_form_raw": "[kālī́dŭm]",
+    "final_form_raw": "[k̮ālī́d]"
+  }
+]

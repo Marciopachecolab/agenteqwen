@@ -1,0 +1,209 @@
+{{voir|Maillé|maillé}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{laé|fr|nom|1}} Du {{étyl|la|fr|mot=macula|sens=[[tache]], '''maille'''}}, voir aussi le grec ancien [[μαλλός]] (laine)
+: {{laé|fr|nom|2}} Du {{étyl|la|fr|mot=medialis}} avec la même dérivation sémantique qui donne ''[[médaille]]'' via l’italien.
+:''([[#fr-nom-3|Nom commun 3]])'' Du {{étyl|la|fr|mot=malleus|tr=|sens=marteau}}, symbole d’un travail pénible.
+
+=== {{S|nom|fr|num=1}} ===
+{{fr-rég|mɑj}}
+[[File:Orange texture made of a fishing net on a wooden board at golden hour.jpg|thumb|Les '''mailles''' d'un filet de pêche.]]
+[[File:M'era Luna festival 2007 - woman with phone.jpg|thumb|Vêtement laissant apparaître la peau à travers ses '''mailles'''. (sens 3)]]
+[[File:Padlock with chain.jpg|thumb|Un cadenas réuni les '''mailles''' d'une chaîne. (sens 5)]]
+'''maille''' {{pron|mɑj|fr}} {{f}}
+# {{lexique|couture|fr}} Chacune des [[boucle]]s que forment des [[fil]]s [[croiser|croisés]] ou [[nouer|noués]] en un point et qui [[constituer|constituent]] un [[tissu]] plus ou moins [[lâche]].
+#* {{exemple | lang=fr
+ | Son pied gauche, dont l’orteil rongeait la chaussette dix fois raccommodée, déchiquetant les '''mailles''' et creusant sa trouée, le faisait souffrir cruellement.
+ | source={{Citation/Victor Méric/Les Compagnons de l’Escopette/1930|9}}}}
+#* {{exemple | lang=fr
+ | La survie de la langue bretonne, qui était son obsession, avait selon lui tenu seulement à une '''maille''' filée dans le tricot jacobin de la législation scolaire, un oubli de Jules Ferry, qui n’avait songé à imposer l’obligation qu’à partir de six ans.
+ | source={{w|Mona Ozouf}}, {{w|''Composition française''}}, Gallimard, 2009, collection Folio, page 41}}
+#* {{exemple | lang=fr | Il y a une '''maille''' rompue à votre bas.}}
+#* {{exemple | lang=fr | Deux '''mailles''' de ce bas ont coulé.}}
+#* {{exemple | lang=fr | Reprendre, relever une '''maille'''.}}
+# [[nœud|Nœud]]s faits de [[corde]], de [[fil]], etc., dans les filets. [[trame|Trame]] d’un [[filet]].
+#* {{exemple | lang=fr | Il y a plusieurs '''mailles''' rompues à ce filet.}}
+# [[ouverture|Ouverture]] que les nœuds d’un tricot ou d’un filet laissent entre eux.
+#* {{exemple | lang=fr | Les '''mailles''' de ce filet sont trop grandes, trop larges.}}
+#* {{exemple | lang=fr
+ | Il comprenait pourquoi il y a des escarpolettes, des hamacs, et projetait de s’en monter un avec des filets de pêcheur, qu’un de ses gardes avait saisis parce qu’ils n’avaient pas la largeur de '''maille'''.
+ | source={{w|Jean Giraudoux}}, ''{{ws|Provinciales/La Pharmacienne|Provinciales}}'', Grasset, 1922, réédition Le Livre de Poche, page 170}}
+#* ''Passer entre les '''mailles''' du filet'' : {{figuré|fr}} Échapper à une surveillance, à des règles, à des prescriptions qui vous sont imposées.
+#* {{exemple | lang=fr
+ | Une bombe aurait-elle pu passer les '''mailles''' du filet de sécurité à Roissy-Charles de Gaulle, si la piste de l’attentat se confirmait ?
+ | source=Xavier {{pc|Frère}}, « Roissy, aéroport sous haute surveillance », {{w|''Vosges Matin''}}, 21 mai 2016}}
+# {{lexique|tissage|fr}} Ouverture [[pratiquer|pratiquée]] dans les [[lisse]]s du [[métier]] à [[tisser]], et qui sert à recevoir les [[fils]] de la [[chaîne]].
+#* {{exemple | lang=fr | '''Maille''' à nœuds, à crochets, à coulisses.}}
+# Élément d'une [[chaîne]] métallique, [[maillon]].
+# {{meubles héraldiques|fr}} Boucle sans [[ardillon]].
+# {{lexique|ornithologie|fr}} [[marque|Marques]], des [[tache]]s qui paraissent sur les [[plume]]s du [[perdreau]], lorsqu’il devient fort.
+# Aspect chatoyant de la face d’une planche dont la face principale est débitée suivant le plan [[radial]] de l’arbre, dans certaines essences de bois.
+# {{lexique|charpenterie|fr}} [[fissure|Fissure]] qui part du centre d'une pièce de bois et qui s'étend vers la [[périphérie]]
+# {{lexique|horticulture|fr}} [[endroit|Endroit]] [[marquer|marqué]] d’une petite tache, d’où sort le [[fruit]], dans les [[melon]]s et les [[concombre]]s.
+# {{lexique|théorie des graphes|fr}} La [[longueur]] du plus court [[cycle]] d’un graphe.
+# {{lexique|cartographie|fr}} Zone élémentaire délimitée par les lignes d’un [[canevas]]<ref>{{Import:CFC}}</ref>.
+# {{term|tressage}} Serrage d'une tresse mesuré par le nombre de passage des fils sur une longueur d'un pouce et permettant de quantifier sa bonne tenue.
+# {{argot|fr}} Moyenne.
+#* {{exemple | lang=fr | Avoir la '''maille''' au Bac.}}
+# {{région|Hautes-Alpes}} Encore.
+#* {{exemple | lang=fr | Il va '''maille''' falloir retourner travailler.}}
+#Moitié d’un denier, la plus petite pièce de monnaie : « Être sans sou ni maille. »
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[avoir la maille]]
+* [[avoir maille à partir]]
+* [[cotte de mailles]]
+* [[démaillage]]
+* [[démailler]]
+* [[entremaille]]
+* [[faire la maille]]
+* [[faire la maille bonne]]
+* [[indémaillable]]
+* [[jaque de mailles]]
+* [[loi des mailles]]
+* [[maillage]]
+* [[maillage en réseau]]
+* [[maillant]]
+* [[maillé]]
+* [[maille cristalline]]
+* [[maille cueillie]]
+* [[maille jeté]]
+* [[mailler]]
+** [[maillable]]
+* [[maillon]]
+* [[maillot]]
+* [[maillot de bain]]
+* [[maillot de corps]]
+* [[maillure]]
+* [[passer à travers les mailles]]
+* [[passer entre les mailles du filet]]
+* [[pince-maille]]
+* [[redémailler]]
+* [[remailler]]
+* [[réseau maillé]]
+* [[trémail]]
+* [[tricot à mailles cueillies]]
+* [[tricot à mailles jetées]]
+{{)}}
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|champignon|tissage|tricot|filet de pêche|tache|cristallographie|chimie des matériaux|crochet}}
+
+==== {{S|traductions}} ====
+{{trad-début|Boucle que forme le fil dans les tricots}}
+* {{T|en}} : {{trad+|en|stitch}}, {{trad+|en|loop}}
+* {{T|ar}} : {{trad-|ar|سَرْدَة}}
+* {{T|da}} : {{trad-|da|maske|c}}
+* {{T|es}} : {{trad+|es|puntada|f}}
+* {{T|it}} : {{trad+|it|maglia}}
+* {{T|nl}} : {{trad+|nl|maas|f}}, {{trad+|nl|steek|m}}, {{trad-|nl|breisteek|m}}
+{{trad-fin}}
+
+{{trad-début|Trame d’un filet}}
+* {{T|en}} : {{trad+|en|mesh}}, {{trad+|en|netting}}
+* {{T|da}} : {{trad-|da|net|n}}
+* {{T|uk}} : {{trad-|uk|вічко|n}}
+{{trad-fin}}
+
+{{trad-début|Ouverture que les nœuds laissent entre eux}}
+* {{T|en}} : {{trad+|en|loop}}
+* {{T|nl}} : {{trad+|nl|maas|f}}, {{trad+|nl|mazen|p}}
+{{trad-fin}}
+
+{{trad-début|Théorie des graphes}}
+* {{T|de}} : {{trad-|de|Taillenweite|f}}
+* {{T|en}} : {{trad+|en|girth}}
+{{trad-fin}}
+
+===== {{S|traductions à trier}} =====
+* {{T|de|trier}} : {{trad+|de|Masche}}, {{trad+|de|Schlinge}}
+* {{T|es|trier}} : {{trad+|es|malla}}, {{trad-|es|nudo corredizo}}
+* {{T|eo|trier}} : {{trad+|eo|maŝo}}
+* {{T|fo|trier}} : {{trad-|fo|meskur}}, {{trad+|fo|eyga}}, {{trad-|fo|snara}}
+* {{T|io|trier}} : {{trad+|io|masho}}
+* {{T|nl|trier}} : {{trad-|nl|breisteek}}, {{trad+|nl|maas}}, {{trad+|nl|steek}}, {{trad+|nl|strik}}
+* {{T|pt|trier}} : {{trad+|pt|laçada}}, {{trad+|pt|laço}}, {{trad+|pt|malha}}
+* {{T|se|trier}} : {{trad|se|čalbmi}}
+
+=== {{S|nom|fr|num=2}} ===
+{{fr-rég|mɑj}}
+'''maille''' {{pron|mɑj|fr}} {{f}}
+# {{lexique|numismatique|fr}} [[ancien|Ancien]]ne [[monnaie]] de [[billon]], [[au-dessous]] du [[denier]], qui était la dernière division de la monnaie.
+#* {{exemple | lang=fr
+ | Monsieur l’aumônier les régala, au nom des maîtres du logis, chacun d’une gaufre et d’une '''maille'''.
+ | source={{w|Aloysius Bertrand}}, ''[[s:Gaspard de la nuit|Gaspard de la nuit]]'', 1842}}
+#* {{exemple | lang=fr
+ | Voudriez vous pire maladie Que n’avoir (ni) '''maille''' ni denier?
+ | source=Le thresor des joyeuses inventions du Paragon de poésies, contenant épistres, balades, rondeaux, dizains, huictains, épitaphes & plusieurs lettres amoureuses fort récréatives}}
+# {{par extension}} Chose de très petite [[valeur]].
+# {{par extension}} {{argot|fr}} [[argent|Argent]] ; [[monnaie]].
+#* {{exemple | lang=fr
+ | On est franc et sincère : « Un livre, doit y avoir de la''' maille''' à se faire avec... ».
+ | source={{w|Dan Franck}}, ''Roman nègre'', Grasset, 2008,}}
+#* {{exemple | lang=fr
+ | Je parle même pas des bougs camouflés en honnêtes travailleurs, et qui zieutent ceux qui ont de la '''maille''' en attendant le bon moment. C'est ça qui me vénèr le plus, gros.
+ | source=Geovani Martins, « ''P'tite virée'' », dans le recueil de nouvelles ''Le soleil sur ma tête'', traduit du portugais (Brésil) par Mathieu Dosse, NRF/Gallimard, 2019}}
+
+==== {{S|synonymes}} ====
+; argent
+* [[blé]]
+* [[oseille]]
+* [[pognon]]
+* [[thune]]
+
+==== {{S|dérivés}} ====
+* [[cache-maille]], [[cachemaille]] (tirelire)
+* [[être sans sou ni maille]] (être sans argent)
+* [[avoir maille à partir]] (avoir un différend sur quelque chose, comme s’il y avait une maille à partager)
+* [[n’avoir ni sou ni maille]] (être sans argent)
+
+=== {{S|nom|fr|num=3}} ===
+{{fr-rég|mɑj}}
+'''maille''' {{pron|mɑj|fr}} {{m}}
+# {{Aquitaine|fr}} Travail, en particulier quand celui-ci est déplaisant.
+#* {{exemple|Qui sait, on balance le filet et on remontera peut-être un gros poisson. Faut aller au '''maille''' ! Cette fois, la formule fut comprise de tous.
+|source=Kristian Gonidec , ''Le festin des goélands'', éd. Lys bleu, 2024.
+|lang=fr}}
+#* {{exemple|Sa bienfaitrice le déposa à Blanquefort car il devait préparer ses affaires avant de reprendre son travail lundi , d'aller au '''maille''', comme ils disent ici.
+|source=Lionel Jacomet , ''Quatre saisons dans le médoc'', éd. La Bruyère, 2021.
+|lang=fr}}
+
+=== {{S|verbe|fr|flexion}} ===
+{{fr-verbe-flexion|mailler|ind.p.1s=oui|ind.p.3s=oui|sub.p.1s=oui|sub.p.3s=oui|imp.p.2s=oui}}
+'''maille''' {{pron|mɑj|fr}}
+# ''Première personne du singulier du présent de l’indicatif de'' [[mailler]].
+# ''Troisième personne du singulier du présent de l’indicatif de'' [[mailler]].
+# ''Première personne du singulier du présent du subjonctif de'' [[mailler]].
+# ''Troisième personne du singulier du présent du subjonctif de'' [[mailler]].
+# ''Deuxième personne du singulier de l’impératif présent de'' [[mailler]].
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=fr|France|mɑj|audio=Fr-maille.ogg}}
+* {{écouter|lang=fr|France (Toulouse)|audio=LL-Q150 (fra)-Lepticed7-maille.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-LoquaxFR-maille.wav}}
+* {{écouter|lang=fr|France (Grenoble)||audio=LL-Q150 (fra)-Taousert-maille.wav}}
+* {{écouter|Somain (France)||lang=fr|audio=LL-Q150 (fra)-Jérémy-Günther-Heinz Jähnick-maille.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-maille.wav}}
+* {{écouter|Caen (France)||lang=fr|audio=LL-Q150 (fra)-Mecanautes-maille.wav}}
+
+==== {{S|paronymes}} ====
+* [[mail]], [[mails]]
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{WP}}
+
+=== {{S|références}} ===
+* {{Import:DAF8}}
+{{Références}}
+
+[[Catégorie:Lexique en français de l’argent]]
+
+== {{langue|fi}} ==
+=== {{S|nom|fi|flexion}} ===
+'''maille''' {{pron|ˈmɑilːe|fi}} 
+# ''Allatif pluriel de'' {{lien|maa|fi}}.

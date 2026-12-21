@@ -1,0 +1,13 @@
+feat(fireworks): Add isolated variants and recall comparisons
+
+Add independent V2, V2.1 and V2.2 launchers, source snapshots and offline tests.
+Constrain V2.2 rule selection with historical intervals and explicit deferrals.
+Keep generated explanations tied to observed engine transitions.
+
+Include the comparison against jury references, repeated-run ranges and Loop5
+history, with interactive visuals and documented limits of the experiment.
+Preserve provenance bytes across platforms and exclude raw runs and credentials.
+
+Validation: 40 V2.2 tests pass from an isolated export of the staged files.
+
+Co-Authored-By: Codex <noreply@openai.com>

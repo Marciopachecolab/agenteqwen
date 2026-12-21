@@ -1,0 +1,148 @@
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{laé|fr|nom|1}} Du {{étyl|frm|fr|noise|sens=bruit », « tapage », « querelle}}, de l’{{étyl|fro|fr|mot=noise|sens=bruit associé à une querelle}}, issu du latin [[nausea]] (« mal de mer, [[nausée]], dégoût ») avec évolution de sens. 
+: {{laé|fr|nom|2}} De l’{{étyl|en|fr|noise|sens=bruit}}, de l’{{étyl|fro|en}} (''voir étymologie du nom commun 1'').
+
+=== {{S|nom|fr|num=1}} ===
+{{fr-rég|nwaz}}
+'''noise''' {{pron|nwaz|fr}} {{f}}
+# {{vieilli|fr}} {{littéraire|fr}} [[querelle|Querelle]], [[dispute]] sur un [[sujet]] de peu d’[[importance]].
+#* {{exemple | lang=fr
+ | Eh bien ! chère belle, j’ai eu '''noise''' avec Mahé Fédy.
+ | source={{w|Victor Hugo}}, {{w|Notre-Dame de Paris (roman)|Notre-Dame de Paris}}'', 1831}}
+#* {{exemple | lang=fr
+ | Le bilan qu’il pouvait établir de sa personne se soldait par des dégâts intérieurs et d’intimes '''noises''' ; si l’âme était gourde et contuse, l’esprit n’était, ni moins endolori, ni moins recru.
+ | source={{w|Joris-Karl Huysmans}}, ''[[s:La Cathédrale/V|La Cathédrale]]'', Plon-Nourrit, 1915}}
+#* {{exemple|Le faux fourvoiement des moineaux dans l'entrelacs / Des branches attire un instant le regard fixe / L'attention sur la noise où feuilles et plumes, / Parmi les cris aigus arrachés à des gosiers (...)
+|source=[https://fr.wikipedia.org/wiki/Robert_Marteau Robert Marteau], ''Registre'', Champ Vallon, 1999, p. 31
+|lang=fr}}
+
+==== {{S|dérivés}} ====
+* [[chercher noise]], [[chercher des noises]] (actuellement la seule utilisation courante du mot)
+* [[noiseux]]
+* [[noisette#fr-nom-2|noisette]] (dans sa deuxième acception)
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|de}} : {{trad+|de|Zank|m}}, {{trad+|de|Streit|m}}, {{trad+|de|Auseinandersetzung|f}}
+* {{T|en}} : {{trad+|en|dispute}}
+* {{T|nl}} : {{trad+|nl|ruzie}}, {{trad+|nl|mot}}
+* {{T|oc}} : {{trad-|oc|nòisa}}
+* {{T|pt}} : {{trad+|pt|disputa}}, {{trad+|pt|briga}}, {{trad+|pt|barulho}}
+{{trad-fin}}
+
+==== {{S|dérivés autres langues}} ====
+* {{L|br}} : [[noaz#br|noaz]]
+
+=== {{S|nom|fr|num=2}} ===
+{{fr-inv|nɔjz|inv_titre=Singulier}}
+'''noise''' {{pron|nɔjz|fr}} {{f}} {{au singulier uniquement|fr}}
+# {{genres musicaux|fr}} Style musical qui consiste à ajouter du {{lien|bruit}} sur une bande son originale.
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|en}} : {{trad|en|noise music}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{écouter|Aude (France)||lang=fr|audio=LL-Q150 (fra)-Lepticed7-noise.wav}}
+* {{écouter|Bourg-en-Bresse (France)||lang=fr|audio=LL-Q150 (fra)-Lyokoï-noise.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{WP}}
+
+=== {{S|références}} ===
+*{{Import:DAF8}}
+
+== {{langue|fro}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|la|fro|mot=nausea}}.
+
+=== {{S|nom|fro}} ===
+'''noise''' {{pron-recons||fro}} {{f}}
+# [[bruit|Bruit]], tumulte, tapage.
+#* {{exemple | lang=fro
+ | El bourc oy la '''noyse''' grant
+ | 
+ | source=Anonyme, ''[[w:Roman d’Énéas|Roman d’Énéas]]'', 1160, [http://gallica.bnf.fr/ark:/12148/btv1b9059221b/f154.item.zoom manuscrit B.N. fr. 60], {{w|BnF}}, f. 171v. c.}}
+#* {{exemple | lang=fro
+ | Savoir dont celle '''noise''' estoit''
+ | Savoir d’où venait ce bruit.
+ | source=ibidem}}
+
+==== {{S|dérivés}} ====
+* {{lien|noisel|fro}}
+* {{lien|noisier|fro}}
+
+==== {{S|dérivés autres langues}} ====
+* {{L|frm}} : {{l|noise|frm}}
+** {{L|fr}} : {{l|noise|fr|nom-1}}
+*** {{L|br}} :  {{l|noaz|br}}
+* {{L|en}} : {{l|noise|en}}
+** {{L|fr}} : {{l|noise|fr|nom-2}}
+** {{L|ja}} : {{l|ノイズ|ja|tr=noizu}}
+
+=== {{S|références}} ===
+* {{R:Godefroy}}
+
+== {{langue|en}} ==
+=== {{S|étymologie}} ===
+:De l’{{étyl|fro|en|mot=noise|sens=bruit}}.
+
+=== {{S|nom|en}} ===
+{{en-nom-rég|nɔɪz}}
+'''noise''' {{pron|nɔɪz|en}}
+# [[bruit|Bruit]], [[tapage]].
+#* ''The undergrowth on either side of him ripped with a '''noise''' like torn canvas, and the saplings that he heaved away right and left with his shoulders sprang back again and banged him on the flank, and great trails of creepers, all matted together, hung from his tusks as he threw his head from side to side and plowed out his pathway.'' (''The Jungle Book'' - Rudyard Kipling)
+#*: Les broussailles éventrées craquaient des deux côtés avec un bruit de toile déchirée ; les jeunes pousses qu’il écartait des épaules rebondissaient en arrière et lui cinglaient les flancs ; de grandes traînées de lianes emmêlées et compactes pendaient de ses défenses, tandis qu’il jetait la tête de part et d’autre et se creusait son chemin.
+# {{genres musicaux|en}} {{term|noise music|en}} [[#fr|Noise]], [[musique bruitiste]].
+# {{lexique|Antiquité|fr}} [[parasite|Parasite]].
+#* {{exemple | lang=en | This digital circuit is experiencing too much '''noise'''.}}
+
+==== {{S|synonymes}} ====
+* {{lien|noise music|en|sens=noise, musique bruitiste}}
+
+==== {{S|dérivés autres langues}} ====
+* {{L|fr}} : {{l|noise|fr|nom-2}}
+* {{L|ja}} : {{l|ノイズ|ja|tr=noizu}}
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|en|ASMR}}
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=en|{{UK|nocat=1}}|nɔɪz|audio=En-uk-noise.ogg}}
+* {{écouter|lang=en|États-Unis <!-- précisez svp la ville ou la région -->|nɔɪz|audio=En-us-noise.ogg}}
+* {{écouter|lang=en|Suisse (Genève)|audio=LL-Q1860 (eng)-Nattes à chat-noise.wav}}
+* {{écouter|Texas (États-Unis)||lang=en|audio=LL-Q1860 (eng)-Wodencafe-noise.wav}}
+* {{écouter|Connecticut (États-Unis)||lang=en|audio=LL-Q1860 (eng)-Grendelkhan-noise.wav}}
+
+=== {{S|voir aussi}} ===
+* {{WP|Noise|noise (son)|lang=en}}
+* {{WP|Noise_(spectral_phenomenon)|noise (électricité : parasite)|lang=en}}
+* {{WP|Noise_(disambiguation)|noise (tous les sens)|lang=en}}
+* {{WP|Noise music|noise music|lang=en}}
+* {{WP|Bruit|bruit}}
+* {{WP|Parasite_(électricité)|parasite (électricité)}}
+* {{WP|Musique_bruitiste|musique bruitiste}}
+
+
+== {{langue|frm}} ==
+=== {{S|étymologie}} ===
+: {{laé|frm|nom}} De l’{{étyl|fro|frm|mot=noise}}.
+
+=== {{S|nom|frm}} ===
+'''noise''' {{pron-recons||frm}} {{f}}
+# [[bruit|Bruit]].
+# [[tumulte]], [[tapage]].
+# {{par métonymie|fr}} [[dispute]], [[querelle]].
+# {{par métonymie|fr}} [[tourment]].
+
+==== {{S|dérivés autres langues}} ====
+* {{L|fr}} : {{l|noise|fr}}
+** {{L|br}} :  {{l|noaz|br}}
+
+=== {{S|références}} ===
+* {{R:DMF}}

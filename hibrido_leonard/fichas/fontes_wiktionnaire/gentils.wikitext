@@ -1,0 +1,42 @@
+{{voir|Gentils}}
+
+== {{langue|fr}} ==
+=== {{S|adjectif|fr|flexion}} ===
+{{fr-accord-cons|ʒɑ̃.ti|j|l|ms=gentil}}
+'''gentils''' {{pron|ʒɑ̃.ti|fr}}
+# ''Masculin pluriel de'' [[gentil#fr|gentil]].
+#* {{exemple | lang=fr
+ | Dans les semaines qui suivirent la nomination, les gens très '''gentils''' qui, jusque-là, avaient pris l’habitude de me dire : « Tu verras, tu seras nominée », me dirent désormais : « Je te l’avais bien dit que tu serais nominée ».
+ | source=Simone Signoret, ''La Nostalgie n’est plus ce qu’elle était'', Paris, éditions du Seuil, 1976, page 274}}
+
+=== {{S|nom|fr|flexion|num=1}} ===
+{{fr-rég|ʒɑ̃.ti|s=gentil}}
+'''gentils''' {{pron|ʒɑ̃.ti|fr}} {{m}} {{équiv-pour|lang=fr|des femmes|gentilles}}
+# ''Pluriel de'' [[gentil#fr|gentil]].
+
+=== {{S|nom|fr|flexion|num=2}} ===
+{{fr-rég|ʒɑ̃.ti|s=gentil}}
+'''gentils''' {{pron|ʒɑ̃.ti|fr}} {{m}}
+# ''Pluriel de'' [[gentil#fr|gentil]].
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-Poslovitch-gentils.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+== {{langue|oc}} ==
+=== {{S|adjectif|oc|flexion}} ===
+{{oc-accord-l|gentil|d͡ʒen.ˈti}}
+'''gentils''' {{pron|d͡ʒen.ˈtils|oc}} {{oc-norme classique}}
+# ''Masculin pluriel de'' {{lien|gentil|oc}}''.''
+
+=== {{S|nom|oc}} ===
+'''gentils''' {{pron|d͡ʒen.ˈtils|oc}} {{m}} {{oc-norme classique}} {{au pluriel uniquement|oc|m=1}}
+# {{lexique|christianisme|oc}} Les [[païens]].
+
+=== {{S|références}} ===
+* {{R:Lo Congrès}}
+* {{R:Cantalausa}}
+* {{R:Laux-dict-oc-fr}}
+* {{R:Ubaud}}

@@ -1,0 +1,197 @@
+{{voir|challengé}}
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{laé|fr|nom}} {{siècle|fin du XIX|lang=fr}}{{R|TLFi}} De l’{{étyl|en|fr|mot=challenge}}, du {{étyl|enm|fr|chalenge}}{{R|etymonline}}, de l’{{étyl|xno|fr|chalenge}}{{R|etymonline}}, de l’{{étyl|fro|fr|chalenge}}{{R|etymonline}}{{R|Collins}}{{R|TLFi}}, variante de {{l|''chalonge''|fro}}{{R|Godefroy|chalenge}} / {{l|''chalunge''|fro}}{{R|Godefroy|chalenge}} / {{l|''calonge''|fro}}{{R|Godefroy|chalenge}}, eux-mêmes issu du {{étyl|la|fr|calumnia}}{{R|Collins}}{{R|TLFi}}{{R|OED Online}}
+
+: [[doublet#fr-linguistique|Doublet]] de ''[[calomnie]]''.
+
+=== {{S|nom|fr}} ===
+{{fr-rég|tʃa.lɛndʒ|pron2=ʃa.lɑ̃ʒ}}
+'''challenge''' {{pron|tʃa.lɛndʒ|fr}} ''ou'' {{pron|ʃa.lɑ̃ʒ|fr}} {{m}}
+# {{anglicisme|fr}} [[défi|Défi]], [[épreuve]].
+#* {{exemple|lang=fr|Une réduction de la fréquence d’usage des herbicides est une première voie intéressante mais le grand '''challenge''' actuel de l’agriculture est d’apprendre à cultiver sans détruire le couvert végétal. |source=Mathieu Coulis, Meryem El Jaouhari, « Le glyphosate réduit la biodiversité du sol et diminue la proportion d’espèces natives », The Conversation, 8 avril 2024|lien=https://theconversation.com/le-glyphosate-reduit-la-biodiversite-du-sol-et-diminue-la-proportion-despeces-natives-226580}}
+# {{en particulier}} [[épreuve|Épreuve]] [[sportif|sportive]] dans laquelle le [[titulaire]] d’un record [[défier|est défié]] par un [[concurrent]].
+#* {{exemple|lang=fr|Leur bienveillance m’évita de prendre jamais cette attitude de '''''challenge''''' qui m’agaça plus tard chez les femmes américaines : au départ, les hommes furent pour moi des camarades et non des adversaires.|source={{w|Simone de Beauvoir}}, {{w|Mémoires d’une jeune fille rangée}}, 1958, réédition Le Livre de Poche, page 418}}
+# {{par extension}} [[projet|Projet]] [[ambitieux]].
+
+==== {{S|variantes orthographiques}} ====
+* [[chalenge]] (''orthographe recommandée depuis 1990)''
+
+==== {{S|apparentés}} ====
+* [[challengeur]]
+* [[challenger]] ''(Verbe et nom)''
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|de}} : {{trad+|de|Titelkampf|m}}, {{trad-|de|Wanderpreis}}
+* {{T|en}} : {{trad+|en|challenge}}
+* {{T|es}} : {{trad+|es|desafío|m}}
+* {{T|guk}} : {{trad|guk|maat'aahaas'ak'wa}}
+* {{T|it}} : {{trad+|it|sfida|f}}
+* {{T|ja}} : {{trad+|ja|挑戦|tr=chōsen}}, {{trad+|ja|チャレンジ|tr=charenji}}
+* {{T|pes}} : {{trad|pes|چالش|tr=tchâlésh}}
+* {{T|se}} : {{trad|se|hástalus}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{pron|tʃa.lɛndʒ|fr}}
+* {{pron|ʃa.lɑ̃ʒ|fr}} {{moins courant}}
+: La prononciation traditionnelle, est {{pron|ʃa.lɑ̃ʒ|fr}}, mais, réemprunté à l’anglais, le mot est depuis le {{siècle2|XX}} siècle généralement prononcé à l’anglaise.
+* {{écouter|lang=fr|France (Île-de-France)|ʃa.lɑ̃ʒ|audio=LL-Q150 (fra)-Harmonide-challenge.wav}}
+* {{écouter|lang=fr|France (Brétigny-sur-Orge)|ˈt͡ʃæl.ənd͡ʒ|audio=LL-Q150 (fra)-Pamputt-challenge.wav}}
+
+=== {{S|verbe|fr|flexion}} ===
+{{fr-verbe-flexion|challenger|ind.p.1s=oui|ind.p.3s=oui|sub.p.1s=oui|sub.p.3s=oui|imp.p.2s=oui}}
+'''challenge''' {{pron|tʃa.lɛndʒ|fr}} {{anglicisme|nocat=1}}
+# ''Première personne du singulier de l’indicatif présent de'' [[challenger]].
+# ''Troisième personne du singulier de l’indicatif présent de'' [[challenger]].
+#* {{exemple | lang=fr
+ | Cette nouvelle génération d’espionnes, ultradéterminée, qui a '''redoublé''' d’efforts pour s’imposer, '''challenge''' aussi fortement les agents à l’ancienne.
+ | source=Dalila Kerchouche, ''Espionnes'', 2016}}
+# ''Première personne du singulier du subjonctif présent de'' [[challenger]].
+# ''Troisième personne du singulier du subjonctif présent de'' [[challenger]].
+# ''Deuxième personne du singulier de l’impératif présent de'' [[challenger]].
+
+=== {{S|voir aussi}} ===
+* {{WP}}
+* [https://web.archive.org/web/20140826184736/http://www.tv5.org/cms/chaine-francophone/lf/Merci-Professeur/p-17081-Challenge.htm?episode=36 Explication de Bernard Cerquiglini en images]
+
+=== {{S|références}} ===
+{{Références}}
+
+[[Catégorie:ch prononcés /tʃ/ en français]]
+[[Catégorie:en prononcés /ɛn/ en français]]
+[[Catégorie:g prononcés /dʒ/ en français]]
+[[Catégorie:Mots en français comportant un /ʒ/ ou un /ʃ/ provenant d’un /j/ précédé d’une consonne labiale]]
+[[Catégorie:Réemprunts en français]]
+[[Catégorie:Verbes de parole en anglais]]
+[[Catégorie:Lexique en français du sport]]
+
+== {{langue|en}} ==
+=== {{S|étymologie}} ===
+: {{siècle|Début du XIII}}{{R|etymonline}}
+:* {{laé|en|nom}} Du {{étyl|enm|en|chalenge}}{{R|etymonline}}, de l’{{étyl|xno|en|chalenge}}{{R|etymonline}}, de l’{{étyl|fro|en|chalenge}}{{R|etymonline}}{{R|Collins}}{{R|TLFi}}, variante de {{l|''chalonge''|fro}}{{R|Godefroy|chalenge}} / {{l|''calonge''|fro}}{{R|Godefroy|chalenge}}, eux-mêmes issu du {{étyl|la|en|calumnia}}{{R|Collins}}{{R|TLFi}}{{R|OED Online}}.
+
+:: En moyen anglais il y avait à la fois {{lien|''calenge''|enm}} et {{lien|''chalenge''|enm}} issu respectivement des dialectes du nord et du centre de la France{{R|OED Online}}.{{?|à déplacer dans chalenge#enm ?}}
+
+:* {{laé|en|verbe}} Du {{étyl|enm|en|chalengen}}{{R|MW}}, de l’{{étyl|xno|en|chalenger}}{{R|MW}} / {{l|''chalengier''|xno}}{{R|etymonline}}, de l’{{étyl|fro|en|chalengier}}{{R|Godefroy|chalengier}} / {{l|''chalongier''|fro}}{{R|etymonline}}{{R|Godefroy|chalengier}}, du {{étyl|la|en|calumnior|dif=calumniari}}{{R|MW}}, dénominal de {{l|''calumnia''|la}}{{R|MW}}.
+
+=== {{S|nom|en}} ===
+{{en-nom-rég|ˈt͡ʃæl.ɪnd͡ʒ|ˈt͡ʃæl.ənd͡ʒ|pp=ˈt͡ʃæl.ɪn.d͡ʒɪz|pp2=ˈt͡ʃæl.ən.d͡ʒɪz}}
+'''challenge''' {{pron|ˈt͡ʃæl.ɪnd͡ʒ|ˈt͡ʃæl.ənd͡ʒ|en}}
+# [[défi|Défi]], [[chalenge]] ''(de ou par un adversaire, une situation)''.
+#* {{exemple | lang=en
+ | The greatest measure of a man is not the way he handles times of comfort but in the way he rises through controversy and '''challenges'''.
+ | source={{w|Martin Luther King}}}}
+# [[contestation|Contestation]], [[opposition]] ''(à une affirmation, une action, une décision)''.
+#* {{exemple|lang=en}}
+# [[difficulté|Difficulté]] bien dosée, intéressante et stimulante d’un jeu.
+#* {{exemple|lang=en}}
+# [[problème#fr|Problème]] à régler.
+#* {{exemple|lang=en}}
+
+==== {{S|augmentatifs}} ====
+{{(|Dérivés augmentatifs}}
+* {{l|megachallenge|en}}
+* {{l|superchallenge|en}}
+{{)}}
+
+==== {{S|dérivés}} ====
+{{(|Mots}}
+* {{lien|challengee|en}}
+* {{lien|challengeful|en}}
+* {{lien|challengeless|en}}
+* {{l|multichallenge|en}}
+* {{l|postchallenge|en}} ''(Adjectif)''
+* {{l|prechallenge|en}} ''(Adjectif)''
+* {{lien|rechallenge|en}} ''(Nom)''
+{{)}}
+:→ ''voir aussi les dérivés des sections augmentatifs et hyponymes ''
+
+{{(|Locutions}}
+* {{lien|challenge round|en}}
+* {{lien|challenge run|en}} {{info lex|jeux vidéo}}
+* {{lien|drug challenge|en}} {{info lex|médecine}}
+* {{lien|ice bucket challenge|en}} {{info lex|Internet}}
+* {{lien|peremptory challenge|en}} {{info lex|droit}}
+{{)}}
+
+==== {{S|apparentés}} ====
+* {{lien|challenger|en}}
+
+==== {{S|hyponymes}} ====
+{{(|Dérivés hyponymiques}}
+* {{l|counterchallenge|en|nom}}, {{lien|counter-challenge|en|nom}}
+* {{lien|overchallenge|en|nom}}
+* {{lien|subchallenge|en|nom}}
+* {{lien|underchallenge|en|nom}}
+{{)}}
+:→ ''voir aussi la section augmentatifs''
+
+==== {{S|dérivés autres langues}} ====
+{{(}}
+* {{L|de}} : {{l|Challenge|de}}
+* {{L|ko}} : {{l|챌린지|tr=chaellinji}}
+* {{L|fr}} : [[#fr|challenge]]
+* {{L|ja}} : {{l|チャレンジ|tr=charenji|ja}}
+* {{L|ru}} : {{l|челлендж|tr=čellendž}}
+{{)}}
+
+=== {{S|verbe|en}} ===
+{{en-conj-rég-e|challeng|inf.pron=ˈt͡ʃæl.ɪnd͡ʒ|inf.pron2=ˈt͡ʃæl.ənd͡ʒ|p3s.pron=ˈt͡ʃæl.ɪn.d͡ʒɪz|p3s.pron2=ˈt͡ʃæl.ən.d͡ʒɪz|pp.psuf=d|ppr.pron=ˈt͡ʃæl.ɪn.d͡ʒɪŋ|ppr.pron2=ˈt͡ʃæl.ən.d͡ʒɪŋ}}
+'''challenge''' {{pron|ˈt͡ʃæl.ɪnd͡ʒ|ˈt͡ʃæl.ənd͡ʒ|en}}
+# [[défier|Défier]], [[challenger#fr-verb|challenger]].
+
+==== {{S|quasi-synonymes}} ====
+{{(}}
+* {{lien|contest|en|sens=contester}}
+* {{lien|dare|en|sens=défier}}
+* {{lien|defy|en|sens=défier}}
+* {{lien|dispute|en|sens=disputer}}
+* {{lien|provoke|en|sens=provoquer}}
+{{)}}
+
+==== {{S|dérivés}} ====
+{{(}}
+* {{lien|challengeable|en}}
+** {{lien|challengeably|en}}
+** {{lien|unchallengeable|en}}
+*** {{lien|unchallengeably|en}}
+* {{lien|challenged|en}}
+** {{lien|unchallenged|en}}
+* {{lien|challenging|en}}
+* {{l|dechallenge|en|verb}} {{info lex|médecine}}
+{{)}}
+{{(|Formes conjuguées archaïques}}
+* {{l|challengest|en|flex-verb-1}}
+* {{l|challengeth|en|flex-verb-1}}
+{{)}}
+:→ ''voir aussi les dérivés dans la section troponymes''
+
+==== {{S|troponymes}} ====
+{{(|Dérivés troponymiques}}
+* {{lien|immunochallenge|en|verb}} {{info lex|médecine}}
+* {{lien|overchallenge|en|verb}}
+* {{lien|rechallenge|en|verb}}
+* {{lien|underchallenge|en|verb}}
+{{)}}
+
+==== {{S|dérivés autres langues}} ====
+* {{L|fr}} : [[#fr|challenger]] ''(Verbe)''
+* {{L|ja}} : {{l|チャレンジする|tr=charenji suru|ja}} ''(Verbe)''
+
+=== {{S|prononciation}} ===
+* {{pron|ˈt͡ʃæl.ɪnd͡ʒ|ˈt͡ʃæl.ənd͡ʒ|en}}
+** {{écouter|{{US|nocat=1}}|lang=en|ˈt͡ʃæl.ənd͡ʒ|audio=En-us-challenge.ogg}}
+** {{écouter|lang=en|États-Unis (New Jersey)|ˈt͡ʃæl.ənd͡ʒ|audio=LL-Q1860 (eng)-Simplificationalizer-challenge.wav}}
+** {{écouter|Texas (États-Unis)|ˈt͡ʃæl.ənd͡ʒ|lang=en|audio=LL-Q1860 (eng)-Wodencafe-challenge.wav}}
+** {{écouter|Connecticut (États-Unis)|ˈt͡ʃæl.ənd͡ʒ|lang=en|audio=LL-Q1860 (eng)-Grendelkhan-challenge.wav}}
+
+=== {{S|voir aussi}} ===
+* {{WP|lang=en}}
+
+=== {{S|références}} ===
+==== {{S|sources}} ====
+{{Références}}
+==== {{S|bibliographie}} ====
+* {{source-wikt|en|challenge|93814869}}

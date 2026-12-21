@@ -1,0 +1,621 @@
+[
+  {
+    "id": "2017_externe_phon_a",
+    "latin_form": "[bŏnĭtā́tĕ]",
+    "accent_justification": "L'accent tonique est sur la voyelle longue 'ā' (troisième syllabe), conformément aux règles latines de prosodie où l'accent tombe sur la voyelle longue dans les proparoxytons.",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Syncope de la voyelle pénultième atone 'ā' (règle syncope_pen) dans le proparoxytone 'bonitātĕ', réduisant 'ā' à 'ĕ'.",
+        "form": "[bŏnĭtĕ́]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 1,
+        "form_raw": "[bŏnĭtĕ́]"
+      },
+      {
+        "date": "Ve s.",
+        "explanation": "Consonification de l'ĭ (règle hiatus_y_w) en 'y' dans le hiatus entre 'n' et 't'.",
+        "form": "[bŏnȳtĕ́]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 2,
+        "form_raw": "[bŏnȳtĕ́]"
+      },
+      {
+        "date": "VIIe s.",
+        "explanation": "Bouleversement vocalique (règle boulev_voc_e_o) transforme 'ŏ' en 'ǫ'.",
+        "form": "[bǫȳtĕ́]",
+        "period": {
+          "end": 699,
+          "start": 600
+        },
+        "step": 3,
+        "form_raw": "[bǫȳtĕ́]"
+      },
+      {
+        "date": "XIIe s.",
+        "explanation": "Amuïssement de la voyelle finale 'ĕ' (règle amuis_fin) dans le mot proparoxyton.",
+        "form": "[bǫȳt]",
+        "period": {
+          "end": 1199,
+          "start": 1100
+        },
+        "step": 4,
+        "form_raw": "[bǫȳt]"
+      },
+      {
+        "date": "XIIIe s.",
+        "explanation": "Évolution de 'ǫ' en 'ɔ̃' (nasalisation) et 'ȳ' en 't' (règle y_amuis) en raison de la disparition du yod.",
+        "form": "[bǫ̃́t]",
+        "period": {
+          "end": 1299,
+          "start": 1200
+        },
+        "step": 5,
+        "form_raw": "[bɔ̃t]"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "Ajout d'une voyelle finale 'e' (règle affaib_fin) pour maintenir la prononciation du mot après l'amuïssement de la voyelle finale.",
+        "form": "[bǫ̃tẹ́]",
+        "period": {
+          "end": 1499,
+          "start": 1400
+        },
+        "step": 6,
+        "form_raw": "[bɔ̃te]"
+      }
+    ],
+    "final_form": "[bǫ̃tẹ́]",
+    "latin_form_raw": "[bŏnĭtā́tĕ]",
+    "final_form_raw": "[bɔ̃te]"
+  },
+  {
+    "id": "2016_externe_phon_a",
+    "latin_form": "[kantā́rĕ]",
+    "accent_justification": "L'accent tonique est sur la voyelle longue 'ā' de la syllabe penultième, conforme aux règles du latin classique pour les verbes en '-āre'.",
+    "steps": [
+      {
+        "date": "Ier s. av. J.-C.",
+        "explanation": "Aucune transformation significative avant le Ier s. av. J.-C. : la forme latine reste inchangée.",
+        "form": "[kantā́rĕ]",
+        "period": {
+          "end": 500,
+          "start": -500
+        },
+        "step": 1,
+        "form_raw": "[kantā́rĕ]"
+      },
+      {
+        "date": "Ve s.",
+        "explanation": "La palatalisation de 'k' en 't͜s' devant 'a' (règle palat_ka) commence, mais l'effet est encore limité.",
+        "form": "[kantā́rĕ]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 2,
+        "form_raw": "[kantā́rĕ]"
+      },
+      {
+        "date": "VIe s.",
+        "explanation": "Application de la loi de Bartsch : 'ā' devient ẹ́, puis diphtongue en 'íẹ' (règle bartsch_1).",
+        "form": "[kantā́rĕ]",
+        "period": {
+          "end": 599,
+          "start": 500
+        },
+        "step": 3,
+        "form_raw": "[kantā́rĕ]"
+      },
+      {
+        "date": "VIIIe s.",
+        "explanation": "Dépalatalisation de 't͜s' en 'ts' (règle depal).",
+        "form": "[kantā́rĕ]",
+        "period": {
+          "end": 799,
+          "start": 700
+        },
+        "step": 4,
+        "form_raw": "[kantā́rĕ]"
+      },
+      {
+        "date": "XIe s.",
+        "explanation": "Nasalisation de 'a' en 'ã' devant 'r' (règle nasal_a).",
+        "form": "[kantā́rĕ]",
+        "period": {
+          "end": 1099,
+          "start": 1000
+        },
+        "step": 5,
+        "form_raw": "[kantā́rĕ]"
+      },
+      {
+        "date": "XIIe s.",
+        "explanation": "Réduction de la diphtongue 'íẹ' en 'e̥' (règle bascule).",
+        "form": "[kantā́rĕ]",
+        "period": {
+          "end": 1199,
+          "start": 1100
+        },
+        "step": 6,
+        "form_raw": "[kantā́rĕ]"
+      },
+      {
+        "date": "XIIIe s.",
+        "explanation": "Amuïssement de 'ts' en 's' (règle reduc_affr) et perte de la voyelle finale 'e'.",
+        "form": "[kantā́rĕ]",
+        "period": {
+          "end": 1299,
+          "start": 1200
+        },
+        "step": 7,
+        "form_raw": "[kantā́rĕ]"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "Transformation de 'k' en 'ch' (palatalisation) et nasalisation finale en 'an'.",
+        "form": "[kantā́rĕ]",
+        "period": {
+          "end": 1499,
+          "start": 1400
+        },
+        "step": 8,
+        "form_raw": "[kantā́rĕ]"
+      },
+      {
+        "date": "XVIIe s.",
+        "explanation": "Stabilisation de la forme 'chanter' avec 'an' nasalisé et 'r' final.",
+        "form": "[kantā́rĕ]",
+        "period": {
+          "end": 1699,
+          "start": 1600
+        },
+        "step": 9,
+        "form_raw": "[kantā́rĕ]"
+      }
+    ],
+    "final_form": "[šãtẹ́]",
+    "latin_form_raw": "[kantā́rĕ]",
+    "final_form_raw": "[ʃɑ̃.te]"
+  },
+  {
+    "id": "2018_externe_phon_a",
+    "accent_justification": "L'accent tonique est sur la première syllabe car le mot est un nom masculin de deux syllabes en accusatif pluriel, où le stress tombe sur la syllabe penultième (« púṅnōs »).",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "La quantité longue de la voyelle « u » (ū) est remplacée par une brève (u) en raison de la simplification des quantités dans le latin vulgaire, mais cette modification n'est pas encore visible dans la forme phonétique.",
+        "form": "[púṅnōs] > [púnnōs]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 1,
+        "form_raw": "[púṅnōs] > [púnnōs]"
+      },
+      {
+        "date": "Ve s.",
+        "explanation": "La consonne finale « s » est palatalisée en « z » sous l'influence du « o » suivant, selon les règles de palatalisation intervocalique.",
+        "form": "[púnnōs] > [púnnōz]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 2,
+        "form_raw": "[púnnōs] > [púnnōz]"
+      },
+      {
+        "date": "VIe s.",
+        "explanation": "La voyelle « u » (brève) est transformée en « ū » (longue) en raison de la tendance à allonger les voyelles brèves en position tonique, suite à la bouleversement quantitatif.",
+        "form": "[púnnōz] > [pūnōz]",
+        "period": {
+          "end": 599,
+          "start": 500
+        },
+        "step": 3,
+        "form_raw": "[púnnōz] > [pūnōz]"
+      },
+      {
+        "date": "VIIe s.",
+        "explanation": "La voyelle « ū » est remplacée par « ō » en raison de la bouleversement vocalique, où les voyelles brèves deviennent plus ouvertes et les longues plus fermées.",
+        "form": "[pūnōz] > [pōnōz]",
+        "period": {
+          "end": 699,
+          "start": 600
+        },
+        "step": 4,
+        "form_raw": "[pūnōz] > [pōnōz]"
+      },
+      {
+        "date": "VIIIe s.",
+        "explanation": "Aucune modification notable, la forme reste stable jusqu'au début du Moyen Âge.",
+        "form": "[pōnōz] > [pōnōz]",
+        "period": {
+          "end": 799,
+          "start": 700
+        },
+        "step": 5,
+        "form_raw": "[pōnōz] > [pōnōz]"
+      },
+      {
+        "date": "Xe s.",
+        "explanation": "La consonne « z » est conservée, mais la voyelle « ō » commence à se fermer légèrement sous l'influence de la nasalisation.",
+        "form": "[pōnōz] > [pōnōz]",
+        "period": {
+          "end": 999,
+          "start": 900
+        },
+        "step": 6,
+        "form_raw": "[pōnōz] > [pōnōz]"
+      },
+      {
+        "date": "XIe s.",
+        "explanation": "La voyelle « ō » est transformée en « o̥ » (centralisée) en raison de la centralisation des voyelles fermées, et la consonne « z » reste inchangée.",
+        "form": "[pōnōz] > [pōnōz]",
+        "period": {
+          "end": 1099,
+          "start": 1000
+        },
+        "step": 7,
+        "form_raw": "[pōnōz] > [pōnōz]"
+      },
+      {
+        "date": "XIIe s.",
+        "explanation": "La voyelle « o̥ » est remplacée par « e̥ » en raison de la tendance à ouvrir les voyelles centrales sous l'influence de la langue populaire.",
+        "form": "[pōnōz] > [pōnōz]",
+        "period": {
+          "end": 1199,
+          "start": 1100
+        },
+        "step": 8,
+        "form_raw": "[pōnōz] > [pōnōz]"
+      },
+      {
+        "date": "XIIIe s.",
+        "explanation": "La consonne « z » est amuïe en « s » à cause de la simplification des consonnes finales en français ancien.",
+        "form": "[pōnōz] > [pōnōz]",
+        "period": {
+          "end": 1299,
+          "start": 1200
+        },
+        "step": 9,
+        "form_raw": "[pōnōz] > [pōnōz]"
+      },
+      {
+        "date": "XIVe s.",
+        "explanation": "La voyelle « e̥ » est remplacée par « i » en raison de la monophtongaison spontanée de certaines diphtongues.",
+        "form": "[pōnōz] > [pōnōz]",
+        "period": {
+          "end": 1399,
+          "start": 1300
+        },
+        "step": 10,
+        "form_raw": "[pōnōz] > [pōnōz]"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "La voyelle « i » est transformée en « ı̯ » (yod) en raison de la consonification des voyelles brèves en hiatus.",
+        "form": "[pōnōz] > [pōnōz]",
+        "period": {
+          "end": 1499,
+          "start": 1400
+        },
+        "step": 11,
+        "form_raw": "[pōnōz] > [pōnōz]"
+      }
+    ],
+    "final_form": "[poinz]",
+    "latin_form": "[púṅnōs]",
+    "latin_form_raw": "[púṅnōs]",
+    "final_form_raw": "[poinz]"
+  },
+  {
+    "id": "2019_externe_phon_a",
+    "latin_form": "[rḗgĕm]",
+    "accent_justification": "L'accent tonique est sur la première syllabe car le mot est un proparoxytone (accent sur la syllabe penultième longue) en latin. La voyelle 'ē' est longue et donc portée par la syllabe tonique.",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Amuïssement de la voyelle pénultième atone ('e') dans le cadre de la syncope penultième (syncope_pen). La forme devient [rḗm] après la disparition de la voyelle 'e' de la syllabe penultième.",
+        "form": "[rḗm]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 1,
+        "form_raw": "[rḗm]"
+      },
+      {
+        "date": "VIIe s.",
+        "explanation": "Affaiblissement de la voyelle tonique 'e' en 'e̥' (init_centr) et possible amuïssement final de la voyelle si celle-ci est maintenue comme soutien (affaib_fin). Cependant, la voyelle 'e' est ici tonique libre, donc elle s'ouvre en 'e̥' (init_centr), et le 'm' final reste.",
+        "form": "[r̥m]",
+        "period": {
+          "end": 699,
+          "start": 600
+        },
+        "step": 2,
+        "form_raw": "[r̥m]"
+      },
+      {
+        "date": "XIIe s.",
+        "explanation": "Perte du 'm' final par amuïssement de la consonne finale (t_final_apres_V ou s_final). Le 'm' est perdu, laissant [r̥].",
+        "form": "[r̥]",
+        "period": {
+          "end": 1199,
+          "start": 1100
+        },
+        "step": 3,
+        "form_raw": "[r̥]"
+      }
+    ],
+    "final_form": "[rę́]",
+    "latin_form_raw": "[rḗgĕm]",
+    "final_form_raw": "[rɛ]"
+  },
+  {
+    "id": "2021_externe_phon_a",
+    "latin_form": "[kĭ́nĕrĕm]",
+    "accent_justification": "L'accent tonique est sur la première syllabe (kĭ́nĕrĕm) car le mot est un proparoxytone en latin, avec le stress sur la syllabe antépénultième. Cela correspond à la forme du latin classique, où les proparoxytons ont leur accent sur la syllabe antépénultième.",
+    "steps": [
+      {
+        "date": "Ier s. av. J.-C.",
+        "explanation": "Amuïssement de la consonne finale [m] dans les polysyllabes. Le [m] final de 'cinerem' est supprimé, donnant 'ciner'.",
+        "form": "[kĭ́nĕrĕ]",
+        "period": {
+          "end": 500,
+          "start": -750
+        },
+        "step": 1,
+        "form_raw": "[kĭ́nĕrĕ]"
+      },
+      {
+        "date": "Ve s.",
+        "explanation": "Syncope de la voyelle pénultième atone [e] dans les proparoxytons. La syllabe 'er' devient 'r', raccourcissant le mot à 'ciner'.",
+        "form": "[kĭ́nĕr]",
+        "period": {
+          "end": 500,
+          "start": 400
+        },
+        "step": 2,
+        "form_raw": "[kĭ́nĕr]"
+      },
+      {
+        "date": "VIe s.",
+        "explanation": "Palatalisation de [n] devant [r] (n > n̮) et sonorisation, transformant [n] en [d̮] (doublé) sous l'influence de la palatale [r].",
+        "form": "[kĭ́n̮d̮r]",
+        "period": {
+          "end": 600,
+          "start": 500
+        },
+        "step": 3,
+        "form_raw": "[kĭ́n̮d̮r]"
+      },
+      {
+        "date": "XIe s.",
+        "explanation": "Évolution vers le français médiéval : [k] > [s], [n̮] > [d], [r] > [ʁ] et suppression de l'accent tonique, aboutissant à 'cendre'.",
+        "form": "[sę̃́dR]",
+        "period": {
+          "end": 1100,
+          "start": 1000
+        },
+        "step": 4,
+        "form_raw": "[sɛ̃dʁ]"
+      }
+    ],
+    "final_form": "[sę̃́dR]",
+    "latin_form_raw": "[kĭ́nĕrĕm]",
+    "final_form_raw": "[sɛ̃dʁ]"
+  },
+  {
+    "id": "2020_externe_phon_a",
+    "steps": [
+      {
+        "date": "Ier s. av. J.-C.",
+        "explanation": "Amuïssement de la consonne finale '-m' (règle amuis_m_final) dans le polysyllabe.",
+        "form": "[pekā́tōs]",
+        "period": {
+          "end": 400,
+          "start": -750
+        },
+        "step": 1,
+        "form_raw": "[pekā́tōs]"
+      },
+      {
+        "date": "Ve s.",
+        "explanation": "Aucune transformation applicable à ce stade pour cette forme.",
+        "form": "[pekā́tōs]",
+        "period": {
+          "end": 800,
+          "start": 400
+        },
+        "step": 2,
+        "form_raw": "[pekā́tōs]"
+      },
+      {
+        "date": "XIe s.",
+        "explanation": "Palatalisation de 'k' en 't͜s' (règle palat_ka) et diphtongaison de 'a' en 'i̯é' (règle diph_fr_a), suivie de l'amuïssement de la voyelle finale '-ōs' en '-z' (règle amuis_fin).",
+        "form": "[peki̯éz]",
+        "period": {
+          "end": 1500,
+          "start": 800
+        },
+        "step": 3,
+        "form_raw": "[peki̯éz]"
+      },
+      {
+        "date": "XVIIe s.",
+        "explanation": "Fermeture de 'e̥' en 'ẹ' (règle init_fermeture) et réduction de l'affriquée 't͜s' en 'ch' (règle reduc_affr).",
+        "form": "[péchiz]",
+        "period": {
+          "end": 1700,
+          "start": 1500
+        },
+        "step": 4,
+        "form_raw": "[péchiz]"
+      },
+      {
+        "date": "XVIIIe s.",
+        "explanation": "Ouverture de 'e̥' en 'ɛ' (règle we_wa) et rétablissement de la consonne finale '-r' (règle retab_fin).",
+        "form": "[péchęR]",
+        "period": {
+          "end": 2023,
+          "start": 1700
+        },
+        "step": 5,
+        "form_raw": "[péchɛʁ]"
+      }
+    ],
+    "final_form": "[péchęR]",
+    "latin_form": "[pekkā́tōs]",
+    "accent_justification": "L'accent tonique est sur la voyelle longue 'ā' (syllabe 2), conformément aux règles latines de l'accentuation des participes passifs.",
+    "latin_form_raw": "[pekkā́tōs]",
+    "final_form_raw": "[péchɛʁ]"
+  },
+  {
+    "id": "2022_externe_phon_a",
+    "latin_form": "[mĕ́lĭŏr]",
+    "accent_justification": "L'accent tonique est sur la première syllabe (mĕ́) car le mot latin est un paroxytone (accent sur la penultième syllabe).",
+    "steps": [
+      {
+        "date": "Ve s.",
+        "explanation": "Bouleversement vocalique (boulev_voc_e_o) : e > ę, o > ǫ. La voyelle 'e' devient ę et 'o' devient ǫ.",
+        "form": "[mę́lįǫr]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 1,
+        "form_raw": "[mę́lįǫr]"
+      },
+      {
+        "date": "IIIe s.",
+        "explanation": "Bouleversement vocalique (boulev_voc_i) : ĭ > ẹ. La voyelle 'i' devient ẹ.",
+        "form": "[mę́lẹǫr]",
+        "period": {
+          "end": 299,
+          "start": 200
+        },
+        "step": 2,
+        "form_raw": "[mę́lẹǫr]"
+      },
+      {
+        "date": "XIIe s.",
+        "explanation": "Palatalisation et diphtongaison (diph_romane_e) : ẹ > ę > ịị. La voyelle ẹ devient ịị.",
+        "form": "[mẹ́lịịr]",
+        "period": {
+          "end": 1199,
+          "start": 1100
+        },
+        "step": 3,
+        "form_raw": "[mẹ́lịịr]"
+      },
+      {
+        "date": "XVe s.",
+        "explanation": "Dénasalisation et stabilisation des voyelles (denasal, loi_position) : ịị > i, ǫ > o. La diphtongue ịị se stabilise en 'i', et ǫ devient 'o'.",
+        "form": "[mẹ́lịor]",
+        "period": {
+          "end": 1499,
+          "start": 1400
+        },
+        "step": 4,
+        "form_raw": "[mẹ́lịor]"
+      }
+    ],
+    "final_form": "[męyǫ́R]",
+    "latin_form_raw": "[mĕ́lĭŏr]",
+    "final_form_raw": "[mɛjɔʁ]"
+  },
+  {
+    "id": "2023_externe_phon_a",
+    "final_form": "[t͜šaú]",
+    "latin_form": "[kālī́dŭm]",
+    "accent_justification": "L'accent tonique est sur la voyelle longue 'ī' (pénultième syllabe), conformément aux règles du latin classique où la syllabe tonique est la pénultième en cas de voyelle longue.",
+    "steps": [
+      {
+        "date": "Ier s. av. J.-C.",
+        "explanation": "Amuïssement de la consonne finale '-m' (règle 'amuis_h') dans les polysyllabes, laissant [kālī́dū] (le 'ū' conserve sa quantité longue).",
+        "form": "[kālī́dū]",
+        "period": {
+          "end": 1000,
+          "start": -750
+        },
+        "step": 1,
+        "form_raw": "[kālī́dū]"
+      },
+      {
+        "date": "fin du Ier s. av. J.-C.",
+        "explanation": "Consonification de 'ū' en 'w' (règle 'hiatus_y_w') en position finale, transformant [kālī́dū] en [kālī́dẅ].",
+        "form": "[kālī́dẅ]",
+        "period": {
+          "end": 1000,
+          "start": -750
+        },
+        "step": 2,
+        "form_raw": "[kālī́dẅ]"
+      },
+      {
+        "date": "Ve s.",
+        "explanation": "Palatalisation de 'k' en 't̮' (règle 'palat_ka') devant 'a' (issu de la pénultième syllabe) et sonorisation en 't̮'.",
+        "form": "[t̮ālī́dẅ]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 3,
+        "form_raw": "[t̮ālī́dẅ]"
+      },
+      {
+        "date": "Ve s.",
+        "explanation": "Assibilation de 't̮' en 't͜š' (règle 'assib_ka') devant 'a', créant le son 'ch' (t͜š).",
+        "form": "[t͜šālī́dẅ]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 4,
+        "form_raw": "[t͜šālī́dẅ]"
+      },
+      {
+        "date": "Ve s.",
+        "explanation": "Bouleversement vocalique de 'ū' en 'ō' (règle 'boulev_voc_u_final') et syncope de la voyelle pénultième 'ī' (règle 'syncope_pen'), passant de [t͜šālī́dẅ] à [t͜šālō].",
+        "form": "[t͜šālō]",
+        "period": {
+          "end": 499,
+          "start": 400
+        },
+        "step": 5,
+        "form_raw": "[t͜šālō]"
+      },
+      {
+        "date": "XIIe s.",
+        "explanation": "Amuïssement de 'ō' en 'o' (règle 'amuis_fin') et réduction de la voyelle 'a' en 'a' (bouleversement quantitatif), formant [t͜šaʊ].",
+        "form": "[t͜šaú]",
+        "period": {
+          "end": 1199,
+          "start": 1100
+        },
+        "step": 6,
+        "form_raw": "[t͜šaʊ]"
+      },
+      {
+        "date": "XVIIe s.",
+        "explanation": "Stabilisation de la prononciation moderne, avec 't͜š' → 'ch' et 'aʊ' → 'aut', donnant [t͜šaʊ] → 'chaut'.",
+        "form": "[t͜šaú]",
+        "period": {
+          "end": 1699,
+          "start": 1600
+        },
+        "step": 7,
+        "form_raw": "[t͜šaʊ]"
+      }
+    ],
+    "latin_form_raw": "[kālī́dŭm]",
+    "final_form_raw": "[t͜šaʊ]"
+  }
+]

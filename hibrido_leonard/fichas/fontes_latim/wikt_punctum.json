@@ -1,0 +1,22 @@
+{
+ "titulo": "punctum",
+ "link": "https://fr.wiktionary.org/wiki/punctum",
+ "cabecas_la": [
+  "'''punctum''' {{pron||la}}"
+ ],
+ "definicoes_la": [
+  "# [[piqûre|Piqûre]], petit trou (fait par la piqûre), [[stigmate]].",
+  "# {{lexique|typographie|la}} [[point|Point]], signe de ponctuation ou signe d’abréviation.",
+  "# {{lexique|géométrie|la}} [[point|Point]] géométrique, tout petit espace; petite étendue, parcelle.",
+  "# [[point|Point]] marqué sur les [[dés]] ; coup de dés."
+ ],
+ "pron_la": [],
+ "tabela_la": [
+  "punctum",
+  "puncta",
+  "punctī",
+  "punctōrum",
+  "punctō",
+  "punctīs"
+ ]
+}

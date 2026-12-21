@@ -1,0 +1,245 @@
+{{voir|erré}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: ''(Nom 1)'' Du {{étyl|la|fr|er}}.
+: ''(Nom 3)'' Du {{étyl|la|fr|iter|sens=trajet, chemin, voyage, marche}}, via l’{{étyl|fro|fr|errer|sens=voyager}}.
+
+=== {{S|nom|fr|num=1}} ===
+{{fr-rég|ɛʁ}}
+'''erre''' {{pron|ɛʁ|fr}} {{mf|fr}}
+# Lettre latine [[R]], [[r]].
+#* {{exemple | lang=fr
+ | […] en substituant des paroles sans '''erre''', ou sans re, car on n’écrit plus la lettre '''erre''', comme l’aurait écrite mon grand-père, on écrit la lettre re.
+ | source=Giacomo Casanova, ''Histoire de ma vie'', volumes 9 à 10, Éditions F. A. Brockhaus, page 267}}
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|de}} : {{trad+|de|er}}
+* {{T|en}} : {{trad+|en|ar}}
+* {{T|ca}} : {{trad+|ca|er|f}}, {{trad+|ca|erre|f}}, {{trad+|ca|erra|f}}
+* {{T|ko}} : {{trad+|ko|아르|tr=areu}}, {{trad+|ko|알|tr=al}}
+* {{T|eo}} : {{trad+|eo|ro}}
+* {{T|it}} : {{trad+|it|erre}}
+* {{T|ja}} : {{trad+|ja|アール|tr=āru}}
+* {{T|oc}} : {{trad-|oc|èrra}}
+* {{T|scn}} : {{trad-|scn|erra}}, {{trad-|scn|erri}}
+{{trad-fin}}
+
+=== {{S|nom|fr|num=2}} ===
+{{fr-rég|ɛʁ}}
+'''erre''' {{pron|ɛʁ|fr}} {{m}}
+# [[dix-huitième|Dix-huitième]] [[lettre]] et [[douzième]] [[consonne]] de l’[[alphabet]] [[cyrillique]] : '''{{lien|Р|ru}}''' ([[majuscule]]), '''{{lien|р|ru}}''' ([[minuscule]]).
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|it}} : {{trad+|it|er|f}}
+{{trad-fin}}
+
+=== {{S|nom|fr|num=3}} ===
+{{fr-rég|ɛʁ}}
+'''erre''' {{pron|ɛʁ|fr}} {{f}}
+# {{vieilli|fr}} [[train|Train]] ; [[allure]].
+#* {{exemple | lang=fr
+ | Les chevaux tapaient du fer, culaient aux ridelles et grinçonnaient sur les mors et dans les sonnailles. Enfin, la voiture de Randoulet prit de l’'''erre''', doucement à travers les terres meubles qui entouraient la ferme.
+ | source={{w|Jean Giono}}, ''{{w|Que ma joie demeure}}'', éd. Grasset, 1935, page 205}}
+#* {{exemple | lang=fr
+ | Par monts, par vaux, le drôle allait déjà grand’'''erre'''.
+ | source=J.-B.-A. Clédon, ''Poésies diverses'', tome I{{e|er}}, Fables, livre II, XVII : ''Le crime et le châtiment'', Delaunay libraire, Paris, 1811, page 54}}
+#* {{exemple|Ils détalaient grand'erre et comme s'ils eussent eu les chiens aux trousses ; ce qui divertissait les comédiens.
+|source=Théophile Gautier: Le Capitaine Fracasse
+|lang=fr}}
+# {{lexique|marine|fr}} [[vitesse|Vitesse]] [[acquise]] d’un [[bâtiment]], sous l'effet de sa [[propulsion]], de son [[inertie]], ou du [[vent]].
+#* {{exemple | lang=fr
+ | Mais tandis que je m’efface instinctivement derrière le cormier pour ne pas être vue, la barque pique droit, sans même balancer, file vivement sur son '''erre'''.
+ | source={{w|Hervé Bazin}}, ''[[w:Qui j'ose aimer|Qui j’ose aimer]]'', Grasset, 1956. page 40}}
+#* {{exemple|lang=fr|Les deux bateaux courent à l’'''erre''' dans un lit fortement encaissé, la rivière s’enfonce.|source={{w|Jean-Paul Kauffmann}}, ''Remonter la Marne'', Fayard, 2013, Le Livre de Poche, page 278}}
+#* {{exemple | lang=fr | Amortir, diminuer l’'''erre''' d’un vaisseau.}}
+#* ''Ce bâtiment n’a plus d’'''erre''''' : Il est [[arrêté]], il ne [[marche]] plus.
+#* {{exemple | lang=fr | Ce bâtiment a repris son '''erre'''.}}
+#* {{exemple |Labulle coupa le moteur et le canot fila sur son '''erre''' en tanguant. |source=Luis Montero Manglano, ''L’oasis éternelle'', Éditions Actes Sud, 2015|lang=fr}}
+# [[vitesse|Vitesse]] [[acquise]] d’un [[véhicule]].
+#* {{exemple | lang=fr
+ | Rien n'y fit : la voiture ralentit encore, roula quelques instants sur son '''erre''', puis s'arrêta sans que les freins fussent intervenus.
+ | source={{w|Jean Ray (écrivain)|Jean Ray}}, ''Harry Dickson, Le Temple de fer'', 1933}}
+#* {{exemple|lang=fr|
+C’est une bergère. Elle marche au bord de la route, son petit troupeau la suit. Elle est si belle que nous passons à côté d’elle sans bruit, la voiture coulant doucement sur son '''erre'''. Nous la dépassons.
+|source={{w|Jean Giono}}, « La montagne de Lure », 1934, dans ''Provence''}}
+# {{lexique|chasse|fr}} {{au pluriel}} [[traces|Traces]] ou [[voies]] du [[cerf]].
+#* ''Les '''erres''' sont rompues'' : Les traces sont [[effacées]].
+#* ''Les hautes '''erres''''' : Se dit quand il y a un certain [[temps]] qu’un cerf est [[passé]].
+# {{au pluriel}} {{figuré|fr}} {{familier|fr}} …
+#* ''Suivre les '''erres''', marcher sur les '''erres''', aller sur les '''erres''' de quelqu’un'' : Tenir la même [[conduite]] que lui, l’[[imiter]].
+
+==== {{S|dérivés}} ====
+* [[erre d’aller]]
+* [[errette]]
+* [[marche sur l’erre]]
+
+=== {{S|verbe|fr|flexion}} ===
+{{fr-verbe-flexion|errer|ind.p.1s=oui|ind.p.3s=oui|sub.p.1s=oui|sub.p.3s=oui|imp.p.2s=oui|'=oui}}
+'''erre''' {{pron|ɛʁ|fr}}
+# ''Première personne du singulier du présent de l’indicatif de'' [[errer]].
+# ''Troisième personne du singulier du présent de l’indicatif de'' [[errer]].
+#* {{exemple | lang=fr
+ | La critique qui s’en tient à la lettre '''erre''' nécessairement, mais pire est celle, psychanalytique, thématique ou abyssale qui prétend reconstruire les œuvres de l’intérieur et accompagner l’auteur dans sa création.
+ | source=''La Quinzaine littéraire'', 1967, page 36}}
+# ''Première personne du singulier du présent du subjonctif de'' [[errer]].
+# ''Troisième personne du singulier du présent du subjonctif de'' [[errer]].
+# ''Deuxième personne du singulier de l’impératif de'' [[errer]].
+
+==== {{S|phrases}} ====
+* [[dans quel état j’erre]]
+
+=== {{S|prononciation}} ===
+* {{pron|ɛʁ|fr}}
+* {{écouter|Lyon (France)||lang=fr|audio=LL-Q150 (fra)-WikiLucas00-erre.wav}}
+
+==== {{S|homophones|fr}} ====
+* [[air]]
+* [[aire]] (nom)
+* [[aire]], [[airent]], [[aires]] (formes du verbe ''[[airer]]'')
+* [[ère]]
+* [[ers]]
+* [[haire]]
+* [[hère]]
+* [[r]]
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{WP|Erre (nautisme)}}
+
+=== {{S|références}} ===
+* {{Import:DAF8}}
+
+[[Catégorie:Noms multigenres en français]]
+[[Catégorie:Palindromes en français]]
+
+== {{langue|fro}} ==
+=== {{S|étymologie}} ===
+: {{déverbal|de=errer|lang=fro|m=1}}{{RÉF|1}}.
+
+=== {{S|nom|fro}} ===
+'''erre''' {{pron-recons||fro}} {{mf ?|fro}}
+# [[voyage|Voyage]].
+#* {{exemple | lang=fro
+ | Devisent lor '''oirre''' et lor oevre
+ |
+ | source=''{{w|L'Âtre périlleux|L’âtre périlleux}}'', anonyme, manuscrit 1433 français de la {{w|BnF}}}}
+
+==== {{S|variantes}} ====
+* {{lien|eirre|fro}}
+* {{lien|oirre|fro}}
+
+=== {{S|anagrammes}} ===
+* {{lien|rere|fro}}
+* {{lien|reer|fro}}
+
+=== {{S|références}} ===
+* {{RÉF|1}}{{R:Van Daele}}
+
+== {{langue|eu}} ==
+=== {{S|étymologie}} ===
+:{{ébauche-étym|eu}}
+
+=== {{S|verbe|eu}} ===
+{{Verbe en basque||erre|erretzen|erreko|erretze}}
+'''erre''' {{pron||eu}}
+# [[brûler#fr|Brûler]].
+#* {{exemple | lang=eu
+ | Guztia '''erre''' da.
+ | Tout a brûlé.}}
+# [[rôtir#fr|Rotir]], [[griller]], [[cuire]], [[frire]].
+#* {{exemple | lang=eu
+ | Bi oilasko '''erre''' zituen.
+ | Il rôtit deux poulets.}}
+# [[irriter#fr|Irriter]], [[brûler]].
+#* {{exemple | lang=eu
+ | Lixibak arropa '''erre'''tzen du.
+ | L'eau de javel brûle les habits.}}
+# [[fumer#fr|Fumer]].
+#* {{exemple | lang=eu
+ | Ez '''erre''' gehiegi.
+ | Ne fume pas trop.}}
+# [[griller#fr|Griller]].
+#* {{exemple | lang=eu
+ | Bonbilla '''erre''' egin da.
+ | L'ampoule a grillé.}}
+
+=== {{S|adjectif|eu}} ===
+'''erre''' {{pron||eu}}
+# [[brûlé#fr|Brûlé]], [[brûlée]].
+# [[rôti#fr|Rôti]], [[rôtie]], [[grillé]], [[grillée]], [[cuit]], [[cuite]], [[frit]], [[frite]].
+# [[furieux#fr|Furieux]], [[furieuse]], [[irrité]], [[irritée]], [[impatient]], [[impatiente]].
+
+=== {{S|nom|eu}} ===
+'''erre''' {{pron||eu}}
+# [[lettre#fr|Lettre]] '''[[r#fr|r]]''' de l’alphabet basque.
+
+==== {{S|dérivés}} ====
+* [[erre-usain]]
+* [[errea egon]]
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=eu|Espagne (Saint-Sébastien)||audio=LL-Q8752 (eus)-Aioramu-erre.wav}}
+* {{écouter|Saint-Sébastien (Espagne)||lang=eu|audio=LL-Q8752 (eus)-Xabier Cañas-erre.wav}}
+
+[[Catégorie:Palindromes en basque]]
+
+== {{langue|es}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|es}}
+
+=== {{S|nom|es}} ===
+{{es-rég|ˈere|s=erre}}
+'''erre''' {{pron|ˈere|es}} {{f}}
+# Lettre ''[[r]]''.
+# [[digramme|Digramme]] ''[[rr]]''.
+
+==== {{S|synonymes}} ====
+* {{lien|ere|es|sens=lettre ''r''}}
+
+=== {{S|verbe|es|flexion}} ===
+{{es-verbe-flexion|errar|sub.p.1s=oui|sub.p.3s=oui|imp.p.3s=oui}}
+'''erre''' {{pron|ˈe.re|es}}
+# ''Première personne du singulier du présent du subjonctif de ''[[errar#es|errar]]''.''
+# ''Troisième personne du singulier du présent du subjonctif de ''[[errar#es|errar]]''.''
+# ''Troisième personne du singulier de l’impératif de ''[[errar#es|errar]]''.''
+
+=== {{S|prononciation}} ===
+* {{écouter|Bogota (Colombie)||lang=es|audio=LL-Q1321 (spa)-Emanuelps27-erre.wav}}
+
+[[Catégorie:Alphabet espagnol]]
+[[Catégorie:Palindromes en espagnol]]
+
+== {{langue|mt}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|mt}}
+
+=== {{S|nom|mt}} ===
+'''erre''' {{pron|ˈɛr.rɛ|mt}}
+# [[erre#fr|Erre]], nom de la lettre ''r''.
+#* {{exemple|lang=mt}}
+
+[[Catégorie:Palindromes en maltais]]
+
+== {{langue|pt}} ==
+=== {{S|verbe|pt|flexion}} ===
+{{pt-verbe-flexion|errar|sub.p.1s=o|sub.p.3s=o|imp.p.3s=o}}
+'''erre''' {{pron|ˈɛ.ʀɨ|pt}} (Lisbonne) {{pron|ˈɛ.xi|pt}} (São Paulo)
+# ''Première personne du singulier du présent du subjonctif de'' {{lien|errar|pt}}.
+# ''Troisième personne du singulier du présent du subjonctif de'' {{lien|errar|pt}}.
+# ''Troisième personne du singulier de l’impératif de'' {{lien|errar|pt}}.
+
+=== {{S|prononciation}} ===
+* Lisbonne: {{pron|ˈɛ.ʀɨ|pt}} (langue standard), {{pron|ˈɛr_rr|pt}} (langage familier)
+* São Paulo: {{pron|ˈɛ.xi|pt}} (langue standard), {{pron|ˈɛ.ʁi|pt}} (langage familier)
+* Rio de Janeiro: {{pron|ˈɛ.ɦɪ|pt}} (langue standard), {{pron|ˈɛ.ɦɪ|pt}} (langage familier)
+* Maputo: {{pron|ˈɛ.rɨ|pt}} (langue standard), {{pron|ˈɛ.ɾɨ|pt}} (langage familier)
+* Luanda: {{pron|ˈɛ.rɨ|pt}}
+* Dili: {{pron|ˈɛ.rɨ|pt}}
+
+=== {{S|références}} ===
+* {{R:DicionárioFonético|erre|id=12769}}

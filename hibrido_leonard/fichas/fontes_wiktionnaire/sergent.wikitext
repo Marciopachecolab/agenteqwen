@@ -1,0 +1,190 @@
+{{voir|Sergent}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{siècle|XI}} Du {{étyl|la|fr|servientem}}, accusatif de ''[[serviens#la|serviens]]'', participe présent de ''[[servio#la|servire]]'' (« [[servir]] »).
+
+=== {{S|nom|fr|num=1}} ===
+{{fr-rég|sɛʁ.ʒɑ̃}}
+'''sergent''' {{pron|sɛʁ.ʒɑ̃|fr}} {{m}} {{équiv-pour|une femme|sergente|lang=fr}}
+# [[officier|Officier]] de [[justice]] qui [[remplir|remplissait]] les [[fonction]]s d’un [[huissier]] d’aujourd’hui et qui était [[chargé]] d’[[arrêter]] ceux contre lesquels il y avait [[contraint]]e par [[corps]].
+#* {{exemple | lang=fr | '''Sergent''' à verge.}}
+#* {{exemple | lang=fr | S’il ne me paie, je lui enverrai un '''sergent''', le '''sergent'''.}}
+#* {{exemple | lang=fr | Les '''sergents''' le tenaient au collet.}}
+# [[policier|Policier]] des [[ville]]s [[médiéval]]es.
+#* {{exemple | lang=fr
+ | Un soir, au moment où le couvre-feu sonnait à tous les beffrois de Paris, les '''sergents''' du guet, s’il leur eût été donné d’entrer dans la redoutable cour des Miracles, auraient pu remarquer qu’il se faisait dans la taverne des truands […].
+ | source={{w|Victor Hugo}}, ''Notre-Dame de Paris'', Eugène Hugues à Paris, 1832, page 219}}
+# [[grade|Grade]] de [[sous-officier]] dans certaines administrations publiques (armées, douanes, pompiers…)
+#* {{exemple | lang=fr | Le grade de '''sergent'''.}}
+#* {{exemple | lang=fr | '''Sergent''' des douanes, '''sergent''' des pompiers.}}
+# {{info lex|militaire}} {{FR|fr}} [[grade|Grade]] donné à un [[sous-officier]] dans l’[[armée de terre]] et l’[[armée de l’air]] françaises, situé entre son supérieur hiérarchique, le [[sergent-chef]], et son subordonné, le [[caporal-chef]]. Le code OTAN : [[OR-5]].
+#* {{exemple|lang=fr|
+Lorsque tout fut prêt, l’Empereur fit faire les promotions dans la garde ; je fus nommé '''sergent''' le 18 mai 1809 à Schœnbrunn. Ce fut une joie que je ne puis exprimer de me voir sous-officier, rang de lieutenant dans la ligne, avec droit, arrivé à Paris, de porter l’épée et la canne.
+|source={{w|Jean-Roch Coignet}}, ''Les cahiers du capitaine Coignet (1799-1815)'', Hachette, 1899, page 243}}
+#* {{exemple | lang=fr
+ | A-t-on le droit de mentir, quand on est '''sergent''' ? Certainement non. La preuve : le '''sergent''' Bobillot.
+ | source={{w|Marcel Pagnol}}, ''{{w|La gloire de mon père}}'', 1957, Le Livre de Poche, page 285}}
+#* {{exemple | lang=fr
+ | Devant lui le '''sergent''' Bellazzi, les cheveux en bataille et les yeux pleins de sommeil, alluma une allumette-bougie et la haussa pour éclairer l'intérieur : […].
+ | source=Eugenio Corti, ''Le cheval rouge'', L'Âge d'Homme, 1997, page 217}}
+#* {{exemple | lang=fr
+ | — Mais, chef ! C'est la meilleure infirmière du régiment ! Comment pouvez-vous la traiter de la sorte ?<br>— Vos gueules, répondit le '''sergent''', ou je vous descends sur le quai. Vous n'aurez qu'à attendre le train suivant.
+ | source=Christian Oosterbosch, ''Justine et les "gueules cassées" : roman historique'', Éditions Dricot, 2018, chapitre 12}}
+# {{en particulier|fr}} {{lexique|militaire|fr}} {{Canada|fr}} [[grade|Grade]] des [[Forces armées canadiennes]].
+#* {{exemple|lang=fr}}
+
+==== {{S|abréviations}} ====
+* [[Sgt]] {{info lex|militaire}}
+* [[sgt]] {{info lex|militaire}}
+
+==== {{S|synonymes}} ====
+* [[sergot]] {{argot militaire|nocat=1}}
+* [[serpat]] {{argot militaire|nocat=1}}
+
+==== {{S|dérivés}} ====
+* [[sergent-chef]]
+* [[sergent d’arme]] ''ou'' [[sergent d’armes]]
+* [[sergent de ville]]
+* [[sergent fourrier]] : Sous-officier ayant l’emploi de fourrier.
+* [[sergent-major]] : Anciennement, le premier sous-officier dans une compagnie, après l’adjudant, et celui qui était chargé de la comptabilité. On dit aujourd’hui ''[[sergent-chef]]''.
+* [[sergenter]]
+* [[sergenterie]] :  Office de sergent.
+
+==== {{S|vocabulaire}} ====
+''Code OTAN OR-5'' :
+* [[gendarme]] ''(gendarmerie nationale française)''
+* [[maréchal des logis]] ''(cavalerie, artillerie, train, matériel de l’armée de terre française)''
+* [[second maître]] ''(Marine nationale française)''
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|af}} : {{trad-|af|sersant}}
+* {{T|de}} : {{trad-|de|Sergeant}}
+* {{T|angevin}} : {{trad|angevin|sargent}}
+* {{T|en}} : {{trad+|en|sergeant}}
+* {{T|ar}} : {{trad+|ar|رقيب|m|tr=raqīb|dif=رَقِيب}}
+* {{T|br}} : {{trad-|br|serjant|m}}
+* {{T|ca}} : {{trad+|ca|sergent|mf}}
+* {{T|zh}} : {{trad-|zh|警长|tr=jǐngzhǎng|tradi=警長}}
+* {{T|ko}} : {{trad+|ko|중사|tr=jungsa|tradi=中士}}
+* {{T|es}} : {{trad+|es|sargento}}
+* {{T|eo}} : {{trad-|eo|serĝento}}
+* {{T|et}} : {{trad-|et|seersant}}
+* {{T|fi}} : {{trad+|fi|kersantti}}
+* {{T|fy}} : {{trad-|fy|sersjant}}
+* {{T|gl}} : {{trad+|gl|sarxento|m}}
+* {{T|ka}} : {{trad-|ka|სერჟანტი|tr=seržanṭi}}
+* {{T|el}} : {{trad+|el|λοχίας|R=lokhías|m}}
+* {{T|he}} : {{trad-|he|סמל|m|tr=samál|dif=סָמַל}}
+* {{T|hu}} : {{trad+|hu|őrmester}}
+* {{T|io}} : {{trad+|io|serjento}}
+* {{T|is}} : {{trad+|is|liðþjálfi|m}}
+* {{T|it}} : {{trad+|it|sergente|m}}
+* {{T|ja}} : {{trad+|ja|軍曹|tr=gunsō}}
+* {{T|crg}} : {{trad|crg|saarzhaan}}
+* {{T|nl}} : {{trad+|nl|sergeant}}
+* {{T|oc}} : {{trad-|oc|sergent}}
+* {{T|pl}} : {{trad+|pl|sierżant}}
+* {{T|pt}} : {{trad+|pt|sargento}}
+* {{T|ro}} : {{trad+|ro|sergent}}
+* {{T|ru}} : {{trad+|ru|сержант|tr=seržant}}
+* {{T|sv}} : {{trad+|sv|sergeant}}
+* {{T|cs}} : {{trad+|cs|četař}}, {{trad+|cs|seržant}}, {{trad-|cs|seržán}}
+* {{T|th}} : {{trad+|th|สิบเอก|tr=sìp-èek}}
+* {{T|tr}} : {{trad+|tr|çavuş}}
+* {{T|vi}} : {{trad+|vi|trung sĩ}}
+* {{T|zu}} : {{trad-|zu|ilisayini}}, {{trad-|zu|isayini}}
+{{trad-fin}}
+
+{{trad-début|Grade OR-5 de l’armée de terre ou de l’air}}
+* {{T|de}} : {{trad+|de|Unterfeldwebel}}, {{trad+|de|Unteroffizier}}
+* {{T|en}} : {{trad+|en|sergeant}} ''(armée de terre américaine)'', {{trad+|en|staff sergeant}} ''(armée de l’air américaine)''
+* {{T|br}} : {{trad-|br|serjant|m}}
+* {{T|ko}} : {{trad+|ko|병장|tr=byeongjang}}
+* {{T|hr}} : {{trad-|hr|desetnik}}
+* {{T|ja}} : {{trad-|ja|二等兵曹|tr=nitō heisō}}, {{trad-|ja|3等陸曹|tr=santō rikusō}}, {{trad-|ja|3等空曹|tr=santō kūsō}}
+* {{T|sw}} : {{trad+|sw|sajini}}
+{{trad-fin}}
+
+=== {{S|nom|fr|num=2}} ===
+{{fr-rég|sɛʁ.ʒɑ̃}}
+'''sergent''' {{pron|sɛʁ.ʒɑ̃|fr}} {{m}}
+# {{lexique|charpenterie|menuiserie|fr}} {{désuet|fr}} [[outil|Outil]] en [[barre]] à deux [[crochet]]s, dont l’un est [[mobile]] pour [[serrer]] les [[pièce]]s.
+
+==== {{S|dérivés}} ====
+* [[sergenter]]
+
+==== {{S|synonymes}} ====
+* [[chien]]
+* [[serre-joint]]
+
+=== {{S|nom|fr|num=3}} ===
+{{fr-rég|sɛʁ.ʒɑ̃}}
+'''sergent''' {{pron|sɛʁ.ʒɑ̃|fr}} {{m}}
+# {{poissons|fr}} Poisson.
+#* {{exemple | lang=fr
+ | Les poissons, plus prudents encore, se risquaient à sortir de leurs retraites vaseuses. D’abord, de très petits, tout blancs, que, dans les Landes, on appelle ''[[aubour]]s'', puis d’autres, plus ventrus, et qu’on nomme '''sergents''' parce qu’ils ont des nageoires vermeilles, les [[tanche]]s enfin, avec leurs belles écailles de cuivre rouge.
+ | source={{w|Pierre Benoit}}, ''Mademoiselle de la Ferté'', Albin Michel, 1923, Cercle du Bibliophile, page 71.}}
+
+=== {{S|verbe|fr|flexion}} ===
+{{fr-verbe-flexion|serger|ind.p.3p=oui|sub.p.3p=oui}}
+'''sergent''' {{pron|sɛʁʒ|fr}}
+# ''Troisième personne du pluriel de l’indicatif présent de'' [[serger]].
+# ''Troisième personne du pluriel du subjonctif présent de'' [[serger]].
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=fr|France <!-- précisez svp la ville ou la région -->|lə sɛʁ.ʒɑ̃|audio=Fr-sergent.ogg}}
+* {{écouter|lang=fr|France (Toulouse)|audio=LL-Q150 (fra)-Lepticed7-sergent.wav}}
+* {{écouter|France (Lyon)||lang=fr|audio=LL-Q150 (fra)-WikiLucas00-sergent.wav}}
+* {{écouter|Somain (France)||lang=fr|audio=LL-Q150 (fra)-Jérémy-Günther-Heinz Jähnick-sergent.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{Annexe|Grades de l’armée française en français}}
+* {{Annexe|Grades de sapeurs-pompiers civils en France}}
+* {{Annexe|Grades des Forces armées canadiennes}}
+* {{WP}}
+
+=== {{S|références}} ===
+* {{Import:DAF8}}
+* {{R:GDT|fiche=17031619}}
+* {{R:Rivarol}}
+
+[[Catégorie:Grades militaires en français]]
+[[Catégorie:Homographes non homophones en français]]
+[[Catégorie:Outils en français]]
+[[Catégorie:Soldats en français]]
+[[Catégorie:Mots en français comportant un /ʒ/ ou un /ʃ/ provenant d’un /j/ précédé d’une consonne labiale]]
+
+== {{langue|fro}} ==
+=== {{S|nom|fro}} ===
+'''sergent''' {{pron-recons||fro}} {{m}}
+# {{variante de|serjant|fro}}.
+
+=== {{S|références}} ===
+* {{R:Godefroy}}
+
+== {{langue|oc}} ==
+=== {{S|étymologie}} ===
+: {{siècle|XI}} Du {{étyl|la|oc|servientem}}, accusatif de ''[[serviens#la|serviens]]'', participe présent de ''[[servio#la|servire]]'' (« [[servir]] »).
+
+=== {{S|nom|oc}} ===
+{{oc-rég|seɾ.d͡ʒen|s=sergent}}
+'''sergent''' {{pron|seɾ.d͡ʒen|oc}} {{m}}
+# [[sergent#fr-nom-1|Sergent]].
+
+==== {{S|dérivés}} ====
+* {{lien|sergent major|oc|sens=sergent-chef}}
+
+=== {{S|prononciation}} ===
+* {{écouter|Béarn (France)||niveau=bon|lang=oc|audio=LL-Q14185 (oci)-Davidgrosclaude-sergent.wav}}
+
+=== {{S|références}} ===
+* {{R:Cantalausa}}
+* {{R:Laux-dict-oc-fr}}
+* {{R:Ubaud}}
+
+[[Catégorie:Mots masculins en français pouvant désigner des femmes]]

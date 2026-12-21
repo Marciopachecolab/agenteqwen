@@ -1,0 +1,10 @@
+{
+  "name": "qwen8b",
+  "output": "baselines",
+  "provider": "kaggle",
+  "prompt": "v4",
+  "model": "qwen3:8b",
+  "sleep": 0,
+  "extra": {},
+  "last_run": "2026-12-06T09:55:40+00:00"
+}

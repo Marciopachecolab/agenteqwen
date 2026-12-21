@@ -1,0 +1,21 @@
+== {{langue|fr}} ==
+=== {{S|nom|fr|flexion}} ===
+{{fr-rég-al|chev|ʃə.v|pron2=ʃf}}
+'''chevaux''' {{pron|ʃə.vo|ʃfo|fr}} {{m}}
+# ''Pluriel de'' [[cheval]].
+#* {{exemple | lang=fr
+ | Les chasseurs sellèrent leurs '''chevaux''', descendirent la colline avec précaution et s’élancèrent sur la piste des Comanches.
+ | source=Gustave Aimard, ''Les Trappeurs de l’Arkansas'', 1858}}
+#* {{exemple | lang=fr
+ | Les marques françaises, Citroën, Renault, Peugeot, figurent plutôt parmi les voitures les plus sûres, notamment pour les modèles les moins puissants : seules 37,1 % des Citroën, 36,3 % de Renault et 33,4 % des Peugeot de moins de 136 '''chevaux''' (100 kW) ont subi un accident. Et les voitures les moins dangereuses de toutes, selon l’étude, sont italiennes : Fiat et Lancia notamment.
+ | source =  Savinien de Rivet et Julien Guillot, ''Sécurité routière : plus une voiture est puissante, plus elle risque d’avoir un accident'', {{w|Libération}}, 18 octobre 2024
+}}
+
+==== {{S|vocabulaire}} ====
+* [[monter sur ses grands chevaux]]
+* [[l’âge n’est fait que pour les chevaux]]
+
+=== {{S|prononciation}} ===
+* {{pron|ʃə.vo|fr}},  {{pron|ʃfo|fr}}
+** {{écouter|lang=fr|Canada (Shawinigan)|ʃfo|audio=LL-Q150 (fra)-DenisdeShawi-chevaux.wav}}
+* {{écouter|Vendée (France)|ʃə.vo|lang=fr|audio=LL-Q150 (fra)-Sartus85-chevaux.wav}}

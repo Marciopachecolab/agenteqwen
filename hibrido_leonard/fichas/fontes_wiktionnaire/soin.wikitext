@@ -1,0 +1,190 @@
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{date|lang=fr|1580}} En {{étyl|fro|fr|mot=soign}}{{R|Littré}} {{date|lang=fr|1080}}. L’étymologie est incertaine, peut-être double{{R|TLFi}} :
+:# L’existence du substantif féminin ''[[soigne]]'' (« souci, peine » ca. 1180) et le verbe ''[[soigner]]'' rappellent ''[[besoin]], [[besogne]], [[besogner]]'' clairement {{étyl|frk|fr}}. L’étymon serait alors le germanique {{recons|lang-mot-vedette=fr|sunni}} (féminin {{recons|lang-mot-vedette=fr|sunnia}}, « souci » et le verbe {{recons|lang-mot-vedette=fr|sun(n)jôn}}, « s'occuper de, se soucier de »). Cette hypothèse pose quelques problèmes, phonétiques et sémantiques.
+:# Le {{étyl|la|fr|mot=somniare}} a pu donner ''[[songer]]'' et ''[[soigner]]'', à côté de ''[[songe]], soin'' prend le sens de « action de songer à quelqu’un, attention, soin ».
+
+=== {{S|nom|fr}} ===
+{{fr-rég|swɛ̃}}
+'''soin''' {{pron|swɛ̃|fr}} {{m}}
+# [[application|Application]] d’[[esprit]] à [[faire]] [[quelque chose]] ; [[attention]] à [[veiller]] au [[bon]] [[état]] de quelque chose, au [[bien]] de [[quelqu’un]].
+#* {{exemple|lang=fr|— Qui donc l’a si bien habillée ?… c’est incroyable comme elle est bien !<br
+/>— J’y ai mis tous mes '''soins''', répondit mademoiselle de Boussac. J’espère que j’ai réussi.|source={{w|George Sand}}, ''{{w|Jeanne (roman)|Jeanne}}'', 1844}}
+#* {{exemple | lang=fr
+ | De là, on le renvoya aider à l’emmagasinage des bombes dans les soutes du ''Zeppelin'' — besogne qui exigeait un '''soin''' minutieux.
+ | source={{Citation/H. G. Wells/La Guerre dans les airs/1921|305}}}}
+#* {{exemple | lang=fr
+ | L’Angélus sonne, dans un village où notre armée n’est pas encore, car notre premier '''soin''', dans chaque clocher, est de couper les cordes.
+ | source={{w|Jean Giraudoux}}, ''Retour d’Alsace - Août 1914'', 1916}}
+#* {{exemple | lang=fr
+ | Il choisit avec un '''soin''' méticuleux son plus beau caillou, qu’il plaça dans le cuir du lance-pierres.
+ | source={{w|Louis Pergaud}}, ''{{ws|Un sauvetage}}'', dans ''{{w|Les Rustiques, nouvelles villageoises}}'', 1921}}
+#* {{exemple | lang=fr
+ | Malgré les '''soins''' culturaux, le cortège floristique des cultures sarclées diffère assez peu de celui de nos moissons siliceuses.
+ | source={{w|Gustave Malcuit}}, ''Contributions à l’étude phytosociologique des Vosges méridionales saônoises, les associations végétales de la vallée de La Lanterne'', thèse de doctorat, Société d’édition du Nord, 1929, page 37}}
+#* {{exemple | lang=fr
+ | Mais quand l’Église, profitant de l’effondrement de la puissance romaine et du désarroi provoqué à travers les Gaules par les invasions barbares, s’installa dans le pays sans que nul n’y prît garde, son premier '''soin''' fut de s’assurer de la possession des terres.
+ | source={{w|Léon Berman}}, ''Histoire des Juifs de France des origines à nos jours'', 1937}}
+# [[charge|Charge]], [[fonction]], [[devoir]] de [[prendre soin]] de quelque chose, d’y [[veiller]].
+#* {{exemple | lang=fr
+ | M. Tom Smallways était fruitier de son état et jardinier par vocation, et Jessica, sa modeste épouse, vaquait aux '''soins''' de la boutique.
+ | source={{Citation/H. G. Wells/La Guerre dans les airs/1921|6}}}}
+#* ''Mon père, répondit Giselle, je me suis juré de n’épouser qu’un homme capable de nous venger de Concini !<br
+/>— Ce '''soin''' me regarde ! fit d’Angoulême les dents serrées.'' {{source|{{Citation/Michel Zévaco/Le Capitan/1907}}}}
+#* {{exemple | lang=fr | Je vous confie le '''soin''' de veiller sur mes affaires.}}
+#* {{exemple | lang=fr | Il laisse au temps le '''soin''' de venger sa mémoire.}}
+# {{en particulier}} Les [[détail]]s du [[ménage]], de la [[conduite]] d’une [[maison]], d’une [[ferme]], [[etc.]] et l’[[attention]] qu’ils [[demandent]].
+#* {{exemple | lang=fr
+ | Un ranch pratiquant le naissage aura besoin d'un homme à temps plein pour 400-500 têtes en raison des '''soins''' à donner aux veaux à la naissance.
+ | source=Doris Sayago, Jean-François Tourrand, Marcel Bursztyn et José Augusto Drummond, ''L’Amazonie, un demi-siècle après la colonisation'', 2010, page 213}}
+# {{lexique|médecine|fr}} {{term|surtout au pluriel}} [[traitement|Traitement]] qu’on [[faire|fait]] à un [[malade]], les [[remède]]s qu’on lui [[donner|donne]], des [[attention]]s qu’on a pour le [[soulager]].
+#* {{exemple | lang=fr
+ | Privé de ce casuel, il ne nous serait plus possible d’indemniser notre médecin. Conséquence : plus de '''soins''' gratuits aux indigents.
+ | source={{Citation/Jean Rogissart/Passantes d’Octobre/1958}}}}
+#* {{exemple | lang=fr | Cette maladie réclame des '''soins''' nombreux et compliqués. — Ce malheureux est mort faute de '''soins'''.}}
+# {{au pluriel}} [[attention|Attentions]] qu’on a pour quelqu’un, les [[service]]s qu’on [[lui]] [[rendre|rend]], les [[peine]]s qu’on lui [[épargne]].
+#* {{exemple | lang=fr
+ | Elle était en smoking. Son amie, plus bourgeoise, se prodiguait pour elle en mille '''soins''' touchants, au grand scandale de Trique.
+ | source={{Citation/Francis Carco/Messieurs les vrais de vrai/1927}}}}
+# {{vieilli|fr}} Ce que l'on fait pour plaire.
+#* {{exemple | lang=fr
+ | Il avait tant de douceur et tant de disposition à la galanterie qu’il ne pouvait refuser quelques '''soins''' à celles qui tachaient de lui plaire : ainsi il avait plusieurs maîtresses, mais il était difficile de deviner celle qu'il aimait véritablement.
+ | source={{w|Mme de Lafayette}}, ''La princesse de Clèves'', 1678}}
+# {{vieilli|fr}} [[inquiétude|Inquiétude]], [[peine]] d’esprit, [[souci]].
+#* {{exemple | lang=fr | L’ambition cause bien des '''soins'''.}}
+#* {{exemple | lang=fr | Libre de '''soin''', de '''soins'''.}}
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[acte de soins]]
+* [[attestation de formation aux gestes et soins d’urgence]] ([[AFGSU]])
+* [[avoir soin de]]
+* [[cosméto-soin]]
+* [[cryo-soin]]
+* [[donner des soins]]
+* [[être aux petits soins]]
+* [[injonction de soins]]
+* [[ne pas y avoir de soins]]
+* [[parcours de soin]] ''ou'' [[parcours de soins]]
+* [[prendre soin]]
+* [[refus de soin]]
+* [[rendre des soins]]
+* [[sans-soin]] (pas soigneux)
+* [[sans-soins]] (pas soignable)
+* [[soin palliatif]]
+* [[soins de santé]]
+* [[soins de suite et de réadaptation]] ([[SSR]])
+* [[soins informels]]
+* [[soins intensifs]] ([[SI]])
+* [[télésoin]]
+{{)}}
+
+==== {{S|apparentés}} ====
+* [[soigner]]
+
+==== {{S|traductions}} ====
+{{trad-début|attention à veiller au bon état de quelque chose|1}}
+* {{T|af}} : {{trad-|af|bekommering}}, {{trad-|af|bekommernis}}
+* {{T|de}} : {{trad+|de|Besorgnis}}, {{trad+|de|Sorge}}, {{trad+|de|Sorgfalt|f}}
+* {{T|en}} : {{trad+|en|care}}, {{trad+|en|concern}}
+* {{T|ca}} : {{trad+|ca|cura}}
+* {{T|hr}} : {{trad+|hr|briga}}
+* {{T|da}} : {{trad+|da|omsorg}}, {{trad-|da|omhu}}
+* {{T|es}} : {{trad+|es|cuidado}} ; {{trad+|es|atención}}, {{trad+|es|esmero}}
+* {{T|eo}} : {{trad+|eo|zorgo}}
+* {{T|el}} : {{trad+|el|επιμέλεια|R=epimélia|f}}
+* {{T|grc}} : {{trad|grc|μελέτη|tr=melétê}}
+* {{T|io}} : {{trad+|io|sorgo}}
+* {{T|it}} : {{trad+|it|cura}}
+* {{T|la}} : {{trad+|la|cura}}
+* {{T|nl}} : {{trad+|nl|bekommernis}}, {{trad+|nl|zorgvuldigheid}}, {{trad+|nl|kommer}}, {{trad+|nl|zorg}}
+* {{T|oc}} : {{trad+|oc|suènh}}
+* {{T|ryu}} : {{trad|ryu|念}}, {{trad|ryu|にん|tr=nin}}
+* {{T|pl}} : {{trad+|pl|piecza}}
+* {{T|pt}} : {{trad+|pt|cuidado|m}}, {{trad+|pt|preocupação|f}}, {{trad+|pt|zelo|m}}, {{trad+|pt|intranquilidade|f}}
+* {{T|ro}} : {{trad+|ro|îngrijire}}
+* {{T|ru}} : {{trad+|ru|забота|tr=zabota}}, {{trad+|ru|уход|tr=uhod}}
+* {{T|se}} : {{trad|se|dikšu}}, {{trad|se|dikšun}}, {{trad|se|ávvir}}, {{trad|se|fuolahus}}
+* {{T|sc}} : {{trad-|sc|coidadu}}
+* {{T|srn}} : {{trad|srn|sorgu}}
+* {{T|sv}} : {{trad+|sv|omtanke}}, {{trad+|sv|sorg}}
+* {{T|cs}} : {{trad+|cs|péče}}, {{trad-|cs|ošetřování}}
+* {{T|tr}} : {{trad+|tr|bakım}}
+* {{T|uk}} : {{trad-|uk|турбота|f}}
+{{trad-fin}}
+
+{{trad-début|Traitement qu’on fait à un malade|4}}
+* {{T|de}} : {{trad+|de|Behandlung|f}}
+* {{T|hr}} : {{trad-|hr|njega}}
+* {{T|fi}} : {{trad+|fi|hoito}}
+* {{T|oc}} : {{trad+|oc|suènh}}
+* {{T|se}} : {{trad|se|buohccedikšun}}
+{{trad-fin}}
+
+{{trad-début|inquiétude, peine d’esprit, souci|6}}
+* {{T|en}} : {{trad+|en|care}}
+* {{T|hr}} : {{trad+|hr|pažnja}}
+* {{T|es}} : {{trad+|es|cuidado}} ; {{trad+|es|atención}}
+* {{T|oc}} : {{trad+|oc|suènh}}
+* {{T|se}} : {{trad|se|ávvir}}
+* {{T|cs}} : {{trad+|cs|starost}}, {{trad-|cs|starostlivost}}
+* {{T|uk}} : {{trad-|uk|турбота|f}}
+{{trad-fin}}
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|corps humain|cancer|lampe|maladie|obésité|sexisme|vase grec}}
+
+=== {{S|prononciation}} ===
+* {{pron-rimes|swɛ̃|fr}}
+* {{écouter|lang=fr|France|swɛ̃|audio=Fr-soin.ogg}}
+* {{écouter|lang=fr|France (Muntzenheim)|audio=LL-Q150 (fra)-0x010C-soin.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-soin.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+{{Autres projets|w=Soin|q=Soin}}
+
+=== {{S|références}} ===
+* {{Import:DAF8}}
+{{Références}}
+
+== {{langue|eu}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|eu}}
+
+=== {{S|nom|eu}} ===
+'''soin''' {{pron||eu}}
+# {{lexique|anatomie|eu}} [[dos#fr|Dos]], [[épaule]].
+# Charge.
+
+=== {{S|prononciation}} ===
+* {{écouter|Saint-Sébastien (Espagne)||lang=eu|audio=LL-Q8752 (eus)-Xabier Cañas-soin.wav}}
+
+=== {{S|anagrammes}} ===
+* {{lien|osin|eu}}
+
+=== {{S|références}} ===
+{{R:Elhuyar}}
+
+== {{langue|cim}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|cim}}
+
+=== {{S|verbe|cim}} ===
+'''soin''' {{pron||cim}}
+# [[être#fr|Être]].
+
+{{cimbre luserne}}
+
+=== {{S|références}} ===
+* [https://web.archive.org/web/20201023025421/http://www.lusern.it/documenti/Centro_documentazione/libri-depliant-att--didattica-relazioni-etc-/libri/le-nostre-parole-luserna.pdf Le nostre parole Ünsarne börtar Unsere Wörter]
+
+== {{langue|fi}} ==
+=== {{S|nom|fi|flexion}} ===
+'''soin''' {{pron|ˈsoin|fi}}
+# ''Instructif pluriel de'' {{lien|suo|fi}}.
+
+[[Catégorie:Lexique en français du handicap]]
+[[Catégorie:Sentiments en français]]

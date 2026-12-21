@@ -1,0 +1,159 @@
+{{voir|Pieux}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|la|fr|mot=pius|sens=pieux, qui [[remplit]] ses [[devoirs]] [[envers]] la [[divinité]], [[religieux]], [[saint]], [[sacré]]}}. {{date|lang=fr|vers 980}} ''{{lien|pius|fro}}''.
+
+=== {{S|adjectif|fr}} ===
+{{fr-accord-eux|pi|pj}}
+'''pieux''' {{pron|pjø|fr}}
+# Qui a de la [[piété]] ; qui est [[attaché]] aux [[croyances]], aux [[devoirs]] et aux [[pratiques]] de la [[religion]].
+#* {{exemple | lang=fr
+ | Les personnes vraiment '''pieuses''' doivent se faire un devoir de prier pour l’Église et d’honorer leur évêque; elles doivent aussi prier pour l’avantage spirituel et temporel de l’État, et honorer leur Souverain.
+ | source=''Vies des saints pour tous les jours de l’année'', 1846, note de bas de page 526}}
+#* {{exemple | lang=fr
+ | Ah ! Chartres, n’est pas précisément ce qu’on appelle une ville '''pieuse'''.
+ | source={{w|Joris-Karl Huysmans}}, ''[[s:La Cathédrale/VII|La Cathédrale]]'', Plon-Nourrit, 1915}}
+#* {{exemple | lang=fr
+ | Pieuse et bornée, Proserpine dont le mari était mort en poussant un soupir de soulagement s’était transformée en garde-chiourme pour élever son fils.
+ | source=Charles Exbrayat, ''La Désirade'', Albin Michel, 1985, deuxième partie, chapitre 1}}
+#* {{exemple | lang=fr |Voici ce qu’ont dit les prophètes,<br>Aux jours où ces hommes '''pieux'''<br>Voyaient en songe sur leurs têtes<br>L’Esprit-Saint descendre des cieux : |source= {{w|Victor Hugo}}, ''[[s:Odes et Ballades/Vision|Vision]]'', dans {{w|Odes et Ballades}}, 1828, Paris : chez Ollendorf, tome 24 des Œuvres complètes, 1912, p. 82}}
+# {{par extension|fr}} Qui [[servir|sert]] aux [[exercice]]s de piété.
+#* {{exemple | lang=fr
+ | En aucune province française on ne rencontre, autant qu’en Bretagne, de '''pieux''' monuments.
+ | source={{Citation/Ludovic Naudeau/La France se regarde/1931}}}}
+#* {{exemple | lang=fr | Image '''pieuse'''; médaille '''pieuse'''.}}
+# Qui [[partir|part]] d’un [[esprit]] [[touché]] des [[sentiments]] de la religion.
+#* {{exemple | lang=fr
+ | Bientôt paraît le kesksou (cous-cous) traditionnel, et nous l’attaquons avec un '''pieux''' bismillah (au nom de Dieu).
+ | source={{w|Frédéric Weisgerber}}, ''Trois mois de campagne au Maroc : étude géographique de la région parcourue'', Paris : Ernest Leroux, 1904, page 31}}
+#* {{exemple | lang=fr | Pensée '''pieuse'''. — Dessein '''pieux'''. — '''Pieuse''' méditation.}}
+#* {{exemple | lang=fr | De '''pieux''' établissements. — De '''pieuses''' largesses.}}
+# {{familier|fr}} {{ironique|fr}} [[peu|Peu]] [[éclairé]].
+#* {{exemple | lang=fr
+ | On a vu jusqu’ici ce qui se passa au village de Bun Hill, et comment le déluge des innovations submergea sa '''pieuse''' rusticité.
+ | source={{Citation/H. G. Wells/La Guerre dans les airs/1921|118}}}}
+# {{par extension|fr}} Qui [[tient]] à la piété [[filiale]] et à [[certains]] [[autres]] [[sentiment]]s [[humains]] de [[vénération]].
+#* {{exemple | lang=fr | Ses soins '''pieux''' ont prolongé la vie de son père.}}
+#* {{exemple | lang=fr | On l’entourait avec un '''pieux''' respect.}}
+#* ''J’ai conservé un '''pieux''' souvenir de ses vertus, de ses bienfaits''.
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[croire pieusement]]
+* [[croyance pieuse]] ''(opinion qu’adoptent des personnes pieuses, quoiqu’elle ne soit pas prescrite par la foi)''
+* [[image pieuse]]
+* [[legs pieux]] ''(legs que l’on fait, pour être employé en œuvres pies)''
+* [[Pie]]
+* [[pieuse croyance]] ''(opinion peu fondée)''
+* [[pieusement]]
+* [[pieux mensonge]]
+* [[souvenir pieux]] (image mortuaire)
+* [[vœu pieux]] ''(souhait très bien intentionné et d’une belle inspiration spirituelle mais qui n’a aucune chance de se réaliser)''
+{{)}}
+
+==== {{S|apparentés}} ====
+* [[piété]]
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|bestiaire médiéval}}
+
+==== {{S|traductions}} ====
+{{trad-début|Qui a de la piété, qui est attaché aux croyances, aux devoirs et aux pratiques de la religion.|1}}
+* {{T|de}} : {{trad+|de|fromm}}
+* {{T|en}} : {{trad+|en|pious}}, {{trad+|en|devout}}, {{trad+|en|godfearing}}
+* {{T|zh}} : {{trad+|zh|虔诚|tr=qiánchéng|tradi=虔誠}}
+* {{T|es}} : {{trad+|es|piadoso}}
+* {{T|fi}} : {{trad+|fi|hurskas}}
+* {{T|it}} : {{trad+|it|pio}}
+* {{T|avk}} : {{trad|avk|lorbaf}}
+* {{T|lb}} : {{trad-|lb|fromm}}
+* {{T|se}} : {{trad|se|hurskkis}}
+* {{T|zdj}} : {{trad|zdj|-a ɗini|tr=-a dini}}
+* {{T|scn}} : {{trad-|scn|piu|m}}
+* {{T|svm}} : {{trad|svm|bòžijī}}
+* {{T|solrésol}} : {{trad|solrésol|dos'olla}}
+* {{T|yi}} : {{trad-|yi|פרום}}
+{{trad-fin}}
+
+{{trad-début|{{par extension|nocat=1}} Qui sert aux exercices de piété.|2}}
+* {{T|en}} : {{trad+|en|pious}}
+{{trad-fin}}
+
+{{trad-début|Qui part d’un esprit touché des sentiments de la religion.|3}}
+* {{T|en}} : {{trad+|en|pious}}
+* {{T|avk}} : {{trad|avk|lorbaf}}
+* {{T|scn}} : {{trad-|scn|piu|m}}
+* {{T|solrésol}} : {{trad|solrésol|dos'olla}}
+{{trad-fin}}
+
+{{trad-début|{{familier|nocat=1}} {{ironique|nocat=1}} Peu éclairé.|4}}
+* {{T|en}} : {{trad+|en|pious}}
+{{trad-fin}}
+
+{{trad-début|{{par extension|nocat=1}} Qui tient à la piété filiale et à certains autres sentiments humains de vénération.|5}}
+* {{T|en}} : {{trad+|en|pious}}
+* {{T|zh}} : {{trad+|zh|孝顺|tr=xiàoshùn|tradi=孝順}}
+* {{T|scn}} : {{trad-|scn|piu|m}}
+{{trad-fin}}
+
+===== {{S|traductions à trier}} =====
+* {{T|af|trier}} : {{trad-|af|godsdienstig}}
+* {{T|de|trier}} : {{trad+|de|fromm}}, {{trad+|de|gottesfürchtig}}
+* {{T|ang|trier}} : {{trad-|ang|æfæst}}
+* {{T|ca|trier}} : {{trad-|ca|piadós}}, {{trad-|ca|pietós}}
+* {{T|da|trier}} : {{trad+|da|from}}
+* {{T|es|trier}} : {{trad+|es|piadoso}}, {{trad+|es|devoto}}, {{trad-|es|pièsa}}
+* {{T|eo|trier}} : {{trad+|eo|pia}}
+* {{T|fo|trier}} : {{trad-|fo|gudsóttandi}}
+* {{T|fi|trier}} : {{trad+|fi|hurskas}}
+* {{T|fy|trier}} : {{trad-|fy|from}}
+* {{T|el|trier}} : {{trad+|el|ευσεβής}}, {{trad+|el|θρήσκος}}, {{trad+|el|θεοφοβούμενος|tr=theofovoúmenos}}
+* {{T|io|trier}} : {{trad+|io|pia}}
+* {{T|id|trier}} : {{trad+|id|alim}}, {{trad+|id|saleh}}, {{trad+|id|taat}}
+* {{T|it|trier}} : {{trad+|it|pio}}
+* {{T|la|trier}} : {{trad-|la|castus}}, {{trad+|la|pius}}, {{trad+|la|sanctus}}, {{trad+|la|sanctimonialis}}, {{trad+|la|pies}}
+* {{T|nl|trier}} : {{trad+|nl|devoot}}, {{trad+|nl|godsdienstig}}, {{trad+|nl|godvrezend}}, {{trad+|nl|vroom}}
+* {{T|no|trier}} : {{trad+|no|from}}
+* {{T|pap|trier}} : {{trad|pap|deboto}}, {{trad|pap|religioso}}
+* {{T|pl|trier}} : {{trad+|pl|nabożny}}, {{trad+|pl|pobożny}}
+* {{T|pt|trier}} : {{trad+|pt|piedoso}}, {{trad+|pt|pio}}, {{trad+|pt|religioso}}
+* {{T|ru|trier}} : {{trad+|ru|благочестивый}}, {{trad+|ru|богобоязненный}}, {{trad+|ru|набожный}}
+* {{T|se|trier}} : {{trad|se|oskkolaš}}
+* {{T|srn|trier}} : {{trad|srn|fromu}}, {{trad|srn|fron}}, {{trad|srn|santa}}, {{trad|srn|santafasi}}
+* {{T|sv|trier}} : {{trad-|sv|gudlig}}
+* {{T|cs|trier}} : {{trad+|cs|pobožný}}, {{trad+|cs|nábožný}}
+* {{T|tr|trier}} : {{trad+|tr|dindar}}
+{{trad-fin}}
+
+=== {{S|nom|fr|flexion|num=1}} ===
+{{fr-rég-x|pjø|s=pieu}}
+'''pieux''' {{pron|pjø|fr}} {{m}}
+# ''Pluriel de'' [[pieu]].
+#* {{exemple | lang=fr
+ | Autour de Gouloux, les arbustes étaient attachés entre eux, une fois plaissés, avec un lien, sans l’aide de '''pieux'''.
+ | source=Claude Régnier, ‎Paule Bertrand, ''Les parlers du Morvan'', volume 1, 1979, page 176}}
+
+=== {{S|nom|fr|flexion|num=2}} ===
+{{fr-rég-x|pjø|s=pieu}}
+'''pieux''' {{pron|pjø|fr}} {{m}}
+# ''Pluriel de'' [[pieu]].
+
+=== {{S|prononciation}} ===
+* {{pron|pjø|fr}}
+** {{pron-rimes|pjø|fr}}
+** {{écouter|lang=fr|France <!-- précisez svp la ville ou la région -->|pjø|audio=Fr-pieux.ogg|titre=un pieux}}
+** {{écouter|lang=fr|France (Vosges)|pjø|audio=LL-Q150 (fra)-LoquaxFR-pieux.wav}}
+* {{écouter|Normandie (France)||lang=fr|audio=LL-Q150 (fra)-Roptat-pieux.wav}}
+* {{écouter|Cornimont (France)||lang=fr|audio=LL-Q150 (fra)-Poslovitch-pieux.wav}}
+
+==== {{S|homophones|fr}} ====
+* [[pieu]] (pièce de bois ; lit)
+
+=== {{S|voir aussi}} ===
+{{Autres projets|w=Pieux}}
+
+=== {{S|références}} ===
+* {{Import:DAF8}}
+
+[[Catégorie:Lexique en français de la religion]]

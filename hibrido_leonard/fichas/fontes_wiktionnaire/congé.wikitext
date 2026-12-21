@@ -1,0 +1,206 @@
+{{voir|conge}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{laé|fr|nom|1}} {{siècle|lang=fr|XV}}{{R|Littré}} En {{étyl|fro|fr|mot=cumgiet}}{{R|TLFi}}, issu du {{étyl|la|fr|mot=commeatus}}{{R|TLFi}}, participe passé de ''[[commeo#la|commeare]]'' (« aller, s'en aller, passer »), de ''[[co-#la|cum-]]'', et ''[[meo#la|meare]]'' « aller » ; l'{{pron|e|fr}} ou l'{{pron|i|fr}} se changeant en {{pron|ʒ|fr}} dans ces sortes de mots : ''[[somniare]]'' « songer », ''[[serviens]]'' « sergent », etc.
+: [[cognat#fr-linguistique|Cognat]], via le latin, avec le wallon ''{{lien|condjî|wa}}'', l’ancien occitan ''{{lien|comjat|pro}}, {{lien|conjat|pro}}'', le catalan ''{{lien|comiat|ca}}'', ou l’italien ''{{lien|commiato|it}}''{{R|Littré}}.
+: {{laé|fr|nom|2}} {{date||lang=fr}} {{apocope|fr|m=1}} de [[congélateur]], [[congélo]], [[congel]].
+
+=== {{S|nom|fr|num=1}} ===
+{{fr-rég|kɔ̃.ʒe}}
+[[Fichier:Arrondi et conge.svg|vignette|'''Congé''' et arrondi en mécanique (6)]]
+'''congé''' {{pron|kɔ̃.ʒe|fr}} {{m}}
+# [[permission|Permission]] d’[[aller]], de [[venir]], de s’[[absenter]], de se [[retirer]].
+#* {{exemple | lang=fr | Cet employé a obtenu un '''congé''' de huit jours.}}
+#* {{exemple | lang=fr
+ | Lui-même, à son dernier '''congé''', en plaisantait devant moi, d'être un gradé de la marine qui, comme le petit navire de la chanson, n'avait ja-ja-jamais navigué.
+ | source={{w|Charles Le Goffic}}, ''Bourguignottes et pompons rouges'', 1916, page 151}}
+#* {{exemple|lang=fr|Alors maman, qui, en toutes circonstances, savait ce qui se fait et ce qui ne se fait pas, se leva et nous obligea tous à nous lever, sauf Mme Duport qui dut sentir le '''congé''' que lui signifiait maman, adouci d’une formule de gratitude pour les renseignements qu’elle nous avait donnés.|source={{w|François Mauriac}}, ''{{w|Un adolescent d’autrefois}}'', Flammarion, 1969, page 73}}
+#* '''''Congé''' de convalescence. Être en '''congé'''.
+#* {{exemple | lang=fr | Accorder un '''congé''' de huit jours.}}
+#* ''Ce député a demandé un '''congé''' à la Chambre, pour cause de maladie.
+# {{en particulier}} {{vieilli|fr}} En parlant d’un [[domestique]], action de se retirer tout à fait ou fait d'être renvoyé par son maître. {{note}} Dans ce sens, s'emploie généralement avec l'adjectif possessif.
+#* ''Un domestique qui demande son '''congé'''.
+#* {{exemple | lang=fr | Son maître lui a donné '''congé''', son '''congé'''.}}
+# {{lexique|éducation|fr}} [[vacance#fr|Vacances]] [[scolaire]]s.
+#* ''Jours de '''congé'''.
+#* ''Les élèves ont eu '''congé'''.
+#* ''C’est demain '''congé'''.
+#* {{exemple | lang=fr | Les '''congés''' de Noël, de Pâques.}}
+# {{term|Simplement}} Permission, [[autorisation]].
+#* {{exemple | lang=fr | Se marier sans le '''congé''' de ses parents.}}
+# {{lexique|fiscalité|fr}} {{vieilli|fr}} Permission de [[transporter]] la [[marchandise]] dont les [[droit]]s [[acquitter|ont été acquittés]].
+#* {{exemple | lang=fr | On peut expédier ce vin, voici le '''congé'''.}}
+#* {{exemple | lang=fr
+ | Le 29 janvier 1686, il stipule que tout canot chargé de marchandises et ne possédant pas de '''congé''' dûment signé sera confisqué.
+ | source={{w|Jacques Lacoursière}}, ''Histoire populaire du Québec'', volume 1, « Des origines à 1791 », 2013, page 244}}
+# {{lexique|mécanique|fr}} [[arrondi#fr|Arrondi]] rentrant créant un raccordement progressif entre deux surfaces.
+#* {{exemple|lang=fr}}
+# {{lexique|architecture|fr}} [[raccordement|Raccordement]] d’une [[moulure]] et d’un [[parement]].
+#* {{exemple|lang=fr}}
+# {{lexique|sculpture|fr}} {{outils|fr}} [[outil|Outil]] de [[sculpture]] pour faire un congé.
+#* {{exemple|lang=fr}}
+# {{lexique|marine|fr}} [[laissez-passer#fr|Laissez-passer]] que le [[capitaine]] d’un [[navire]] doit avoir quand il quitte le port pour [[prendre la mer]].
+#* {{exemple|lang=fr}}
+# {{lexique|administration|fr}} [[acte|Acte]], [[écrit]] ou [[verbal]], par lequel le [[propriétaire]] ou le principal [[locataire]] d’une [[maison]], d’une [[ferme]], etc., [[signifier|signifie]] à un locataire ou [[fermier]] qu’il ait à [[vider]] les [[lieu]]x dans un certain temps.
+#* {{exemple | lang=fr | Ce propriétaire a donné '''congé''' à son fermier, à son locataire.}}
+#* {{exemple | lang=fr | Recevoir '''congé'''.}}
+#* {{exemple | lang=fr
+ | À sa sortie de l’hôpital, elle réintégra son petit appartement de la rue des Entrepreneurs (Justine avait réussi à convaincre sa propriétaire de ne pas tenir compte du '''congé''' que celle-ci lui avait adressé).
+ | source={{w|Delphine de Vigan}}, ''{{w|Rien ne s’oppose à la nuit}}'', J.-C. Lattès, 2011}}
+## On le dit également d’un locataire à l’égard du propriétaire ou du principal locataire.
+##* {{exemple | lang=fr
+ | Lorsque le locataire se marie en cours de bail, le conjoint qui n'a pas signé le contrat peut quand même se prévaloir du bail. Il faudra donc que le renon donné par les locataires soit signé par les deux époux et si l'un ne le fait pas, le bailleur pourra considérer que le '''congé''' est nul.
+ | source=Pierre Jammar, ''Guide du propriétaire bailleur et de ses conseillers'', EdiPro, {{2e|édition}}, 2016}}
+
+==== {{S|synonymes}} ====
+; Fiscalité
+* [[acquit]]
+* [[passavant]]
+* [[laissez-passer]]
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[audience de congé]]
+* [[congéable]]
+* [[congés annuels]]
+* [[congé bonifié]]
+* [[congé faute de plaider]] (défaut que le défendeur obtient à l’audience contre le demandeur qui ne se présente pas pour soutenir sa cause)''
+* [[congé individuel de formation]] ''[[CIF]]''
+* [[congé maladie]]
+* [[congé maternité]]
+* [[congé menstruel]]
+* [[congé par anticipation]]
+* [[congé payé]]
+* [[congé pathologique]]
+* [[congé pénitentiaire]]
+* [[congédier]]
+* [[délai-congé]]
+* [[donner son congé]], [[donner congé]]
+* [[jour de congé]]
+* [[prendre congé]]
+{{)}}
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|bouchon de liège|travail}}
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|de}} : {{trad+|de|Entlassung}}, {{trad+|de|Ferien}}
+* {{T|en}} : {{trad+|en|discharge}}, {{trad+|en|paying off}}, {{trad+|en|dismissal}}, {{trad+|en|lay-off}}, {{trad+|en|sack}} {{GB|nocat=1}}, {{trad+|en|spare time}}, {{trad+|en|time off}}, {{trad+|en|vacation}}, {{trad+|en|holiday}}, {{trad+|en|leave}}, {{trad+|en|leisure}}, {{trad+|en|eviction}}
+* {{T|bolze}} : {{trad|bolze|picousse}}
+* {{T|br}} : {{trad-|br|ehan-labour|m}}
+* {{T|da}} : {{trad+|da|ferie}}, {{trad+|da|orlov|c}}, {{trad+|da|afsked|c}}, {{trad-|da|opsigelse|c}}
+* {{T|es}} : {{trad+|es|vacaciones|p}}, {{trad-|es|permiso de trabajo|m}}, {{trad-|es|baja laboral|f}}
+* {{T|eo}} : {{trad-|eo|maldungo}}
+* {{T|fy}} : {{trad+|fy|fakânsje}}
+* {{T|ka}} : {{trad+|ka|შვებულება|tr=švebuleba}} (sens 1), {{trad-|ka|არდადეგები|tr=ardadegebi}} (sens 3)
+* {{T|io}} : {{trad+|io|konjedo}}
+* {{T|it}} : {{trad+|it|commiato}}, {{trad+|it|congedo}}, {{trad-|it|sfratto (10)|m}}, {{trad-|it|vacanze (3)|p}}
+* {{T|kk}} : {{trad-|kk|демалыс|tr=demalıs (3)}}
+* {{T|nl}} : {{trad-|nl|afmonstering}}, {{trad+|nl|congé}}, {{trad+|nl|ontslag}}, {{trad+|nl|vakantie}}, {{trad+|nl|vrije tijd}}, {{trad+|nl|verlof}}
+* {{T|no}} : {{trad+|no|ferie}}
+* {{T|oc}} : {{trad+|oc|comjat}}
+* {{T|pap}} : {{trad|pap|fakansi}}, {{trad|pap|vakashon}}
+* {{T|pl}} : {{trad+|pl|urlop}}, {{trad+|pl|wczasy}}
+* {{T|pt}} : {{trad+|pt|licença}}
+* {{T|ro}} : {{trad+|ro|concediu|n}}
+* {{T|ru}} : {{trad+|ru|отпуск|tr=otpusk}}
+* {{T|se}} : {{trad|se|lohpi}}
+* {{T|ses}} : {{trad|ses|katega}}
+* {{T|sv}} : {{trad+|sv|ferier}}, {{trad+|sv|semester}}
+* {{T|uk}} : {{trad-|uk|відпустка|f|tr=vidpustka (sens 1)}}
+{{trad-fin}}
+
+=== {{S|nom|fr|num=2}} ===
+{{fr-rég|kɔ̃.ʒe}}
+'''congé''' {{pron|kɔ̃.ʒe|fr}} {{m}}
+
+# {{familier|fr}} {{rare|fr}} [[congélateur|Congélateur]].
+#* {{exemple|lang=fr 
+ | Le puzzle est facile à reconstituer. Tout concorde ! Le sac ? C’est celui dans lequel reposait l’enfant. De plus, il leur fallait conserver le corps dans le froid : les briques entreposées dans le '''congé''' ! 
+ | source=Elizabeth Floriant, Guy Floriant, ''Je hais la campagne, ma femme adore !'', Éditions du Rocher, 2008
+ | lien=https://www.google.fr/books/edition/Je_hais_la_campagne_ma_femme_adore/C18-DwAAQBAJ?hl=fr&gbpv=1&pg=PT161&printsec=frontcover}}
+#* {{exemple|lang=fr 
+ | Ah merci pour l'info même si j'aurai du m'en douter, je viens de lever les filets et les mettre au '''congé''', ça sera à la tahitienne aussi pour ce limon alors. 
+ | source=AdrienC ''(pseudonyme)'', sujet « CR Espagne, Almeria 23/06 et 25/06 », sur le forum du site ''chasse-sous-marine.com'', 28 juin 2021 | lien=https://www.chasse-sous-marine.com/forums/topic/70870-cr-espagne-almeria-2306-et-2506/#comment-1201213:~:text=cong%C3%A9
+}}
+
+=== {{S|prononciation}} ===
+* {{pron-rimes|kɔ̃.ʒe|fr}}
+* {{écouter|lang=fr|France|kɔ̃.ʒe|audio=Fr-congé.ogg}}
+* {{écouter|lang=fr|Suisse (Lausanne)|kɔ̃.ʒe|audio=LL-Q150 (fra)-Eihel-congé.wav}}
+* {{écouter|Céret (France)|kɔ̃.ʒe|lang=fr|audio=LL-Q150 (fra)-Fabricio Cardenas (Culex)-congé.wav}}
+* {{écouter|Somain (France)|kɔ̃.ʒe|lang=fr|audio=LL-Q150 (fra)-Jérémy-Günther-Heinz Jähnick-congé.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-congé.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{WP}}
+* {{Vikidia}}
+
+=== {{S|références}} ===
+* {{R:DAF8}}
+{{références}}
+
+[[Catégorie:Mots en français comportant un /ʒ/ ou un /ʃ/ provenant d’un /j/ précédé d’une consonne labiale]]
+
+== {{langue|gallo}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|gallo}}
+
+=== {{S|nom|gallo}} ===
+'''congé''' {{pron||gallo}} {{m}} {{gallo-graphie|inconnue}}
+# [[service militaire|Service militaire]].
+
+=== {{S|références}} ===
+* {{R:Trémeur|vue=c}}
+
+== {{langue|avk}} ==
+=== {{S|étymologie}} ===
+: {{avk-arbitraire}}<ref>{{avk-ref-arbitraire}}</ref>.
+
+=== {{S|verbe|avk}} ===
+{{avk-conj|cong|é|e}}
+'''congé''' {{pron|ʃɔnˈgɛ|avk}} <small>ou</small> {{pron|ʃonˈge|avk}} <small>ou</small> {{pron|ʃɔnˈge|avk}} <small>ou</small> {{pron|ʃonˈgɛ|avk}} {{t|avk}}
+# [[résorber|Résorber]], [[absorber]].
+
+==== {{S|dérivés}} ====
+* [[congera#avk|congera]]
+* [[congewé#avk|congewé]]
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=avk|France|ʃonˈgɛ|audio=congé.wav}}
+
+=== {{S|références}} ===
+* {{Kotapedia|cong_e}}
+{{références}}
+[[Catégorie:Lexique en kotava de la physique]]
+[[Catégorie:Mots en kotava répertoriés sur Kotapedia]]
+
+== {{langue|nl}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|nl}}
+
+=== {{S|nom|nl}} ===
+'''congé''' {{pron||nl}}
+# [[#fr|Congé]].
+#* {{exemple|lang=nl}}
+
+==== {{S|synonymes}} ====
+* [[afmonstering]]
+* [[ontslag]]
+* [[verwijdering]]
+* [[verzending]]
+* [[wegzending]]
+
+=== {{S|taux de reconnaissance}} ===
+{{nl-taux|69,6|84,8|pourB=85|pourNL=70}}
+
+=== {{S|prononciation}} ===
+* {{écouter|||lang=nl|audio=Nl-congé.ogg}}
+
+=== {{S|références}} ===
+{{références}}

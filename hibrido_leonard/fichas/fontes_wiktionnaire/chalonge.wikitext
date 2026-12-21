@@ -1,0 +1,42 @@
+== {{langue|fro}} ==
+=== {{S|étymologie}} ===
+:''(Adjectif)'' Du {{étyl|la|fro|mot=Catalauni}}, le nom est dérivé de l’adjectif.
+:''(Nom 2)'' Du {{étyl|la|fro|mot=calumnia|sens=accusation fausse, chicane en justice}}.
+
+=== {{S|adjectif|fro}} ===
+'''chalonge''' {{pron-recons||fro}}
+# De [[Châlons]] ([[Châlons-en-Champagne]]).
+#* {{exemple|lang=fro}}
+
+==== {{S|variantes}} ====
+* {{lien|chaalonge|fro}}
+* {{lien|chaloinge|fro}}
+
+=== {{S|nom|fro|num=1}} ===
+'''chalonge''' {{pron-recons||fro}} {{f}}
+# [[monnaie|Monnaie]] de [[Châlons]].
+#* {{exemple|lang=fro}}
+
+=== {{S|nom|fro|num=2}} ===
+'''chalonge''' {{mf}}
+# [[réclamation|Réclamation]] en [[justice]].
+#* {{exemple | lang=fro
+ | A l’en motrée en '''chalonge'''? Oïl et jor de conseil; et doit l’en offrit les deners en la place; et se aucuns empire la chose por que ele ne soit chalongié dedanz l’an, le puet-il fere? L’en dit que nenil, et s’il amende, aura-il son commencement?
+ | source=« Li Livres de jostice et de plet », publié pour la première fois d’après le manuscrit unique de la Bibliothèque Nationale}}
+# [[litige|Litige]], [[contestation]], [[dispute]].
+# [[défi|Défi]] au [[duel]].
+# [[calomnie|Calomnie]].
+
+==== {{S|variantes orthographiques}} ====
+* {{lien|calunje|fro}}
+* {{lien|chalenge|fro}}
+
+==== {{S|dérivés autres langues}} ====
+* {{L|en}} : {{lien|challenge|en}}
+
+==== {{S|synonymes}} ====
+* [[chalongement]]
+* [[chalengement]]
+
+=== {{S|références}} ===
+*{{R:Godefroy}}

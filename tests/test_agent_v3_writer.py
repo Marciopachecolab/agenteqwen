@@ -407,7 +407,7 @@ class AgentTests(unittest.TestCase):
     def test_config_uses_isolated_agent_and_no_dataset_examples(self):
         config = json.loads(CONFIG.read_text(encoding="utf-8"))
         self.assertEqual(config["agent"], "boost_v3_writer")
-        self.assertEqual(config["model"], "qwen3-vl:8b")
+        self.assertEqual(config["model"], "qwen3:8b")
         self.assertEqual(config["extra"]["num_ctx"], 3072)
         self.assertTrue(config["filter_rules"])
         self.assertEqual(config["jury_k"], 0)

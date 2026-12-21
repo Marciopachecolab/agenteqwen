@@ -1,0 +1,309 @@
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{date|lang=fr|1080}} ''quir'' (''Chanson de Roland''). Du {{étyl|la|fr|mot=corium|dif=cŏrĭum|sens=peau (cuir, robe) des animaux » ; « peau de l’homme}}{{réf|1}}.
+
+=== {{S|nom|fr}} ===
+{{fr-rég|kɥiʁ}}
+[[Image:Broe & Co. (8643770020).jpg|vignette|Ceintures en '''cuir'''. (sens 2)]]
+[[File:Cuir à rasoir (1912).jpg|thumb|Un '''cuir'''. (sens 4)]]
+[[Image:Cuirs de fruits kiwi banane pomme raisin canneberge pomme kiwi tomate.jpg|vignette|'''Cuirs''' de fruits. (sens 8)]]
+'''cuir''' {{pron|kɥiʁ|fr}} {{m}}
+# [[peau|Peau]] [[épais]]se de [[certain]]s animaux.
+#* {{exemple | lang=fr | L’âne et le mulet ont le '''cuir''' extrêmement épais et dur.}}
+# [[peau|Peau]] des animaux, quand elle [[séparer|est séparée]] de la [[chair]] et [[corroyer|corroyée]].
+#* {{exemple | lang=fr
+ | Autrefois, nos écorces se vendaient à vil prix, et nos '''cuirs''' n’avaient pas une grande valeur ; mais nos écorces et nos cuirs, une fois bonifiés, la rivière nous permit de construire des moulins à tan, il nous vint des tanneurs dont le commerce s’accrut rapidement.
+ | source=Honoré de Balzac, ''Le Médecin de campagne'', 1833, édition de 1845, chapitre premier}}
+#* {{exemple | lang=fr
+ | L’ameublement était sommaire : un bureau, un fauteuil de '''cuir''', des classeurs métalliques, deux petites tables dont l’une supportait une presse à copier.
+ | source=Claude Orval, ''Un Sursis pour Hilda'', Librairie des Champs-Élysées, 1960, première partie, chapitre premier}}
+#* {{exemple | lang=fr
+ | L’écorce de chêne, employée pour le tannage des '''cuirs''', est un élément important de la richesse forestière du département.
+ | source={{Citation/Edmond Nivoit/Notions élémentaires sur l’industrie dans le département des Ardennes/1869|173}}}}
+#* {{exemple | lang=fr
+ | Il choisit avec un soin méticuleux son plus beau caillou, qu’il plaça dans le '''cuir''' du lance-pierres, puis, une jambe en avant, l’autre en arrière, le buste cambré, il tendit les élastiques.
+ | source={{w|Louis Pergaud}}, ''[[s:Un sauvetage|Un sauvetage]]'', dans ''{{w|Les Rustiques, nouvelles villageoises}}'', 1921}}
+#* {{exemple | lang=fr
+ | Lo…, aidé d’un autre, m’attacha par les poignets et les chevilles avec des lanières de '''cuir''' fixées au bois.
+ | source={{w|Henri Alleg}}, ''La Question'', 1957}}
+# {{par extension}} [[objet|Objet]] fabriqué dans une telle peau.
+#* {{exemple | lang=fr
+ | On l’expulsa de sa jolie cabine,dont le personnage à tête d’oiseau reprit possession, jurant entre ses dents et réemménageant ses '''cuirs''' à rasoir, ses tire-bottes d’aluminium, ses brosses, ses miroirs et ses pots de pommade.
+ | source={{Citation/H. G. Wells/La Guerre dans les airs/1921|170}}}}
+#* {{exemple | lang=fr
+ | Le quartier où tous les dix mètres un grand noir patibulaire vous tendait un paquet de mouchoirs frappé de l’image d'une fille en '''cuir''' ou en bikini avec, au dos, le plan d'accès vers un bar à hôtesses.
+ | source=Jean-Philippe Depotte, ''Le chemin des dieux'', Éditions Denoël, 2013}}
+#* {{exemple | lang=fr
+ | J'avais toujours mon '''cuir''' sur le dos, et ma casquette sur l'œil.
+ | source={{w|Romain Gary}}, ''La promesse de l'aube'', Folio}}
+# {{en particulier}} [[lanière|Lanière]] de cuir tendue que les [[barbier]]s et les coiffeurs utilisaient pour parfaire l’affûtage des [[rasoir]]s ([[coupe-choux]]), pour éliminer le [[morfil]]. On le nomme aussi "''cuir à repasser''".
+#* {{exemple|Quand on voulait raviver le tranchant du rasoir,on se servait d'un '''cuir''' enduit de pommade dans laquelle on avait incorporé de la potée d'émeri, de la potée d'acier et de la potée d'étain, puis pour adoucir le tranchant on le passait sur un autre '''cuir''' enduit de pommade dans laquelle on mettait de l'ardoise réduite en poudre.|source=Camille Pagé, ''La coutellerie depuis l'origine jusqu'à nos jours'' tome 1, éd. H. Rivière, 1896|lang=fr}}
+#* {{exemple|Pour affûter son rasoir, il faut tenir son '''cuir''' de la main gauche, y promener ensuite parfaitement à plat son rasoir , en y décrivant un X et en le tirant alternativement sept à huit fois le dos et le talon en avant, de haut en bas, puis de bas en haut, et [...]|source= Jean Baptiste Glaire, Joseph-Alexis Walsh (sous la direction de), ''Encyclopédie Catholique'' yome 1, éd. Parent-Desbarres, 1839|lang=fr}}
+# {{en particulier}} {{par métonymie|fr}}{{lexique|sport|fr}} [[ballon|Ballon]] de cuir.
+#* {{exemple | lang=fr
+ | L’appui vidéo a permis de trancher que le '''cuir''' avait bel et bien franchi la ligne de justesse.
+ | source=Gwenn Lucas, « [http://www.lesoir.be/572667/article/bresil-2014/2014-06-15/france-n-pas-force-son-talent-pour-battre-honduras-3-0 La France n’a pas forcé son talent pour battre le Honduras (3-0)] », ''Le Soir'', juin 2014}}
+# [[peau|Peau]] de l’[[homme]].
+#* {{exemple | lang=fr
+ | Rien de très précis, mais un peu comme ces effluves électriques qui vous chatouillent le '''cuir''', avant l'orage, et font se redresser à rebrousse poil la toison intime des ménesses.
+ | source=Marcel-Étienne Grancher, ''Ce mec est contagieux'', Éditions Champs fleuris, Lyon, 1951, chapitre 1}}
+#* {{exemple | lang=fr
+ | Et il semblait vouloir s’arracher les cheveux. Il se les serait bien tous tirés du '''cuir''' sans que je l’en empêchasse. Mais il s’arrêta de lui-même avant de s’être fait grand mal.
+ | source={{w|Anatole France}}, ''Le crime de Sylvestre Bonnard'', réédition Le Livre de Poche, 1967, page 59}}
+# {{lexique|linguistique|fr}} [[procédé|Procédé]] de [[langage]] qui [[consister|consiste]] à [[lier]] les mots entre eux avec un {{pron|t|fr}} qui ne fait partie d’aucun mot. Lorsqu’il s’agit d’un {{pron|z|fr}} on parle de ''[[velours]]''.
+#* {{exemple|lang=fr|Un homme de vingt ans se soumettre à étudier comme un enfant, et encore avec un vieux soldat, qui ne pouvait parler sans faire des '''''cuirs''''' !|source={{w|Stendhal}}, ''{{w|Lucien Leuwen}}'', 1834}}
+#* {{exemple | lang=fr
+ | — Ça n’en aura pas moins été un ''gniaf'' qui sera entré ici le premier, comme un sorbonniot, et que toute la valetaille de bureau ou d’office aura salué ! Nous aurons introduit le '''''cuir''''' dans le Conservatoire de la langue française, et flanqué un coup de pied au derrière de la tradition !
+ | source={{w|Jules Vallès}}, ''{{ws|L’Insurgé (Vallès)/Texte entier|L’Insurgé}}'', G. Charpentier, 1908}}
+#* {{exemple|lang=fr|« Vous êtes excellente, lui dis-je mielleusement, vous êtes gentille, vous avez mille qualités, mais vous en êtes au même point que le jour où vous êtes arrivée à Paris, aussi bien pour vous connaître en choses de toilette que pour bien prononcer les mots et ne pas faire de '''cuirs'''. » Et ce reproche était particulièrement stupide, car ces mots français que nous sommes si fiers de prononcer exactement ne sont eux-mêmes que des « '''cuirs''' » faits par des bouches gauloises qui prononçaient de travers le latin ou le saxon, notre langue n'étant que la prononciation défectueuse de quelques autres. Le génie linguistique à l'état vivant, l'avenir et le passé du français, voilà ce qui eût dû m'intéresser dans les fautes de Françoise.|source={{w|Marcel Proust}}, ''{{w|Sodome et Gomorrhe (Proust|Sodome et Gomorrhe}}'', Gallimard, 1921-1922}}
+#* Pied'' était ''pié'' au moyen âge, le ''d'' étant une pure graphie rétablie par la Renaissance : la prononciation ''pyé t à tèr'' (pied-à-terre) est donc un '''cuir''' légitimé.'' {{source|{{w|Albert Dauzat}}, ''Phonétique et grammaire historiques de la langue française'', Larousse, 1950, page 115}}
+#* {{?|sens plus large?|fr}} ''Comme elle n’avait aucune instruction et avait peur de faire des fautes de français, elle prononçait exprès d’une manière confuse, pensant que si elle lâchait un '''cuir''' il serait estompé d’un tel vague qu’on ne pourrait le distinguer avec certitude, de sorte que sa conversation n’était qu’un graillonnement indistinct duquel émergeaient de temps à autre les rares vocables dont elle se sentait sûre.'' {{source|{{w|Marcel Proust}}, ''{{ws|Du_côté_de_chez_Swann/Partie_2|Du côté de chez Swann}}'', 1913}}
+# {{lexique|cuisine|fr}} [[friandise|Friandise]] constituée d’une [[purée]] ou d’une [[compote]] de fruit [[séché]]e.
+#* {{exemple | lang=fr
+ | Après avoir disposé votre purée au déshydrateur, s’il vous reste du jus, vous pourrez après quelques heures de séchage, le verser sur vos '''cuirs''' pour obtenir une surface plus lisse et un '''cuir''' plus consistant.
+ | source=''Tom Press Magazine'', Tom Press éditions, {{n°|13}}, avril-mai 2016, page 8}}
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[aiguille à cuir]]
+* [[avoir le cuir dur]]
+* [[avoir le cuir épais]]
+* [[avoir le cuir solide]]
+* [[carpe cuir]]
+* [[couvrure en cuir]]
+* [[croute de cuir]] {{ortho1990}}
+* [[croûte de cuir]]
+* [[cuir à rasoir]]
+* [[cuir artificiel]]
+* [[cuir bleu]]
+* [[cuir bouilli]]
+* [[cuir brut]]
+* [[cuir chevelu]]
+* [[cuir corroyé]]
+* [[cuir de balle]]
+* [[cuir de brouette]]
+* [[cuir de laine]]
+* [[cuir de Russie]]
+* [[cuir fini]]
+* [[cuir fleur sciée]]
+* [[cuir frappé]]
+* [[cuir grené]]
+* [[cuir-laine]]
+* [[cuir mou]]
+* [[cuir plaine fleur]]
+* [[cuir tanné]]
+* [[cuir végétal]]
+* [[cuir verni]]
+* [[entre cuir et chair]]
+* [[faire boire un cuir]]
+* [[faux cuir]]
+* [[fleur de cuir]]
+* [[mouche du cuir]]
+* [[noces de cuir]]
+* [[orfèvre en cuir]]
+* [[oursin-cuir]]
+* [[rond de cuir]]
+* [[simili-cuir]], [[similicuir]]
+* [[tanner le cuir]] (de quelqu’un)
+* [[vouloir du cuir d’autrui faire large courroie]]
+{{)}}
+
+==== {{S|apparentés}} ====
+* [[coriace]]
+* [[cuirasse]]
+
+==== {{S|hyponymes}} ====
+* [[castor]]
+* [[veaulaque]]
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|cuir|armure|champignon|coussin|pelote|yack|couvre-chef|bijou|blague|séchage|vache|siège (mobilier)|reliure|nouage|bestiaire médiéval|corde|pantalon|portefeuille}}
+
+==== {{S|traductions}} ====
+{{trad-début|Peau épaisse de certains animaux.|1}}
+* {{T|en}} : {{trad+|en|hide}}
+* {{T|es}} : {{trad+|es|cuero|m}}, {{trad+|es|piel|f}}
+* {{T|pt}} : {{trad+|pt|couro|m}}
+{{trad-fin}}
+
+{{trad-début|Peau des animaux, quand elle est séparée de la chair et corroyée.|2}}
+* {{T|af}} : {{trad+|af|leer}}
+* {{T|de}} : {{trad+|de|Leder|n}}
+* {{T|en}} : {{trad+|en|leather}}
+* {{T|an}} : {{trad-|an|cuiro|m}}
+* {{T|hy}} : {{trad+|hy|կաշի|tr=kaši}}
+* {{T|ast}} : {{trad-|ast|cueru|m}}
+* {{T|atj}} : {{trad|atj|pakekan}}
+* {{T|eu}} : {{trad-|eu|larru}}
+* {{T|bs}} : {{trad-|bs|koža}}
+* {{T|br}} : {{trad+|br|lêr}}
+* {{T|bg}} : {{trad+|bg|кожа|tr=kóža}}
+* {{T|ca}} : {{trad+|ca|cuir}}
+* {{T|chr}} : {{trad-|chr|ᎦᏃᏥ|tr=ganotsi}}
+* {{T|zh}} : {{trad+|zh|皮革|tr=pígé}}, {{trad+|zh|皮|tr=pí}}
+* {{T|ko}} : {{trad+|ko|가죽|tr=gajuk}}
+* {{T|co}} : {{trad-|co|coghju}}
+* {{T|ht}} : {{trad|ht|kwi}}
+* {{T|hr}} : {{trad+|hr|koža}}
+* {{T|da}} : {{trad+|da|læder}}
+* {{T|es}} : {{trad+|es|cuero}}, {{trad+|es|piel|f}}
+* {{T|eo}} : {{trad-|eo|ledo}}
+* {{T|et}} : {{trad+|et|nahk}}
+* {{T|fi}} : {{trad+|fi|nahka}}
+* {{T|ga}} : {{trad-|ga|leathar}}
+* {{T|gl}} : {{trad+|gl|coiro|m}}
+* {{T|cy}} : {{trad+|cy|lledr}}
+* {{T|ka}} : {{trad+|ka|ტყავი|tr=tqavi}}
+* {{T|el}} : {{trad+|el|δέρμα|tr=dérma}}
+* {{T|griko}} : {{trad|griko|kàssima|n}}
+* {{T|gn}} : {{trad+|gn|vakapi}}
+* {{T|hu}} : {{trad+|hu|bőr}}
+* {{T|io}} : {{trad+|io|ledro}}
+* {{T|id}} : {{trad+|id|kulit}}
+* {{T|ia}} : {{trad-|ia|corio}}
+* {{T|is}} : {{trad+|is|leður}}
+* {{T|it}} : {{trad+|it|cuoio}}, {{trad-|it|cuojo}}
+* {{T|ja}} : {{trad+|ja|皮|tr=kawa}}, {{trad+|ja|革|tr=kawa}}, {{trad-|ja|レザー|tr=rezā}} ''(vêtement)''
+* {{T|kk}} : {{trad-|kk|былғары|tr=bılğarı}} (2), {{trad-|kk|көн|tr=kön}}
+* {{T|lv}} : {{trad+|lv|āda}}
+* {{T|li}} : {{trad+|li|laer}}
+* {{T|lt}} : {{trad+|lt|oda}}
+* {{T|lmo}} : {{trad-|lmo|coramm}}
+* {{T|lorrain}} : {{trad|lorrain|keû}}
+* {{T|lb}} : {{trad-|lb|Lieder}}
+* {{T|ms}} : {{trad+|ms|kulit}}
+* {{T|mg}} : {{trad+|mg|hoditra}}
+* {{T|crg}} : {{trad|crg|chwiir}}
+* {{T|nl}} : {{trad+|nl|leder}}, {{trad+|nl|leer|n}}
+* {{T|niv}} : {{trad|niv|ӈағр̌}}
+* {{T|normand}} : {{trad|normand|tchu}}
+* {{T|no}} : {{trad-|no|lær}}
+* {{T|nn}} : {{trad-|no|lêr}}
+* {{T|oc}} : {{trad+|oc|cuèr}}
+* {{T|pcd}} : {{trad|pcd|qhur}}, {{trad|pcd|qhuir}}, {{trad|pcd|cordouhan}}
+* {{T|pl}} : {{trad+|pl|skóra}}
+* {{T|pt}} : {{trad+|pt|couro}}
+* {{T|qya}} : {{trad|qya|alu}}
+* {{T|ro}} : {{trad+|ro|piele}}
+* {{T|ru}} : {{trad+|ru|кожа|tr=kóža}}
+* {{T|se}} : {{trad|se|náhkki}} (1,2)
+* {{T|sco}} : {{trad|sco|laither}}
+* {{T|sh}} : {{trad+|sh|koža}}
+* {{T|sn}} : {{trad-|sn|dehwe}}
+* {{T|scn}} : {{trad+|scn|coriu|m}}
+* {{T|sk}} : {{trad+|sk|koža}}
+* {{T|sl}} : {{trad+|sl|usnje}}
+* {{T|sv}} : {{trad+|sv|läder}}
+* {{T|tl}} : {{trad-|tl|katad}}
+* {{T|cs}} : {{trad+|cs|kůže}}, {{trad+|cs|useň}}
+* {{T|tr}} : {{trad+|tr|deri}}
+* {{T|uk}} : {{trad-|uk|шкіра|tr=škira}}, {{trad-|uk|ремі́нь|tr=remín’}}, {{trad-|uk|ко́жа|tr=kóža}}
+* {{T|vi}} : {{trad+|vi|da thuộc}}
+* {{T|wa}} : {{trad+|wa|cur}}
+* {{T|yo}} : {{trad|yo|awọ}}
+{{trad-fin}}
+
+{{trad-début|{{par extension|nocat=1}} Objet fabriqué dans une telle peau.|3}}
+{{trad-fin}}
+
+{{trad-début|{{en particulier|nocat=1}} {{info lex|sport}} Ballon de cuir.|4}}
+* {{T|en}} : {{trad+|en|pigskin}} {{figuré|nocat=1}} {{info lex|football américain}}
+* {{T|es}} : {{trad+|es|cuero|m}}
+{{trad-fin}}
+
+{{trad-début|Peau de l’homme.|5}}
+* {{T|en}} : {{trad+|en|hide}} {{figuré|nocat=1}} {{péjoratif|nocat=1}}
+* {{T|es}} : {{trad+|es|pellejo|m}}
+* {{T|pcd}} : {{trad|pcd|cwin·ne|f}}
+{{trad-fin}}
+
+{{trad-début|{{info lex|linguistique}} Procédé de langage qui consiste à lier les mots entre eux avec un \t\ qui ne fait partie d’aucun mot. Lorsqu’il s’agit d’un \z\ on parle de velours.|6}}
+* {{T|pcd}} : {{trad|pcd|qhuir}}
+{{trad-fin}}
+
+{{trad-début|{{info lex|cuisine}} Friandise constituée d’une purée ou d’une compote de fruit séchée.|7}}
+* {{T|pcd}} : {{trad|pcd|rapàri|m}}, {{trad|pcd|rapàrie|f}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=fr|France|kɥiʁ|audio=Fr-cuir.ogg}}
+* {{écouter|lang=fr|France (Lyon)|audio=LL-Q150 (fra)-Ltrlg-cuir.wav}}
+* {{écouter|lang=fr|France (Toulouse)||audio=LL-Q150 (fra)-Lepticed7-cuir.wav}}
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-WikiLucas00-cuir.wav}}
+* {{écouter|Mulhouse (France)||lang=fr|audio=LL-Q150 (fra)-Mathieu Kappler-cuir.wav}}
+* {{écouter|Vosges (France)||lang=fr|audio=LL-Q150 (fra)-LoquaxFR-cuir.wav}}
+* {{écouter|Cornimont (France)||lang=fr|audio=LL-Q150 (fra)-Poslovitch-cuir.wav}}
+* {{écouter|Bordeaux (France)||lang=fr|audio=LL-Q150 (fra)-Bananax47-cuir.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-cuir.wav}}
+
+=== {{S|voir aussi}} ===
+* {{WP}}
+* [[bouillir|bouilli]]
+* [[trépointe]]
+
+=== {{S|références}} ===
+* {{Import:DAF8}}
+* {{R:TLFi}}
+* {{RÉF|1}} {{R:Gaffiot|corium}}
+
+== {{langue|fro}} ==
+=== {{S|étymologie}} ===
+: Dérivé du {{étyl|la|fro|corium}}.
+
+=== {{S|nom|fro}} ===
+'''cuir''' {{pron-recons||fro}} {{m}}
+# [[peau|Peau]] (d’homme ou d’animal).
+# {{en particulier|fro}} [[cuir#fr|Cuir]].
+#* {{exemple | lang=fro
+ | Et sachiés bien que son escu<br>Sanloit estre de '''cuir''' tané
+ | source=''{{w|L'Âtre périlleux|L’âtre périlleux}}'', anonyme, manuscrit 1433 français de la {{w|BnF}}}}
+
+==== {{S|variantes}} ====
+* {{lien|quir|fro}}
+
+==== {{S|dérivés autres langues}} ====
+* {{L|fr}} : {{lien|cuir|fr}}
+
+=== {{S|références}} ===
+* {{R:Godefroy|complément=1}}
+
+== {{langue|ca}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|la|ca|corium}}.
+
+=== {{S|nom|ca}} ===
+{{ca-rég}}
+'''cuir''' {{pron||ca}} {{m}}
+# [[cuir#fr|Cuir]].
+
+==== {{S|synonymes}} ====
+* [[pell adobada]]
+
+=== {{S|prononciation}} ===
+* {{écouter|Barcelone (Espagne)||lang=ca|audio=LL-Q7026 (cat)-Marvives-cuir.wav}}
+
+=== {{S|anagrammes}} ===
+* {{lien|curi|ca}}
+
+== {{langue|gd}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|gd}}
+
+=== {{S|verbe|gd}} ===
+'''cuir''' {{pron||gd}}
+# [[adresser|Adresser]], [[envoyer]].
+# [[planter|Planter]].
+# [[appliquer|Appliquer]], [[mettre]], [[poser]].
+
+== {{langue|ga}} ==
+{{ébauche|ga}}
+=== {{S|étymologie}} ===
+: {{ébauche-étym|ga}}
+
+=== {{S|verbe|ga}} ===
+{{ga-tab-conj-1|nv=cur|pp=curtha}}
+'''cuir''' {{pron||ga}}
+# [[mettre|Mettre]].
+
+==== {{S|dérivés}} ====
+* [[cuir ceist]]

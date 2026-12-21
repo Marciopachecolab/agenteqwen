@@ -1,0 +1,5853 @@
+{
+ "_sobre": "Gerado por fichas/gerar_construcao.py a partir da skill e de fichas/curadoria.json. Não editar à mão.",
+ "palavras": [
+  {
+   "id": "SACRAMENTUM",
+   "etimo_skill": "SACRAMENTUM",
+   "frances": "serment",
+   "capitulo": "ch02-voyelles-atones.md",
+   "paginas": "pp. 21–22",
+   "latim_skill": "[sakraméntŭm]",
+   "quantidades": [
+    {
+     "posicao": 1,
+     "vogal": "a",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    },
+    {
+     "posicao": 4,
+     "vogal": "a",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    },
+    {
+     "posicao": 6,
+     "vogal": "e",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    },
+    {
+     "posicao": 9,
+     "vogal": "u",
+     "quantidade": "breve",
+     "origem": "skill, pp. 21–22"
+    }
+   ],
+   "forma_final": "[sęRmã́]",
+   "variantes_final": [
+    "[sęRmã́]"
+   ],
+   "sem_forma_final": null,
+   "formas": [
+    {
+     "literal": "[sakraméntŭm]",
+     "rotulo": "Latin",
+     "rotulo_posicional": false,
+     "ordem": 1,
+     "latim": true,
+     "convertida": "[sakraméntŭm]",
+     "alvo": "[sakraméntŭm]",
+     "variantes": [
+      "[sakraméntŭm]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[sakraméntŭ]",
+     "rotulo": "Iᵉʳ s. av. J.-C.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 2,
+     "latim": false,
+     "convertida": "[sakraméntŭ]",
+     "alvo": "[sakraméntŭ]",
+     "variantes": [
+      "[sakraméntŭ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[sagraméntŭ]",
+     "rotulo": "IVᵉ s.²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 3,
+     "latim": false,
+     "convertida": "[sagraméntŭ]",
+     "alvo": "[sagraméntŭ]",
+     "variantes": [
+      "[sagraméntŭ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[sayramẹ́ntọ]",
+     "rotulo": "Vᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 3,
+     "ordem": 4,
+     "latim": false,
+     "convertida": "[sayramẹ́ntọ]",
+     "alvo": "[sayramẹ́ntọ]",
+     "variantes": [
+      "[sayramẹ́ntọ]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    },
+    {
+     "literal": "[sayrəmẹ́nt]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 2,
+     "ordem": 5,
+     "latim": false,
+     "convertida": "[sayre̥mẹ́nt]",
+     "alvo": "[sayre̥mẹ́nt]",
+     "variantes": [
+      "[sayre̥mẹ́nt]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    },
+    {
+     "literal": "[sai̯rəmẹ́nt]",
+     "rotulo": "IXᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 6,
+     "latim": false,
+     "convertida": "[sai̯re̥mẹ́nt]",
+     "alvo": "[sai̯re̥mẹ́nt]",
+     "variantes": [
+      "[sai̯re̥mẹ́nt]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[sai̯rəmẽ́nt]",
+     "rotulo": "XIᵉ s.",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 7,
+     "latim": false,
+     "convertida": "[sai̯re̥mẽ́nt]",
+     "alvo": "[sai̯re̥mẽ́nt]",
+     "variantes": [
+      "[sai̯re̥mẽ́nt]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[sai̯rəmã́nt]",
+     "rotulo": "XIᵉ s.²",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 8,
+     "latim": false,
+     "convertida": "[sai̯re̥mã́nt]",
+     "alvo": "[sai̯re̥mã́nt]",
+     "variantes": [
+      "[sai̯re̥mã́nt]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[sęi̯rəmã́nt]",
+     "rotulo": "XIIᵉ s.¹",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 9,
+     "latim": false,
+     "convertida": "[sęi̯re̥mã́nt]",
+     "alvo": "[sęi̯re̥mã́nt]",
+     "variantes": [
+      "[sęi̯re̥mã́nt]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[sęrəmã́nt]",
+     "rotulo": "XIIᵉ s.",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 10,
+     "latim": false,
+     "convertida": "[sęre̥mã́nt]",
+     "alvo": "[sęre̥mã́nt]",
+     "variantes": [
+      "[sęre̥mã́nt]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[sęrəmã́n]",
+     "rotulo": "XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 11,
+     "latim": false,
+     "convertida": "[sęre̥mã́n]",
+     "alvo": "[sęre̥mã́n]",
+     "variantes": [
+      "[sęre̥mã́n]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[sęrœmã́n]",
+     "rotulo": "XVᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 12,
+     "latim": false,
+     "convertida": "[sęrœmã́n]",
+     "alvo": "[sęrœmã́n]",
+     "variantes": [
+      "[sęrœmã́n]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[sęrmã́n]",
+     "rotulo": "XVᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 13,
+     "latim": false,
+     "convertida": "[sęrmã́n]",
+     "alvo": "[sęrmã́n]",
+     "variantes": [
+      "[sęrmã́n]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[sęʀmã́]",
+     "rotulo": "XVIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 2,
+     "ordem": 14,
+     "latim": false,
+     "convertida": "[sęRmã́]",
+     "alvo": "[sęRmã́]",
+     "variantes": [
+      "[sęRmã́]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    }
+   ],
+   "excluidas": []
+  },
+  {
+   "id": "VIDERE",
+   "etimo_skill": "VIDERE",
+   "frances": "voir",
+   "capitulo": "ch02-voyelles-atones.md",
+   "paginas": "pp. 25–26",
+   "latim_skill": "[wĭdḗre]",
+   "quantidades": [
+    {
+     "posicao": 1,
+     "vogal": "i",
+     "quantidade": "breve",
+     "origem": "skill, pp. 25–26"
+    },
+    {
+     "posicao": 3,
+     "vogal": "e",
+     "quantidade": "longa",
+     "origem": "skill, pp. 25–26"
+    },
+    {
+     "posicao": 5,
+     "vogal": "e",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    }
+   ],
+   "forma_final": "[vwáR]",
+   "variantes_final": [
+    "[vwáR]"
+   ],
+   "sem_forma_final": null,
+   "formas": [
+    {
+     "literal": "[wĭdḗre]",
+     "rotulo": "Latin",
+     "rotulo_posicional": false,
+     "ordem": 1,
+     "latim": true,
+     "convertida": "[wĭdḗre]",
+     "alvo": "[wĭdḗre]",
+     "variantes": [
+      "[wĭdḗre]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vẹdẹ̄́re]",
+     "rotulo": "Iᵉʳ–IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 2,
+     "ordem": 2,
+     "latim": false,
+     "convertida": "[vẹdẹ̄́re]",
+     "alvo": "[vẹdẹ̄́re]",
+     "variantes": [
+      "[vẹdẹ̄́re]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    },
+    {
+     "literal": "[vẹdẹ́i̯re]",
+     "rotulo": "VIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 3,
+     "latim": false,
+     "convertida": "[vẹdẹ́i̯re]",
+     "alvo": "[vẹdẹ́i̯re]",
+     "variantes": [
+      "[vẹdẹ́i̯re]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vẹδẹ́i̯re]",
+     "rotulo": "VIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 4,
+     "latim": false,
+     "convertida": "[vẹδẹ́i̯re]",
+     "alvo": "[vẹδẹ́i̯re]",
+     "variantes": [
+      "[vẹδẹ́i̯re]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vẹδẹ́i̯r]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 5,
+     "latim": false,
+     "convertida": "[vẹδẹ́i̯r]",
+     "alvo": "[vẹδẹ́i̯r]",
+     "variantes": [
+      "[vẹδẹ́i̯r]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vəδẹ́i̯r]",
+     "rotulo": "XIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 6,
+     "latim": false,
+     "convertida": "[ve̥δẹ́i̯r]",
+     "alvo": "[ve̥δẹ́i̯r]",
+     "variantes": [
+      "[ve̥δẹ́i̯r]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vəẹ́i̯r]",
+     "rotulo": "XIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 7,
+     "latim": false,
+     "convertida": "[ve̥ẹ́i̯r]",
+     "alvo": "[ve̥ẹ́i̯r]",
+     "variantes": [
+      "[ve̥ẹ́i̯r]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vəǫ́i̯r]",
+     "rotulo": "XIIᵉ s.¹–XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 8,
+     "latim": false,
+     "convertida": "[ve̥ǫ́i̯r]",
+     "alvo": "[ve̥ǫ́i̯r]",
+     "variantes": [
+      "[ve̥ǫ́i̯r]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vəúẹ̯r]",
+     "rotulo": "XIIᵉ¹",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 9,
+     "latim": false,
+     "convertida": "[ve̥úẹ̯r]",
+     "alvo": "[ve̥úẹ̯r]",
+     "variantes": [
+      "[ve̥úẹ̯r]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vəwẹ́r]",
+     "rotulo": "XIIᵉ²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 10,
+     "latim": false,
+     "convertida": "[ve̥wẹ́r]",
+     "alvo": "[ve̥wẹ́r]",
+     "variantes": [
+      "[ve̥wẹ́r]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vəwę́r]",
+     "rotulo": "XIIIᵉ¹",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 11,
+     "latim": false,
+     "convertida": "[ve̥wę́r]",
+     "alvo": "[ve̥wę́r]",
+     "variantes": [
+      "[ve̥wę́r]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vəwár]",
+     "rotulo": "XIIIᵉ¹",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 12,
+     "latim": false,
+     "convertida": "[ve̥wár]",
+     "alvo": "[ve̥wár]",
+     "variantes": [
+      "[ve̥wár]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vwár]",
+     "rotulo": "XIVᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 13,
+     "latim": false,
+     "convertida": "[vwár]",
+     "alvo": "[vwár]",
+     "variantes": [
+      "[vwár]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vwá]",
+     "rotulo": "MF",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 14,
+     "latim": false,
+     "convertida": "[vwá]",
+     "alvo": "[vwá]",
+     "variantes": [
+      "[vwá]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vwáʀ]",
+     "rotulo": "XVIIᵉ s.",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 15,
+     "latim": false,
+     "convertida": "[vwáR]",
+     "alvo": "[vwáR]",
+     "variantes": [
+      "[vwáR]"
+     ],
+     "marcas": []
+    }
+   ],
+   "excluidas": [
+    {
+     "literal": "[wa]",
+     "motivo": "som citado no comentário do XIVᵉ s., não é forma da palavra"
+    },
+    {
+     "literal": "[w]",
+     "motivo": "som citado no comentário do XIVᵉ s., não é forma da palavra"
+    }
+   ]
+  },
+  {
+   "id": "PROBAM",
+   "etimo_skill": "PROBAM",
+   "frances": "preuve",
+   "capitulo": "ch03-voyelles-toniques-simples.md",
+   "paginas": "p. 35",
+   "latim_skill": "[prŏ́bam]",
+   "quantidades": [
+    {
+     "posicao": 2,
+     "vogal": "o",
+     "quantidade": "breve",
+     "origem": "skill, p. 35"
+    },
+    {
+     "posicao": 4,
+     "vogal": "a",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    }
+   ],
+   "forma_final": "[pRœ̨́v]",
+   "variantes_final": [
+    "[pRœ̨́v]"
+   ],
+   "sem_forma_final": null,
+   "formas": [
+    {
+     "literal": "[prŏ́bam]",
+     "rotulo": "Latin",
+     "rotulo_posicional": false,
+     "ordem": 1,
+     "latim": true,
+     "convertida": "[prŏ́bam]",
+     "alvo": "[prŏ́bam]",
+     "variantes": [
+      "[prŏ́bam]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[prŏ́ba]",
+     "rotulo": "Iᵉʳ s. av. J.-C.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 2,
+     "latim": false,
+     "convertida": "[prŏ́ba]",
+     "alvo": "[prŏ́ba]",
+     "variantes": [
+      "[prŏ́ba]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[prŏ́βa]",
+     "rotulo": "Iᵉʳ s. ap. J.-C.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 3,
+     "latim": false,
+     "convertida": "[prŏ́βa]",
+     "alvo": "[prŏ́βa]",
+     "variantes": [
+      "[prŏ́βa]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[prǫ́βa]",
+     "rotulo": "IIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 4,
+     "latim": false,
+     "convertida": "[prǫ́βa]",
+     "alvo": "[prǫ́βa]",
+     "variantes": [
+      "[prǫ́βa]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[prǫ́va]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 5,
+     "latim": false,
+     "convertida": "[prǫ́va]",
+     "alvo": "[prǫ́va]",
+     "variantes": [
+      "[prǫ́va]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[prúǫ̯va]",
+     "rotulo": "IVᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 6,
+     "latim": false,
+     "convertida": "[prúǫ̯va]",
+     "alvo": "[prúǫ̯va]",
+     "variantes": [
+      "[prúǫ̯va]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[prúọ̯və]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 2,
+     "ordem": 7,
+     "latim": false,
+     "convertida": "[prúọ̯ve̥]",
+     "alvo": "[prúọ̯ve̥]",
+     "variantes": [
+      "[prúọ̯ve̥]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    },
+    {
+     "literal": "[prúę̯və]",
+     "rotulo": "XIᵉ–XIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 8,
+     "latim": false,
+     "convertida": "[prúę̯ve̥]",
+     "alvo": "[prúę̯ve̥]",
+     "variantes": [
+      "[prúę̯ve̥]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[prǘœ̣̯və]",
+     "rotulo": "XIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 9,
+     "latim": false,
+     "convertida": "[prǘœ̣̯ve̥]",
+     "alvo": "[prǘœ̣̯ve̥]",
+     "variantes": [
+      "[prǘœ̣̯ve̥]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[prü̯œ̣́və]",
+     "rotulo": "XIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 10,
+     "latim": false,
+     "convertida": "[prü̯œ̣́ve̥]",
+     "alvo": "[prü̯œ̣́ve̥]",
+     "variantes": [
+      "[prü̯œ̣́ve̥]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[prẅœ̣́və]",
+     "rotulo": "XIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 11,
+     "latim": false,
+     "convertida": "[prẅœ̣́ve̥]",
+     "alvo": "[prẅœ̣́ve̥]",
+     "variantes": [
+      "[prẅœ̣́ve̥]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[prœ̣́və]",
+     "rotulo": "XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 12,
+     "latim": false,
+     "convertida": "[prœ̣́ve̥]",
+     "alvo": "[prœ̣́ve̥]",
+     "variantes": [
+      "[prœ̣́ve̥]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[prœ̣́vœ]",
+     "rotulo": "XVᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 13,
+     "latim": false,
+     "convertida": "[prœ̣́vœ]",
+     "alvo": "[prœ̣́vœ]",
+     "variantes": [
+      "[prœ̣́vœ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[prœ̨́v(ə)]",
+     "rotulo": "XVIIᵉ s.¹",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 2,
+     "ordem": 14,
+     "latim": false,
+     "convertida": "[prœ̨́v(e̥)]",
+     "alvo": "[prœ̨́v(e̥)]",
+     "variantes": [
+      "[prœ̨́ve̥]",
+      "[prœ̨́v]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    },
+    {
+     "literal": "[pʀœ̨́v]",
+     "rotulo": "XVIIᵉ s.",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 2,
+     "ordem": 15,
+     "latim": false,
+     "convertida": "[pRœ̨́v]",
+     "alvo": "[pRœ̨́v]",
+     "variantes": [
+      "[pRœ̨́v]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    }
+   ],
+   "excluidas": []
+  },
+  {
+   "id": "VOLERE",
+   "etimo_skill": "VOLERE",
+   "frances": "vouloir",
+   "capitulo": "ch03-voyelles-toniques-simples.md",
+   "paginas": "pp. 38–39",
+   "latim_skill": "[wolḗre]",
+   "quantidades": [
+    {
+     "posicao": 1,
+     "vogal": "o",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    },
+    {
+     "posicao": 3,
+     "vogal": "e",
+     "quantidade": "longa",
+     "origem": "skill, pp. 38–39"
+    },
+    {
+     "posicao": 5,
+     "vogal": "e",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    }
+   ],
+   "forma_final": "[vulwáR]",
+   "variantes_final": [
+    "[vulwáR]"
+   ],
+   "sem_forma_final": null,
+   "formas": [
+    {
+     "literal": "[wolḗre]",
+     "rotulo": "Latin",
+     "rotulo_posicional": false,
+     "ordem": 1,
+     "latim": true,
+     "convertida": "[wolḗre]",
+     "alvo": "[wolḗre]",
+     "variantes": [
+      "[wolḗre]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[βolẹ́re]",
+     "rotulo": "Iᵉʳ–IIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 2,
+     "ordem": 2,
+     "latim": false,
+     "convertida": "[βolẹ́re]",
+     "alvo": "[βolẹ́re]",
+     "variantes": [
+      "[βolẹ́re]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    },
+    {
+     "literal": "[volẹ́re]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 3,
+     "latim": false,
+     "convertida": "[volẹ́re]",
+     "alvo": "[volẹ́re]",
+     "variantes": [
+      "[volẹ́re]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vọlẹ́re]",
+     "rotulo": "vers IVᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 4,
+     "latim": false,
+     "convertida": "[vọlẹ́re]",
+     "alvo": "[vọlẹ́re]",
+     "variantes": [
+      "[vọlẹ́re]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vọlẹ́i̯re]",
+     "rotulo": "VIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 5,
+     "latim": false,
+     "convertida": "[vọlẹ́i̯re]",
+     "alvo": "[vọlẹ́i̯re]",
+     "variantes": [
+      "[vọlẹ́i̯re]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vọlẹ́i̯r]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 6,
+     "latim": false,
+     "convertida": "[vọlẹ́i̯r]",
+     "alvo": "[vọlẹ́i̯r]",
+     "variantes": [
+      "[vọlẹ́i̯r]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vọlǫ́i̯r]",
+     "rotulo": "XIIᵉ s.¹",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 7,
+     "latim": false,
+     "convertida": "[vọlǫ́i̯r]",
+     "alvo": "[vọlǫ́i̯r]",
+     "variantes": [
+      "[vọlǫ́i̯r]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vulǫ́i̯r]",
+     "rotulo": "XIIᵉ s.",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 8,
+     "latim": false,
+     "convertida": "[vulǫ́i̯r]",
+     "alvo": "[vulǫ́i̯r]",
+     "variantes": [
+      "[vulǫ́i̯r]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vulúẹ̯r]",
+     "rotulo": "XIIᵉ s.²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 9,
+     "latim": false,
+     "convertida": "[vulúẹ̯r]",
+     "alvo": "[vulúẹ̯r]",
+     "variantes": [
+      "[vulúẹ̯r]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vulu̯ẹ́r]",
+     "rotulo": "XIIIᵉ s.¹ / XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 10,
+     "latim": false,
+     "convertida": "[vulu̯ẹ́r]",
+     "alvo": "[vulu̯ẹ́r]",
+     "variantes": [
+      "[vulu̯ẹ́r]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vulwẹ́r]",
+     "rotulo": "XIIIᵉ s.¹ / XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 11,
+     "latim": false,
+     "convertida": "[vulwẹ́r]",
+     "alvo": "[vulwẹ́r]",
+     "variantes": [
+      "[vulwẹ́r]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vulwáʀ]",
+     "rotulo": "XIIIᵉ s.¹ / XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 12,
+     "latim": false,
+     "convertida": "[vulwáR]",
+     "alvo": "[vulwáR]",
+     "variantes": [
+      "[vulwáR]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vulwá]",
+     "rotulo": "MF / XVIᵉ–XVIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 13,
+     "latim": false,
+     "convertida": "[vulwá]",
+     "alvo": "[vulwá]",
+     "variantes": [
+      "[vulwá]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vulwáʀ]",
+     "rotulo": "MF / XVIᵉ–XVIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 14,
+     "latim": false,
+     "convertida": "[vulwáR]",
+     "alvo": "[vulwáR]",
+     "variantes": [
+      "[vulwáR]"
+     ],
+     "marcas": []
+    }
+   ],
+   "excluidas": [
+    {
+     "literal": "[o]",
+     "motivo": "sons citados no comentário da reforma erasmiana, não são formas da palavra"
+    },
+    {
+     "literal": "[u]",
+     "motivo": "sons citados no comentário da reforma erasmiana, não são formas da palavra"
+    },
+    {
+     "literal": "[u]",
+     "motivo": "sons citados no comentário da reforma erasmiana, não são formas da palavra"
+    }
+   ]
+  },
+  {
+   "id": "NOCTEM",
+   "etimo_skill": "NOCTEM",
+   "frances": "nuit",
+   "capitulo": "ch04-evolutions-conditionnees-yod-palatales.md",
+   "paginas": "pp. 49–50",
+   "latim_skill": "[nŏ́ktem]",
+   "quantidades": [
+    {
+     "posicao": 1,
+     "vogal": "o",
+     "quantidade": "breve",
+     "origem": "skill, pp. 49–50"
+    },
+    {
+     "posicao": 4,
+     "vogal": "e",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    }
+   ],
+   "forma_final": "[nẅí]",
+   "variantes_final": [
+    "[nẅí]"
+   ],
+   "sem_forma_final": null,
+   "formas": [
+    {
+     "literal": "[nŏ́ktem]",
+     "rotulo": "Latin",
+     "rotulo_posicional": false,
+     "ordem": 1,
+     "latim": true,
+     "convertida": "[nŏ́ktem]",
+     "alvo": "[nŏ́ktem]",
+     "variantes": [
+      "[nŏ́ktem]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nŏ́kte]",
+     "rotulo": "Iᵉʳ s. av. J.-C.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 2,
+     "latim": false,
+     "convertida": "[nŏ́kte]",
+     "alvo": "[nŏ́kte]",
+     "variantes": [
+      "[nŏ́kte]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nǫ́kte]",
+     "rotulo": "IIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 3,
+     "latim": false,
+     "convertida": "[nǫ́kte]",
+     "alvo": "[nǫ́kte]",
+     "variantes": [
+      "[nǫ́kte]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nǫ́χte]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 4,
+     "latim": false,
+     "convertida": "[nǫ́χte]",
+     "alvo": "[nǫ́χte]",
+     "variantes": [
+      "[nǫ́χte]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nǫ́yțe]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 5,
+     "latim": false,
+     "convertida": "[nǫ́yt̮e]",
+     "alvo": "[nǫ́yt̮e]",
+     "variantes": [
+      "[nǫ́yt̮e]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[núǫ̯yțe]",
+     "rotulo": "IVᵉ s.²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 6,
+     "latim": false,
+     "convertida": "[núǫ̯yt̮e]",
+     "alvo": "[núǫ̯yt̮e]",
+     "variantes": [
+      "[núǫ̯yt̮e]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[núọ̯yțe]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 7,
+     "latim": false,
+     "convertida": "[núọ̯yt̮e]",
+     "alvo": "[núọ̯yt̮e]",
+     "variantes": [
+      "[núọ̯yt̮e]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[núọ̯yte]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 8,
+     "latim": false,
+     "convertida": "[núọ̯yte]",
+     "alvo": "[núọ̯yte]",
+     "variantes": [
+      "[núọ̯yte]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[núọ̯yt]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 9,
+     "latim": false,
+     "convertida": "[núọ̯yt]",
+     "alvo": "[núọ̯yt]",
+     "variantes": [
+      "[núọ̯yt]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[núọ̯i̯t]",
+     "rotulo": "IXᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 10,
+     "latim": false,
+     "convertida": "[núọ̯i̯t]",
+     "alvo": "[núọ̯i̯t]",
+     "variantes": [
+      "[núọ̯i̯t]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[núę̯i̯t]",
+     "rotulo": "IXᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 11,
+     "latim": false,
+     "convertida": "[núę̯i̯t]",
+     "alvo": "[núę̯i̯t]",
+     "variantes": [
+      "[núę̯i̯t]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nǘę̯i̯t]",
+     "rotulo": "IXᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 12,
+     "latim": false,
+     "convertida": "[nǘę̯i̯t]",
+     "alvo": "[nǘę̯i̯t]",
+     "variantes": [
+      "[nǘę̯i̯t]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nǘi̯t]",
+     "rotulo": "IXᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 13,
+     "latim": false,
+     "convertida": "[nǘi̯t]",
+     "alvo": "[nǘi̯t]",
+     "variantes": [
+      "[nǘi̯t]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nǘi̯]",
+     "rotulo": "IXᵉ–XIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 14,
+     "latim": false,
+     "convertida": "[nǘi̯]",
+     "alvo": "[nǘi̯]",
+     "variantes": [
+      "[nǘi̯]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nü̯í]",
+     "rotulo": "XIIᵉ s.²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 15,
+     "latim": false,
+     "convertida": "[nü̯í]",
+     "alvo": "[nü̯í]",
+     "variantes": [
+      "[nü̯í]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nẅí]",
+     "rotulo": "XIIᵉ s.²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 16,
+     "latim": false,
+     "convertida": "[nẅí]",
+     "alvo": "[nẅí]",
+     "variantes": [
+      "[nẅí]"
+     ],
+     "marcas": []
+    }
+   ],
+   "excluidas": []
+  },
+  {
+   "id": "PLACERE",
+   "etimo_skill": "PLACERE",
+   "frances": "plaisir",
+   "capitulo": "ch04-evolutions-conditionnees-yod-palatales.md",
+   "paginas": "p. 54",
+   "latim_skill": "[plakḗre]",
+   "quantidades": [
+    {
+     "posicao": 2,
+     "vogal": "a",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    },
+    {
+     "posicao": 4,
+     "vogal": "e",
+     "quantidade": "longa",
+     "origem": "skill, p. 54"
+    },
+    {
+     "posicao": 6,
+     "vogal": "e",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    }
+   ],
+   "forma_final": "[plẹzíR]",
+   "variantes_final": [
+    "[plẹzíR]"
+   ],
+   "sem_forma_final": null,
+   "formas": [
+    {
+     "literal": "[plakḗre]",
+     "rotulo": "Latin",
+     "rotulo_posicional": false,
+     "ordem": 1,
+     "latim": true,
+     "convertida": "[plakḗre]",
+     "alvo": "[plakḗre]",
+     "variantes": [
+      "[plakḗre]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[plakẹ́re]",
+     "rotulo": "IIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 2,
+     "latim": false,
+     "convertida": "[plakẹ́re]",
+     "alvo": "[plakẹ́re]",
+     "variantes": [
+      "[plakẹ́re]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[plakẹ́re]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 0,
+     "ordem": 3,
+     "latim": false,
+     "convertida": "[plakẹ́re]",
+     "alvo": "[plakẹ́re]",
+     "variantes": [
+      "[plakẹ́re]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[plak̦ẹ́re]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 4,
+     "latim": false,
+     "convertida": "[plak̮ẹ́re]",
+     "alvo": "[plak̮ẹ́re]",
+     "variantes": [
+      "[plak̮ẹ́re]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[plațẹ́re]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 5,
+     "latim": false,
+     "convertida": "[plat̮ẹ́re]",
+     "alvo": "[plat̮ẹ́re]",
+     "variantes": [
+      "[plat̮ẹ́re]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[playțẹ́re]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 6,
+     "latim": false,
+     "convertida": "[playt̮ẹ́re]",
+     "alvo": "[playt̮ẹ́re]",
+     "variantes": [
+      "[playt̮ẹ́re]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[playtșẹ́re]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 7,
+     "latim": false,
+     "convertida": "[playt͜s̮ẹ́re]",
+     "alvo": "[playt͜s̮ẹ́re]",
+     "variantes": [
+      "[playt͜s̮ẹ́re]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[playdz̦ẹ́re]",
+     "rotulo": "IVᵉ s.²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 8,
+     "latim": false,
+     "convertida": "[playd͜z̮ẹ́re]",
+     "alvo": "[playd͜z̮ẹ́re]",
+     "variantes": [
+      "[playd͜z̮ẹ́re]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[playdz̦ẹ́i̯re]",
+     "rotulo": "VIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 9,
+     "latim": false,
+     "convertida": "[playd͜z̮ẹ́i̯re]",
+     "alvo": "[playd͜z̮ẹ́i̯re]",
+     "variantes": [
+      "[playd͜z̮ẹ́i̯re]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[playdz̦íre]",
+     "rotulo": "VIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 10,
+     "latim": false,
+     "convertida": "[playd͜z̮íre]",
+     "alvo": "[playd͜z̮íre]",
+     "variantes": [
+      "[playd͜z̮íre]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[playdz̦ír]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 11,
+     "latim": false,
+     "convertida": "[playd͜z̮ír]",
+     "alvo": "[playd͜z̮ír]",
+     "variantes": [
+      "[playd͜z̮ír]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[playdzír]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 12,
+     "latim": false,
+     "convertida": "[playd͜zír]",
+     "alvo": "[playd͜zír]",
+     "variantes": [
+      "[playd͜zír]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[plai̯dzír]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 13,
+     "latim": false,
+     "convertida": "[plai̯d͜zír]",
+     "alvo": "[plai̯d͜zír]",
+     "variantes": [
+      "[plai̯d͜zír]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[plęi̯dzír]",
+     "rotulo": "XIIᵉ s. / XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 14,
+     "latim": false,
+     "convertida": "[plęi̯d͜zír]",
+     "alvo": "[plęi̯d͜zír]",
+     "variantes": [
+      "[plęi̯d͜zír]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[plędzír]",
+     "rotulo": "XIIᵉ s. / XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 15,
+     "latim": false,
+     "convertida": "[plęd͜zír]",
+     "alvo": "[plęd͜zír]",
+     "variantes": [
+      "[plęd͜zír]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[plęzír]",
+     "rotulo": "XIIᵉ s. / XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 16,
+     "latim": false,
+     "convertida": "[plęzír]",
+     "alvo": "[plęzír]",
+     "variantes": [
+      "[plęzír]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[plẹzír]",
+     "rotulo": "XIIᵉ s. / XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 17,
+     "latim": false,
+     "convertida": "[plẹzír]",
+     "alvo": "[plẹzír]",
+     "variantes": [
+      "[plẹzír]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[plẹzí]",
+     "rotulo": "MF",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 18,
+     "latim": false,
+     "convertida": "[plẹzí]",
+     "alvo": "[plẹzí]",
+     "variantes": [
+      "[plẹzí]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[plẹzíʀ]",
+     "rotulo": "XVIIᵉ s.",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 19,
+     "latim": false,
+     "convertida": "[plẹzíR]",
+     "alvo": "[plẹzíR]",
+     "variantes": [
+      "[plẹzíR]"
+     ],
+     "marcas": []
+    }
+   ],
+   "excluidas": []
+  },
+  {
+   "id": "POSTIUS",
+   "etimo_skill": "POSTIUS",
+   "frances": "puis",
+   "capitulo": "ch05-diphtongues-triphtongues-coalescence.md",
+   "paginas": "pp. 62–63",
+   "latim_skill": "[pŏ́stĭŭs]",
+   "quantidades": [
+    {
+     "posicao": 1,
+     "vogal": "o",
+     "quantidade": "breve",
+     "origem": "skill, pp. 62–63"
+    },
+    {
+     "posicao": 4,
+     "vogal": "i",
+     "quantidade": "breve",
+     "origem": "skill, pp. 62–63"
+    },
+    {
+     "posicao": 5,
+     "vogal": "u",
+     "quantidade": "breve",
+     "origem": "skill, pp. 62–63"
+    }
+   ],
+   "forma_final": "[pẅí(z)]",
+   "variantes_final": [
+    "[pẅíz]",
+    "[pẅí]"
+   ],
+   "sem_forma_final": null,
+   "formas": [
+    {
+     "literal": "[pŏ́stĭŭs]",
+     "rotulo": "Latin",
+     "rotulo_posicional": false,
+     "ordem": 1,
+     "latim": true,
+     "convertida": "[pŏ́stĭŭs]",
+     "alvo": "[pŏ́stĭŭs]",
+     "variantes": [
+      "[pŏ́stĭŭs]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[pŏ́styŭs]",
+     "rotulo": "Iᵉʳ s. av. J.-C.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 2,
+     "latim": false,
+     "convertida": "[pŏ́styŭs]",
+     "alvo": "[pŏ́styŭs]",
+     "variantes": [
+      "[pŏ́styŭs]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[pǫ́sțșŭs]",
+     "rotulo": "IIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 2,
+     "ordem": 3,
+     "latim": false,
+     "convertida": "[pǫ́st̮͜s̮ŭs]",
+     "alvo": "[pǫ́st̮͜s̮ŭs]",
+     "variantes": [
+      "[pǫ́st̮͜s̮ŭs]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    },
+    {
+     "literal": "[pǫ́șțșŭs]",
+     "rotulo": "IIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 4,
+     "latim": false,
+     "convertida": "[pǫ́s̮t̮͜s̮ŭs]",
+     "alvo": "[pǫ́s̮t̮͜s̮ŭs]",
+     "variantes": [
+      "[pǫ́s̮t̮͜s̮ŭs]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[pǫ́șșŭs]",
+     "rotulo": "IIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 5,
+     "latim": false,
+     "convertida": "[pǫ́s̮s̮ŭs]",
+     "alvo": "[pǫ́s̮s̮ŭs]",
+     "variantes": [
+      "[pǫ́s̮s̮ŭs]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[pǫ́yșșŭs]",
+     "rotulo": "IIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 6,
+     "latim": false,
+     "convertida": "[pǫ́ys̮s̮ŭs]",
+     "alvo": "[pǫ́ys̮s̮ŭs]",
+     "variantes": [
+      "[pǫ́ys̮s̮ŭs]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[pǫ́yșșŭs]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 0,
+     "ordem": 7,
+     "latim": false,
+     "convertida": "[pǫ́ys̮s̮ŭs]",
+     "alvo": "[pǫ́ys̮s̮ŭs]",
+     "variantes": [
+      "[pǫ́ys̮s̮ŭs]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[púǫ̯yșșŭs]",
+     "rotulo": "IVᵉ s.²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 8,
+     "latim": false,
+     "convertida": "[púǫ̯ys̮s̮ŭs]",
+     "alvo": "[púǫ̯ys̮s̮ŭs]",
+     "variantes": [
+      "[púǫ̯ys̮s̮ŭs]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[púǫ̯yșșọs]",
+     "rotulo": "Vᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 9,
+     "latim": false,
+     "convertida": "[púǫ̯ys̮s̮ọs]",
+     "alvo": "[púǫ̯ys̮s̮ọs]",
+     "variantes": [
+      "[púǫ̯ys̮s̮ọs]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[púọ̯yșșọs]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 10,
+     "latim": false,
+     "convertida": "[púọ̯ys̮s̮ọs]",
+     "alvo": "[púọ̯ys̮s̮ọs]",
+     "variantes": [
+      "[púọ̯ys̮s̮ọs]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[púọ̯yș(ọ)s]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 11,
+     "latim": false,
+     "convertida": "[púọ̯ys̮(ọ)s]",
+     "alvo": "[púọ̯ys̮(ọ)s]",
+     "variantes": [
+      "[púọ̯ys̮ọs]",
+      "[púọ̯ys̮s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[púọ̯yș]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 12,
+     "latim": false,
+     "convertida": "[púọ̯ys̮]",
+     "alvo": "[púọ̯ys̮]",
+     "variantes": [
+      "[púọ̯ys̮]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[púọ̯ys]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 13,
+     "latim": false,
+     "convertida": "[púọ̯ys]",
+     "alvo": "[púọ̯ys]",
+     "variantes": [
+      "[púọ̯ys]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[púǫ̯i̯s]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 14,
+     "latim": false,
+     "convertida": "[púǫ̯i̯s]",
+     "alvo": "[púǫ̯i̯s]",
+     "variantes": [
+      "[púǫ̯i̯s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[púę̯i̯s]",
+     "rotulo": "Xᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 15,
+     "latim": false,
+     "convertida": "[púę̯i̯s]",
+     "alvo": "[púę̯i̯s]",
+     "variantes": [
+      "[púę̯i̯s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[púi̯s]",
+     "rotulo": "Xᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 16,
+     "latim": false,
+     "convertida": "[púi̯s]",
+     "alvo": "[púi̯s]",
+     "variantes": [
+      "[púi̯s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[pǘi̯s]",
+     "rotulo": "Xᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 17,
+     "latim": false,
+     "convertida": "[pǘi̯s]",
+     "alvo": "[pǘi̯s]",
+     "variantes": [
+      "[pǘi̯s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[pü̯ís]",
+     "rotulo": "XIIᵉ s.²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 18,
+     "latim": false,
+     "convertida": "[pü̯ís]",
+     "alvo": "[pü̯ís]",
+     "variantes": [
+      "[pü̯ís]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[pẅís]",
+     "rotulo": "XIIᵉ s.²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 19,
+     "latim": false,
+     "convertida": "[pẅís]",
+     "alvo": "[pẅís]",
+     "variantes": [
+      "[pẅís]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[pẅí(z)]",
+     "rotulo": "XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 20,
+     "latim": false,
+     "convertida": "[pẅí(z)]",
+     "alvo": "[pẅí(z)]",
+     "variantes": [
+      "[pẅíz]",
+      "[pẅí]"
+     ],
+     "marcas": []
+    }
+   ],
+   "excluidas": []
+  },
+  {
+   "id": "LOCUM",
+   "etimo_skill": "LOCUM",
+   "frances": "lieu",
+   "capitulo": "ch05-diphtongues-triphtongues-coalescence.md",
+   "paginas": "pp. 66–67",
+   "latim_skill": "[lŏ́kŭm]",
+   "quantidades": [
+    {
+     "posicao": 1,
+     "vogal": "o",
+     "quantidade": "breve",
+     "origem": "skill, pp. 66–67"
+    },
+    {
+     "posicao": 3,
+     "vogal": "u",
+     "quantidade": "breve",
+     "origem": "skill, pp. 66–67"
+    }
+   ],
+   "forma_final": "[lyœ̣́]",
+   "variantes_final": [
+    "[lyœ̣́]"
+   ],
+   "sem_forma_final": null,
+   "formas": [
+    {
+     "literal": "[lŏ́kŭm]",
+     "rotulo": "Latin",
+     "rotulo_posicional": false,
+     "ordem": 1,
+     "latim": true,
+     "convertida": "[lŏ́kŭm]",
+     "alvo": "[lŏ́kŭm]",
+     "variantes": [
+      "[lŏ́kŭm]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[lŏ́kŭ]",
+     "rotulo": "Iᵉʳ s. av. J.-C.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 2,
+     "latim": false,
+     "convertida": "[lŏ́kŭ]",
+     "alvo": "[lŏ́kŭ]",
+     "variantes": [
+      "[lŏ́kŭ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[lǫ́kŭ]",
+     "rotulo": "IIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 3,
+     "latim": false,
+     "convertida": "[lǫ́kŭ]",
+     "alvo": "[lǫ́kŭ]",
+     "variantes": [
+      "[lǫ́kŭ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[lǫ́kŭ]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 0,
+     "ordem": 4,
+     "latim": false,
+     "convertida": "[lǫ́kŭ]",
+     "alvo": "[lǫ́kŭ]",
+     "variantes": [
+      "[lǫ́kŭ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[lúǫ̯kŭ]",
+     "rotulo": "IVᵉ s.",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 5,
+     "latim": false,
+     "convertida": "[lúǫ̯kŭ]",
+     "alvo": "[lúǫ̯kŭ]",
+     "variantes": [
+      "[lúǫ̯kŭ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[lúǫ̯gŭ]",
+     "rotulo": "IVᵉ s.²",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 6,
+     "latim": false,
+     "convertida": "[lúǫ̯gŭ]",
+     "alvo": "[lúǫ̯gŭ]",
+     "variantes": [
+      "[lúǫ̯gŭ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[lúǫ̯γu]",
+     "rotulo": "Vᵉ s. / avant Vᵉ s.²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 7,
+     "latim": false,
+     "convertida": "[lúǫ̯γu]",
+     "alvo": "[lúǫ̯γu]",
+     "variantes": [
+      "[lúǫ̯γu]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[lúǫ̯wu]",
+     "rotulo": "Vᵉ s. / avant Vᵉ s.²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 8,
+     "latim": false,
+     "convertida": "[lúǫ̯wu]",
+     "alvo": "[lúǫ̯wu]",
+     "variantes": [
+      "[lúǫ̯wu]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[lúǫ̯u̯]",
+     "rotulo": "Vᵉ s. / avant Vᵉ s.²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 9,
+     "latim": false,
+     "convertida": "[lúǫ̯u̯]",
+     "alvo": "[lúǫ̯u̯]",
+     "variantes": [
+      "[lúǫ̯u̯]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[lúọ̯u̯]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 10,
+     "latim": false,
+     "convertida": "[lúọ̯u̯]",
+     "alvo": "[lúọ̯u̯]",
+     "variantes": [
+      "[lúọ̯u̯]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[lúę̯u̯]",
+     "rotulo": "XIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 11,
+     "latim": false,
+     "convertida": "[lúę̯u̯]",
+     "alvo": "[lúę̯u̯]",
+     "variantes": [
+      "[lúę̯u̯]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[lǘę̯u̯]",
+     "rotulo": "XIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 12,
+     "latim": false,
+     "convertida": "[lǘę̯u̯]",
+     "alvo": "[lǘę̯u̯]",
+     "variantes": [
+      "[lǘę̯u̯]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[lǘœ̣̯u̯]",
+     "rotulo": "XIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 13,
+     "latim": false,
+     "convertida": "[lǘœ̣̯u̯]",
+     "alvo": "[lǘœ̣̯u̯]",
+     "variantes": [
+      "[lǘœ̣̯u̯]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[lü̯œ̣́u̯]",
+     "rotulo": "XIIᵉ s. / XIIᵉ s.²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 14,
+     "latim": false,
+     "convertida": "[lü̯œ̣́u̯]",
+     "alvo": "[lü̯œ̣́u̯]",
+     "variantes": [
+      "[lü̯œ̣́u̯]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[li̯œ̣́u̯]",
+     "rotulo": "XIIᵉ s. / XIIᵉ s.²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 15,
+     "latim": false,
+     "convertida": "[li̯œ̣́u̯]",
+     "alvo": "[li̯œ̣́u̯]",
+     "variantes": [
+      "[li̯œ̣́u̯]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[lyœ̣́]",
+     "rotulo": "XIIᵉ s. / XIIᵉ s.²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 2,
+     "ordem": 16,
+     "latim": false,
+     "convertida": "[lyœ̣́]",
+     "alvo": "[lyœ̣́]",
+     "variantes": [
+      "[lyœ̣́]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    }
+   ],
+   "excluidas": [
+    {
+     "literal": "[lœ̣́u̯]",
+     "motivo": "ramo do AF leu (dissimilação total), não chega ao francês moderno lieu"
+    },
+    {
+     "literal": "[lœ̣́]",
+     "motivo": "ramo do AF leu (dissimilação total), não chega ao francês moderno lieu"
+    }
+   ]
+  },
+  {
+   "id": "INFANTEM",
+   "etimo_skill": "INFANTEM",
+   "frances": "enfant",
+   "capitulo": "ch06-nasalisation.md",
+   "paginas": "p. 73",
+   "latim_skill": "[ĭ́nfántem]",
+   "quantidades": [
+    {
+     "posicao": 0,
+     "vogal": "i",
+     "quantidade": "breve",
+     "origem": "skill, p. 73"
+    },
+    {
+     "posicao": 3,
+     "vogal": "a",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    },
+    {
+     "posicao": 6,
+     "vogal": "e",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    }
+   ],
+   "forma_final": "[ãfã́]",
+   "variantes_final": [
+    "[ãfã́]"
+   ],
+   "sem_forma_final": null,
+   "formas": [
+    {
+     "literal": "[ĭ́nfántem]",
+     "rotulo": "Latin",
+     "rotulo_posicional": false,
+     "ordem": 1,
+     "latim": true,
+     "convertida": "[ĭ́nfántem]",
+     "alvo": "[ĭnfántem]",
+     "variantes": [
+      "[ĭnfántem]"
+     ],
+     "marcas": [
+      "dois_acentos",
+      "grafia_suspeita"
+     ],
+     "nota": "grafia com dois acentos; tônica em á, decisão do usuário (D-7, Fase 2)"
+    },
+    {
+     "literal": "[ĭ́nfánte]",
+     "rotulo": "Iᵉʳ s. av. J.-C.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 2,
+     "latim": false,
+     "convertida": "[ĭ́nfánte]",
+     "alvo": "[ĭnfánte]",
+     "variantes": [
+      "[ĭnfánte]"
+     ],
+     "marcas": [
+      "dois_acentos",
+      "grafia_suspeita"
+     ],
+     "nota": "mesma grafia com dois acentos da forma latina; tônica em á confirmada pelo usuário (D-7, Fase 2 revisada, item 3)"
+    },
+    {
+     "literal": "[ẹnfánte]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 3,
+     "latim": false,
+     "convertida": "[ẹnfánte]",
+     "alvo": "[ẹnfánte]",
+     "variantes": [
+      "[ẹnfánte]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ẹnfánt]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 4,
+     "latim": false,
+     "convertida": "[ẹnfánt]",
+     "alvo": "[ẹnfánt]",
+     "variantes": [
+      "[ẹnfánt]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ẹnfã́nt]",
+     "rotulo": "XIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 5,
+     "latim": false,
+     "convertida": "[ẹnfã́nt]",
+     "alvo": "[ẹnfã́nt]",
+     "variantes": [
+      "[ẹnfã́nt]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ẹ̃nfã́nt]",
+     "rotulo": "XIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 6,
+     "latim": false,
+     "convertida": "[ẹ̃nfã́nt]",
+     "alvo": "[ẹ̃nfã́nt]",
+     "variantes": [
+      "[ẹ̃nfã́nt]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ãnfã́nt]",
+     "rotulo": "XIᵉ s.²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 7,
+     "latim": false,
+     "convertida": "[ãnfã́nt]",
+     "alvo": "[ãnfã́nt]",
+     "variantes": [
+      "[ãnfã́nt]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ãnfã́n]",
+     "rotulo": "XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 8,
+     "latim": false,
+     "convertida": "[ãnfã́n]",
+     "alvo": "[ãnfã́n]",
+     "variantes": [
+      "[ãnfã́n]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ãfã́]",
+     "rotulo": "XVIIᵉ s.¹",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 2,
+     "ordem": 9,
+     "latim": false,
+     "convertida": "[ãfã́]",
+     "alvo": "[ãfã́]",
+     "variantes": [
+      "[ãfã́]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    }
+   ],
+   "excluidas": []
+  },
+  {
+   "id": "AMANT",
+   "etimo_skill": "AMANT",
+   "frances": "aiment",
+   "capitulo": "ch06-nasalisation.md",
+   "paginas": "pp. 80–81",
+   "latim_skill": "[ámant]",
+   "quantidades": [
+    {
+     "posicao": 0,
+     "vogal": "a",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    },
+    {
+     "posicao": 2,
+     "vogal": "a",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    }
+   ],
+   "forma_final": "[ę́m(e̥)]",
+   "variantes_final": [
+    "[ę́me̥]",
+    "[ę́m]"
+   ],
+   "sem_forma_final": null,
+   "formas": [
+    {
+     "literal": "[ámant]",
+     "rotulo": "Latin",
+     "rotulo_posicional": false,
+     "ordem": 1,
+     "latim": true,
+     "convertida": "[ámant]",
+     "alvo": "[ámant]",
+     "variantes": [
+      "[ámant]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ámant]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 0,
+     "ordem": 2,
+     "latim": false,
+     "convertida": "[ámant]",
+     "alvo": "[ámant]",
+     "variantes": [
+      "[ámant]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[áę̯mant]",
+     "rotulo": "VIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 3,
+     "latim": false,
+     "convertida": "[áę̯mant]",
+     "alvo": "[áę̯mant]",
+     "variantes": [
+      "[áę̯mant]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[áę̯mənt]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 4,
+     "latim": false,
+     "convertida": "[áę̯me̥nt]",
+     "alvo": "[áę̯me̥nt]",
+     "variantes": [
+      "[áę̯me̥nt]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[áị̯mənt]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 5,
+     "latim": false,
+     "convertida": "[ái̯me̥nt]",
+     "alvo": "[ái̯me̥nt]",
+     "variantes": [
+      "[ái̯me̥nt]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[áị̯̃mənt]",
+     "rotulo": "Xᵉ s.",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 6,
+     "latim": false,
+     "convertida": "[áĩ̯me̥nt]",
+     "alvo": "[áĩ̯me̥nt]",
+     "variantes": [
+      "[áĩ̯me̥nt]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[á̃ị̯̃mənt]",
+     "rotulo": "XIᵉ s.",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 7,
+     "latim": false,
+     "convertida": "[á̃ĩ̯me̥nt]",
+     "alvo": "[á̃ĩ̯me̥nt]",
+     "variantes": [
+      "[á̃ĩ̯me̥nt]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ẹ̃́ị̯̃mənt]",
+     "rotulo": "XIIᵉ s.",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 8,
+     "latim": false,
+     "convertida": "[ẹ̃́ĩ̯me̥nt]",
+     "alvo": "[ẹ̃́ĩ̯me̥nt]",
+     "variantes": [
+      "[ẹ̃́ĩ̯me̥nt]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ẹ̃́mənt]",
+     "rotulo": "XIIᵉ s.²–XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 9,
+     "latim": false,
+     "convertida": "[ẹ̃́me̥nt]",
+     "alvo": "[ẹ̃́me̥nt]",
+     "variantes": [
+      "[ẹ̃́me̥nt]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ę̃́mənt]",
+     "rotulo": "XIIᵉ s.²–XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 10,
+     "latim": false,
+     "convertida": "[ę̃́me̥nt]",
+     "alvo": "[ę̃́me̥nt]",
+     "variantes": [
+      "[ę̃́me̥nt]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ę̃́mœ]",
+     "rotulo": "XVᵉ s. / XVIIᵉ s.¹",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 11,
+     "latim": false,
+     "convertida": "[ę̃́mœ]",
+     "alvo": "[ę̃́mœ]",
+     "variantes": [
+      "[ę̃́mœ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ę́mœ]",
+     "rotulo": "XVᵉ s. / XVIIᵉ s.¹",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 12,
+     "latim": false,
+     "convertida": "[ę́mœ]",
+     "alvo": "[ę́mœ]",
+     "variantes": [
+      "[ę́mœ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ę́m(ə)]",
+     "rotulo": "XVᵉ s. / XVIIᵉ s.¹",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 13,
+     "latim": false,
+     "convertida": "[ę́m(e̥)]",
+     "alvo": "[ę́m(e̥)]",
+     "variantes": [
+      "[ę́me̥]",
+      "[ę́m]"
+     ],
+     "marcas": []
+    }
+   ],
+   "excluidas": []
+  },
+  {
+   "id": "PUNCTUM",
+   "etimo_skill": "PUNCTUM",
+   "frances": "point",
+   "capitulo": "ch06-nasalisation.md",
+   "paginas": "pp. 87–88",
+   "latim_skill": "[pŭ́ṅktŭm]",
+   "quantidades": [
+    {
+     "posicao": 1,
+     "vogal": "u",
+     "quantidade": "breve",
+     "origem": "skill, pp. 87–88"
+    },
+    {
+     "posicao": 5,
+     "vogal": "u",
+     "quantidade": "breve",
+     "origem": "skill, pp. 87–88"
+    }
+   ],
+   "forma_final": "[pwę̃́]",
+   "variantes_final": [
+    "[pwę̃́]"
+   ],
+   "sem_forma_final": null,
+   "formas": [
+    {
+     "literal": "[pŭ́ṅktŭm]",
+     "rotulo": "Latin",
+     "rotulo_posicional": false,
+     "ordem": 1,
+     "latim": true,
+     "convertida": "[pŭ́ṅktŭm]",
+     "alvo": "[pŭ́ṅktŭm]",
+     "variantes": [
+      "[pŭ́ṅktŭm]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[pŭ́ṅktŭ]",
+     "rotulo": "Iᵉʳ s. av. J.-C.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 2,
+     "latim": false,
+     "convertida": "[pŭ́ṅktŭ]",
+     "alvo": "[pŭ́ṅktŭ]",
+     "variantes": [
+      "[pŭ́ṅktŭ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[pŭ́ṅχtŭ]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 3,
+     "latim": false,
+     "convertida": "[pŭ́ṅχtŭ]",
+     "alvo": "[pŭ́ṅχtŭ]",
+     "variantes": [
+      "[pŭ́ṅχtŭ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[pŭ́ṅyțŭ]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 4,
+     "latim": false,
+     "convertida": "[pŭ́ṅyt̮ŭ]",
+     "alvo": "[pŭ́ṅyt̮ŭ]",
+     "variantes": [
+      "[pŭ́ṅyt̮ŭ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[pŭ́yn̦țŭ]",
+     "rotulo": "IVᵉ s.¹",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 2,
+     "ordem": 5,
+     "latim": false,
+     "convertida": "[pŭ́yn̮t̮ŭ]",
+     "alvo": "[pŭ́yn̮t̮ŭ]",
+     "variantes": [
+      "[pŭ́yn̮t̮ŭ]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    },
+    {
+     "literal": "[pọ́yn̦țŭ]",
+     "rotulo": "IVᵉ s.",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 6,
+     "latim": false,
+     "convertida": "[pọ́yn̮t̮ŭ]",
+     "alvo": "[pọ́yn̮t̮ŭ]",
+     "variantes": [
+      "[pọ́yn̮t̮ŭ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[pọ́yn̦țọ]",
+     "rotulo": "Vᵉ s.",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 7,
+     "latim": false,
+     "convertida": "[pọ́yn̮t̮ọ]",
+     "alvo": "[pọ́yn̮t̮ọ]",
+     "variantes": [
+      "[pọ́yn̮t̮ọ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[pọ́ị̯n̦ț]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 2,
+     "ordem": 8,
+     "latim": false,
+     "convertida": "[pọ́i̯n̮t̮]",
+     "alvo": "[pọ́i̯n̮t̮]",
+     "variantes": [
+      "[pọ́i̯n̮t̮]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    },
+    {
+     "literal": "[pọ́ị̯n̦t]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 9,
+     "latim": false,
+     "convertida": "[pọ́i̯n̮t]",
+     "alvo": "[pọ́i̯n̮t]",
+     "variantes": [
+      "[pọ́i̯n̮t]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[pọ́ị̯̃n̦t]",
+     "rotulo": "Xᵉ s. / XIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 10,
+     "latim": false,
+     "convertida": "[pọ́ĩ̯n̮t]",
+     "alvo": "[pọ́ĩ̯n̮t]",
+     "variantes": [
+      "[pọ́ĩ̯n̮t]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[pọ̃́ị̯̃n̦t]",
+     "rotulo": "Xᵉ s. / XIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 11,
+     "latim": false,
+     "convertida": "[pọ̃́ĩ̯n̮t]",
+     "alvo": "[pọ̃́ĩ̯n̮t]",
+     "variantes": [
+      "[pọ̃́ĩ̯n̮t]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[pọ̃́ị̯̃nt]",
+     "rotulo": "Xᵉ s. / XIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 12,
+     "latim": false,
+     "convertida": "[pọ̃́ĩ̯nt]",
+     "alvo": "[pọ̃́ĩ̯nt]",
+     "variantes": [
+      "[pọ̃́ĩ̯nt]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[pú̃ẹ̯̃nt]",
+     "rotulo": "XIIᵉ s.² / XIIIᵉ s.¹ / XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 13,
+     "latim": false,
+     "convertida": "[pú̃ẹ̯̃nt]",
+     "alvo": "[pú̃ẹ̯̃nt]",
+     "variantes": [
+      "[pú̃ẹ̯̃nt]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[pũ̯ẹ̃́nt]",
+     "rotulo": "XIIᵉ s.² / XIIIᵉ s.¹ / XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 14,
+     "latim": false,
+     "convertida": "[pũ̯ẹ̃́nt]",
+     "alvo": "[pũ̯ẹ̃́nt]",
+     "variantes": [
+      "[pũ̯ẹ̃́nt]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[pwẹ̃́nt]",
+     "rotulo": "XIIᵉ s.² / XIIIᵉ s.¹ / XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 15,
+     "latim": false,
+     "convertida": "[pwẹ̃́nt]",
+     "alvo": "[pwẹ̃́nt]",
+     "variantes": [
+      "[pwẹ̃́nt]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[pwę̃́nt]",
+     "rotulo": "XIIᵉ s.² / XIIIᵉ s.¹ / XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 16,
+     "latim": false,
+     "convertida": "[pwę̃́nt]",
+     "alvo": "[pwę̃́nt]",
+     "variantes": [
+      "[pwę̃́nt]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[pwę̃́n]",
+     "rotulo": "XIIᵉ s.² / XIIIᵉ s.¹ / XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 17,
+     "latim": false,
+     "convertida": "[pwę̃́n]",
+     "alvo": "[pwę̃́n]",
+     "variantes": [
+      "[pwę̃́n]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[pwę̃́]",
+     "rotulo": "XVIIᵉ s.¹",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 18,
+     "latim": false,
+     "convertida": "[pwę̃́]",
+     "alvo": "[pwę̃́]",
+     "variantes": [
+      "[pwę̃́]"
+     ],
+     "marcas": []
+    }
+   ],
+   "excluidas": []
+  },
+  {
+   "id": "CASTELLOS",
+   "etimo_skill": "CASTELLOS",
+   "frances": "châteaux",
+   "capitulo": "ch07-vocalisation-l-anteconsonantique.md",
+   "paginas": "pp. 94–95",
+   "latim_skill": "[kastéllos]",
+   "quantidades": [
+    {
+     "posicao": 1,
+     "vogal": "a",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    },
+    {
+     "posicao": 4,
+     "vogal": "e",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    },
+    {
+     "posicao": 7,
+     "vogal": "o",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    }
+   ],
+   "forma_final": "[šatọ́(z)]",
+   "variantes_final": [
+    "[šatọ́z]",
+    "[šatọ́]"
+   ],
+   "sem_forma_final": null,
+   "formas": [
+    {
+     "literal": "[kastéllos]",
+     "rotulo": "Latin",
+     "rotulo_posicional": false,
+     "ordem": 1,
+     "latim": true,
+     "convertida": "[kastéllos]",
+     "alvo": "[kastéllos]",
+     "variantes": [
+      "[kastéllos]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[kastę́llos]",
+     "rotulo": "IIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 2,
+     "latim": false,
+     "convertida": "[kastę́llos]",
+     "alvo": "[kastę́llos]",
+     "variantes": [
+      "[kastę́llos]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[kastę́llos]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 0,
+     "ordem": 3,
+     "latim": false,
+     "convertida": "[kastę́llos]",
+     "alvo": "[kastę́llos]",
+     "variantes": [
+      "[kastę́llos]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[k̦astę́llos]",
+     "rotulo": "Vᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 4,
+     "latim": false,
+     "convertida": "[k̮astę́llos]",
+     "alvo": "[k̮astę́llos]",
+     "variantes": [
+      "[k̮astę́llos]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[țastę́llos]",
+     "rotulo": "Vᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 5,
+     "latim": false,
+     "convertida": "[t̮astę́llos]",
+     "alvo": "[t̮astę́llos]",
+     "variantes": [
+      "[t̮astę́llos]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[țšastę́llos]",
+     "rotulo": "Vᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 6,
+     "latim": false,
+     "convertida": "[t̮͜šastę́llos]",
+     "alvo": "[t̮͜šastę́llos]",
+     "variantes": [
+      "[t̮͜šastę́llos]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[tšastę́llos]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 7,
+     "latim": false,
+     "convertida": "[t͜šastę́llos]",
+     "alvo": "[t͜šastę́llos]",
+     "variantes": [
+      "[t͜šastę́llos]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[tšastę́los]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 8,
+     "latim": false,
+     "convertida": "[t͜šastę́los]",
+     "alvo": "[t͜šastę́los]",
+     "variantes": [
+      "[t͜šastę́los]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[tšastę́ls]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 9,
+     "latim": false,
+     "convertida": "[t͜šastę́ls]",
+     "alvo": "[t͜šastę́ls]",
+     "variantes": [
+      "[t͜šastę́ls]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[tšastę́łs]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 10,
+     "latim": false,
+     "convertida": "[t͜šastę́łs]",
+     "alvo": "[t͜šastę́łs]",
+     "variantes": [
+      "[t͜šastę́łs]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[tšastę́u̯s]",
+     "rotulo": "XIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 11,
+     "latim": false,
+     "convertida": "[t͜šastę́u̯s]",
+     "alvo": "[t͜šastę́u̯s]",
+     "variantes": [
+      "[t͜šastę́u̯s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[tšastę́a̯u̯s]",
+     "rotulo": "XIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 12,
+     "latim": false,
+     "convertida": "[t͜šastę́a̯u̯s]",
+     "alvo": "[t͜šastę́a̯u̯s]",
+     "variantes": [
+      "[t͜šastę́a̯u̯s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[tšatę́a̯u̯s]",
+     "rotulo": "XIIᵉ s.",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 13,
+     "latim": false,
+     "convertida": "[t͜šatę́a̯u̯s]",
+     "alvo": "[t͜šatę́a̯u̯s]",
+     "variantes": [
+      "[t͜šatę́a̯u̯s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[tšatẹáu̯s]",
+     "rotulo": "XIIᵉ s.²",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 14,
+     "latim": false,
+     "convertida": "[t͜šatẹáu̯s]",
+     "alvo": "[t͜šatẹáu̯s]",
+     "variantes": [
+      "[t͜šatẹáu̯s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[tšatə̯áu̯s]",
+     "rotulo": "XIIᵉ s.²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 15,
+     "latim": false,
+     "convertida": "[t͜šate̯̥áu̯s]",
+     "alvo": "[t͜šate̯̥áu̯s]",
+     "variantes": [
+      "[t͜šate̯̥áu̯s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[šatə̯áu̯(z)]",
+     "rotulo": "XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 2,
+     "ordem": 16,
+     "latim": false,
+     "convertida": "[šate̯̥áu̯(z)]",
+     "alvo": "[šate̯̥áu̯(z)]",
+     "variantes": [
+      "[šate̯̥áu̯z]",
+      "[šate̯̥áu̯]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    },
+    {
+     "literal": "[šatœ̯áu̯(z)]",
+     "rotulo": "XVᵉ–XVIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 17,
+     "latim": false,
+     "convertida": "[šatœ̯áu̯(z)]",
+     "alvo": "[šatœ̯áu̯(z)]",
+     "variantes": [
+      "[šatœ̯áu̯z]",
+      "[šatœ̯áu̯]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[šatœ̯ọ́(z)]",
+     "rotulo": "XVᵉ–XVIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 18,
+     "latim": false,
+     "convertida": "[šatœ̯ọ́(z)]",
+     "alvo": "[šatœ̯ọ́(z)]",
+     "variantes": [
+      "[šatœ̯ọ́z]",
+      "[šatœ̯ọ́]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[šatọ́(z)]",
+     "rotulo": "XVIᵉ–XVIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 19,
+     "latim": false,
+     "convertida": "[šatọ́(z)]",
+     "alvo": "[šatọ́(z)]",
+     "variantes": [
+      "[šatọ́z]",
+      "[šatọ́]"
+     ],
+     "marcas": []
+    }
+   ],
+   "excluidas": [
+    {
+     "literal": "[tšatyáu̯s]",
+     "motivo": "ramo popular (castiaus); o francês moderno vem do ramo culto"
+    },
+    {
+     "literal": "[šatyáu̯(z)]",
+     "motivo": "ramo popular (castiaus); o francês moderno vem do ramo culto"
+    },
+    {
+     "literal": "[šatyọ́(z)]",
+     "motivo": "ramo popular (castiaus); o francês moderno vem do ramo culto"
+    }
+   ]
+  },
+  {
+   "id": "OCULOS",
+   "etimo_skill": "OCULOS",
+   "frances": "yeux",
+   "capitulo": "ch07-vocalisation-l-anteconsonantique.md",
+   "paginas": "pp. 100–101",
+   "latim_skill": "[ŏ́kŭlos]",
+   "quantidades": [
+    {
+     "posicao": 0,
+     "vogal": "o",
+     "quantidade": "breve",
+     "origem": "skill, pp. 100–101"
+    },
+    {
+     "posicao": 2,
+     "vogal": "u",
+     "quantidade": "breve",
+     "origem": "skill, pp. 100–101"
+    },
+    {
+     "posicao": 4,
+     "vogal": "o",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    }
+   ],
+   "forma_final": "[yœ̣́(z)]",
+   "variantes_final": [
+    "[yœ̣́z]",
+    "[yœ̣́]"
+   ],
+   "sem_forma_final": null,
+   "formas": [
+    {
+     "literal": "[ŏ́kŭlos]",
+     "rotulo": "Latin",
+     "rotulo_posicional": false,
+     "ordem": 1,
+     "latim": true,
+     "convertida": "[ŏ́kŭlos]",
+     "alvo": "[ŏ́kŭlos]",
+     "variantes": [
+      "[ŏ́kŭlos]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ŏ́klos]",
+     "rotulo": "Iᵉʳ–IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 2,
+     "latim": false,
+     "convertida": "[ŏ́klos]",
+     "alvo": "[ŏ́klos]",
+     "variantes": [
+      "[ŏ́klos]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ǫ́klos]",
+     "rotulo": "IIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 3,
+     "latim": false,
+     "convertida": "[ǫ́klos]",
+     "alvo": "[ǫ́klos]",
+     "variantes": [
+      "[ǫ́klos]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ǫ́χlos]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 4,
+     "latim": false,
+     "convertida": "[ǫ́χlos]",
+     "alvo": "[ǫ́χlos]",
+     "variantes": [
+      "[ǫ́χlos]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ǫ́ylos]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 5,
+     "latim": false,
+     "convertida": "[ǫ́ylos]",
+     "alvo": "[ǫ́ylos]",
+     "variantes": [
+      "[ǫ́ylos]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ǫ́l̦os]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 6,
+     "latim": false,
+     "convertida": "[ǫ́l̮os]",
+     "alvo": "[ǫ́l̮os]",
+     "variantes": [
+      "[ǫ́l̮os]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[úǫl̦os]",
+     "rotulo": "IVᵉ s.²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 7,
+     "latim": false,
+     "convertida": "[úǫ̯l̮os]",
+     "alvo": "[úǫ̯l̮os]",
+     "variantes": [
+      "[úǫ̯l̮os]"
+     ],
+     "marcas": [
+      "glide_acrescentado"
+     ]
+    },
+    {
+     "literal": "[úǫ̯l̦țs]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 8,
+     "latim": false,
+     "convertida": "[úǫ̯l̮t̮͜s]",
+     "alvo": "[úǫ̯l̮t̮͜s]",
+     "variantes": [
+      "[úǫ̯l̮t̮͜s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[úǫ̯łts]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 9,
+     "latim": false,
+     "convertida": "[úǫ̯łt͜s]",
+     "alvo": "[úǫ̯łt͜s]",
+     "variantes": [
+      "[úǫ̯łt͜s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[úǫ̯u̯ts]",
+     "rotulo": "XIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 10,
+     "latim": false,
+     "convertida": "[úǫ̯u̯t͜s]",
+     "alvo": "[úǫ̯u̯t͜s]",
+     "variantes": [
+      "[úǫ̯u̯t͜s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[úẹ̯u̯ts]",
+     "rotulo": "XIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 11,
+     "latim": false,
+     "convertida": "[úẹ̯u̯t͜s]",
+     "alvo": "[úẹ̯u̯t͜s]",
+     "variantes": [
+      "[úẹ̯u̯t͜s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ǘœ̣̯u̯ts]",
+     "rotulo": "XIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 12,
+     "latim": false,
+     "convertida": "[ǘœ̣̯u̯t͜s]",
+     "alvo": "[ǘœ̣̯u̯t͜s]",
+     "variantes": [
+      "[ǘœ̣̯u̯t͜s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ü̯œ̣́u̯ts]",
+     "rotulo": "XIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 13,
+     "latim": false,
+     "convertida": "[ü̯œ̣́u̯t͜s]",
+     "alvo": "[ü̯œ̣́u̯t͜s]",
+     "variantes": [
+      "[ü̯œ̣́u̯t͜s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[i̯œ̣́u̯ts]",
+     "rotulo": "XIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 14,
+     "latim": false,
+     "convertida": "[i̯œ̣́u̯t͜s]",
+     "alvo": "[i̯œ̣́u̯t͜s]",
+     "variantes": [
+      "[i̯œ̣́u̯t͜s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[yœ̣́ts]",
+     "rotulo": "XIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 2,
+     "ordem": 15,
+     "latim": false,
+     "convertida": "[yœ̣́t͜s]",
+     "alvo": "[yœ̣́t͜s]",
+     "variantes": [
+      "[yœ̣́t͜s]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    },
+    {
+     "literal": "[yœ̣́s]",
+     "rotulo": "XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 16,
+     "latim": false,
+     "convertida": "[yœ̣́s]",
+     "alvo": "[yœ̣́s]",
+     "variantes": [
+      "[yœ̣́s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[yœ̣́(z)]",
+     "rotulo": "XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 17,
+     "latim": false,
+     "convertida": "[yœ̣́(z)]",
+     "alvo": "[yœ̣́(z)]",
+     "variantes": [
+      "[yœ̣́z]",
+      "[yœ̣́]"
+     ],
+     "marcas": []
+    }
+   ],
+   "excluidas": []
+  },
+  {
+   "id": "MANDUCARE",
+   "etimo_skill": "MANDUCARE",
+   "frances": "manger",
+   "capitulo": "ch08-consonnes-intervocaliques.md",
+   "paginas": "pp. 107–108",
+   "latim_skill": "[mandūkáre]",
+   "quantidades": [
+    {
+     "posicao": 1,
+     "vogal": "a",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    },
+    {
+     "posicao": 4,
+     "vogal": "u",
+     "quantidade": "longa",
+     "origem": "skill, pp. 107–108"
+    },
+    {
+     "posicao": 6,
+     "vogal": "a",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    },
+    {
+     "posicao": 8,
+     "vogal": "e",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    }
+   ],
+   "forma_final": "[mãžẹ́]",
+   "variantes_final": [
+    "[mãžẹ́]"
+   ],
+   "sem_forma_final": null,
+   "formas": [
+    {
+     "literal": "[mandūkáre]",
+     "rotulo": "Latin",
+     "rotulo_posicional": false,
+     "ordem": 1,
+     "latim": true,
+     "convertida": "[mandūkáre]",
+     "alvo": "[mandūkáre]",
+     "variantes": [
+      "[mandūkáre]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[mandūgáre]",
+     "rotulo": "IVᵉ s.²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 2,
+     "latim": false,
+     "convertida": "[mandūgáre]",
+     "alvo": "[mandūgáre]",
+     "variantes": [
+      "[mandūgáre]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[mandgáre]",
+     "rotulo": "Vᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 3,
+     "latim": false,
+     "convertida": "[mandgáre]",
+     "alvo": "[mandgáre]",
+     "variantes": [
+      "[mandgáre]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[mandg̦áre]",
+     "rotulo": "Vᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 4,
+     "latim": false,
+     "convertida": "[mandg̮áre]",
+     "alvo": "[mandg̮áre]",
+     "variantes": [
+      "[mandg̮áre]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[mandd̦áre]",
+     "rotulo": "Vᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 5,
+     "latim": false,
+     "convertida": "[mandd̮áre]",
+     "alvo": "[mandd̮áre]",
+     "variantes": [
+      "[mandd̮áre]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[manddžáre]",
+     "rotulo": "Vᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 6,
+     "latim": false,
+     "convertida": "[mandd͜žáre]",
+     "alvo": "[mandd͜žáre]",
+     "variantes": [
+      "[mandd͜žáre]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[mandžáre]",
+     "rotulo": "Vᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 7,
+     "latim": false,
+     "convertida": "[mand͜žáre]",
+     "alvo": "[mand͜žáre]",
+     "variantes": [
+      "[mand͜žáre]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[mãndžyẹ́r]",
+     "rotulo": "XIIIᵉ s.¹ / XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 3,
+     "ordem": 8,
+     "latim": false,
+     "convertida": "[mãnd͜žyẹ́r]",
+     "alvo": "[mãnd͜žyẹ́r]",
+     "variantes": [
+      "[mãnd͜žyẹ́r]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    },
+    {
+     "literal": "[mãndžẹ́r]",
+     "rotulo": "XIIIᵉ s.¹ / XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 9,
+     "latim": false,
+     "convertida": "[mãnd͜žẹ́r]",
+     "alvo": "[mãnd͜žẹ́r]",
+     "variantes": [
+      "[mãnd͜žẹ́r]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[mãnžẹ́r]",
+     "rotulo": "XIIIᵉ s.¹ / XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 10,
+     "latim": false,
+     "convertida": "[mãnžẹ́r]",
+     "alvo": "[mãnžẹ́r]",
+     "variantes": [
+      "[mãnžẹ́r]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[mãnžẹ́]",
+     "rotulo": "MF",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 11,
+     "latim": false,
+     "convertida": "[mãnžẹ́]",
+     "alvo": "[mãnžẹ́]",
+     "variantes": [
+      "[mãnžẹ́]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[mãžẹ́]",
+     "rotulo": "XVIIᵉ s.¹",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 12,
+     "latim": false,
+     "convertida": "[mãžẹ́]",
+     "alvo": "[mãžẹ́]",
+     "variantes": [
+      "[mãžẹ́]"
+     ],
+     "marcas": []
+    }
+   ],
+   "excluidas": [
+    {
+     "literal": "[mandži̯ę́re]",
+     "motivo": "fora da medida até o usuário conferir o livro (Fase 2 revisada, item 2); efeito de Bartsch escrito com glide antes da tônica; em VIGILARE (p. 145) o mesmo efeito é [vẹl̦íę̯re] (D-5)",
+     "tipo": "fora_da_medida"
+    },
+    {
+     "literal": "[mandžị́ęr]",
+     "motivo": "fora da medida até o usuário conferir o livro (Fase 2 revisada, item 2); ị́ com ponto e ę sem glide; o paralelo de VIGILARE (p. 145) é [vẹl̦íẹ̯r] (D-5)",
+     "tipo": "fora_da_medida"
+    },
+    {
+     "literal": "[mãndžị́ęr]",
+     "motivo": "fora da medida até o usuário conferir o livro (Fase 2 revisada, item 2); forma do XIᵉ s. com o mesmo ị́ e ę sem glide de [mandžị́ęr]",
+     "tipo": "fora_da_medida"
+    }
+   ]
+  },
+  {
+   "id": "NEPOTEM",
+   "etimo_skill": "NEPOTEM",
+   "frances": "neveu",
+   "capitulo": "ch08-consonnes-intervocaliques.md",
+   "paginas": "p. 110",
+   "latim_skill": "[nepótem]",
+   "quantidades": [
+    {
+     "posicao": 1,
+     "vogal": "e",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    },
+    {
+     "posicao": 3,
+     "vogal": "o",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    },
+    {
+     "posicao": 5,
+     "vogal": "e",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    }
+   ],
+   "forma_final": "[n(e̥)vœ̣́]",
+   "variantes_final": [
+    "[ne̥vœ̣́]",
+    "[nvœ̣́]"
+   ],
+   "sem_forma_final": null,
+   "formas": [
+    {
+     "literal": "[nepótem]",
+     "rotulo": "Latin",
+     "rotulo_posicional": false,
+     "ordem": 1,
+     "latim": true,
+     "convertida": "[nepótem]",
+     "alvo": "[nepótem]",
+     "variantes": [
+      "[nepótem]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nepóte]",
+     "rotulo": "Iᵉʳ s. av. J.-C.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 2,
+     "latim": false,
+     "convertida": "[nepóte]",
+     "alvo": "[nepóte]",
+     "variantes": [
+      "[nepóte]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nepọ́te]",
+     "rotulo": "IIᵉ–IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 3,
+     "latim": false,
+     "convertida": "[nepọ́te]",
+     "alvo": "[nepọ́te]",
+     "variantes": [
+      "[nepọ́te]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nẹpọ́te]",
+     "rotulo": "vers IVᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 4,
+     "latim": false,
+     "convertida": "[nẹpọ́te]",
+     "alvo": "[nẹpọ́te]",
+     "variantes": [
+      "[nẹpọ́te]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nẹbọ́de]",
+     "rotulo": "IVᵉ s.²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 2,
+     "ordem": 5,
+     "latim": false,
+     "convertida": "[nẹbọ́de]",
+     "alvo": "[nẹbọ́de]",
+     "variantes": [
+      "[nẹbọ́de]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    },
+    {
+     "literal": "[nẹvọ́δe]",
+     "rotulo": "VIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 2,
+     "ordem": 6,
+     "latim": false,
+     "convertida": "[nẹvọ́δe]",
+     "alvo": "[nẹvọ́δe]",
+     "variantes": [
+      "[nẹvọ́δe]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    },
+    {
+     "literal": "[nẹvọ́u̯δe]",
+     "rotulo": "VIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 7,
+     "latim": false,
+     "convertida": "[nẹvọ́u̯δe]",
+     "alvo": "[nẹvọ́u̯δe]",
+     "variantes": [
+      "[nẹvọ́u̯δe]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nẹvọ́u̯θ]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 8,
+     "latim": false,
+     "convertida": "[nẹvọ́u̯θ]",
+     "alvo": "[nẹvọ́u̯θ]",
+     "variantes": [
+      "[nẹvọ́u̯θ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nẹvọ́u̯]",
+     "rotulo": "IXᵉ–XIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 9,
+     "latim": false,
+     "convertida": "[nẹvọ́u̯]",
+     "alvo": "[nẹvọ́u̯]",
+     "variantes": [
+      "[nẹvọ́u̯]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nəvọ́u̯]",
+     "rotulo": "XIᵉ–XIIIᵉ s.¹",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 10,
+     "latim": false,
+     "convertida": "[ne̥vọ́u̯]",
+     "alvo": "[ne̥vọ́u̯]",
+     "variantes": [
+      "[ne̥vọ́u̯]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nəvẹ́u̯]",
+     "rotulo": "XIᵉ–XIIIᵉ s.¹",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 11,
+     "latim": false,
+     "convertida": "[ne̥vẹ́u̯]",
+     "alvo": "[ne̥vẹ́u̯]",
+     "variantes": [
+      "[ne̥vẹ́u̯]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nəvœ̣́u̯]",
+     "rotulo": "XIᵉ²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 12,
+     "latim": false,
+     "convertida": "[ne̥vœ̣́u̯]",
+     "alvo": "[ne̥vœ̣́u̯]",
+     "variantes": [
+      "[ne̥vœ̣́u̯]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nəvœ̣́]",
+     "rotulo": "XIIᵉ¹",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 13,
+     "latim": false,
+     "convertida": "[ne̥vœ̣́]",
+     "alvo": "[ne̥vœ̣́]",
+     "variantes": [
+      "[ne̥vœ̣́]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nœvœ̣́]",
+     "rotulo": "XVᵉ–XVIIᵉ s.¹",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 14,
+     "latim": false,
+     "convertida": "[nœvœ̣́]",
+     "alvo": "[nœvœ̣́]",
+     "variantes": [
+      "[nœvœ̣́]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[n(ə)vœ̣́]",
+     "rotulo": "XVᵉ–XVIIᵉ s.¹",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 15,
+     "latim": false,
+     "convertida": "[n(e̥)vœ̣́]",
+     "alvo": "[n(e̥)vœ̣́]",
+     "variantes": [
+      "[ne̥vœ̣́]",
+      "[nvœ̣́]"
+     ],
+     "marcas": []
+    }
+   ],
+   "excluidas": []
+  },
+  {
+   "id": "AMATUM",
+   "etimo_skill": "AMÁTU",
+   "frances": "amé (AF; aimé é refeito por analogia)",
+   "capitulo": "ch09-consonnes-finales.md",
+   "paginas": "pp. 115–116",
+   "latim_skill": null,
+   "quantidades": [],
+   "forma_final": null,
+   "variantes_final": [],
+   "sem_forma_final": "a derivação para no IXᵉ–XIᵉ s.; só as intermediárias contam e a forma final é medida sobre 23 palavras (D-6, Fase 2)",
+   "formas": [
+    {
+     "literal": "[amátŭ]",
+     "rotulo": "Iᵉʳ s. av.",
+     "rotulo_posicional": false,
+     "ordem": 1,
+     "latim": false,
+     "convertida": "[amátŭ]",
+     "alvo": "[amátŭ]",
+     "variantes": [
+      "[amátŭ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[amádu]",
+     "rotulo": "IVᵉ s.²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 2,
+     "latim": false,
+     "convertida": "[amádu]",
+     "alvo": "[amádu]",
+     "variantes": [
+      "[amádu]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[amę́δo]",
+     "rotulo": "VIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 3,
+     "latim": false,
+     "convertida": "[amę́δo]",
+     "alvo": "[amę́δo]",
+     "variantes": [
+      "[amę́δo]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[amę́θ]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 4,
+     "latim": false,
+     "convertida": "[amę́θ]",
+     "alvo": "[amę́θ]",
+     "variantes": [
+      "[amę́θ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[amę́]",
+     "rotulo": "IXᵉ–XIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 5,
+     "latim": false,
+     "convertida": "[amę́]",
+     "alvo": "[amę́]",
+     "variantes": [
+      "[amę́]"
+     ],
+     "marcas": []
+    }
+   ],
+   "excluidas": []
+  },
+  {
+   "id": "POTET",
+   "etimo_skill": "POTET",
+   "frances": "peut",
+   "capitulo": "ch09-consonnes-finales.md",
+   "paginas": "pp. 115–116",
+   "latim_skill": null,
+   "quantidades": [],
+   "forma_final": "[pœ̣́]",
+   "variantes_final": [
+    "[pœ̣́]"
+   ],
+   "sem_forma_final": null,
+   "formas": [
+    {
+     "literal": "[pǫ́det]",
+     "rotulo": "IVᵉ s.²",
+     "rotulo_posicional": false,
+     "ordem": 1,
+     "latim": false,
+     "convertida": "[pǫ́det]",
+     "alvo": "[pǫ́det]",
+     "variantes": [
+      "[pǫ́det]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[púǫδet]",
+     "rotulo": "VIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 2,
+     "latim": false,
+     "convertida": "[púǫ̯δet]",
+     "alvo": "[púǫ̯δet]",
+     "variantes": [
+      "[púǫ̯δet]"
+     ],
+     "marcas": [
+      "glide_acrescentado"
+     ]
+    },
+    {
+     "literal": "[púǫθt]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 3,
+     "latim": false,
+     "convertida": "[púǫ̯θt]",
+     "alvo": "[púǫ̯θt]",
+     "variantes": [
+      "[púǫ̯θt]"
+     ],
+     "marcas": [
+      "glide_acrescentado"
+     ]
+    },
+    {
+     "literal": "[pœ̣́]",
+     "rotulo": "XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 4,
+     "latim": false,
+     "convertida": "[pœ̣́]",
+     "alvo": "[pœ̣́]",
+     "variantes": [
+      "[pœ̣́]"
+     ],
+     "marcas": []
+    }
+   ],
+   "excluidas": []
+  },
+  {
+   "id": "AUCELLOS",
+   "etimo_skill": "AUCELLOS",
+   "frances": "oiseaux",
+   "capitulo": "ch10-vraies-palatalisations.md",
+   "paginas": "pp. 130–131",
+   "latim_skill": "[au̯kĕ́llos]",
+   "quantidades": [
+    {
+     "posicao": 0,
+     "vogal": "a",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    },
+    {
+     "posicao": 3,
+     "vogal": "e",
+     "quantidade": "breve",
+     "origem": "skill, pp. 130–131"
+    },
+    {
+     "posicao": 6,
+     "vogal": "o",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    }
+   ],
+   "forma_final": "[wazọ́z]",
+   "variantes_final": [
+    "[wazọ́z]",
+    "[wazọ́]"
+   ],
+   "sem_forma_final": null,
+   "formas": [
+    {
+     "literal": "[au̯kĕ́llos]",
+     "rotulo": "Latin",
+     "rotulo_posicional": false,
+     "ordem": 1,
+     "latim": true,
+     "convertida": "[au̯kĕ́llos]",
+     "alvo": "[au̯kĕ́llos]",
+     "variantes": [
+      "[au̯kĕ́llos]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[au̯kę́llos]",
+     "rotulo": "IIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 2,
+     "latim": false,
+     "convertida": "[au̯kę́llos]",
+     "alvo": "[au̯kę́llos]",
+     "variantes": [
+      "[au̯kę́llos]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[au̯kę́llos]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 0,
+     "ordem": 3,
+     "latim": false,
+     "convertida": "[au̯kę́llos]",
+     "alvo": "[au̯kę́llos]",
+     "variantes": [
+      "[au̯kę́llos]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[au̯k̦ę́llos]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 4,
+     "latim": false,
+     "convertida": "[au̯k̮ę́llos]",
+     "alvo": "[au̯k̮ę́llos]",
+     "variantes": [
+      "[au̯k̮ę́llos]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[au̯țę́llos]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 5,
+     "latim": false,
+     "convertida": "[au̯t̮ę́llos]",
+     "alvo": "[au̯t̮ę́llos]",
+     "variantes": [
+      "[au̯t̮ę́llos]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[au̯yțę́llos]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 6,
+     "latim": false,
+     "convertida": "[au̯yt̮ę́llos]",
+     "alvo": "[au̯yt̮ę́llos]",
+     "variantes": [
+      "[au̯yt̮ę́llos]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[au̯ytșę́llos]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 7,
+     "latim": false,
+     "convertida": "[au̯yt͜s̮ę́llos]",
+     "alvo": "[au̯yt͜s̮ę́llos]",
+     "variantes": [
+      "[au̯yt͜s̮ę́llos]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[au̯ydz̦ę́llos]",
+     "rotulo": "IVᵉ s.²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 8,
+     "latim": false,
+     "convertida": "[au̯yd͜z̮ę́llos]",
+     "alvo": "[au̯yd͜z̮ę́llos]",
+     "variantes": [
+      "[au̯yd͜z̮ę́llos]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ọydz̦ę́llos]",
+     "rotulo": "Vᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 9,
+     "latim": false,
+     "convertida": "[ọyd͜z̮ę́llos]",
+     "alvo": "[ọyd͜z̮ę́llos]",
+     "variantes": [
+      "[ọyd͜z̮ę́llos]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ọydz̦ę́los]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 10,
+     "latim": false,
+     "convertida": "[ọyd͜z̮ę́los]",
+     "alvo": "[ọyd͜z̮ę́los]",
+     "variantes": [
+      "[ọyd͜z̮ę́los]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ọydz̦ę́ls]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 11,
+     "latim": false,
+     "convertida": "[ọyd͜z̮ę́ls]",
+     "alvo": "[ọyd͜z̮ę́ls]",
+     "variantes": [
+      "[ọyd͜z̮ę́ls]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ọydz̦ę́łs]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 12,
+     "latim": false,
+     "convertida": "[ọyd͜z̮ę́łs]",
+     "alvo": "[ọyd͜z̮ę́łs]",
+     "variantes": [
+      "[ọyd͜z̮ę́łs]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ọydzę́łs]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 13,
+     "latim": false,
+     "convertida": "[ọyd͜zę́łs]",
+     "alvo": "[ọyd͜zę́łs]",
+     "variantes": [
+      "[ọyd͜zę́łs]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ọi̯dzę́łs]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 14,
+     "latim": false,
+     "convertida": "[ọi̯d͜zę́łs]",
+     "alvo": "[ọi̯d͜zę́łs]",
+     "variantes": [
+      "[ọi̯d͜zę́łs]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ọi̯dzę́u̯s]",
+     "rotulo": "XIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 15,
+     "latim": false,
+     "convertida": "[ọi̯d͜zę́u̯s]",
+     "alvo": "[ọi̯d͜zę́u̯s]",
+     "variantes": [
+      "[ọi̯d͜zę́u̯s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[ọi̯dzę́a̯u̯s]",
+     "rotulo": "XIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 16,
+     "latim": false,
+     "convertida": "[ọi̯d͜zę́a̯u̯s]",
+     "alvo": "[ọi̯d͜zę́a̯u̯s]",
+     "variantes": [
+      "[ọi̯d͜zę́a̯u̯s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[u̯ẹdzę́a̯u̯s]",
+     "rotulo": "XIIᵉ s.² / XIIIᵉ s.¹ / XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 17,
+     "latim": false,
+     "convertida": "[u̯ẹd͜zę́a̯u̯s]",
+     "alvo": "[u̯ẹd͜zę́a̯u̯s]",
+     "variantes": [
+      "[u̯ẹd͜zę́a̯u̯s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[u̯ẹdzəáu̯s]",
+     "rotulo": "XIIᵉ s.² / XIIIᵉ s.¹ / XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 18,
+     "latim": false,
+     "convertida": "[u̯ẹd͜ze̥áu̯s]",
+     "alvo": "[u̯ẹd͜ze̥áu̯s]",
+     "variantes": [
+      "[u̯ẹd͜ze̥áu̯s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[wędzəáu̯s]",
+     "rotulo": "XIIᵉ s.² / XIIIᵉ s.¹ / XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 19,
+     "latim": false,
+     "convertida": "[węd͜ze̥áu̯s]",
+     "alvo": "[węd͜ze̥áu̯s]",
+     "variantes": [
+      "[węd͜ze̥áu̯s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[węzəáu̯(z)]",
+     "rotulo": "XIIᵉ s.² / XIIIᵉ s.¹ / XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 2,
+     "ordem": 20,
+     "latim": false,
+     "convertida": "[węze̥áu̯(z)]",
+     "alvo": "[węze̥áu̯(z)]",
+     "variantes": [
+      "[węze̥áu̯z]",
+      "[węze̥áu̯]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    },
+    {
+     "literal": "[węzœáu̯z]",
+     "rotulo": "XVᵉ–XVIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 21,
+     "latim": false,
+     "convertida": "[węzœáu̯z]",
+     "alvo": "[węzœáu̯z]",
+     "variantes": [
+      "[węzœáu̯z]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[węzœọ́z]",
+     "rotulo": "XVᵉ–XVIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 22,
+     "latim": false,
+     "convertida": "[węzœọ́z]",
+     "alvo": "[węzœọ́z]",
+     "variantes": [
+      "[węzœọ́z]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[węzọ́z]",
+     "rotulo": "XVᵉ–XVIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 23,
+     "latim": false,
+     "convertida": "[węzọ́z]",
+     "alvo": "[węzọ́z]",
+     "variantes": [
+      "[węzọ́z]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[wazọ́z]",
+     "rotulo": "XVᵉ–XVIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 24,
+     "latim": false,
+     "convertida": "[wazọ́z]",
+     "alvo": "[wazọ́z]",
+     "variantes": [
+      "[wazọ́z]"
+     ],
+     "marcas": []
+    }
+   ],
+   "excluidas": [
+    {
+     "literal": "[wẹdzyáu̯s]",
+     "motivo": "ramo popular (oisiaus); o francês moderno vem do ramo culto"
+    },
+    {
+     "literal": "[wazyáu̯(z)]",
+     "motivo": "ramo popular (oisiaus); o francês moderno vem do ramo culto"
+    },
+    {
+     "literal": "[wazyọ́z]",
+     "motivo": "ramo popular (oisiaus); o francês moderno vem do ramo culto"
+    },
+    {
+     "literal": "[wa]",
+     "motivo": "som citado no comentário, não é forma da palavra"
+    }
+   ]
+  },
+  {
+   "id": "VIGILARE",
+   "etimo_skill": "VIGILARE",
+   "frances": "veiller",
+   "capitulo": "ch10-vraies-palatalisations.md",
+   "paginas": "p. 145",
+   "latim_skill": "[wĭgĭláre]",
+   "quantidades": [
+    {
+     "posicao": 1,
+     "vogal": "i",
+     "quantidade": "breve",
+     "origem": "skill, p. 145"
+    },
+    {
+     "posicao": 3,
+     "vogal": "i",
+     "quantidade": "breve",
+     "origem": "skill, p. 145"
+    },
+    {
+     "posicao": 5,
+     "vogal": "a",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    },
+    {
+     "posicao": 7,
+     "vogal": "e",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    }
+   ],
+   "forma_final": "[vẹyẹ́]",
+   "variantes_final": [
+    "[vẹyẹ́]"
+   ],
+   "sem_forma_final": null,
+   "formas": [
+    {
+     "literal": "[wĭgĭláre]",
+     "rotulo": "Latin",
+     "rotulo_posicional": false,
+     "ordem": 1,
+     "latim": true,
+     "convertida": "[wĭgĭláre]",
+     "alvo": "[wĭgĭláre]",
+     "variantes": [
+      "[wĭgĭláre]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[βĭgĭláre]",
+     "rotulo": "Iᵉʳ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 2,
+     "latim": false,
+     "convertida": "[βĭgĭláre]",
+     "alvo": "[βĭgĭláre]",
+     "variantes": [
+      "[βĭgĭláre]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[βĭgláre]",
+     "rotulo": "Iᵉʳ–IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 3,
+     "latim": false,
+     "convertida": "[βĭgláre]",
+     "alvo": "[βĭgláre]",
+     "variantes": [
+      "[βĭgláre]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vẹgláre]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 4,
+     "latim": false,
+     "convertida": "[vẹgláre]",
+     "alvo": "[vẹgláre]",
+     "variantes": [
+      "[vẹgláre]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vẹγláre]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 5,
+     "latim": false,
+     "convertida": "[vẹγláre]",
+     "alvo": "[vẹγláre]",
+     "variantes": [
+      "[vẹγláre]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vẹyláre]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 6,
+     "latim": false,
+     "convertida": "[vẹyláre]",
+     "alvo": "[vẹyláre]",
+     "variantes": [
+      "[vẹyláre]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vẹl̦áre]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 7,
+     "latim": false,
+     "convertida": "[vẹl̮áre]",
+     "alvo": "[vẹl̮áre]",
+     "variantes": [
+      "[vẹl̮áre]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vẹl̦íę̯re]",
+     "rotulo": "Vᵉ–VIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 8,
+     "latim": false,
+     "convertida": "[vẹl̮íę̯re]",
+     "alvo": "[vẹl̮íę̯re]",
+     "variantes": [
+      "[vẹl̮íę̯re]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vẹl̦íẹ̯r]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 2,
+     "ordem": 9,
+     "latim": false,
+     "convertida": "[vẹl̮íẹ̯r]",
+     "alvo": "[vẹl̮íẹ̯r]",
+     "variantes": [
+      "[vẹl̮íẹ̯r]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    },
+    {
+     "literal": "[vẹl̦i̯ę́r]",
+     "rotulo": "XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 10,
+     "latim": false,
+     "convertida": "[vẹl̮i̯ę́r]",
+     "alvo": "[vẹl̮i̯ę́r]",
+     "variantes": [
+      "[vẹl̮i̯ę́r]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vẹl̦yę́r]",
+     "rotulo": "XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 11,
+     "latim": false,
+     "convertida": "[vẹl̮yę́r]",
+     "alvo": "[vẹl̮yę́r]",
+     "variantes": [
+      "[vẹl̮yę́r]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vẹl̦ẹ́r]",
+     "rotulo": "XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 12,
+     "latim": false,
+     "convertida": "[vẹl̮ẹ́r]",
+     "alvo": "[vẹl̮ẹ́r]",
+     "variantes": [
+      "[vẹl̮ẹ́r]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vẹl̦ẹ́]",
+     "rotulo": "MF",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 13,
+     "latim": false,
+     "convertida": "[vẹl̮ẹ́]",
+     "alvo": "[vẹl̮ẹ́]",
+     "variantes": [
+      "[vẹl̮ẹ́]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[vẹyẹ́]",
+     "rotulo": "XVIIIᵉ s.²",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 14,
+     "latim": false,
+     "convertida": "[vẹyẹ́]",
+     "alvo": "[vẹyẹ́]",
+     "variantes": [
+      "[vẹyẹ́]"
+     ],
+     "marcas": []
+    }
+   ],
+   "excluidas": []
+  },
+  {
+   "id": "SAPIATIS",
+   "etimo_skill": "SAPIATIS",
+   "frances": "sachez",
+   "capitulo": "ch11-fausses-palatalisations.md",
+   "paginas": "pp. 160–161",
+   "latim_skill": "[sapĭắtĭs]",
+   "quantidades": [
+    {
+     "posicao": 1,
+     "vogal": "a",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    },
+    {
+     "posicao": 3,
+     "vogal": "i",
+     "quantidade": "breve",
+     "origem": "skill, pp. 160–161"
+    },
+    {
+     "posicao": 4,
+     "vogal": "a",
+     "quantidade": "breve",
+     "origem": "skill, pp. 160–161"
+    },
+    {
+     "posicao": 6,
+     "vogal": "i",
+     "quantidade": "breve",
+     "origem": "skill, pp. 160–161"
+    }
+   ],
+   "forma_final": "[sašẹ́(z)]",
+   "variantes_final": [
+    "[sašẹ́z]",
+    "[sašẹ́]"
+   ],
+   "sem_forma_final": null,
+   "formas": [
+    {
+     "literal": "[sapĭắtĭs]",
+     "rotulo": "Latin",
+     "rotulo_posicional": false,
+     "ordem": 1,
+     "latim": true,
+     "convertida": "[sapĭắtĭs]",
+     "alvo": "[sapĭắtĭs]",
+     "variantes": [
+      "[sapĭắtĭs]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[sapçátĭs]",
+     "rotulo": "Iᵉʳ s. av. J.-C.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 2,
+     "latim": false,
+     "convertida": "[sapçátĭs]",
+     "alvo": "[sapçátĭs]",
+     "variantes": [
+      "[sapçátĭs]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[sapțšátẹs]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 2,
+     "ordem": 3,
+     "latim": false,
+     "convertida": "[sapt̮͜šátẹs]",
+     "alvo": "[sapt̮͜šátẹs]",
+     "variantes": [
+      "[sapt̮͜šátẹs]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    },
+    {
+     "literal": "[sapțšádẹs]",
+     "rotulo": "IVᵉ s.² / Vᵉ s. / VIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 4,
+     "latim": false,
+     "convertida": "[sapt̮͜šádẹs]",
+     "alvo": "[sapt̮͜šádẹs]",
+     "variantes": [
+      "[sapt̮͜šádẹs]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[sapțšíę̯ðẹs]",
+     "rotulo": "IVᵉ s.² / Vᵉ s. / VIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 5,
+     "latim": false,
+     "convertida": "[sapt̮͜šíę̯δẹs]",
+     "alvo": "[sapt̮͜šíę̯δẹs]",
+     "variantes": [
+      "[sapt̮͜šíę̯δẹs]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[sapțšíẹ̯δ(ẹ)s]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 6,
+     "latim": false,
+     "convertida": "[sapt̮͜šíẹ̯δ(ẹ)s]",
+     "alvo": "[sapt̮͜šíẹ̯δ(ẹ)s]",
+     "variantes": [
+      "[sapt̮͜šíẹ̯δẹs]",
+      "[sapt̮͜šíẹ̯δs]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[sapțšíẹ̯ts]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 7,
+     "latim": false,
+     "convertida": "[sapt̮͜šíẹ̯t͜s]",
+     "alvo": "[sapt̮͜šíẹ̯t͜s]",
+     "variantes": [
+      "[sapt̮͜šíẹ̯t͜s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[saptšíẹ̯ts]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 8,
+     "latim": false,
+     "convertida": "[sapt͜šíẹ̯t͜s]",
+     "alvo": "[sapt͜šíẹ̯t͜s]",
+     "variantes": [
+      "[sapt͜šíẹ̯t͜s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[satšíẹ̯ts]",
+     "rotulo": "Vers IXᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 9,
+     "latim": false,
+     "convertida": "[sat͜šíẹ̯t͜s]",
+     "alvo": "[sat͜šíẹ̯t͜s]",
+     "variantes": [
+      "[sat͜šíẹ̯t͜s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[satšyẹ́ts]",
+     "rotulo": "XIIIᵉ s.¹ / XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 10,
+     "latim": false,
+     "convertida": "[sat͜šyẹ́t͜s]",
+     "alvo": "[sat͜šyẹ́t͜s]",
+     "variantes": [
+      "[sat͜šyẹ́t͜s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[sašyẹ́s]",
+     "rotulo": "XIIIᵉ s.¹ / XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 2,
+     "ordem": 11,
+     "latim": false,
+     "convertida": "[sašyẹ́s]",
+     "alvo": "[sašyẹ́s]",
+     "variantes": [
+      "[sašyẹ́s]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    },
+    {
+     "literal": "[sašẹ́(z)]",
+     "rotulo": "XIIIᵉ s.¹ / XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 2,
+     "ordem": 12,
+     "latim": false,
+     "convertida": "[sašẹ́(z)]",
+     "alvo": "[sašẹ́(z)]",
+     "variantes": [
+      "[sašẹ́z]",
+      "[sašẹ́]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    }
+   ],
+   "excluidas": []
+  },
+  {
+   "id": "COXAS",
+   "etimo_skill": "COXAS",
+   "frances": "cuisses",
+   "capitulo": "ch11-fausses-palatalisations.md",
+   "paginas": "pp. 170–171",
+   "latim_skill": "[kŏ́ksas]",
+   "quantidades": [
+    {
+     "posicao": 1,
+     "vogal": "o",
+     "quantidade": "breve",
+     "origem": "skill, pp. 170–171"
+    },
+    {
+     "posicao": 4,
+     "vogal": "a",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    }
+   ],
+   "forma_final": "[kẅís]",
+   "variantes_final": [
+    "[kẅís]"
+   ],
+   "sem_forma_final": null,
+   "formas": [
+    {
+     "literal": "[kŏ́ksas]",
+     "rotulo": "Latin",
+     "rotulo_posicional": false,
+     "ordem": 1,
+     "latim": true,
+     "convertida": "[kŏ́ksas]",
+     "alvo": "[kŏ́ksas]",
+     "variantes": [
+      "[kŏ́ksas]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[kǫ́ksas]",
+     "rotulo": "IIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 2,
+     "latim": false,
+     "convertida": "[kǫ́ksas]",
+     "alvo": "[kǫ́ksas]",
+     "variantes": [
+      "[kǫ́ksas]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[kǫ́χsas]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 3,
+     "latim": false,
+     "convertida": "[kǫ́χsas]",
+     "alvo": "[kǫ́χsas]",
+     "variantes": [
+      "[kǫ́χsas]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[kǫ́yșas]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 4,
+     "latim": false,
+     "convertida": "[kǫ́ys̮as]",
+     "alvo": "[kǫ́ys̮as]",
+     "variantes": [
+      "[kǫ́ys̮as]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[kúǫ̯yșas]",
+     "rotulo": "IVᵉ s.²",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 5,
+     "latim": false,
+     "convertida": "[kúǫ̯ys̮as]",
+     "alvo": "[kúǫ̯ys̮as]",
+     "variantes": [
+      "[kúǫ̯ys̮as]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[kúọ̯yșəs]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 2,
+     "ordem": 6,
+     "latim": false,
+     "convertida": "[kúọ̯ys̮e̥s]",
+     "alvo": "[kúọ̯ys̮e̥s]",
+     "variantes": [
+      "[kúọ̯ys̮e̥s]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    },
+    {
+     "literal": "[kúọ̯i̯səs]",
+     "rotulo": "IXᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 7,
+     "latim": false,
+     "convertida": "[kúọ̯i̯se̥s]",
+     "alvo": "[kúọ̯i̯se̥s]",
+     "variantes": [
+      "[kúọ̯i̯se̥s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[kúẹ̯i̯səs]",
+     "rotulo": "IXᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 8,
+     "latim": false,
+     "convertida": "[kúẹ̯i̯se̥s]",
+     "alvo": "[kúẹ̯i̯se̥s]",
+     "variantes": [
+      "[kúẹ̯i̯se̥s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[kǘẹ̯i̯səs]",
+     "rotulo": "IXᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 9,
+     "latim": false,
+     "convertida": "[kǘẹ̯i̯se̥s]",
+     "alvo": "[kǘẹ̯i̯se̥s]",
+     "variantes": [
+      "[kǘẹ̯i̯se̥s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[kǘi̯səs]",
+     "rotulo": "IXᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 10,
+     "latim": false,
+     "convertida": "[kǘi̯se̥s]",
+     "alvo": "[kǘi̯se̥s]",
+     "variantes": [
+      "[kǘi̯se̥s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[kü̯ísəs]",
+     "rotulo": "XIIᵉ s.²–XVIIᵉ s.¹",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 11,
+     "latim": false,
+     "convertida": "[kü̯íse̥s]",
+     "alvo": "[kü̯íse̥s]",
+     "variantes": [
+      "[kü̯íse̥s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[kẅísəs]",
+     "rotulo": "XIIᵉ s.²–XVIIᵉ s.¹",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 12,
+     "latim": false,
+     "convertida": "[kẅíse̥s]",
+     "alvo": "[kẅíse̥s]",
+     "variantes": [
+      "[kẅíse̥s]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[kẅísə]",
+     "rotulo": "XIIᵉ s.²–XVIIᵉ s.¹",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 13,
+     "latim": false,
+     "convertida": "[kẅíse̥]",
+     "alvo": "[kẅíse̥]",
+     "variantes": [
+      "[kẅíse̥]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[kẅísœ]",
+     "rotulo": "XIIᵉ s.²–XVIIᵉ s.¹",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 14,
+     "latim": false,
+     "convertida": "[kẅísœ]",
+     "alvo": "[kẅísœ]",
+     "variantes": [
+      "[kẅísœ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[kẅís]",
+     "rotulo": "XIIᵉ s.²–XVIIᵉ s.¹",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 15,
+     "latim": false,
+     "convertida": "[kẅís]",
+     "alvo": "[kẅís]",
+     "variantes": [
+      "[kẅís]"
+     ],
+     "marcas": []
+    }
+   ],
+   "excluidas": []
+  },
+  {
+   "id": "NUMERUM",
+   "etimo_skill": "NUMERUM",
+   "frances": "nombre",
+   "capitulo": "ch12-phenomenes-consonantiques-divers.md",
+   "paginas": "p. 180",
+   "latim_skill": "[nŭ́mĕrŭm]",
+   "quantidades": [
+    {
+     "posicao": 1,
+     "vogal": "u",
+     "quantidade": "breve",
+     "origem": "skill, p. 180"
+    },
+    {
+     "posicao": 3,
+     "vogal": "e",
+     "quantidade": "breve",
+     "origem": "skill, p. 180"
+    },
+    {
+     "posicao": 5,
+     "vogal": "u",
+     "quantidade": "breve",
+     "origem": "skill, p. 180"
+    }
+   ],
+   "forma_final": "[nǫ̃́bR(e̥)]",
+   "variantes_final": [
+    "[nǫ̃́bRe̥]",
+    "[nǫ̃́bR]"
+   ],
+   "sem_forma_final": null,
+   "formas": [
+    {
+     "literal": "[nŭ́mĕrŭm]",
+     "rotulo": "Latin",
+     "rotulo_posicional": false,
+     "ordem": 1,
+     "latim": true,
+     "convertida": "[nŭ́mĕrŭm]",
+     "alvo": "[nŭ́mĕrŭm]",
+     "variantes": [
+      "[nŭ́mĕrŭm]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nŭ́mĕrŭ]",
+     "rotulo": "Iᵉʳ s. av. J.-C.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 2,
+     "latim": false,
+     "convertida": "[nŭ́mĕrŭ]",
+     "alvo": "[nŭ́mĕrŭ]",
+     "variantes": [
+      "[nŭ́mĕrŭ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nŭ́m(ĕ)rŭ]",
+     "rotulo": "Iᵉʳ–IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 0,
+     "ordem": 3,
+     "latim": false,
+     "convertida": "[nŭ́m(ĕ)rŭ]",
+     "alvo": "[nŭ́m(ĕ)rŭ]",
+     "variantes": [
+      "[nŭ́mĕrŭ]",
+      "[nŭ́mrŭ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nŭ́mbrŭ]",
+     "rotulo": "Iᵉʳ–IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 4,
+     "latim": false,
+     "convertida": "[nŭ́mbrŭ]",
+     "alvo": "[nŭ́mbrŭ]",
+     "variantes": [
+      "[nŭ́mbrŭ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nọ́mbrŭ]",
+     "rotulo": "IVᵉ–Vᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 5,
+     "latim": false,
+     "convertida": "[nọ́mbrŭ]",
+     "alvo": "[nọ́mbrŭ]",
+     "variantes": [
+      "[nọ́mbrŭ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nọ́mbrọ]",
+     "rotulo": "IVᵉ–Vᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 6,
+     "latim": false,
+     "convertida": "[nọ́mbrọ]",
+     "alvo": "[nọ́mbrọ]",
+     "variantes": [
+      "[nọ́mbrọ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nọ́mbrə]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 7,
+     "latim": false,
+     "convertida": "[nọ́mbre̥]",
+     "alvo": "[nọ́mbre̥]",
+     "variantes": [
+      "[nọ́mbre̥]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nọ̃́mbrə]",
+     "rotulo": "XIIᵉ s.²–XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 8,
+     "latim": false,
+     "convertida": "[nọ̃́mbre̥]",
+     "alvo": "[nọ̃́mbre̥]",
+     "variantes": [
+      "[nọ̃́mbre̥]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nǫ̃́mbrə]",
+     "rotulo": "XIIᵉ s.²–XIIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 9,
+     "latim": false,
+     "convertida": "[nǫ̃́mbre̥]",
+     "alvo": "[nǫ̃́mbre̥]",
+     "variantes": [
+      "[nǫ̃́mbre̥]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nǫ̃́mbrœ]",
+     "rotulo": "XVᵉ–XVIIᵉ s.¹",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 10,
+     "latim": false,
+     "convertida": "[nǫ̃́mbrœ]",
+     "alvo": "[nǫ̃́mbrœ]",
+     "variantes": [
+      "[nǫ̃́mbrœ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[nǫ̃́bʀ(ə)]",
+     "rotulo": "XVIIᵉ s.",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 2,
+     "ordem": 11,
+     "latim": false,
+     "convertida": "[nǫ̃́bR(e̥)]",
+     "alvo": "[nǫ̃́bR(e̥)]",
+     "variantes": [
+      "[nǫ̃́bRe̥]",
+      "[nǫ̃́bR]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    }
+   ],
+   "excluidas": []
+  },
+  {
+   "id": "CIVITATEM",
+   "etimo_skill": "CIVITATEM",
+   "frances": "cité",
+   "capitulo": "ch13-exercices-de-synthese.md",
+   "paginas": "pp. 184–185",
+   "latim_skill": "[kīwĭtátem]",
+   "quantidades": [
+    {
+     "posicao": 1,
+     "vogal": "i",
+     "quantidade": "longa",
+     "origem": "skill, pp. 184–185"
+    },
+    {
+     "posicao": 3,
+     "vogal": "i",
+     "quantidade": "breve",
+     "origem": "skill, pp. 184–185"
+    },
+    {
+     "posicao": 5,
+     "vogal": "a",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    },
+    {
+     "posicao": 7,
+     "vogal": "e",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    }
+   ],
+   "forma_final": "[sitẹ́]",
+   "variantes_final": [
+    "[sitẹ́]"
+   ],
+   "sem_forma_final": null,
+   "formas": [
+    {
+     "literal": "[kīwĭtátem]",
+     "rotulo": "Latin",
+     "rotulo_posicional": false,
+     "ordem": 1,
+     "latim": true,
+     "convertida": "[kīwĭtátem]",
+     "alvo": "[kīwĭtátem]",
+     "variantes": [
+      "[kīwĭtátem]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[kīβĭtáte]",
+     "rotulo": "Iᵉʳ s. av. / ap.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 2,
+     "ordem": 2,
+     "latim": false,
+     "convertida": "[kīβĭtáte]",
+     "alvo": "[kīβĭtáte]",
+     "variantes": [
+      "[kīβĭtáte]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    },
+    {
+     "literal": "[kiβẹ́táte]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 2,
+     "ordem": 3,
+     "latim": false,
+     "convertida": "[kiβẹ́táte]",
+     "alvo": "[kiβẹtáte]",
+     "variantes": [
+      "[kiβẹtáte]"
+     ],
+     "marcas": [
+      "dois_acentos",
+      "grafia_suspeita",
+      "resumo"
+     ],
+     "nota": "grafia com dois acentos; tônica em á, decisão do usuário (D-7, Fase 2)"
+    },
+    {
+     "literal": "[kivẹ́táte]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 4,
+     "latim": false,
+     "convertida": "[kivẹ́táte]",
+     "alvo": "[kivẹtáte]",
+     "variantes": [
+      "[kivẹtáte]"
+     ],
+     "marcas": [
+      "dois_acentos",
+      "grafia_suspeita"
+     ],
+     "nota": "grafia com dois acentos; tônica em á, decisão do usuário (D-7, Fase 2)"
+    },
+    {
+     "literal": "[kivtáte]",
+     "rotulo": "Avant fin IVᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 5,
+     "latim": false,
+     "convertida": "[kivtáte]",
+     "alvo": "[kivtáte]",
+     "variantes": [
+      "[kivtáte]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[kiftáte]",
+     "rotulo": "Avant fin IVᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 6,
+     "latim": false,
+     "convertida": "[kiftáte]",
+     "alvo": "[kiftáte]",
+     "variantes": [
+      "[kiftáte]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[k̦iftáte]",
+     "rotulo": "Avant fin IVᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 7,
+     "latim": false,
+     "convertida": "[k̮iftáte]",
+     "alvo": "[k̮iftáte]",
+     "variantes": [
+      "[k̮iftáte]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[țiftáte]",
+     "rotulo": "Avant fin IVᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 8,
+     "latim": false,
+     "convertida": "[t̮iftáte]",
+     "alvo": "[t̮iftáte]",
+     "variantes": [
+      "[t̮iftáte]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[țsiftáte]",
+     "rotulo": "Avant fin IVᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 9,
+     "latim": false,
+     "convertida": "[t̮͜siftáte]",
+     "alvo": "[t̮͜siftáte]",
+     "variantes": [
+      "[t̮͜siftáte]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[țsiftáde]",
+     "rotulo": "IVᵉ s.²",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 10,
+     "latim": false,
+     "convertida": "[t̮͜siftáde]",
+     "alvo": "[t̮͜siftáde]",
+     "variantes": [
+      "[t̮͜siftáde]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[țsiftę̄́δ]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 11,
+     "latim": false,
+     "convertida": "[t̮͜siftę̄́δ]",
+     "alvo": "[t̮͜siftę̄́δ]",
+     "variantes": [
+      "[t̮͜siftę̄́δ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[țsiftę̄́θ]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 12,
+     "latim": false,
+     "convertida": "[t̮͜siftę̄́θ]",
+     "alvo": "[t̮͜siftę̄́θ]",
+     "variantes": [
+      "[t̮͜siftę̄́θ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[tsiftę̄́θ]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 13,
+     "latim": false,
+     "convertida": "[t͜siftę̄́θ]",
+     "alvo": "[t͜siftę̄́θ]",
+     "variantes": [
+      "[t͜siftę̄́θ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[tsitę̄́θ]",
+     "rotulo": "IXᵉ",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 14,
+     "latim": false,
+     "convertida": "[t͜sitę̄́θ]",
+     "alvo": "[t͜sitę̄́θ]",
+     "variantes": [
+      "[t͜sitę̄́θ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[tsitę̄́]",
+     "rotulo": "IXᵉ–XIᵉ s.",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 15,
+     "latim": false,
+     "convertida": "[t͜sitę̄́]",
+     "alvo": "[t͜sitę̄́]",
+     "variantes": [
+      "[t͜sitę̄́]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[tsitẹ̄́]",
+     "rotulo": "XIᵉ",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 16,
+     "latim": false,
+     "convertida": "[t͜sitẹ̄́]",
+     "alvo": "[t͜sitẹ̄́]",
+     "variantes": [
+      "[t͜sitẹ̄́]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[sitẹ̄́]",
+     "rotulo": "XIIIᵉ",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 17,
+     "latim": false,
+     "convertida": "[sitẹ̄́]",
+     "alvo": "[sitẹ̄́]",
+     "variantes": [
+      "[sitẹ̄́]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[sitẹ́]",
+     "rotulo": "XVIIIᵉ s.",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 18,
+     "latim": false,
+     "convertida": "[sitẹ́]",
+     "alvo": "[sitẹ́]",
+     "variantes": [
+      "[sitẹ́]"
+     ],
+     "marcas": []
+    }
+   ],
+   "excluidas": [
+    {
+     "literal": "[țsiftáęδə]",
+     "motivo": "fora da medida até o usuário conferir o livro (Fase 2 revisada, item 2); ə final no VIᵉ s.; o cap. 2 (tabela, l. 91) faz -e final cair no VIIᵉ s. sem passar por ə; NEPOTEM tem [nẹvọ́δe] no VIᵉ s.",
+     "tipo": "fora_da_medida"
+    },
+    {
+     "literal": "[țsiftę̄́δə]",
+     "motivo": "fora da medida até o usuário conferir o livro (Fase 2 revisada, item 2); mesmo ə antes da queda de -e no VIIᵉ s.; o cap. 2 (l. 91) dá -e > Ø direto",
+     "tipo": "fora_da_medida"
+    }
+   ]
+  },
+  {
+   "id": "CONSILIUM",
+   "etimo_skill": "CONSILIUM",
+   "frances": "conseil",
+   "capitulo": "ch13-exercices-de-synthese.md",
+   "paginas": "pp. 185–186",
+   "latim_skill": "[konsĭ́lĭŭm]",
+   "quantidades": [
+    {
+     "posicao": 1,
+     "vogal": "o",
+     "quantidade": "não marcada",
+     "origem": "desconhecida"
+    },
+    {
+     "posicao": 4,
+     "vogal": "i",
+     "quantidade": "breve",
+     "origem": "skill, pp. 185–186"
+    },
+    {
+     "posicao": 6,
+     "vogal": "i",
+     "quantidade": "breve",
+     "origem": "skill, pp. 185–186"
+    },
+    {
+     "posicao": 7,
+     "vogal": "u",
+     "quantidade": "breve",
+     "origem": "skill, pp. 185–186"
+    }
+   ],
+   "forma_final": "[kǫ̃sę́y]",
+   "variantes_final": [
+    "[kǫ̃sę́y]"
+   ],
+   "sem_forma_final": null,
+   "formas": [
+    {
+     "literal": "[konsĭ́lĭŭm]",
+     "rotulo": "Latin",
+     "rotulo_posicional": false,
+     "ordem": 1,
+     "latim": true,
+     "convertida": "[konsĭ́lĭŭm]",
+     "alvo": "[konsĭ́lĭŭm]",
+     "variantes": [
+      "[konsĭ́lĭŭm]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[konsĭ́lyŭ]",
+     "rotulo": "Iᵉʳ s. av. J.-C.",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 2,
+     "ordem": 2,
+     "latim": false,
+     "convertida": "[konsĭ́lyŭ]",
+     "alvo": "[konsĭ́lyŭ]",
+     "variantes": [
+      "[konsĭ́lyŭ]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    },
+    {
+     "literal": "[konsĭ́l̦ŭ]",
+     "rotulo": "IIᵉ s.",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 3,
+     "latim": false,
+     "convertida": "[konsĭ́l̮ŭ]",
+     "alvo": "[konsĭ́l̮ŭ]",
+     "variantes": [
+      "[konsĭ́l̮ŭ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[konsẹ́l̦u]",
+     "rotulo": "IIIᵉ s.",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 2,
+     "ordem": 4,
+     "latim": false,
+     "convertida": "[konsẹ́l̮u]",
+     "alvo": "[konsẹ́l̮u]",
+     "variantes": [
+      "[konsẹ́l̮u]"
+     ],
+     "marcas": [
+      "resumo"
+     ]
+    },
+    {
+     "literal": "[kọnsẹ́l̦u]",
+     "rotulo": "IVᵉ",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 5,
+     "latim": false,
+     "convertida": "[kọnsẹ́l̮u]",
+     "alvo": "[kọnsẹ́l̮u]",
+     "variantes": [
+      "[kọnsẹ́l̮u]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[kọnsẹ́l̦ọ]",
+     "rotulo": "Vᵉ",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 6,
+     "latim": false,
+     "convertida": "[kọnsẹ́l̮ọ]",
+     "alvo": "[kọnsẹ́l̮ọ]",
+     "variantes": [
+      "[kọnsẹ́l̮ọ]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[kọnsẹ́l̦]",
+     "rotulo": "VIIᵉ s.",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 7,
+     "latim": false,
+     "convertida": "[kọnsẹ́l̮]",
+     "alvo": "[kọnsẹ́l̮]",
+     "variantes": [
+      "[kọnsẹ́l̮]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[kọ̃nsẹ́l̦]",
+     "rotulo": "XIIᵉ",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 8,
+     "latim": false,
+     "convertida": "[kọ̃nsẹ́l̮]",
+     "alvo": "[kọ̃nsẹ́l̮]",
+     "variantes": [
+      "[kọ̃nsẹ́l̮]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[kǫ̃nsẹ́l̦]",
+     "rotulo": "XIIIᵉ s.",
+     "rotulo_posicional": true,
+     "regioes_alteradas": 1,
+     "ordem": 9,
+     "latim": false,
+     "convertida": "[kǫ̃nsẹ́l̮]",
+     "alvo": "[kǫ̃nsẹ́l̮]",
+     "variantes": [
+      "[kǫ̃nsẹ́l̮]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[kǫ̃sẹ́l̦]",
+     "rotulo": "XVIIᵉ s.¹ / XVIIIᵉ s.²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 10,
+     "latim": false,
+     "convertida": "[kǫ̃sẹ́l̮]",
+     "alvo": "[kǫ̃sẹ́l̮]",
+     "variantes": [
+      "[kǫ̃sẹ́l̮]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[kǫ̃sę́l̦]",
+     "rotulo": "XVIIᵉ s.¹ / XVIIIᵉ s.²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 11,
+     "latim": false,
+     "convertida": "[kǫ̃sę́l̮]",
+     "alvo": "[kǫ̃sę́l̮]",
+     "variantes": [
+      "[kǫ̃sę́l̮]"
+     ],
+     "marcas": []
+    },
+    {
+     "literal": "[kǫ̃sę́y]",
+     "rotulo": "XVIIᵉ s.¹ / XVIIIᵉ s.²",
+     "rotulo_posicional": false,
+     "regioes_alteradas": 1,
+     "ordem": 12,
+     "latim": false,
+     "convertida": "[kǫ̃sę́y]",
+     "alvo": "[kǫ̃sę́y]",
+     "variantes": [
+      "[kǫ̃sę́y]"
+     ],
+     "marcas": []
+    }
+   ],
+   "excluidas": []
+  }
+ ]
+}

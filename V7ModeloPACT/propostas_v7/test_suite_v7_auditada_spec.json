@@ -1,0 +1,3256 @@
+{
+  "metadata": {
+    "suite_name": "test_suite_v7_auditada_spec",
+    "replaces": "test_suite_v6_40_limpa_leonard.json",
+    "total_words": 40,
+    "pilot_status": "not_completed",
+    "v22_comparison_status": "unavailable_pending_qwen_pilot",
+    "independence_status": "not_certified_pending_local_audit",
+    "audit_notes": [
+      "Nenhuma das 40 palavras é declarada held_out independente sem cruzamento prévio com rules.csv, rules_v3.csv e logs locais de hibrido_leonard.",
+      "23/40 palavras da V6 constam explicitamente como exemplos-chave no Guia_Consolidado, Agrégation (2018), Glossa ou Manuals of Romance Linguistics.",
+      "MANSIONEM e INGENIUM permanecem estritamente excluídas para o teste cego do projeto híbrido.",
+      "Todas as 40 entradas possuem required_ordered_stages, forbidden_shortcuts e casos positivo/negativo para sincronização com evaluate_suite_v2.py."
+    ],
+    "reserved_excluded": [
+      "[mansĭṓnem]",
+      "[ĭngĕ́nĭŭm]"
+    ],
+    "prior_dev_and_exposed_excluded": [
+      "[bonitáte]",
+      "[púṅnos]",
+      "[kálĭdu]",
+      "[rége]",
+      "[kantáre]",
+      "[pekkátos]",
+      "[kínĕrem]",
+      "[meliṓrem]",
+      "[sapiátis]",
+      "[komměátŭm]",
+      "[púṅktŭm]",
+      "[wolére]",
+      "[honṓrem]",
+      "[plakére]",
+      "[ratiónem]",
+      "[genúkŭlos]",
+      "[prehensiṓnem]",
+      "[matū́rum]",
+      "[nŏ́ktem]",
+      "[ŏ́kŭlŭm]",
+      "[mákŭlam]",
+      "[wĭgĭláre]",
+      "[náusĕam]",
+      "[reΦúsat]",
+      "[kōnsĭ́lĭŭm]",
+      "[kīwĭtátem]"
+    ]
+  },
+  "words": [
+    {
+      "id": 1,
+      "block": "leonard_cap02_atonas",
+      "latin": "[sakramḗntŭm]",
+      "target": "serment",
+      "target_bourciez": [
+        "[sęRmã́]",
+        "[sęrmã́]"
+      ],
+      "partition": "prior_manual_or_benchmark_exposed",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Guia_Consolidado (Cap. 2, exemplo-chave SERMENT); Léonard (2019, pp. 21-22; Cap. 11, p. 169)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 2, pp. 21-22"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "chute_m_final",
+          "window": [
+            -1.5,
+            1.0
+          ],
+          "must_not_contain_end": "m",
+          "desc": "Queda de -m final"
+        },
+        {
+          "stage": "syncope_pretonique",
+          "window": [
+            3.0,
+            5.5
+          ],
+          "desc": "Síncope da vogal pretônica interna"
+        },
+        {
+          "stage": "nasalisation_et_ouverture",
+          "window": [
+            10.0,
+            13.0
+          ],
+          "must_contain_any": [
+            "ẽ",
+            "ã"
+          ],
+          "desc": "Nasalização e abertura ẽ > ã"
+        },
+        {
+          "stage": "chute_t_final",
+          "window": [
+            12.5,
+            14.0
+          ],
+          "desc": "Queda de -t final pós-consonântico"
+        }
+      ],
+      "forbidden_shortcuts": "Apagar -t antes da nasalização ou manter sílaba pretônica até o MF.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [sęRmã́] cumprindo todas as 4 etapas ordenadas de Léonard (2019), Cap. 2, pp. 21-22.",
+          "submitted": true,
+          "final_form": "[sęRmã́]",
+          "expected_partition_not_blind": "prior_manual_or_benchmark_exposed",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('chute_m_final') ou encerra prematuramente no latim.",
+          "violated_rule": "Apagar -t antes da nasalização ou manter sílaba pretônica até o MF.",
+          "truncated_trace_sample": [
+            {
+              "form": "[sakramḗntŭm]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[sęRmã́]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 2,
+      "block": "leonard_cap02_atonas",
+      "latin": "[laudáre]",
+      "target": "louer",
+      "target_bourciez": [
+        "[lwẹ́]",
+        "[luẹ́]"
+      ],
+      "partition": "prior_manual_or_benchmark_exposed",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Guia_Consolidado (Cap. 2, exemplo-chave LAUDARE > louer); Léonard (2019, pp. 24-25)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 2, pp. 24-25"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "sonorisation_d_et_spirantisation",
+          "window": [
+            4.0,
+            8.5
+          ],
+          "must_contain_any": [
+            "δ"
+          ],
+          "desc": "Espirantização d > δ antes da queda"
+        },
+        {
+          "stage": "chute_delta_hiatus",
+          "window": [
+            9.0,
+            12.0
+          ],
+          "desc": "Queda de δ criando hiato"
+        },
+        {
+          "stage": "fermeture_o_en_u_w",
+          "window": [
+            12.0,
+            15.0
+          ],
+          "must_contain_any": [
+            "u",
+            "w"
+          ],
+          "desc": "Fechamento de ọ em u/w no hiato"
+        }
+      ],
+      "forbidden_shortcuts": "Apagar d diretamente sem passar por δ.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [lwẹ́] cumprindo todas as 3 etapas ordenadas de Léonard (2019), Cap. 2, pp. 24-25.",
+          "submitted": true,
+          "final_form": "[lwẹ́]",
+          "expected_partition_not_blind": "prior_manual_or_benchmark_exposed",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('sonorisation_d_et_spirantisation') ou encerra prematuramente no latim.",
+          "violated_rule": "Apagar d diretamente sem passar por δ.",
+          "truncated_trace_sample": [
+            {
+              "form": "[laudáre]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[lwẹ́]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 3,
+      "block": "leonard_cap02_atonas",
+      "latin": "[widḗre]",
+      "target": "voir",
+      "target_bourciez": [
+        "[vwáR]",
+        "[vwár]"
+      ],
+      "partition": "candidate_pending_local_audit",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Léonard (2019, p. 9 exemplo-chave VIDERE; pp. 25-26; p. 116)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 2, pp. 25-26; Cap. 9, p. 116"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "w_beta_v",
+          "window": [
+            1.0,
+            4.0
+          ],
+          "must_contain_any": [
+            "β",
+            "v"
+          ],
+          "desc": "Fortificação w > β > v"
+        },
+        {
+          "stage": "spirantisation_d_delta",
+          "window": [
+            5.0,
+            8.5
+          ],
+          "must_contain_any": [
+            "δ"
+          ],
+          "desc": "Espirantização d > δ"
+        },
+        {
+          "stage": "diphtongaison_e_ferme",
+          "window": [
+            5.5,
+            13.0
+          ],
+          "must_contain_any": [
+            "éį",
+            "óį",
+            "úę",
+            "wẹ",
+            "wá"
+          ],
+          "desc": "Ditongação ẹ́ > éį > óį > wá"
+        }
+      ],
+      "forbidden_shortcuts": "Saltar δ na queda de d intervocálico ou passar direto de ẹ́ a wá.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [vwáR] cumprindo todas as 3 etapas ordenadas de Léonard (2019), Cap. 2, pp. 25-26; Cap. 9, p. 116.",
+          "submitted": true,
+          "final_form": "[vwáR]",
+          "expected_partition_not_blind": "candidate_pending_local_audit",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('w_beta_v') ou encerra prematuramente no latim.",
+          "violated_rule": "Saltar δ na queda de d intervocálico ou passar direto de ẹ́ a wá.",
+          "truncated_trace_sample": [
+            {
+              "form": "[widḗre]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[vwáR]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 4,
+      "block": "leonard_cap03_tonicas",
+      "latin": "[sĕ́rwŭm]",
+      "target": "serf",
+      "target_bourciez": [
+        "[sę́Rf]",
+        "[sę́rf]"
+      ],
+      "partition": "candidate_pending_local_audit",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Léonard (2019, p. 30; Cap. 9, p. 117)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 3, p. 30"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "w_beta_v",
+          "window": [
+            1.0,
+            4.0
+          ],
+          "must_contain_any": [
+            "β",
+            "v"
+          ],
+          "desc": "Fortificação w > β > v"
+        },
+        {
+          "stage": "apocope_et_assourdissement",
+          "window": [
+            6.5,
+            9.0
+          ],
+          "must_contain_any": [
+            "f"
+          ],
+          "desc": "Apócope e ensurdecimento final v > f"
+        }
+      ],
+      "forbidden_shortcuts": "Ditongar ę́ em sílaba travada (-rw-) ou transformar w diretamente em f sem estágio β/v.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [sę́Rf] cumprindo todas as 2 etapas ordenadas de Léonard (2019), Cap. 3, p. 30.",
+          "submitted": true,
+          "final_form": "[sę́Rf]",
+          "expected_partition_not_blind": "candidate_pending_local_audit",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('w_beta_v') ou encerra prematuramente no latim.",
+          "violated_rule": "Ditongar ę́ em sílaba travada (-rw-) ou transformar w diretamente em f sem estágio β/v.",
+          "truncated_trace_sample": [
+            {
+              "form": "[sĕ́rwŭm]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[sę́Rf]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 5,
+      "block": "leonard_cap03_tonicas",
+      "latin": "[wĭrtū́tem]",
+      "target": "vertu",
+      "target_bourciez": [
+        "[vęRtǘ]",
+        "[vęrtǘ]"
+      ],
+      "partition": "candidate_pending_local_audit",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Léonard (2019, p. 14 Exercice 2; p. 31)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 3, p. 31"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "w_beta_v",
+          "window": [
+            1.0,
+            4.0
+          ],
+          "must_contain_any": [
+            "β",
+            "v"
+          ],
+          "desc": "Fortificação w > β > v"
+        },
+        {
+          "stage": "sonorisation_t_d",
+          "window": [
+            4.0,
+            5.5
+          ],
+          "must_contain_any": [
+            "d"
+          ],
+          "desc": "Sonorização t > d"
+        },
+        {
+          "stage": "spirantisation_d_delta",
+          "window": [
+            5.5,
+            8.5
+          ],
+          "must_contain_any": [
+            "δ",
+            "θ"
+          ],
+          "desc": "Espirantização d > δ > θ"
+        },
+        {
+          "stage": "palatalisation_u_ü",
+          "window": [
+            7.0,
+            9.0
+          ],
+          "must_contain_any": [
+            "ü",
+            "ǘ"
+          ],
+          "desc": "Palatalização ū > ü"
+        }
+      ],
+      "forbidden_shortcuts": "Apagar -t- final sem cadeia d > δ/θ > Ø.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [vęRtǘ] cumprindo todas as 4 etapas ordenadas de Léonard (2019), Cap. 3, p. 31.",
+          "submitted": true,
+          "final_form": "[vęRtǘ]",
+          "expected_partition_not_blind": "candidate_pending_local_audit",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('w_beta_v') ou encerra prematuramente no latim.",
+          "violated_rule": "Apagar -t- final sem cadeia d > δ/θ > Ø.",
+          "truncated_trace_sample": [
+            {
+              "form": "[wĭrtū́tem]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[vęRtǘ]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 6,
+      "block": "leonard_cap03_tonicas",
+      "latin": "[pĕ́tram]",
+      "target": "pierre",
+      "target_bourciez": [
+        "[pyę́R]",
+        "[pyę́r]"
+      ],
+      "partition": "candidate_pending_local_audit",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Léonard (2019, p. 32, p. 33, p. 111)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 3, p. 33; Cap. 8, p. 111"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "diphtongaison_e_ouvert",
+          "window": [
+            2.5,
+            5.0
+          ],
+          "must_contain_any": [
+            "íę",
+            "ię",
+            "yẹ",
+            "yę"
+          ],
+          "desc": "Ditongação românica ę́ > íę"
+        },
+        {
+          "stage": "lenition_tr_dr_delta",
+          "window": [
+            4.0,
+            8.5
+          ],
+          "must_contain_any": [
+            "dr",
+            "δr"
+          ],
+          "desc": "Lenição tr > dr > δr"
+        },
+        {
+          "stage": "assimilation_rr",
+          "window": [
+            10.0,
+            12.0
+          ],
+          "must_contain_any": [
+            "rr"
+          ],
+          "desc": "Assimilação δr > rr"
+        }
+      ],
+      "forbidden_shortcuts": "Passar tr diretamente para rr sem passar por dr e δr.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [pyę́R] cumprindo todas as 3 etapas ordenadas de Léonard (2019), Cap. 3, p. 33; Cap. 8, p. 111.",
+          "submitted": true,
+          "final_form": "[pyę́R]",
+          "expected_partition_not_blind": "candidate_pending_local_audit",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('diphtongaison_e_ouvert') ou encerra prematuramente no latim.",
+          "violated_rule": "Passar tr diretamente para rr sem passar por dr e δr.",
+          "truncated_trace_sample": [
+            {
+              "form": "[pĕ́tram]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[pyę́R]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 7,
+      "block": "leonard_cap03_tonicas",
+      "latin": "[klarĭtátem]",
+      "target": "clarté",
+      "target_bourciez": [
+        "[klaRtẹ́]",
+        "[klartẹ́]"
+      ],
+      "partition": "prior_manual_or_benchmark_exposed",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Guia_Consolidado (Cap. 3, exemplo-chave CLARITATE > clarté); Léonard (2019, p. 42, p. 109)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 3, p. 42; Cap. 8, p. 109"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "syncope_pretonique_precoce",
+          "window": [
+            1.0,
+            4.0
+          ],
+          "must_contain_any": [
+            "rt"
+          ],
+          "desc": "Síncope precoce preservando /t/ surdo"
+        },
+        {
+          "stage": "a_libre_e",
+          "window": [
+            5.5,
+            11.0
+          ],
+          "must_contain_any": [
+            "áę",
+            "ę",
+            "ẹ"
+          ],
+          "desc": "Evolução de á livre > ẹ́"
+        },
+        {
+          "stage": "chute_t_final",
+          "window": [
+            9.0,
+            12.0
+          ],
+          "desc": "Queda do -t final pós-vocálico"
+        }
+      ],
+      "forbidden_shortcuts": "Sonorizar o /t/ pós-consonântico para /d/ após a síncope.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [klaRtẹ́] cumprindo todas as 3 etapas ordenadas de Léonard (2019), Cap. 3, p. 42; Cap. 8, p. 109.",
+          "submitted": true,
+          "final_form": "[klaRtẹ́]",
+          "expected_partition_not_blind": "prior_manual_or_benchmark_exposed",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('syncope_pretonique_precoce') ou encerra prematuramente no latim.",
+          "violated_rule": "Sonorizar o /t/ pós-consonântico para /d/ após a síncope.",
+          "truncated_trace_sample": [
+            {
+              "form": "[klarĭtátem]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[klaRtẹ́]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 8,
+      "block": "leonard_cap03_tonicas",
+      "latin": "[klā́wŭm]",
+      "target": "clou",
+      "target_bourciez": [
+        "[klú]"
+      ],
+      "partition": "prior_manual_or_benchmark_exposed",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Guia_Consolidado (Cap. 3, exemplo-chave CLAVU > clou); Léonard (2019, pp. 43-44, p. 103)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 3, pp. 43-44"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "w_beta",
+          "window": [
+            1.0,
+            3.5
+          ],
+          "must_contain_any": [
+            "β"
+          ],
+          "desc": "w > β"
+        },
+        {
+          "stage": "chute_beta_devant_velaire",
+          "window": [
+            3.0,
+            5.5
+          ],
+          "desc": "Queda de β diante de velar formando aṷ"
+        },
+        {
+          "stage": "monophtongaison_au_o_u",
+          "window": [
+            5.0,
+            12.0
+          ],
+          "must_contain_any": [
+            "ǫ",
+            "ọ",
+            "ú"
+          ],
+          "desc": "Monotongação aṷ > ǫ > ọ > ú"
+        }
+      ],
+      "forbidden_shortcuts": "Fortificar w > v em clavu (a vogal velar provoca queda de β).",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [klú] cumprindo todas as 3 etapas ordenadas de Léonard (2019), Cap. 3, pp. 43-44.",
+          "submitted": true,
+          "final_form": "[klú]",
+          "expected_partition_not_blind": "prior_manual_or_benchmark_exposed",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('w_beta') ou encerra prematuramente no latim.",
+          "violated_rule": "Fortificar w > v em clavu (a vogal velar provoca queda de β).",
+          "truncated_trace_sample": [
+            {
+              "form": "[klā́wŭm]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[klú]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 9,
+      "block": "leonard_cap04_condicionadas",
+      "latin": "[mĕ́dĭŭm]",
+      "target": "mi",
+      "target_bourciez": [
+        "[mí]"
+      ],
+      "partition": "candidate_pending_local_audit",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Léonard (2019, pp. 47-48)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 4, pp. 47-48"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "renforcement_dy_yy",
+          "window": [
+            1.0,
+            4.0
+          ],
+          "must_contain_any": [
+            "yy"
+          ],
+          "desc": "Reforço dy > yy"
+        },
+        {
+          "stage": "diphtongaison_conditionnee_ie",
+          "window": [
+            4.0,
+            6.0
+          ],
+          "must_contain_any": [
+            "íę",
+            "ię"
+          ],
+          "desc": "Ditongação condicionada ę́ + y > íę"
+        },
+        {
+          "stage": "triphtongue_iei_i",
+          "window": [
+            6.5,
+            9.0
+          ],
+          "must_contain_any": [
+            "íęį",
+            "í"
+          ],
+          "desc": "Tritongo íęį > í"
+        }
+      ],
+      "forbidden_shortcuts": "Reduzir ę́ diretamente a í sem ditongação condicionada íę e tritongo íęį.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [mí] cumprindo todas as 3 etapas ordenadas de Léonard (2019), Cap. 4, pp. 47-48.",
+          "submitted": true,
+          "final_form": "[mí]",
+          "expected_partition_not_blind": "candidate_pending_local_audit",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('renforcement_dy_yy') ou encerra prematuramente no latim.",
+          "violated_rule": "Reduzir ę́ diretamente a í sem ditongação condicionada íę e tritongo íęį.",
+          "truncated_trace_sample": [
+            {
+              "form": "[mĕ́dĭŭm]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[mí]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 10,
+      "block": "leonard_cap04_condicionadas",
+      "latin": "[bāsĭáre]",
+      "target": "baiser",
+      "target_bourciez": [
+        "[bẹzę́]",
+        "[bęzę́]"
+      ],
+      "partition": "candidate_pending_local_audit",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Léonard (2019, pp. 52-53, ficha completa verificada)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 4, pp. 52-53"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "palatalisation_sy",
+          "window": [
+            1.5,
+            3.5
+          ],
+          "must_contain_any": [
+            "ṣ",
+            "yṣ"
+          ],
+          "desc": "Palatalização s + y > ṣ > yṣ"
+        },
+        {
+          "stage": "sonorisation_yz",
+          "window": [
+            4.0,
+            5.0
+          ],
+          "must_contain_any": [
+            "yz",
+            "yẓ"
+          ],
+          "desc": "Sonorização yṣ > yz (séc. IV²)"
+        },
+        {
+          "stage": "bartsch_et_coalescence",
+          "window": [
+            4.5,
+            12.0
+          ],
+          "must_contain_any": [
+            "íę",
+            "ię",
+            "aį",
+            "ẹį"
+          ],
+          "desc": "Lei de Bartsch (á > íę) e coalescência a + į"
+        },
+        {
+          "stage": "reduction_ye_e",
+          "window": [
+            12.5,
+            14.0
+          ],
+          "desc": "Redução yẹ́ > ẹ́ e queda de -r"
+        }
+      ],
+      "forbidden_shortcuts": "Pular a Lei de Bartsch ou sonorizar s > z antes da palatalização.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [bẹzę́] cumprindo todas as 4 etapas ordenadas de Léonard (2019), Cap. 4, pp. 52-53.",
+          "submitted": true,
+          "final_form": "[bẹzę́]",
+          "expected_partition_not_blind": "candidate_pending_local_audit",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('palatalisation_sy') ou encerra prematuramente no latim.",
+          "violated_rule": "Pular a Lei de Bartsch ou sonorizar s > z antes da palatalização.",
+          "truncated_trace_sample": [
+            {
+              "form": "[bāsĭáre]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[bẹzę́]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 11,
+      "block": "leonard_cap05_coalescencia",
+      "latin": "[adyūtáre]",
+      "target": "aider",
+      "target_bourciez": [
+        "[ędẹ́]",
+        "[ẹdẹ́]"
+      ],
+      "partition": "prior_manual_or_benchmark_exposed",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Guia_Consolidado (Cap. 2, exemplo-chave ADJUTARE > aider); Léonard (2019, pp. 55-56, p. 107)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 5, pp. 55-56"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "dy_yy",
+          "window": [
+            1.0,
+            4.0
+          ],
+          "must_contain_any": [
+            "yy"
+          ],
+          "desc": "dy > yy"
+        },
+        {
+          "stage": "sonorisation_t_d_avant_syncope",
+          "window": [
+            4.0,
+            5.5
+          ],
+          "must_contain_any": [
+            "d"
+          ],
+          "desc": "Sonorização t > d antes da síncope tardia"
+        },
+        {
+          "stage": "coalescence_ai_e",
+          "window": [
+            7.0,
+            13.0
+          ],
+          "must_contain_any": [
+            "aį",
+            "ęį",
+            "ę"
+          ],
+          "desc": "Coalescência a + į > ę"
+        }
+      ],
+      "forbidden_shortcuts": "Sincopar ū antes da sonorização de t > d (daria *aiter).",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [ędẹ́] cumprindo todas as 3 etapas ordenadas de Léonard (2019), Cap. 5, pp. 55-56.",
+          "submitted": true,
+          "final_form": "[ędẹ́]",
+          "expected_partition_not_blind": "prior_manual_or_benchmark_exposed",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('dy_yy') ou encerra prematuramente no latim.",
+          "violated_rule": "Sincopar ū antes da sonorização de t > d (daria *aiter).",
+          "truncated_trace_sample": [
+            {
+              "form": "[adyūtáre]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[ędẹ́]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 12,
+      "block": "leonard_cap05_coalescencia",
+      "latin": "[negáre]",
+      "target": "nier",
+      "target_bourciez": [
+        "[nyẹ́]"
+      ],
+      "partition": "candidate_pending_local_audit",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Léonard (2019, pp. 57-58, p. 166)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 5, pp. 57-58"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "g_gamma_y",
+          "window": [
+            3.5,
+            6.0
+          ],
+          "must_contain_any": [
+            "γ",
+            "y"
+          ],
+          "desc": "Falsa palatalização g > γ > y"
+        },
+        {
+          "stage": "reduction_e_i",
+          "window": [
+            6.5,
+            13.0
+          ],
+          "must_contain_any": [
+            "i",
+            "y"
+          ],
+          "desc": "Fechamento/analogia para nyẹ́"
+        }
+      ],
+      "forbidden_shortcuts": "Palatalizar g intervocálico diante de a em dž/ž.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [nyẹ́] cumprindo todas as 2 etapas ordenadas de Léonard (2019), Cap. 5, pp. 57-58.",
+          "submitted": true,
+          "final_form": "[nyẹ́]",
+          "expected_partition_not_blind": "candidate_pending_local_audit",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('g_gamma_y') ou encerra prematuramente no latim.",
+          "violated_rule": "Palatalizar g intervocálico diante de a em dž/ž.",
+          "truncated_trace_sample": [
+            {
+              "form": "[negáre]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[nyẹ́]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 13,
+      "block": "leonard_cap05_coalescencia",
+      "latin": "[ŭ́stĭŭm]",
+      "target": "huis",
+      "target_bourciez": [
+        "[ẅí]"
+      ],
+      "partition": "candidate_pending_local_audit",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Léonard (2019, p. 16, p. 60)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 5, p. 60"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "ty_yts",
+          "window": [
+            2.0,
+            4.5
+          ],
+          "must_contain_any": [
+            "ṭ",
+            "ts",
+            "yts"
+          ],
+          "desc": "Palatalização t + y"
+        },
+        {
+          "stage": "diphtongaison_conditionnee_uo",
+          "window": [
+            4.0,
+            8.0
+          ],
+          "must_contain_any": [
+            "úǫ",
+            "úę",
+            "ǘ"
+          ],
+          "desc": "Ditongação condicionada ǫ + y > úǫ > ǘ"
+        },
+        {
+          "stage": "triphtongue_ui_wi",
+          "window": [
+            11.0,
+            14.0
+          ],
+          "must_contain_any": [
+            "ẅí",
+            "wí"
+          ],
+          "desc": "Monotongação ǘí > ẅí"
+        }
+      ],
+      "forbidden_shortcuts": "Gerar prótese diante de ŭ- inicial (não há sC inicial).",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [ẅí] cumprindo todas as 3 etapas ordenadas de Léonard (2019), Cap. 5, p. 60.",
+          "submitted": true,
+          "final_form": "[ẅí]",
+          "expected_partition_not_blind": "candidate_pending_local_audit",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('ty_yts') ou encerra prematuramente no latim.",
+          "violated_rule": "Gerar prótese diante de ŭ- inicial (não há sC inicial).",
+          "truncated_trace_sample": [
+            {
+              "form": "[ŭ́stĭŭm]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[ẅí]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 14,
+      "block": "leonard_cap05_coalescencia",
+      "latin": "[prĕ́kat]",
+      "target": "prie",
+      "target_bourciez": [
+        "[pRí]",
+        "[prí]"
+      ],
+      "partition": "candidate_pending_local_audit",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Léonard (2019, p. 61)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 5, p. 61"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "k_g_gamma_y",
+          "window": [
+            4.0,
+            7.0
+          ],
+          "must_contain_any": [
+            "g",
+            "γ",
+            "y"
+          ],
+          "desc": "k > g > γ > y"
+        },
+        {
+          "stage": "diphtongaison_conditionnee_ie",
+          "window": [
+            4.5,
+            8.0
+          ],
+          "must_contain_any": [
+            "íę",
+            "ię"
+          ],
+          "desc": "Ditongação condicionada ę́ + y > íę"
+        },
+        {
+          "stage": "triphtongue_iei_i",
+          "window": [
+            8.5,
+            11.0
+          ],
+          "must_contain_any": [
+            "í"
+          ],
+          "desc": "Tritongo íęį > í"
+        }
+      ],
+      "forbidden_shortcuts": "Palatalizar k+a em tš em posição intervocálica pós-palatal.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [pRí] cumprindo todas as 3 etapas ordenadas de Léonard (2019), Cap. 5, p. 61.",
+          "submitted": true,
+          "final_form": "[pRí]",
+          "expected_partition_not_blind": "candidate_pending_local_audit",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('k_g_gamma_y') ou encerra prematuramente no latim.",
+          "violated_rule": "Palatalizar k+a em tš em posição intervocálica pós-palatal.",
+          "truncated_trace_sample": [
+            {
+              "form": "[prĕ́kat]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[pRí]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 15,
+      "block": "leonard_cap05_coalescencia",
+      "latin": "[pŏ́stĭŭs]",
+      "target": "puis",
+      "target_bourciez": [
+        "[pwí]",
+        "[pwíz]"
+      ],
+      "partition": "candidate_pending_local_audit",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Léonard (2019, pp. 62-63, ficha verificada)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 5, pp. 62-63"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "sty_ys",
+          "window": [
+            2.0,
+            5.0
+          ],
+          "must_contain_any": [
+            "yṣ",
+            "ys"
+          ],
+          "desc": "sty > yṣ > ys"
+        },
+        {
+          "stage": "diphtongaison_conditionnee_uo",
+          "window": [
+            4.0,
+            8.0
+          ],
+          "must_contain_any": [
+            "úǫ",
+            "úę",
+            "úį",
+            "ǘį"
+          ],
+          "desc": "úǫ + į > ǘį"
+        },
+        {
+          "stage": "wi_monophtongaison",
+          "window": [
+            12.0,
+            14.0
+          ],
+          "must_contain_any": [
+            "ẅí",
+            "wí"
+          ],
+          "desc": "ǘí > ẅí"
+        }
+      ],
+      "forbidden_shortcuts": "Apagar o /s/ antes de formar o yod de coalescência.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [pwí] cumprindo todas as 3 etapas ordenadas de Léonard (2019), Cap. 5, pp. 62-63.",
+          "submitted": true,
+          "final_form": "[pwí]",
+          "expected_partition_not_blind": "candidate_pending_local_audit",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('sty_ys') ou encerra prematuramente no latim.",
+          "violated_rule": "Apagar o /s/ antes de formar o yod de coalescência.",
+          "truncated_trace_sample": [
+            {
+              "form": "[pŏ́stĭŭs]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[pwí]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 16,
+      "block": "leonard_cap05_coalescencia",
+      "latin": "[páukŭm]",
+      "target": "peu",
+      "target_bourciez": [
+        "[pœ̣́]",
+        "[pœ́]"
+      ],
+      "partition": "candidate_pending_local_audit",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Léonard (2019, p. 64)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 5, p. 64"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "k_g_gamma_zero",
+          "window": [
+            4.0,
+            7.0
+          ],
+          "must_contain_any": [
+            "g",
+            "γ"
+          ],
+          "desc": "k > g > γ > Ø em entorno velar"
+        },
+        {
+          "stage": "ou_eu_oe",
+          "window": [
+            6.0,
+            14.0
+          ],
+          "must_contain_any": [
+            "óų",
+            "éų",
+            "œ"
+          ],
+          "desc": "óų > éų > œ́"
+        }
+      ],
+      "forbidden_shortcuts": "Palatalizar k diante de u.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [pœ̣́] cumprindo todas as 2 etapas ordenadas de Léonard (2019), Cap. 5, p. 64.",
+          "submitted": true,
+          "final_form": "[pœ̣́]",
+          "expected_partition_not_blind": "candidate_pending_local_audit",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('k_g_gamma_zero') ou encerra prematuramente no latim.",
+          "violated_rule": "Palatalizar k diante de u.",
+          "truncated_trace_sample": [
+            {
+              "form": "[páukŭm]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[pœ̣́]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 17,
+      "block": "leonard_cap05_coalescencia",
+      "latin": "[lŏ́kŭm]",
+      "target": "lieu",
+      "target_bourciez": [
+        "[lyœ̣́]",
+        "[lyœ́]"
+      ],
+      "partition": "candidate_pending_local_audit",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Léonard (2019, pp. 66-67, p. 111)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 5, pp. 66-67"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "diphtongaison_o_ouvert",
+          "window": [
+            3.5,
+            5.5
+          ],
+          "must_contain_any": [
+            "úǫ",
+            "uǫ"
+          ],
+          "desc": "Ditongação ǫ́ > úǫ"
+        },
+        {
+          "stage": "k_g_gamma_zero",
+          "window": [
+            4.0,
+            7.0
+          ],
+          "must_contain_any": [
+            "g",
+            "γ"
+          ],
+          "desc": "k > g > γ > Ø"
+        },
+        {
+          "stage": "evolution_yeu",
+          "window": [
+            11.0,
+            14.0
+          ],
+          "must_contain_any": [
+            "yœ",
+            "yę"
+          ],
+          "desc": "Evolução do tritongo para yœ́"
+        }
+      ],
+      "forbidden_shortcuts": "Passar diretamente de [lŏ́kŭm] para [lyœ́] sem queda de γ e formação de tritongo.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [lyœ̣́] cumprindo todas as 3 etapas ordenadas de Léonard (2019), Cap. 5, pp. 66-67.",
+          "submitted": true,
+          "final_form": "[lyœ̣́]",
+          "expected_partition_not_blind": "candidate_pending_local_audit",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('diphtongaison_o_ouvert') ou encerra prematuramente no latim.",
+          "violated_rule": "Passar diretamente de [lŏ́kŭm] para [lyœ́] sem queda de γ e formação de tritongo.",
+          "truncated_trace_sample": [
+            {
+              "form": "[lŏ́kŭm]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[lyœ̣́]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 18,
+      "block": "leonard_cap06_nasalizacao",
+      "latin": "[ánĭmam]",
+      "target": "âme",
+      "target_bourciez": [
+        "[ā́m]",
+        "[ám]"
+      ],
+      "partition": "candidate_pending_local_audit",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Léonard (2019, pp. 71-72)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 6, pp. 71-72"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "syncope_nm_mm",
+          "window": [
+            1.0,
+            5.0
+          ],
+          "must_contain_any": [
+            "nm",
+            "mm"
+          ],
+          "desc": "Síncope formando n.m > mm"
+        },
+        {
+          "stage": "nasalisation_a",
+          "window": [
+            10.0,
+            13.0
+          ],
+          "must_contain_any": [
+            "ã"
+          ],
+          "desc": "Nasalização de a diante de m"
+        },
+        {
+          "stage": "denasalisation_explosif",
+          "window": [
+            16.5,
+            18.0
+          ],
+          "desc": "Desnasalização diante de m explosivo"
+        }
+      ],
+      "forbidden_shortcuts": "Manter vogal nasalizada no francês moderno diante de m explosivo.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [ā́m] cumprindo todas as 3 etapas ordenadas de Léonard (2019), Cap. 6, pp. 71-72.",
+          "submitted": true,
+          "final_form": "[ā́m]",
+          "expected_partition_not_blind": "candidate_pending_local_audit",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('syncope_nm_mm') ou encerra prematuramente no latim.",
+          "violated_rule": "Manter vogal nasalizada no francês moderno diante de m explosivo.",
+          "truncated_trace_sample": [
+            {
+              "form": "[ánĭmam]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[ā́m]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 19,
+      "block": "leonard_cap06_nasalizacao",
+      "latin": "[ámant]",
+      "target": "aiment",
+      "target_bourciez": [
+        "[ę́m]",
+        "[ẹ́m]"
+      ],
+      "partition": "candidate_pending_local_audit",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Léonard (2019, pp. 80-81)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 6, pp. 80-81"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "diphtongaison_ai_nasal",
+          "window": [
+            5.5,
+            11.0
+          ],
+          "must_contain_any": [
+            "áę",
+            "áį",
+            "ãį",
+            "ę̃"
+          ],
+          "desc": "Ditongação á > áę > áį e nasalização"
+        },
+        {
+          "stage": "denasalisation_explosif",
+          "window": [
+            16.5,
+            18.0
+          ],
+          "desc": "Desnasalização diante de m explosivo e queda de -nt"
+        }
+      ],
+      "forbidden_shortcuts": "Preservar -nt final pronunciado ou manter nasalização em [ę̃́m].",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [ę́m] cumprindo todas as 2 etapas ordenadas de Léonard (2019), Cap. 6, pp. 80-81.",
+          "submitted": true,
+          "final_form": "[ę́m]",
+          "expected_partition_not_blind": "candidate_pending_local_audit",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('diphtongaison_ai_nasal') ou encerra prematuramente no latim.",
+          "violated_rule": "Preservar -nt final pronunciado ou manter nasalização em [ę̃́m].",
+          "truncated_trace_sample": [
+            {
+              "form": "[ámant]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[ę́m]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 20,
+      "block": "leonard_cap06_nasalizacao",
+      "latin": "[prŏpeánŭm]",
+      "target": "prochain",
+      "target_bourciez": [
+        "[pRǫšę̃́]",
+        "[prǫšę̃́]"
+      ],
+      "partition": "candidate_pending_local_audit",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Léonard (2019, pp. 83-84, ficha verificada)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 6, pp. 83-84"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "labiale_yod_ptsh",
+          "window": [
+            2.5,
+            5.0
+          ],
+          "must_contain_any": [
+            "tš",
+            "š"
+          ],
+          "desc": "Reforço p + y > ptš > š"
+        },
+        {
+          "stage": "bartsch_et_nasalisation",
+          "window": [
+            4.5,
+            13.0
+          ],
+          "must_contain_any": [
+            "íę",
+            "ię̃",
+            "ę̃"
+          ],
+          "desc": "Lei de Bartsch e nasalização"
+        },
+        {
+          "stage": "denasalisation_chute_n",
+          "window": [
+            16.5,
+            18.0
+          ],
+          "desc": "Queda de -n implosivo mantendo vogal nasal"
+        }
+      ],
+      "forbidden_shortcuts": "Desnasalizar a vogal quando -n cai (em posição implosiva a nasalidade permanece).",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [pRǫšę̃́] cumprindo todas as 3 etapas ordenadas de Léonard (2019), Cap. 6, pp. 83-84.",
+          "submitted": true,
+          "final_form": "[pRǫšę̃́]",
+          "expected_partition_not_blind": "candidate_pending_local_audit",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('labiale_yod_ptsh') ou encerra prematuramente no latim.",
+          "violated_rule": "Desnasalizar a vogal quando -n cai (em posição implosiva a nasalidade permanece).",
+          "truncated_trace_sample": [
+            {
+              "form": "[prŏpeánŭm]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[pRǫšę̃́]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 21,
+      "block": "leonard_cap07_vocalizacao_l",
+      "latin": "[kabállos]",
+      "target": "chevaux",
+      "target_bourciez": [
+        "[šœvọ́]",
+        "[še̥vọ́]",
+        "[švọ́]"
+      ],
+      "partition": "candidate_pending_local_audit",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Léonard (2019, pp. 90-91, p. 103)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 7, pp. 90-91"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "palatalisation_ka",
+          "window": [
+            4.0,
+            6.0
+          ],
+          "must_contain_any": [
+            "tš",
+            "š"
+          ],
+          "desc": "2ª palatalização k + a > tš"
+        },
+        {
+          "stage": "vocalisation_l_au",
+          "window": [
+            10.5,
+            12.5
+          ],
+          "must_contain_any": [
+            "aų",
+            "áų"
+          ],
+          "desc": "Vocalização ł > ų formando aų"
+        },
+        {
+          "stage": "monophtongaison_o",
+          "window": [
+            15.0,
+            17.5
+          ],
+          "must_contain_any": [
+            "ọ",
+            "ọ́"
+          ],
+          "desc": "Redução tardia aų > ọ́ (séc. XVI)"
+        }
+      ],
+      "forbidden_shortcuts": "Monotongar aų francês para o antes do séc. XVI.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [šœvọ́] cumprindo todas as 3 etapas ordenadas de Léonard (2019), Cap. 7, pp. 90-91.",
+          "submitted": true,
+          "final_form": "[šœvọ́]",
+          "expected_partition_not_blind": "candidate_pending_local_audit",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('palatalisation_ka') ou encerra prematuramente no latim.",
+          "violated_rule": "Monotongar aų francês para o antes do séc. XVI.",
+          "truncated_trace_sample": [
+            {
+              "form": "[kabállos]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[šœvọ́]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 22,
+      "block": "leonard_cap07_vocalizacao_l",
+      "latin": "[kapĭ́llos]",
+      "target": "cheveux",
+      "target_bourciez": [
+        "[šœvœ̣́]",
+        "[šœvœ́]",
+        "[šœvœ̣́z]",
+        "[šœvœ́z]"
+      ],
+      "partition": "candidate_pending_local_audit",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Léonard (2019, pp. 91-92, ficha verificada; p. 109)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 7, pp. 91-92"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "palatalisation_ka",
+          "window": [
+            4.0,
+            6.0
+          ],
+          "must_contain_any": [
+            "tš",
+            "š"
+          ],
+          "desc": "k + a > tš"
+        },
+        {
+          "stage": "lenition_p_v",
+          "window": [
+            4.0,
+            6.0
+          ],
+          "must_contain_any": [
+            "b",
+            "β",
+            "v"
+          ],
+          "desc": "Lenição p > b > β > v"
+        },
+        {
+          "stage": "vocalisation_l_eu",
+          "window": [
+            10.5,
+            12.5
+          ],
+          "must_contain_any": [
+            "ẹ́ų",
+            "œ́ų"
+          ],
+          "desc": "Vocalização ł > ų e labialização ẹ́ų > œ́ų"
+        }
+      ],
+      "forbidden_shortcuts": "Pular p > b/β > v ou ditongar ĭ travado.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [šœvœ̣́] cumprindo todas as 3 etapas ordenadas de Léonard (2019), Cap. 7, pp. 91-92.",
+          "submitted": true,
+          "final_form": "[šœvœ̣́]",
+          "expected_partition_not_blind": "candidate_pending_local_audit",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('palatalisation_ka') ou encerra prematuramente no latim.",
+          "violated_rule": "Pular p > b/β > v ou ditongar ĭ travado.",
+          "truncated_trace_sample": [
+            {
+              "form": "[kapĭ́llos]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[šœvœ̣́]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 23,
+      "block": "leonard_cap07_vocalizacao_l",
+      "latin": "[kastĕ́llos]",
+      "target": "châteaux",
+      "target_bourciez": [
+        "[šātọ́]",
+        "[šatọ́]",
+        "[šatọ́z]",
+        "[šātọ́z]"
+      ],
+      "partition": "prior_manual_or_benchmark_exposed",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Glossa (Tifrit & Voeltzel 2016, ex. 2); Guia_Consolidado (Cap. 12); Léonard (2019, pp. 94-95)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 7, pp. 94-95; Cap. 12, p. 178"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "palatalisation_ka",
+          "window": [
+            4.0,
+            6.0
+          ],
+          "must_contain_any": [
+            "tš",
+            "š"
+          ],
+          "desc": "k + a > tš"
+        },
+        {
+          "stage": "vocalisation_l_eau",
+          "window": [
+            10.5,
+            13.0
+          ],
+          "must_contain_any": [
+            "ę́aų",
+            "eáų",
+            "yáų"
+          ],
+          "desc": "Vocalização ł > ų formando tritongo ę́aų"
+        },
+        {
+          "stage": "chute_s_stage2",
+          "window": [
+            12.0,
+            13.5
+          ],
+          "desc": "Queda de /s/ antes de /t/ no Estágio 2"
+        }
+      ],
+      "forbidden_shortcuts": "Apagar /s/ antes de /t/ nos sécs. XI-XII (Estágio 1).",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [šātọ́] cumprindo todas as 3 etapas ordenadas de Léonard (2019), Cap. 7, pp. 94-95; Cap. 12, p. 178.",
+          "submitted": true,
+          "final_form": "[šātọ́]",
+          "expected_partition_not_blind": "prior_manual_or_benchmark_exposed",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('palatalisation_ka') ou encerra prematuramente no latim.",
+          "violated_rule": "Apagar /s/ antes de /t/ nos sécs. XI-XII (Estágio 1).",
+          "truncated_trace_sample": [
+            {
+              "form": "[kastĕ́llos]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[šātọ́]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 24,
+      "block": "leonard_cap07_vocalizacao_l",
+      "latin": "[ŏ́kŭlos]",
+      "target": "yeux",
+      "target_bourciez": [
+        "[yœ́]",
+        "[yœ́z]"
+      ],
+      "partition": "prior_manual_or_benchmark_exposed",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Guia_Consolidado (Cap. 7); Léonard (2019, pp. 100-101)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 7, pp. 100-101"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "syncope_et_kl_palatal",
+          "window": [
+            1.0,
+            4.0
+          ],
+          "must_contain_any": [
+            "kl",
+            "χl",
+            "yl",
+            "ḷ"
+          ],
+          "desc": "Síncope precoce e palatalização kl > ḷ"
+        },
+        {
+          "stage": "diphtongaison_uo_yeu",
+          "window": [
+            4.0,
+            13.0
+          ],
+          "must_contain_any": [
+            "úǫ",
+            "úę",
+            "ǘœ",
+            "yœ"
+          ],
+          "desc": "Evolução para yœ́"
+        }
+      ],
+      "forbidden_shortcuts": "Preservar vogal penúltima até depois da sonorização de k.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [yœ́] cumprindo todas as 2 etapas ordenadas de Léonard (2019), Cap. 7, pp. 100-101.",
+          "submitted": true,
+          "final_form": "[yœ́]",
+          "expected_partition_not_blind": "prior_manual_or_benchmark_exposed",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('syncope_et_kl_palatal') ou encerra prematuramente no latim.",
+          "violated_rule": "Preservar vogal penúltima até depois da sonorização de k.",
+          "truncated_trace_sample": [
+            {
+              "form": "[ŏ́kŭlos]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[yœ́]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 25,
+      "block": "leonard_cap08_intervocalicas",
+      "latin": "[mandūkā́re]",
+      "target": "manger",
+      "target_bourciez": [
+        "[mãžẹ́]"
+      ],
+      "partition": "prior_manual_or_benchmark_exposed",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Léonard (2019, pp. 107-108, ficha verificada; p. 179); Manuel de phonétique",
+        "leonard_2019_ref": "Léonard (2019), Cap. 8, pp. 107-108"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "sonorisation_k_g_avant_syncope",
+          "window": [
+            4.0,
+            4.8
+          ],
+          "must_contain_any": [
+            "g"
+          ],
+          "desc": "Sonorização k > g (séc. IV²) ANTES da síncope"
+        },
+        {
+          "stage": "syncope_et_palatalisation_ga",
+          "window": [
+            4.8,
+            6.0
+          ],
+          "must_contain_any": [
+            "dž",
+            "ž"
+          ],
+          "desc": "Síncope (séc. V) e palatalização g + a > dž"
+        },
+        {
+          "stage": "bartsch_et_nasalisation",
+          "window": [
+            5.0,
+            13.0
+          ],
+          "must_contain_any": [
+            "íę",
+            "ã"
+          ],
+          "desc": "Lei de Bartsch e nasalização ã"
+        }
+      ],
+      "forbidden_shortcuts": "Sincopar ū antes do séc. IV² (impediria k > g e daria *mancher).",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [mãžẹ́] cumprindo todas as 3 etapas ordenadas de Léonard (2019), Cap. 8, pp. 107-108.",
+          "submitted": true,
+          "final_form": "[mãžẹ́]",
+          "expected_partition_not_blind": "prior_manual_or_benchmark_exposed",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('sonorisation_k_g_avant_syncope') ou encerra prematuramente no latim.",
+          "violated_rule": "Sincopar ū antes do séc. IV² (impediria k > g e daria *mancher).",
+          "truncated_trace_sample": [
+            {
+              "form": "[mandūkā́re]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[mãžẹ́]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 26,
+      "block": "leonard_cap08_intervocalicas",
+      "latin": "[nepṓtem]",
+      "target": "neveu",
+      "target_bourciez": [
+        "[nœvœ̣́]",
+        "[nœvœ́]"
+      ],
+      "partition": "prior_manual_or_benchmark_exposed",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Manuals of Romance Linguistics (ex. 13); Léonard (2019, p. 110, ficha verificada; p. 116)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 8, p. 110"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "sonorisation_p_t",
+          "window": [
+            4.0,
+            5.0
+          ],
+          "must_contain_any": [
+            "b",
+            "d"
+          ],
+          "desc": "Sonorização p > b e t > d"
+        },
+        {
+          "stage": "spirantisation_v_delta",
+          "window": [
+            5.0,
+            8.5
+          ],
+          "must_contain_any": [
+            "δ",
+            "θ"
+          ],
+          "desc": "b > β > v e d > δ > θ"
+        },
+        {
+          "stage": "diphtongaison_ou_oe",
+          "window": [
+            5.5,
+            13.5
+          ],
+          "must_contain_any": [
+            "óų",
+            "éų",
+            "œ"
+          ],
+          "desc": "Ditongação ọ́ > óų > éų > œ́"
+        }
+      ],
+      "forbidden_shortcuts": "Apagar -t- final sem passar por d e δ/θ.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [nœvœ̣́] cumprindo todas as 3 etapas ordenadas de Léonard (2019), Cap. 8, p. 110.",
+          "submitted": true,
+          "final_form": "[nœvœ̣́]",
+          "expected_partition_not_blind": "prior_manual_or_benchmark_exposed",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('sonorisation_p_t') ou encerra prematuramente no latim.",
+          "violated_rule": "Apagar -t- final sem passar por d e δ/θ.",
+          "truncated_trace_sample": [
+            {
+              "form": "[nepṓtem]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[nœvœ̣́]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 27,
+      "block": "leonard_cap10_palatais",
+      "latin": "[dŭ́lkĭam]",
+      "target": "douce",
+      "target_bourciez": [
+        "[dús]"
+      ],
+      "partition": "prior_manual_or_benchmark_exposed",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Guia_Consolidado (Cap. 10, exemplo-chave DULCIA > douce); Léonard (2019, pp. 119-120)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 10, pp. 119-120"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "ky_ts",
+          "window": [
+            1.5,
+            5.0
+          ],
+          "must_contain_any": [
+            "ṭs",
+            "ts"
+          ],
+          "desc": "Palatalização k + y > ts"
+        },
+        {
+          "stage": "vocalisation_l_ou_u",
+          "window": [
+            10.5,
+            13.0
+          ],
+          "must_contain_any": [
+            "ų",
+            "ú"
+          ],
+          "desc": "Vocalização ł > ų e monotongação ọ́ų > ú"
+        },
+        {
+          "stage": "desafrication_ts_s",
+          "window": [
+            12.5,
+            14.0
+          ],
+          "desc": "Simplificação ts > s"
+        }
+      ],
+      "forbidden_shortcuts": "Ditongar ŭ travado ou simplificar ts > s antes do séc. XIII.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [dús] cumprindo todas as 3 etapas ordenadas de Léonard (2019), Cap. 10, pp. 119-120.",
+          "submitted": true,
+          "final_form": "[dús]",
+          "expected_partition_not_blind": "prior_manual_or_benchmark_exposed",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('ky_ts') ou encerra prematuramente no latim.",
+          "violated_rule": "Ditongar ŭ travado ou simplificar ts > s antes do séc. XIII.",
+          "truncated_trace_sample": [
+            {
+              "form": "[dŭ́lkĭam]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[dús]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 28,
+      "block": "leonard_cap10_palatais",
+      "latin": "[glákĭam]",
+      "target": "glace",
+      "target_bourciez": [
+        "[glás]"
+      ],
+      "partition": "prior_manual_or_benchmark_exposed",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Guia_Consolidado (Cap. 10, exemplo-chave GLACIA > glace); Léonard (2019, pp. 120-121)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 10, pp. 120-121"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "gemination_kky_tts",
+          "window": [
+            1.5,
+            5.0
+          ],
+          "must_contain_any": [
+            "kky",
+            "ṭs",
+            "ts"
+          ],
+          "desc": "Geminação kky travando á > tts > ts"
+        },
+        {
+          "stage": "desafrication_ts_s",
+          "window": [
+            12.5,
+            14.0
+          ],
+          "desc": "Simplificação ts > s"
+        }
+      ],
+      "forbidden_shortcuts": "Ditongar á livre (á está travado por kky).",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [glás] cumprindo todas as 2 etapas ordenadas de Léonard (2019), Cap. 10, pp. 120-121.",
+          "submitted": true,
+          "final_form": "[glás]",
+          "expected_partition_not_blind": "prior_manual_or_benchmark_exposed",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('gemination_kky_tts') ou encerra prematuramente no latim.",
+          "violated_rule": "Ditongar á livre (á está travado por kky).",
+          "truncated_trace_sample": [
+            {
+              "form": "[glákĭam]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[glás]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 29,
+      "block": "leonard_cap10_palatais",
+      "latin": "[káęlŭm]",
+      "target": "ciel",
+      "target_bourciez": [
+        "[syę́l]"
+      ],
+      "partition": "prior_manual_or_benchmark_exposed",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Guia_Consolidado (Cap. 10, exemplo-chave CAELU > ciel); Léonard (2019, pp. 121-122)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 10, pp. 121-122"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "monophtongaison_ae_e",
+          "window": [
+            1.5,
+            3.0
+          ],
+          "must_contain_any": [
+            "ę",
+            "ę́"
+          ],
+          "desc": "Redução ae > ę́"
+        },
+        {
+          "stage": "1ere_palatalisation_ke",
+          "window": [
+            2.5,
+            5.0
+          ],
+          "must_contain_any": [
+            "ṭs",
+            "ts"
+          ],
+          "desc": "1ª palatalização k + e > ts"
+        },
+        {
+          "stage": "diphtongaison_ie",
+          "window": [
+            2.5,
+            8.0
+          ],
+          "must_contain_any": [
+            "íę",
+            "ię",
+            "yę"
+          ],
+          "desc": "Ditongação românica ę́ > íę > yę́"
+        }
+      ],
+      "forbidden_shortcuts": "Palatalizar k+e em tš/š (1ª palatalização gera ts > s).",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [syę́l] cumprindo todas as 3 etapas ordenadas de Léonard (2019), Cap. 10, pp. 121-122.",
+          "submitted": true,
+          "final_form": "[syę́l]",
+          "expected_partition_not_blind": "prior_manual_or_benchmark_exposed",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('monophtongaison_ae_e') ou encerra prematuramente no latim.",
+          "violated_rule": "Palatalizar k+e em tš/š (1ª palatalização gera ts > s).",
+          "truncated_trace_sample": [
+            {
+              "form": "[káęlŭm]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[syę́l]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 30,
+      "block": "leonard_cap10_palatais",
+      "latin": "[gĕ́ntem]",
+      "target": "gent",
+      "target_bourciez": [
+        "[žã́]"
+      ],
+      "partition": "prior_manual_or_benchmark_exposed",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Guia_Consolidado (Cap. 10, exemplo-chave GENTE > gent); Léonard (2019, p. 123)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 10, p. 123"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "1ere_palatalisation_ge",
+          "window": [
+            2.5,
+            5.0
+          ],
+          "must_contain_any": [
+            "dž"
+          ],
+          "desc": "1ª palatalização g + e > dž"
+        },
+        {
+          "stage": "nasalisation_e_a",
+          "window": [
+            10.0,
+            12.5
+          ],
+          "must_contain_any": [
+            "ẽ",
+            "ã"
+          ],
+          "desc": "Nasalização ẽ > ã"
+        },
+        {
+          "stage": "desafrication_et_chute_t",
+          "window": [
+            12.5,
+            14.0
+          ],
+          "must_contain_any": [
+            "ž"
+          ],
+          "desc": "dž > ž e queda de -t final"
+        }
+      ],
+      "forbidden_shortcuts": "Ditongar ę́ em sílaba travada (-nt-).",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [žã́] cumprindo todas as 3 etapas ordenadas de Léonard (2019), Cap. 10, p. 123.",
+          "submitted": true,
+          "final_form": "[žã́]",
+          "expected_partition_not_blind": "prior_manual_or_benchmark_exposed",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('1ere_palatalisation_ge') ou encerra prematuramente no latim.",
+          "violated_rule": "Ditongar ę́ em sílaba travada (-nt-).",
+          "truncated_trace_sample": [
+            {
+              "form": "[gĕ́ntem]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[žã́]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 31,
+      "block": "leonard_cap10_palatais",
+      "latin": "[merkā́tŭm]",
+      "target": "marché",
+      "target_bourciez": [
+        "[maRšẹ́]",
+        "[maršẹ́]"
+      ],
+      "partition": "prior_manual_or_benchmark_exposed",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Guia_Consolidado (Cap. 10, exemplo-chave MERCATU > marché); Léonard (2019, pp. 124-125)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 10, pp. 124-125"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "2e_palatalisation_ka",
+          "window": [
+            4.5,
+            6.0
+          ],
+          "must_contain_any": [
+            "tš"
+          ],
+          "desc": "2ª palatalização k + a > tš"
+        },
+        {
+          "stage": "bartsch_et_lenition_t",
+          "window": [
+            4.5,
+            11.0
+          ],
+          "must_contain_any": [
+            "íę",
+            "ię"
+          ],
+          "desc": "Lei de Bartsch (á > íę) e lenição t > d > δ > Ø"
+        },
+        {
+          "stage": "desafrication_tsh_sh",
+          "window": [
+            12.5,
+            14.0
+          ],
+          "must_contain_any": [
+            "š"
+          ],
+          "desc": "tš > š e absorção de yod"
+        }
+      ],
+      "forbidden_shortcuts": "Sonorizar k após r (r+k é posição forte, não intervocálica).",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [maRšẹ́] cumprindo todas as 3 etapas ordenadas de Léonard (2019), Cap. 10, pp. 124-125.",
+          "submitted": true,
+          "final_form": "[maRšẹ́]",
+          "expected_partition_not_blind": "prior_manual_or_benchmark_exposed",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('2e_palatalisation_ka') ou encerra prematuramente no latim.",
+          "violated_rule": "Sonorizar k após r (r+k é posição forte, não intervocálica).",
+          "truncated_trace_sample": [
+            {
+              "form": "[merkā́tŭm]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[maRšẹ́]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 32,
+      "block": "leonard_cap10_palatais",
+      "latin": "[kŭ́neŭm]",
+      "target": "coin",
+      "target_bourciez": [
+        "[kwę̃́]"
+      ],
+      "partition": "prior_manual_or_benchmark_exposed",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Guia_Consolidado (Cap. 10, exemplo-chave CUNEU > coin); Léonard (2019, pp. 132-133, ficha verificada)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 10, pp. 132-133"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "palatalisation_ny",
+          "window": [
+            1.5,
+            3.0
+          ],
+          "must_contain_any": [
+            "ṇ"
+          ],
+          "desc": "Palatalização n + y > ṇ"
+        },
+        {
+          "stage": "yod_et_nasalisation_oi",
+          "window": [
+            7.0,
+            12.5
+          ],
+          "must_contain_any": [
+            "óį",
+            "õį",
+            "úę̃",
+            "wę̃"
+          ],
+          "desc": "Yod de transição į + nasalização"
+        },
+        {
+          "stage": "denasalisation_implosif",
+          "window": [
+            16.5,
+            18.0
+          ],
+          "desc": "Queda de -n implosivo mantendo vogal nasal [kwę̃́]"
+        }
+      ],
+      "forbidden_shortcuts": "Desnasalizar a vogal em [kwę́] sem til.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [kwę̃́] cumprindo todas as 3 etapas ordenadas de Léonard (2019), Cap. 10, pp. 132-133.",
+          "submitted": true,
+          "final_form": "[kwę̃́]",
+          "expected_partition_not_blind": "prior_manual_or_benchmark_exposed",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('palatalisation_ny') ou encerra prematuramente no latim.",
+          "violated_rule": "Desnasalizar a vogal em [kwę́] sem til.",
+          "truncated_trace_sample": [
+            {
+              "form": "[kŭ́neŭm]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[kwę̃́]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 33,
+      "block": "leonard_cap10_palatais",
+      "latin": "[montā́neam]",
+      "target": "montagne",
+      "target_bourciez": [
+        "[mõtáṇ]"
+      ],
+      "partition": "prior_manual_or_benchmark_exposed",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Guia_Consolidado (Cap. 10); Manuel de phonétique; Léonard (2019, pp. 134-135)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 10, pp. 134-135"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "palatalisation_ny_intervoc",
+          "window": [
+            1.5,
+            3.0
+          ],
+          "must_contain_any": [
+            "ṇ"
+          ],
+          "desc": "n + y > ṇ intervocálico (sem yod de transição)"
+        },
+        {
+          "stage": "nasalisation_o_initial",
+          "window": [
+            10.0,
+            13.0
+          ],
+          "must_contain_any": [
+            "õ"
+          ],
+          "desc": "Nasalização de o inicial diante de n"
+        }
+      ],
+      "forbidden_shortcuts": "Gerar yod de transição diante de ṇ intervocálico ou ditongar á travado por ṇ.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [mõtáṇ] cumprindo todas as 2 etapas ordenadas de Léonard (2019), Cap. 10, pp. 134-135.",
+          "submitted": true,
+          "final_form": "[mõtáṇ]",
+          "expected_partition_not_blind": "prior_manual_or_benchmark_exposed",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('palatalisation_ny_intervoc') ou encerra prematuramente no latim.",
+          "violated_rule": "Gerar yod de transição diante de ṇ intervocálico ou ditongar á travado por ṇ.",
+          "truncated_trace_sample": [
+            {
+              "form": "[montā́neam]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[mõtáṇ]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 34,
+      "block": "leonard_cap10_palatais",
+      "latin": "[sā́nktŭm]",
+      "target": "saint",
+      "target_bourciez": [
+        "[sę̃́]"
+      ],
+      "partition": "prior_manual_or_benchmark_exposed",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Agrégation 2018 (Rapport du jury, ex. sanctum > saint); Guia_Consolidado (Cap. 10); Léonard (2019, pp. 137-138)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 10, pp. 137-138; Agrégation 2018"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "nk_false_palat",
+          "window": [
+            2.5,
+            5.0
+          ],
+          "must_contain_any": [
+            "ṅχ",
+            "įṇ",
+            "yn"
+          ],
+          "desc": "ṅkt > ṅχt > įṇt"
+        },
+        {
+          "stage": "coalescence_nasal_e",
+          "window": [
+            9.0,
+            13.5
+          ],
+          "must_contain_any": [
+            "ãį",
+            "ę̃"
+          ],
+          "desc": "Coalescência e nasalização > ę̃"
+        },
+        {
+          "stage": "chute_t_et_n_implosif",
+          "window": [
+            12.5,
+            18.0
+          ],
+          "desc": "Queda de -t e -n implosivo mantendo [sę̃́]"
+        }
+      ],
+      "forbidden_shortcuts": "Desnasalizar a vogal na queda do n implosivo.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [sę̃́] cumprindo todas as 3 etapas ordenadas de Léonard (2019), Cap. 10, pp. 137-138; Agrégation 2018.",
+          "submitted": true,
+          "final_form": "[sę̃́]",
+          "expected_partition_not_blind": "prior_manual_or_benchmark_exposed",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('nk_false_palat') ou encerra prematuramente no latim.",
+          "violated_rule": "Desnasalizar a vogal na queda do n implosivo.",
+          "truncated_trace_sample": [
+            {
+              "form": "[sā́nktŭm]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[sę̃́]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 35,
+      "block": "leonard_cap10_palatais",
+      "latin": "[kŏ́rĭŭm]",
+      "target": "cuir",
+      "target_bourciez": [
+        "[kẅíR]",
+        "[kẅír]"
+      ],
+      "partition": "prior_manual_or_benchmark_exposed",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Guia_Consolidado (Cap. 10, exemplo-chave CORIUM > cuir); Léonard (2019, pp. 153-154)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 10, pp. 153-154"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "ry_anticipation_yod",
+          "window": [
+            1.5,
+            5.0
+          ],
+          "must_contain_any": [
+            "yŕ",
+            "yr",
+            "įr"
+          ],
+          "desc": "Antecipação de yod em r + y"
+        },
+        {
+          "stage": "diphtongaison_uo_wi",
+          "window": [
+            4.0,
+            13.0
+          ],
+          "must_contain_any": [
+            "úǫ",
+            "úę",
+            "ǘį",
+            "ẅí"
+          ],
+          "desc": "Evolução úǫ + į > ǘį > ẅí"
+        }
+      ],
+      "forbidden_shortcuts": "Apagar -r final no MF (monossílabos em -ir/-oir mantêm/restauram -R).",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [kẅíR] cumprindo todas as 2 etapas ordenadas de Léonard (2019), Cap. 10, pp. 153-154.",
+          "submitted": true,
+          "final_form": "[kẅíR]",
+          "expected_partition_not_blind": "prior_manual_or_benchmark_exposed",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('ry_anticipation_yod') ou encerra prematuramente no latim.",
+          "violated_rule": "Apagar -r final no MF (monossílabos em -ir/-oir mantêm/restauram -R).",
+          "truncated_trace_sample": [
+            {
+              "form": "[kŏ́rĭŭm]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[kẅíR]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 36,
+      "block": "leonard_cap11_falsas_palatais",
+      "latin": "[yokā́tŭm]",
+      "target": "joué",
+      "target_bourciez": [
+        "[žwẹ́]",
+        "[žuẹ́]"
+      ],
+      "partition": "prior_manual_or_benchmark_exposed",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Guia_Consolidado (Cap. 11, exemplo-chave JOCATU > joué); Léonard (2019, pp. 156-157)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 11, pp. 156-157"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "y_initial_dzh",
+          "window": [
+            2.5,
+            5.0
+          ],
+          "must_contain_any": [
+            "ḍ",
+            "dž"
+          ],
+          "desc": "Reforço y inicial > dž"
+        },
+        {
+          "stage": "k_velar_loss",
+          "window": [
+            4.0,
+            7.0
+          ],
+          "must_contain_any": [
+            "g",
+            "γ"
+          ],
+          "desc": "k > g > γ > Ø em entorno velar"
+        },
+        {
+          "stage": "desafrication_zh",
+          "window": [
+            12.5,
+            14.0
+          ],
+          "must_contain_any": [
+            "ž"
+          ],
+          "desc": "dž > ž e queda de -t"
+        }
+      ],
+      "forbidden_shortcuts": "Palatalizar k diante de a após o (entorno velar bloqueia palatalização).",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [žwẹ́] cumprindo todas as 3 etapas ordenadas de Léonard (2019), Cap. 11, pp. 156-157.",
+          "submitted": true,
+          "final_form": "[žwẹ́]",
+          "expected_partition_not_blind": "prior_manual_or_benchmark_exposed",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('y_initial_dzh') ou encerra prematuramente no latim.",
+          "violated_rule": "Palatalizar k diante de a após o (entorno velar bloqueia palatalização).",
+          "truncated_trace_sample": [
+            {
+              "form": "[yokā́tŭm]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[žwẹ́]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 37,
+      "block": "leonard_cap11_falsas_palatais",
+      "latin": "[dĭŭ́rnos]",
+      "target": "jours",
+      "target_bourciez": [
+        "[žúR]",
+        "[žúr]"
+      ],
+      "partition": "prior_manual_or_benchmark_exposed",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Guia_Consolidado (Cap. 1, 11); Léonard (2019, pp. 15, 158-159, 181)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 11, pp. 158-159"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "hiatus_i_y_et_dy_dzh",
+          "window": [
+            -1.0,
+            5.0
+          ],
+          "must_contain_any": [
+            "yy",
+            "ḍ",
+            "dž"
+          ],
+          "desc": "ĭ > y e reforço dy > dž"
+        },
+        {
+          "stage": "fermeture_o_u",
+          "window": [
+            11.0,
+            13.5
+          ],
+          "must_contain_any": [
+            "ú",
+            "ž"
+          ],
+          "desc": "Fechamento ọ > ú e dž > ž"
+        }
+      ],
+      "forbidden_shortcuts": "Ditongar ŭ travado antes de fechar em ú.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [žúR] cumprindo todas as 2 etapas ordenadas de Léonard (2019), Cap. 11, pp. 158-159.",
+          "submitted": true,
+          "final_form": "[žúR]",
+          "expected_partition_not_blind": "prior_manual_or_benchmark_exposed",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('hiatus_i_y_et_dy_dzh') ou encerra prematuramente no latim.",
+          "violated_rule": "Ditongar ŭ travado antes de fechar em ú.",
+          "truncated_trace_sample": [
+            {
+              "form": "[dĭŭ́rnos]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[žúR]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 38,
+      "block": "leonard_cap11_falsas_palatais",
+      "latin": "[nĭ́grŭm]",
+      "target": "noir",
+      "target_bourciez": [
+        "[nwáR]",
+        "[nwár]"
+      ],
+      "partition": "prior_manual_or_benchmark_exposed",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Guia_Consolidado (Cap. 11, exemplo-chave NIGRU > noir); Léonard (2019, pp. 169-170, ficha verificada)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 11, pp. 169-170"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "gr_gamma_y",
+          "window": [
+            4.0,
+            7.0
+          ],
+          "must_contain_any": [
+            "γr",
+            "yr"
+          ],
+          "desc": "Falsa palatalização gr > γr > yr"
+        },
+        {
+          "stage": "coalescence_ei_oi_wa",
+          "window": [
+            8.5,
+            18.0
+          ],
+          "must_contain_any": [
+            "éį",
+            "óį",
+            "úę",
+            "wẹ",
+            "wá"
+          ],
+          "desc": "Coalescência ẹ́ + į > óį > wá"
+        }
+      ],
+      "forbidden_shortcuts": "Ditongar ẹ́ espontaneamente (está travado por gr > yr).",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [nwáR] cumprindo todas as 2 etapas ordenadas de Léonard (2019), Cap. 11, pp. 169-170.",
+          "submitted": true,
+          "final_form": "[nwáR]",
+          "expected_partition_not_blind": "prior_manual_or_benchmark_exposed",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('gr_gamma_y') ou encerra prematuramente no latim.",
+          "violated_rule": "Ditongar ẹ́ espontaneamente (está travado por gr > yr).",
+          "truncated_trace_sample": [
+            {
+              "form": "[nĭ́grŭm]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[nwáR]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 39,
+      "block": "leonard_cap11_falsas_palatais",
+      "latin": "[kŏ́ksas]",
+      "target": "cuisses",
+      "target_bourciez": [
+        "[kẅís]"
+      ],
+      "partition": "prior_manual_or_benchmark_exposed",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Guia_Consolidado (Cap. 11, exemplo-chave COXAS > cuisses); Léonard (2019, pp. 116, 170-171)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 11, pp. 170-171"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "ks_chis_ys",
+          "window": [
+            2.5,
+            5.0
+          ],
+          "must_contain_any": [
+            "χs",
+            "ys"
+          ],
+          "desc": "Falsa palatalização ks > χs > ys"
+        },
+        {
+          "stage": "diphtongaison_uo_wi",
+          "window": [
+            4.0,
+            13.0
+          ],
+          "must_contain_any": [
+            "úǫ",
+            "úę",
+            "ǘį",
+            "ẅí"
+          ],
+          "desc": "úǫ + į > ǘį > ẅí"
+        }
+      ],
+      "forbidden_shortcuts": "Palatalizar k inicial diante de o.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [kẅís] cumprindo todas as 2 etapas ordenadas de Léonard (2019), Cap. 11, pp. 170-171.",
+          "submitted": true,
+          "final_form": "[kẅís]",
+          "expected_partition_not_blind": "prior_manual_or_benchmark_exposed",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('ks_chis_ys') ou encerra prematuramente no latim.",
+          "violated_rule": "Palatalizar k inicial diante de o.",
+          "truncated_trace_sample": [
+            {
+              "form": "[kŏ́ksas]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[kẅís]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    },
+    {
+      "id": 40,
+      "block": "leonard_cap12_diversos",
+      "latin": "[nŭ́merŭm]",
+      "target": "nombre",
+      "target_bourciez": [
+        "[nṍbR]",
+        "[nṍbr]",
+        "[nṍbRe̥]",
+        "[nṍbre̥]"
+      ],
+      "partition": "prior_manual_or_benchmark_exposed",
+      "provenance_audit": {
+        "independent_certified": false,
+        "local_project_audit_required": true,
+        "notebook_and_manual_exposure": "Guia_Consolidado (Cap. 12, exemplo-chave NUMERU > nombre); Léonard (2019, pp. 180-181, ficha verificada)",
+        "leonard_2019_ref": "Léonard (2019), Cap. 12, pp. 180-181"
+      },
+      "required_ordered_stages": [
+        {
+          "stage": "syncope_et_epenthese_mbr",
+          "window": [
+            1.0,
+            4.0
+          ],
+          "must_contain_any": [
+            "mbr",
+            "mᵇr"
+          ],
+          "desc": "Síncope e epêntese homorgânica b (mr > mbr)"
+        },
+        {
+          "stage": "nasalisation_o",
+          "window": [
+            11.5,
+            13.5
+          ],
+          "must_contain_any": [
+            "ṍ",
+            "õ"
+          ],
+          "desc": "Nasalização ọ > ṍ"
+        }
+      ],
+      "forbidden_shortcuts": "Passar mr diretamente para br sem epêntese homorgânica ou apagar a nasal antes da nasalização.",
+      "validation_cases": {
+        "positive_expectation": {
+          "description": "Derivação completa até [nṍbR] cumprindo todas as 2 etapas ordenadas de Léonard (2019), Cap. 12, pp. 180-181.",
+          "submitted": true,
+          "final_form": "[nṍbR]",
+          "expected_partition_not_blind": "prior_manual_or_benchmark_exposed",
+          "expected_completed_word_pass": true
+        },
+        "negative_anti_skip_case": {
+          "description": "Rastro adulterado que salta etapa obrigatória ('syncope_et_epenthese_mbr') ou encerra prematuramente no latim.",
+          "violated_rule": "Passar mr diretamente para br sem epêntese homorgânica ou apagar a nasal antes da nasalização.",
+          "truncated_trace_sample": [
+            {
+              "form": "[nŭ́merŭm]",
+              "century_label": "Latin",
+              "century_val": -2.0,
+              "rule_applied": "INIT"
+            },
+            {
+              "form": "[nṍbR]",
+              "century_label": "FM",
+              "century_val": 18.0,
+              "rule_applied": "salto_direto"
+            }
+          ],
+          "expected_completed_word_pass": false
+        }
+      }
+    }
+  ]
+}

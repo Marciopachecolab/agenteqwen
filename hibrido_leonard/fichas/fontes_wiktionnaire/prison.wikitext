@@ -1,0 +1,365 @@
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{date|lang=fr}} Du {{étyl|frm|fr|prison}}{{R|FEW}}, de l’{{étyl|fro|fr|prisun}} ou ''{{lien|prison|fro}}''{{R|FEW}}, eux-mêmes du {{étyl|la|fr|prehensio}}{{R|FEW}}. Le sens (3) « ce qui entrave » est attesté vers {{date|lang=fr|1380}} dans des textes de Corneille{{R|FEW}}.
+
+=== {{S|nom|fr}} ===
+{{fr-rég|pʁi.zɔ̃}}
+[[image:Fresnes Prison 05.jpg|thumb|La '''prison''' de Fresnes. (1)]]
+'''prison''' {{pron|pʁi.zɔ̃|fr}} {{f}}
+# [[endroit#fr|Endroit]] [[clos]] où [[enfermer|sont enfermées]] les [[personnes]] [[condamnés|condamnées]] à une [[peine]] de [[privation]] de [[liberté]] ou les [[prévenu]]s en [[attente]] de [[jugement]].
+#* {{exemple | lang=fr
+ | Une insulte faite au baylon (syndic) est punie d’une amende de dix écus, et même de la prison, à la diligence du viguier ; le délinquant ne sortait de '''prison''' que sur l’intervention du syndic.
+ | source=Archives israélites de France, t. 4, 1843, page 685}}
+#* {{exemple | lang=fr
+ | Nos terroristes du quinzième et du seizième siècle ont été des moines. Les '''prisons''' monastiques furent toujours les plus cruelles.
+ | source={{w|Jules Michelet}}, ''Du prêtre, de la femme, de la famille'', {{3e|éd.}}, Hachette & Paulin, 1845, Préface de la {{3e|édition}}, page XVII}}
+#* {{exemple | lang=fr
+ | Tout s’est modernisé, et il y a de tout, sauf des gendarmes et des '''prisons''', car le crime est encore inconnu.
+ | source={{w|Jean-Baptiste Charcot}}, ''Dans la mer du Groenland'', 1928}}
+#* {{exemple | lang=fr
+ | La plupart de ces messieurs que tu vois là, autour de nous, s’enorgueillissent de casiers judiciaires confortables… Ils sortent de '''prison''' ou vont y entrer. Ce sont les risques du métier, Mais le métier a du bon.
+ | source={{Citation/Victor Méric/Les Compagnons de l’Escopette/1930|19-20}}}}
+#* {{exemple | lang=fr
+ | Il entre en '''prison''' pour vol de voiture et en sort pour bonne conduite.
+ | source=Michel Beaudry, ''Le vélo tricolore'', Le Journal de Montréal, 29 mai 2021}}
+# {{par extension|fr}} Peine [[afflictif|afflictive]] [[subir|subie]] dans un tel [[lieu]] ; [[emprisonnement]].
+#* {{exemple | lang=fr
+ | Ces gens-là savent bien qu’ils sont exposés à des dommages-intérêts et même à la '''prison''' ; mais que leur importe ? ils ont changé d’habit, donné un faux nom et une fausse adresse et par-dessus tout ils sont insolvables.
+ | source=Gabriel Maury, ''{{ws|Des ruses employées dans le commerce des solipèdes}}'', Jules Pailhès, 1877}}
+#* {{exemple | lang=fr
+ | Un travail conduit démocratiquement serait réglementé par des arrêtés, surveillé par une police et soumis à la sanction de tribunaux distribuant des amendes ou de la '''prison'''.
+ | source={{w|Georges Sorel}}, ''Réflexions sur la violence'', Chap.VII, ''La morale des producteurs'', 1908, page 347}}
+#* {{exemple | lang=fr
+ | Un jour, il « chroniqua » si fort que le Parquet lui réclama des comptes. Traduit en justice pour avoir injurié les « armées de terre et de mer » et prêché la guerre civile, il s’en tira avec deux mois de '''prison''' et quelques francs d’amende.
+ | source={{Citation/Victor Méric/Les Compagnons de l’Escopette/1930|28-29}}}}
+# {{figuré|fr}} Ce qui [[tient]] [[enfermé]] [[quelqu’un]] ou [[quelque chose]].
+#* {{exemple | lang=fr | La chrysalide est sortie de sa '''prison''' pour se transformer en papillon.}}
+# {{figuré|fr}} {{par hyperbole|fr}} [[lieu|Lieu]] [[sombre]] et [[triste]].
+#* {{exemple|Mon arrivée au palais Pitti ? Mes premières impressions ? Quelle demeure sévère ! Quelle bâtisse sans charme ! Pour des enfants, grandir dans cette '''prison''' ! |source=Dominique Fernandez, ''Le Dernier des Médicis'', éditions Grasset, page 27 |lang=fr}}
+
+==== {{S|synonymes}} ====
+{{(|colonnes=3}}
+* [[auberge]]
+* [[cabane]] {{argot|nocat=1}}
+* [[cabanon]]
+* [[cachot]]
+* [[chartre]] {{désuet|nocat=1}}
+* [[cellule]]
+* [[CRA]]
+* [[centre de détention]]
+* [[centre de rétention administrative]]
+* [[centrouse]]
+* [[en dedans]] {{Canada}}
+* [[ergastule]]
+* [[Fresnes]]
+* [[geôle]]
+* [[gnouf]] ([[gniouf]], [[niouf]]) {{argot|nocat=1}}
+* [[local de rétention administrative]]
+* [[lorcefé]] (désuet)
+* la [[Santé]]
+* [[maison centrale]]
+* [[maison d’arrêt]]
+* [[maison de correction]]
+* [[maison de détention]]
+* [[maison de force]]
+* [[mitard]] {{argot|nocat=1}}
+* [[pénitencier]]
+* [[placard]] {{argot|nocat=1}}
+* [[pourpoint de pierre]]
+* [[séchoir]] {{argot|nocat=1}}
+* [[taule]] {{familier|nocat=1}}
+* [[trou]] {{argot|nocat=1}}
+* [[violon]] {{argot|nocat=1}}
+* [[zonpri]] {{argot|nocat=1}}
+* [[zonz]] {{argot|nocat=1}}
+* [[zonzon]] {{argot|nocat=1}}
+{{)}}
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[aimable comme une porte de prison]]
+* [[avenant comme une porte de prison]]
+* [[déprisonner]]
+* [[désemprisonner]]
+* [[emprisonner]]
+* [[emprisonnement]]
+* [[État-prison]]
+* [[gardien de prison]]
+* [[gardienne de prison]]
+* [[gracieux comme la porte d’une prison]] ''(qualifie quelqu’un qui a l’abord revêche et les manières rudes)''
+* [[ile-prison]] {{ortho1990}}
+* [[île-prison]]
+* [[mégaprison]] ''ou'' [[méga-prison]] ''ou'' [[méga prison]]
+* [[prison de saint-crépin]] ''(chaussure trop étroite)''
+* [[prison des peuples]]
+* [[prison-école]]
+* [[prison ouverte]]
+* [[prison pour dettes]]
+* [[prison noire]]
+* [[prisonnier]]
+* [[prisonnière]]
+* [[remprisonner]]
+* [[riz en prison]]
+* [[sortir de prison]]
+* [[visiteur de prison]]
+* [[visiteuse de prison]]
+{{)}}
+
+==== {{S|phrases}} ====
+* [[il n’y a pas de belle prison]]
+
+==== {{S|vocabulaire}} ====
+* {{Thésaurus|fr|prison}}
+* {{voir thésaurus|fr|justice|police|punition|guerre|bagarre|isolement|prison}}
+{{(}}
+* [[à l’ombre]]
+* [[au ballon]]
+* [[au placard]]
+* [[au violon]]
+* [[basse-fosse]]
+* [[bloc]]
+* [[cabane bambou]] (prison militaire)
+* [[captiverie]]
+* [[carcéral]]
+* [[carcere-duro]]
+* [[couloir de la mort]]
+* [[embastiller]]
+* [[enchrister]]
+* [[encrister]]
+* [[engeôler]]
+* [[en cabane]]
+* [[en dedans]]
+* [[ergastule]]
+* [[geôle]]
+* [[mitarder]]
+* [[sous les verrous]]
+* [[vade-in-pace]]
+{{)}}
+
+==== {{S|traductions}} ====
+{{trad-début|Endroit où sont enfermés les personnes condamnées à une peine de privation de liberté ou les prévenus|1}}
+* {{T|af}} : {{trad+|af|gevangenis}}, {{trad-|af|hegtenis}}, {{trad+|af|tronk}}
+* {{T|de}} : {{trad+|de|Gefängnis|n}}, {{trad+|de|Karzer}}
+* {{T|en}} : {{trad+|en|prison}}, {{trad+|en|jail}}, {{trad+|en|gaol}} {{vieilli|nocat=1}}, {{trad+|en|prison cell}}, {{trad+|en|cell}}, {{trad+|en|lock-up}}
+* {{T|eu}} : {{trad-|eu|espetxe}}
+* {{T|bg}} : {{trad+|bg|затвор|tr=zatvor}}, {{trad+|bg|тюрма|tr=tjurma}}
+* {{T|ca}} : {{trad+|ca|presó|f}}, {{trad+|ca|càrcer|f}}
+* {{T|zh}} : {{trad+|zh|虏|tradi=虜|R=lǔ}}, {{trad+|zh|监狱|tr=jiānyù|tradi=監獄}}, {{trad+|zh|狱|tr=yù|tradi=獄}}
+* {{T|ko}} : {{trad+|ko|교도소|tr={{transliterator|ko|교도소}}}}
+* {{T|gcf}} : {{trad|gcf|lahòl}}, {{trad|gcf|lajòl}}
+* {{T|da}} : {{trad+|da|fængsel}}
+* {{T|es}} : {{trad+|es|cárcel}}, {{trad+|es|prisión}}
+* {{T|eo}} : {{trad+|eo|malliberejo}}
+* {{T|et}} : {{trad+|et|vangla}}
+* {{T|fi}} : {{trad+|fi|vankila}}
+* {{T|el}} : {{trad+|el|φυλακή|f|R=filakí}}, {{trad+|el|δεσμωτήριο|n|R=dhesmotírio}}
+* {{T|grc}} : {{trad|grc|δεσμωτήριον|n|tr=désmôtèrion}}
+* {{T|mww}} : {{trad|mww|nkuaj}}
+* {{T|hu}} : {{trad+|hu|fogház}}
+* {{T|sah}} : {{trad|sah|түрмэ}}, {{trad|sah|хаайыы}}
+* {{T|it}} : {{trad+|it|prigione|f}}, {{trad-|it|gabbio|m}}
+* {{T|ja}} : {{trad+|ja|牢屋|tr=rōya}}, {{trad+|ja|刑務所|tr=keimusho}}, {{trad+|ja|拘置所|tr=kōchisho}}
+* {{T|krc}} : {{trad|krc|тюрме}}
+* {{T|kk}} : {{trad-|kk|түрме|tr=türme}}, {{trad-|kk|абақты|tr=abaqtı}}
+* {{T|avk}} : {{trad|avk|flint}}
+* {{T|kum}} : {{trad|kum|туснакъ}}
+* {{T|la}} : {{trad-|la|custodia|f}}
+* {{T|lv}} : {{trad-|lv|cietums|m}}
+* {{T|ln}} : {{trad-|ln|bɔlɔ́kɔ}}
+* {{T|lorrain}} : {{trad|lorrain|prihon|f}}
+* {{T|mdw}} : {{trad|mdw|bɔlɔ́kɔ}}, {{trad|mdw|onyɔ́li}}
+* {{T|crg}} : {{trad|crg|prizoon}}
+* {{T|nl}} : {{trad+|nl|gevangenis}}
+* {{T|no}} : {{trad+|no|fengsel}}
+* {{T|oc}} : {{trad+|oc|preson|f}}, {{trad+|oc|càrcer|f}}
+* {{T|pl}} : {{trad+|pl|więzienie}}
+* {{T|pt}} : {{trad+|pt|cadeia}}, {{trad+|pt|prisão}}, {{trad+|pt|cárcere}}
+* {{T|ro}} : {{trad+|ro|închisoare}}, {{trad+|ro|pușcărie}}, {{trad+|ro|temniță}}
+* {{T|ru}} : {{trad+|ru|тюрьма|tr=tjur’ma}}
+* {{T|se}} : {{trad|se|fáŋgal}}, {{trad|se|ladni}}
+* {{T|swb}} : {{trad|swb|shiv̄a}}
+* {{T|zdj}} : {{trad|zdj|shipvaya}}, {{trad|zdj|ladjoli}}, {{trad|zdj|pirizo}}
+* {{T|scn}} : {{trad+|scn|càrzara|f}}, {{trad-|scn|vicarìa}}, {{trad+|scn|priggiuni}}, {{trad-|scn|priggiunìa}}, {{trad+|scn|càrciri}}
+* {{T|sk}} : {{trad+|sk|väznica}}
+* {{T|sl}} : {{trad-|sl|ječa}}
+* {{T|sv}} : {{trad+|sv|fängelse}}
+* {{T|sw}} : {{trad+|sw|gereza}}
+* {{T|crh}} : {{trad|crh|apishane}}, {{trad|crh|bastırıq}}, {{trad|crh|türme}}
+* {{T|tt}} : {{trad+|tt|төрмә|R=törmä}}
+* {{T|cs}} : {{trad+|cs|vězení}}
+* {{T|cv}} : {{trad|cv|тĕрме}}
+* {{T|tourangeau}} : {{trad|tourangeau|geayole}}
+* {{T|tr}} : {{trad+|tr|hapis}}
+* {{T|tk}} : {{trad-|tk|türme}}
+* {{T|yoi}} : {{trad|yoi|牢屋}}, {{trad|yoi|どぅや}}
+{{trad-fin}}
+
+{{trad-début|Peine infligée|2}}
+* {{T|de}} : {{trad+|de|Knat|m}}
+* {{T|en}} : {{trad+|en|prison}}
+* {{T|avk}} : {{trad|avk|koflintara}}
+{{trad-fin}}
+
+{{trad-début|Lieu qui enferme|3}}
+* {{T|en}} : {{trad+|en|prison}}
+* {{T|it}} : {{trad+|it|gabbia}}
+* {{T|avk}} : {{trad|avk|kobuderaxo}}
+* {{T|scn}} : {{trad+|scn|càrciri}}
+{{trad-fin}}
+
+{{trad-début|Lieu triste|4}}
+* {{T|avk}} : {{trad|avk|volkolukaxo}}
+{{trad-fin}}
+
+{{trad-début|À trier}}
+* {{T|gsw-fr}} : {{trad|gsw-fr|Gigger}}
+* {{T|de}} : {{trad+|de|Verlies}}
+* {{T|fro}} : {{trad|fro|jaiole}}
+* {{T|ang}} : {{trad-|ang|cweartern}}
+* {{T|hy}} : {{trad+|hy|բանտ|tr=bant}}
+* {{T|ba}} : {{trad|ba|төрмә|R=törmä}}
+* {{T|bm}} : {{trad-|bm|kàso}}, {{trad-|bm|kaso}}
+* {{T|be}} : {{trad-|be|вастрог|tr=vastroh}}
+* {{T|br}} : {{trad-|br|bacʼh}}, {{trad+|br|karc’har}}
+* {{T|bg}} : {{trad+|bg|зандан|tr=zandan}}, {{trad+|bg|тъмница|tr=tămnica}}, {{trad+|bg|арест|tr=arest}}
+* {{T|dua}} : {{trad|dua|ndábo a beboa}}
+* {{T|es}} : {{trad+|es|celda}}, {{trad-|es|calabozo}}, {{trad+|es|ergástula}}, {{trad+|es|jaula}}
+* {{T|eo}} : {{trad+|eo|malliberejo}}
+* {{T|et}} : {{trad+|et|vangla}}
+* {{T|fo}} : {{trad-|fo|fongsul}}, {{trad-|fo|myrkastova}}
+* {{T|fi}} : {{trad+|fi|linna}}
+* {{T|fy}} : {{trad-|fy|finzenis}}
+* {{T|gag}} : {{trad|gag|zından}}
+* {{T|ka}} : {{trad-|ka|ციხე|tr=c’ixe}}
+* {{T|hbo}} : {{trad|hbo|סהר|dif=סֹהַר|m}}
+* {{T|io}} : {{trad+|io|karcero}}
+* {{T|id}} : {{trad+|id|penjara}}, {{trad+|id|kurung}}, {{trad+|id|bui}}, {{trad+|id|rumah tahanan}}, {{trad+|id|lembaga pemasyarakatan}}, {{trad-|id|RUMTAN}}, {{trad+|id|kurungan}}, {{trad+|id|pasungan}}, {{trad+|id|hotel prodeo}}, {{trad+|id|tangsi}}, {{trad-|id|LP}}
+* {{T|is}} : {{trad+|is|fangelsi}}
+* {{T|rw}} : {{trad-|rw|gereza}}
+* {{T|ky}} : {{trad+|ky|абак|tr=abak}}
+* {{T|ku}} : {{trad+|ku|zîndan}}, {{trad+|ku|girtîgeh}}, {{trad+|ku|hepisxane}}
+* {{T|la}} : {{trad-|la|carcer}}, {{trad-|la|phylaca}}, {{trad-|la|nervus}}, {{trad-|la|claustra}}
+* {{T|lv}} : {{trad-|lv|cietums}}
+* {{T|ln}} : {{trad-|ln|bɔlɔ́kɔ}}, {{trad-|ln|monyɔlɔ́lɔ}}, {{trad-|ln|lobwákú}}
+* {{T|lt}} : {{trad-|lt|kalėjimas}}
+* {{T|lb}} : {{trad+|lb|Prisong|m}}, {{trad-|lb|Bing|m}}
+* {{T|mg}} : {{trad+|mg|fonja}}
+* {{T|nl}} : {{trad+|nl|nor}}, {{trad+|nl|bajes}}, {{trad+|nl|petoet}}, {{trad+|nl|cachot}}, {{trad-|nl|gevangenhuis}}, {{trad+|nl|cel}}, {{trad+|nl|kerker}}, {{trad+|nl|gevang}}, {{trad+|nl|bak}}
+* {{T|oc}} : {{trad+|oc|preson}}
+* {{T|pap}} : {{trad|pap|piskalat}}, {{trad|pap|prison}}, {{trad|pap|prizon}}, {{trad|pap|prizòn}}
+* {{T|pt}} : {{trad+|pt|calabouço}}, {{trad+|pt|enxovia}}
+* {{T|ses}} : {{trad|ses|kassa}}
+* {{T|srn}} : {{trad|srn|dungr’oso}}
+* {{T|sv}} : {{trad+|sv|cell}}
+* {{T|sw}} : {{trad+|sw|jela}}
+* {{T|tl}} : {{trad-|tl|bilanggúan}}, {{trad-|tl|piítan}}, {{trad-|tl|bilíbid}}
+* {{T|cs}} : {{trad+|cs|mříž}}
+* {{T|te}} : {{trad+|te|చెర}}
+* {{T|tet}} : {{trad|tet|dadur-fatin}}, {{trad|tet|kadeia}}
+* {{T|uk}} : {{trad+|uk|в’язниця|f|tr=vjaznycia}}
+* {{T|vi}} : {{trad+|vi|tù}}, {{trad+|vi|ngục}}, {{trad+|vi|lao tù}}
+* {{T|vo}} : {{trad+|vo|fanäböp}}
+* {{T|wa}} : {{trad+|wa|prijhon|c}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{pron|pʁi.zɔ̃|fr}}
+** {{écouter|lang=fr|France <!-- précisez svp la ville ou la région -->|titre=une prison|yn pʁi.zɔ̃|audio=Fr-prison.ogg}}
+* {{écouter|lang=fr|France (Toulouse)|audio=LL-Q150 (fra)-Lepticed7-prison.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines1-prison.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines2-prison.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines3-prison.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines5-prison.wav}}
+* {{écouter|lang=fr||audio=LL-Q150 (fra)-Aemines4-prison.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines6-prison.wav}}
+* {{écouter|canton du Valais (Suisse)||lang=fr|audio=LL-Q150 (fra)-DSwissK-prison.wav}}
+* {{écouter|Saint-Laurent-de-Cerdans (France)||lang=fr|audio=LL-Q150 (fra)-Helenou66-prison.wav}}
+* {{écouter|Vosges (France)||lang=fr|audio=LL-Q150 (fra)-Poslovitch-prison.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-prison.wav}}
+
+==== {{S|homophones|fr}} ====
+* [[prisons]] ''(forme du verbe [[priser]])''
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{WP}}
+
+=== {{S|références}} ===
+{{R:DAF8}}
+==== {{S|sources}} ====
+{{Références}}
+
+[[Catégorie:Édifices en français]]
+[[Catégorie:Lexique en français de la prison|*]]
+
+== {{langue|fro}} ==
+=== {{S|étymologie}} ===
+: Du latin vulgaire ''[[prensio]]'', du latin classique ''[[prehensio]]''.
+
+=== {{S|nom|fro|num=1}} ===
+'''prison''' {{pron-recons||fro}} {{f}}
+# [[prison#fr|Prison]].
+
+=== {{S|nom|fro|num=2}} ===
+'''prison''' {{pron-recons||fro}} {{m}}
+# [[prisonnier|Prisonnier]].
+#* ''Li reis demande ses '''prisons'''<br>[...]<br>Davant sei les fait amener'' {{source|1=''Le Roman de Thèbes'', édition de Constans, page 168, [https://archive.org/stream/leromandethbes00consgoog#page/n13/mode/2up tome I]}}
+#* {{exemple | lang=fro
+ | Trente '''prisons''' ont envoié Pepin
+ | source=''Garin le Loherain'', édition de P. Paris, [https://books.google.co.uk/books?id=jzoQAAAAYAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q=%22Trente%20prisons%20ont%22&f=false page 277]}}
+
+==== {{S|synonymes}} ====
+* [[prisonier#fro|prisonier]]
+
+== {{langue|en}} ==
+=== {{S|étymologie}} ===
+: De l’{{étyl|fro|en|mot=prison}} (à rapprocher du français [[prison#fr|prison]]).
+
+=== {{S|nom|en}} ===
+{{en-nom-rég|ˈpɹɪz.ən}}
+'''prison''' {{pron|ˈpɹɪz.ən|en}}
+# {{lexique|justice|en}} {{dénombrable|en}} [[prison#fr|Prison]].
+#* {{exemple | lang=en | The cold stone walls of the '''prison''' had stood for over a century.}}
+# {{indénombrable|en}} Fait d’être enfermé en prison, [[incarcération]].
+#* {{exemple | lang=en | '''Prison''' was a harrowing experience for him.}}
+
+==== {{S|synonymes}} ====
+* [[jail#en|jail]], [[gaol#en|gaol]]
+* [[big house]] {{argot|nocat=1}}
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|en|guerre}}
+
+=== {{S|verbe|en}} ===
+'''prison''' {{pron|ˈpɹɪz.ən|en}} {{t|en}} {{rare|en}}
+# [[emprisonner|Emprisonner]], [[incarcérer]].
+
+==== {{S|synonymes}} ====
+* [[imprison#en|imprison]]
+* [[jail#en|jail]] {{États-Unis|nocat=1}}, [[gaol#en|gaol]] {{Grande-Bretagne|nocat=1}}
+
+=== {{S|prononciation}} ===
+* {{pron|ˈpɹɪz.ən|en}}
+** {{écouter|lang=en|États-Unis <!-- précisez svp la ville ou la région -->|ˈpɹɪz.ən|audio=En-us-prison.ogg}}
+* {{écouter|lang=en|Suisse (Genève)|ˈpɹɪz.ən|audio=LL-Q1860 (eng)-Nattes à chat-prison.wav}}
+* {{écouter|Texas (États-Unis)||lang=en|audio=LL-Q1860 (eng)-Wodencafe-prison.wav}}
+* {{écouter|Connecticut (États-Unis)||lang=en|audio=LL-Q1860 (eng)-Grendelkhan-prison.wav}}
+
+[[Catégorie:Édifices en anglais]]
+[[Catégorie:Lexique en anglais de la prison|*]]
+[[Catégorie:Lexique en papiamento de la prison|*]]
+
+== {{langue|pap}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|pap}}
+
+=== {{S|nom|pap}} ===
+'''prison''' {{pron||pap}}
+# [[prison#fr|Prison]].
+
+==== {{S|synonymes}} ====
+* [[piskalat]]
+* [[prizon]]
+* [[prizòn]]

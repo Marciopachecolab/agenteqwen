@@ -1,0 +1,141 @@
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: De ''[[clair]]'', avec le suffixe [[-té]].
+
+=== {{S|nom|fr}} ===
+{{fr-rég|klaʁ.te}}
+'''clarté''' {{pron|klaʁ.te|fr}} {{f}}
+# [[lumière|Lumière]], [[lueur]].
+#* {{exemple | lang=fr
+ | Au jour tombant, il […] prenait un repas frugal à la '''clarté''' de la lune, ou à la lueur des étoiles.
+ | source=Joachim Heinrich Campe, ''Le nouveau Robinson'', vol.1, page 339, Le Prieur à Paris, {{6e|éd.}}, 1812}}
+#* {{exemple | lang=fr
+ | […]; des hommes mûrs pleuraient à la vue du drapeau étoilé soutenu par tout le corps de ballet noyé sous les '''clartés''' des projecteurs..
+ | source={{Citation/H. G. Wells/La Guerre dans les airs/1921|213}}}}
+#* {{exemple | lang=fr
+ | Du dehors, à la '''clarté''' brutale de l'électricité, je pus apercevoir des couples se désunir et plusieurs individus se défaire, avec un geste brusque, de couteaux ou de revolvers.
+ | source={{Citation/Francis Carco/Messieurs les vrais de vrai/1927}}}}
+#* {{exemple | lang=fr
+ | […], et je fus aidé par la '''clarté''' de la lune qui venait de se lever doucement sur le lagon à peine ridé entre les îles Tupua et Porapora.
+ | source={{w|Alain Gerbault}}, ''À la poursuite du Soleil''; t. 1, de New-York à Tahiti, 1929}}
+#* {{exemple | lang=fr
+ | Dans un grand épanchement de '''clarté''', je vois, sous les pins des promontoires, une côte éclatante, d'immenses baies toutes bleues, une théâtrale enluminure, où la ligne déchiquetée des porphyres limite en ses anfractuosités rougeoyantes l'azur doré de la mer.
+ | source={{Citation/Ludovic Naudeau/La France se regarde/1931}}}}
+# {{région|Centre}} Objet, accessoire servant à éclairer.
+#* {{exemple|lang=fr|— Je vas dire qu’on vous apporte ''une '''clarté''''', dit Jeanne un peu rassurée par les dernières paroles de Marsillat. Vous ne pouvez pas trouver vos papiers comme cela dans la nuit.|source={{w|George Sand}}, ''{{w|Jeanne (roman)|Jeanne}}'', 1844}}
+# {{par extension}} [[transparence|Transparence]].
+#* ''La '''clarté''' du verre.
+#* {{exemple | lang=fr | La '''clarté''' de l’eau.}}
+# {{figuré|fr}} [[qualité|Qualité]] des [[idée]]s, du [[discours]], du [[style]] qui les [[rendre|rend]] [[propre]]s à être [[facilement]] [[comprendre|compris]].
+#* ''Parler, écrire avec '''clarté'''.
+#* ''Expliquer quelque chose avec une grande '''clarté'''.
+#* {{exemple | lang=fr | Ces principes sont d’une grande '''clarté'''.}}
+#* {{exemple | lang=fr
+ | En quoi la '''clarté''' est-elle différente de la concentration ? La seconde nous aide à garder l'esprit posé sur l'objet de notre choix, la première nous aide à choisir cet objet.
+ | source={{w|Vincent Thibault}}, ''{{w|Un texto à la fois}}'', Québec, 2016, page 14}}
+# {{par extension}} Tout ce qui [[éclairer|éclaire]] l’[[esprit]].
+#* {{exemple | lang=fr
+ | Simultanément l'armée réalisait avec '''clarté''' que sa place n'était plus sur les pitons, mais dans les villages. Elle prenait en main le nettoyage des villes.
+ | source=Bachaga Boualam, ''Les Harkis au service de la France'', page 26, France-Empire, 1963}}
+# {{lexique|cartographie|fr}} Caractère d’une couleur qui produit sur l’œil une sensation lumineuse de niveau élevé<ref>{{Import:CFC}}</ref>.
+#* {{exemple | lang=fr | Le terme '''clarté''' est employé pour un objet coloré et le terme luminosité pour une source de lumière.}}
+
+==== {{S|dérivés}} ====
+* [[clarté d’esprit]]
+* ''Jouir de la '''clarté''' du jour,'' {{poétique|nocat=1}} [[vivre|Vivre]].
+* ''Avoir de la '''clarté''' dans l’esprit, dans les idées, etc.,'' Avoir les idées claires, nettes.
+* ''Avoir des '''clartés''', des '''clartés''' de tout,'' Avoir des notions, des connaissances générales.
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|musique}}
+''En cartographie :''
+* [[luminosité]]
+
+==== {{S|traductions}} ====
+{{trad-début|Lumière|1}}
+* {{T|de}} : {{trad+|de|Licht|n}}
+* {{T|en}} : {{trad+|en|light}}
+* {{T|hr}} : {{trad+|hr|svjetlost}}, {{trad+|hr|svjetiljka}}
+* {{T|fi}} : {{trad+|fi|heleys}}
+* {{T|it}} : {{trad+|it|chiarore|m}}, {{trad+|it|chiarezza|f}}
+* {{T|avk}} : {{trad|avk|afta}}
+* {{T|lt}} : {{trad-|lt|aiškumas}}
+* {{T|nl}} : {{trad+|nl|licht}}
+* {{T|oc}} : {{trad+|oc|claretat|f}}, {{trad+|oc|clarum|m}}, {{trad-|oc|esclairada}}, {{trad-|oc|esclairon}}
+* {{T|ru}} : {{trad+|ru|свет|tr=svet|m}}
+* {{T|zdj}} : {{trad|zdj|weu}}
+* {{T|scn}} : {{trad-|scn|chiarizza|f}}
+* {{T|wa}} : {{trad+|wa|clairisté}}, {{trad+|wa|clårté}}
+* {{T|rys}} : {{trad|rys|明かりぅ}}, {{trad|rys|明かりぃ}}, {{trad|rys|明かるぃ}}, {{trad|rys|明りぅ}}, {{trad|rys|明りぃ}}, {{trad|rys|明るぃ}}, {{trad|rys|灯りぅ}}, {{trad|rys|灯りぃ}}, {{trad|rys|灯るぃ}}, {{trad|rys|灯}}, {{trad|rys|灯かりぅ}}, {{trad|rys|灯かりぃ}}, {{trad|rys|灯かるぃ}}, {{trad|rys|あかりぅ|tr=akarï}}, {{trad|rys|あかりぃ|tr=akarï}}, {{trad|rys|あかるぃ|tr=akarï}}
+{{trad-fin}}
+
+{{trad-début|(Centre) Objet, accessoire servant à éclairer|2}}
+{{trad-fin}}
+
+{{trad-début|(Par extension) Transparence.|3}}
+* {{T|hr}} : {{trad-|hr|bistrina}}
+* {{T|it}} : {{trad+|it|trasparenza|f}}
+{{trad-fin}}
+
+{{trad-début|Qualité de ce qui est propre à être facilement compris|4}}
+* {{T|de}} : {{trad+|de|Klarheit|f}}, {{trad+|de|Übersichtlichkeit|f}}
+* {{T|hr}} : {{trad-|hr|jasnoća}}
+* {{T|fi}} : {{trad-|fi|ilmeisyys}}
+* {{T|it}} : {{trad+|it|chiarezza|f}}
+* {{T|avk}} : {{trad|avk|namuca}}
+* {{T|scn}} : {{trad-|scn|chiarizza|f}}
+* {{T|solrésol}} : {{trad|solrésol|s'imisi}}
+{{trad-fin}}
+
+{{trad-début|(Par extension) Tout ce qui éclaire l’esprit.|5}}
+* {{T|hr}} : {{trad-|hr|rasvijetljen}}
+* {{T|ryu}} : {{trad|ryu|明らか}}, {{trad|ryu|あちらか|tr=achiraka}}
+{{trad-fin}}
+
+{{trad-début|(Cartographie) Caractère d’une couleur qui produit sur l’œil une sensation lumineuse de niveau élevé.|6}}
+* {{T|hr}} : {{trad-|hr|osvjetljenje}}
+{{trad-fin}}
+
+{{trad-début|À trier}}
+* {{T|de}} : {{trad+|de|Helligkeit}}, {{trad+|de|Klarheit}}
+* {{T|en}} : {{trad+|en|clarity}}, {{trad+|en|distinctness}}, {{trad+|en|explicitness}}, {{trad+|en|lucidity}}
+* {{T|ar}} : {{trad-|ar|صفاء|tr=safa'e}}
+* {{T|br}} : {{trad-|br|sklaerded|f}}, {{trad-|br|sklaerder|m}}
+* {{T|eo}} : {{trad+|eo|klareco}}
+* {{T|fy}} : {{trad-|fy|dúdlikens}}
+* {{T|got}} : {{trad|got|𐌱𐌰𐌹𐍂𐌷𐍄𐌴𐌹|R=baírhtei|f}}
+* {{T|io}} : {{trad+|io|klareso}}
+* {{T|id}} : {{trad+|id|kecerahan}}
+* {{T|ku}} : {{trad+|ku|ronahî}}
+* {{T|nl}} : {{trad+|nl|duidelijkheid}}, {{trad+|nl|helderheid}}
+* {{T|oc}} : {{trad+|oc|claror|f}}, {{trad+|oc|clartat}}
+* {{T|fa}} : {{trad+|fa|روشنی}}, {{trad+|fa|وضوح}}
+* {{T|pl}} : {{trad+|pl|jasność}}
+* {{T|ru}} : {{trad+|ru|ясность|f|tr=yasnost'}}
+* {{T|se}} : {{trad|se|čuovgatvuohta}}
+* {{T|sv}} : {{trad+|sv|klarhet}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=fr|France <!-- précisez svp la ville ou la région -->|klaʁ.te|audio=Fr-clarté.ogg}}
+* {{écouter|lang=fr|Suisse (canton du Valais)|audio=LL-Q150 (fra)-DSwissK-clarté.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-LoquaxFR-clarté.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-Poslovitch-clarté.wav}}
+* {{écouter|Aude (France)||lang=fr|audio=LL-Q150 (fra)-Lepticed7-clarté.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-clarté.wav}}
+* {{écouter|Somain (France)||lang=fr|audio=LL-Q150 (fra)-Jérémy-Günther-Heinz Jähnick-clarté.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|références}} ===
+* {{Import:DAF8}}
+{{Références}}
+
+=== {{S|voir aussi}} ===
+* {{WP}}
+* {{Le Dico des Ados}}
+
+[[Catégorie:Lexique en français de la propreté]]
+[[Catégorie:Lexique en français de la littérature]]
+[[Catégorie:Lexique en français de la colorimétrie]]

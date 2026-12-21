@@ -1,0 +1,39 @@
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: Du bas-latin ''[[juxtare]]'' « être attenant » du latin ''[[juxta]]'' « à côté de »
+: {{cf|jouxter}}
+
+=== {{S|verbe|fr}} ===
+'''jouter''' {{pron|ʒu.te|fr}} {{i|fr}} {{conj|grp=1|fr}}
+# [[combattre|Combattre]], [[anciennement]] avec des [[lance]]s, [[aujourd’hui]] avec de [[long]]ues [[perche]]s, sur l’[[eau]].
+#* {{exemple | lang=fr
+ | Dans une cour intérieure, les cavaliers qui doivent '''jouter''' à cheval se préparent au combat en essayant leurs chevaux.
+ | source={{w|Prosper Mérimée}}, ''Lettres d’Espagne'', 1832, réédition Éditions Complexe, 1989, page 36}}
+#* {{figuré|fr}} — ''La glace de l’étiquette étant une fois rompue, on eût dit qu’il y avait rivalité entre le convive et l’hôte pour '''jouter''' à qui ferait preuve du meilleur appétit ; …'' {{source|{{Citation/Walter Scott/Ivanhoé/1820}}}}
+#* {{exemple|lang=fr|Vauvinet cligna d’un œil en regardant Bixiou, grimace que font les maquignons pour se dire entre eux : « Ne '''joutons''' pas de finesse. »|source={{w|Honoré de Balzac}}, ''{{w|Les Comédiens sans le savoir}}'', 1846}}
+
+==== {{S|variantes orthographiques}} ====
+* [[joûter]]
+
+==== {{S|dérivés}} ====
+* [[joute#fr-nom-1|joute]] {{term|nom commun}}
+* [[faire jouter]] (faire combattre : ''faire jouter des coqs'')
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|de}} : {{trad-|de|tjostieren}}
+* {{T|en}} : {{trad+|en|joust}}
+* {{T|ar}} : {{trad-|ar|مبارزة|f}}
+* {{T|ca}} : {{trad+|ca|justar}}
+* {{T|hbo}} : {{trad|hbo|פתל|dif=פּתל}} {{mf}}
+* {{T|io}} : {{trad+|io|turnirar}}
+* {{T|it}} : {{trad-|it|giostrare}}
+* {{T|pt}} : {{trad+|pt|justar}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-Lyokoï-jouter.wav}}
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-WikiLucas00-jouter.wav}}
+
+=== {{S|références}} ===
+*{{Import:DAF8}}

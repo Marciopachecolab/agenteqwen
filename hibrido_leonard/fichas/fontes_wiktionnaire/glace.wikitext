@@ -1,0 +1,517 @@
+{{voir|glacé}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{siècle|lang=fr|XII}} Du {{étyl|la|fr|mot=glacies|sens=glace, glaçon, dureté, rigidité}}, par l’intermédiaire du bas latin ''[[glacia]]''.
+
+=== {{S|nom|fr|num=1}} ===
+{{fr-rég|ɡlas}}
+[[Fichier:Ледяные парусники.jpg|vignette|Un bloc de '''glace''' sur un lac gelé (1)]]
+[[File:Château de Versailles, galerie des glaces, miroirs.jpg|vignette|'''Glaces''' de la {{w|galerie des Glaces}} (3)]]
+[[Fichier:Miroir de poche américain, 2002.1617B.jpg|vignette|La '''glace''' d’un soldat américain (4)]]
+[[Fichier:Bola de helado.jpg|vignette|Manger une '''glace''' (6)]]
+[[Fichier:Ice hockey at the 2020 Winter Youth Olympics – Boys' tournament – Canada-Russia.jpg|vignette|Match de hockey sur la '''glace''' (10)]]
+'''glace''' {{pron|ɡlas|fr}} {{f}}
+# {{dénombrable|fr}} ou {{indénombrable|fr}} [[eau|Eau]] à l’état [[solide]].
+#* {{exemple | lang=fr
+ | Cette '''glace''' fondait un tantinet à midi mais regelait le soir, et, chaque matin, on commençait par la repolir avec amour.
+ | source={{w|Louis Pergaud}}, ''[[s:Deux Veinards|Deux Veinards]]'', dans ''{{w|Les Rustiques, nouvelles villageoises}}'', 1921}}
+#* {{exemple | lang=fr
+ | Les '''glaces''' de la mer Blanche n’avaient que peu de rapports avec celles de la banquise, et les cargos étaient précédés et convoyés par de remarquables « brise-glaces ».
+ | source={{w|Jean-Baptiste Charcot}}, ''Dans la mer du Groenland'', 1928}}
+#* {{exemple | lang=fr
+ | Quand éclata la masse, Alexis était debout sur la falaise, et, riant, montrait le bois qui se culbutait dans la rivière comme les '''glaces''' dans le bouscueil du printemps.
+ | source=Félix Antoine Savard, ''Menaud: maître-draveur'', Fides, 1944, page 45}}
+#* {{exemple | lang=fr
+ | Je m'explique: nos usines cédulent le départ et l'arrivée des bateaux, leur fournissant la quantité de '''glace''' nécessaire pour qu'ils rapportent le poisson dans le meilleur état de fraîcheur possible.
+ | source=''La pêche au Canada'', {{n°|2}} à 6, Ministère des Pêcheries du Canada, 1971, page 3}}
+#*{{exemple|lang=fr|En plus des '''glaces''' cristallines, il existe aussi trois polymorphes de '''glace''' amorphe dans le domaine des faibles températures et basse pression.|source=Christophe Sotin, ‎Olivier Grasset, ‎Gabriel Tobie, ''Planétologie'', {{w|Dunod}}, 2020, page 14}}
+# {{par métonymie|fr}} [[zéro|Zéro]] [[degré Celsius]], [[température]] de l’[[eau]] qui [[geler|gèle]].
+#* {{vieilli|fr}} ''Le thermomètre est à '''glace'''.''
+#* ''Vin de '''glace''', vin dont on a vendangé les raisins alors qu’il avait commencé à [[geler]].
+# {{par analogie|fr}} {{lexique|miroiterie|fr}} [[table|Table]] de verre blanc de dimension quelconque et d'une égale épaisseur, dont les deux faces sont [[poli]]es, et qui, au moyen de l’[[étain]] préparé appliqué sur une des faces, reflète fidèlement l’image des objets. En termes de miroiterie, un [[miroir]] est une glace de petite taille.
+#* {{exemple | lang=fr
+ | De petits miroirs, unis l’un à l’autre par des ornements d’argent, simulaient une '''glace''' entière, perfection alors inconnue, et multipliaient partout leurs facettes étincelantes.
+ | source={{w|Alfred de Vigny}}, ''{{ws|Cinq-Mars/XX|Cinq-Mars}}'', chapitre XX, 1826}}
+#* {{exemple | lang=fr
+ | Il humecta une main-éponge, se baigna le visage, et s’observa un instant, dans la '''glace'''.
+ | source=Boileau-Narcejac, ''Schizophrénie'' in ''Manigances'', 1971}}
+#* {{exemple | lang=fr
+ | Une '''glace''' munie d’une tablette en bois blanc se trouvait fixée contre un des murs et éclairée par deux ampoules sans abat-jour.
+ | source={{Citation/Francis Carco/L’Homme de minuit/1938}}}}
+#* {{exemple | lang=fr
+ | Elle disposa les fleurs au chevet, fit arrêter le balancier de l’horloge, voiler les '''glaces''' et les miroirs, fermer les fenêtres et cacher les portraits.
+ | source={{Citation/Jean Rogissart/Hurtebise aux griottes/1954|21}}}}
+#* {{exemple | lang=fr
+ | Les '''glaces''' d’un appartement sont censées mises à perpétuelle demeure lorsque le parquet sur lequel elles sont attachées fait corps avec la boiserie.
+ | source=Article 525 du Code civil français}}
+# {{par extension|fr}} {{familier|fr}} Miroir [[portatif]].
+#* {{exemple | lang=fr
+ | Un cantinier qui se rase sur l’accotement, sa '''glace''' pendue à un cerisier, attend avec nervosité, la figure débordant de mousse, que nous ayons fini de faire trembler la route.
+ | source={{w|Jean Giraudoux}}, ''Retour d’Alsace - Août 1914'', 1916}}
+# {{par analogie|fr}} [[vitrage|Vitrage]].
+#* {{exemple | lang=fr
+ | Ils guignaient depuis longtemps, pour leur nouvelle installation, […], une petite boutique, en forme de hangar, avec une vitrine d’une seule '''glace''' et une unique pièce sur le derrière.
+ | source=[[w:H.G. Wells|H.G. Wells]], ''{{w|La Guerre dans les Airs}}'', 1908 - Traduit en 1910 par Henry-D. Davray et B. Kozakiewicz, Mercure de France, édition 1921, page 47}}
+# {{lexique|cuisine|fr}} {{France|fr}} {{Vietnam|fr}} {{Cambodge|fr}} {{Laos|fr}} {{Algérie|fr}} {{Maroc|fr}} {{Tunisie|fr}} {{Nouvelle-Calédonie|fr}} {{Réunion|fr}} {{Afrique de l’Ouest|fr}} [[crème glacée|Crème glacée]], en général [[aromatisé]]e aux [[fruit]]s et servie à la fin d’un [[repas]] ou comme [[rafraîchissement]].
+#* {{exemple|lang=fr|— Vous ne pouvez pas prendre votre '''glace''', et vous avez peur qu’elle ne se fonde, dit madame Leuwen. Quelle situation pour un gourmand !<br
+/>— Et je meurs de peur de regretter ma '''glace''' quand elle sera fondue.|source={{w|Stendhal}}, ''{{w|Lucien Leuwen}}'', 1834}}
+#* {{exemple | lang=fr
+ | Mais pourquoi donc ? Parce que les carences en fer accompagnées d’anémie entraînent fréquemment un comportement que l’on appelle le « pica ». Il se traduit, huit fois sur dix par une… pagophagie, ce qui signifie une absorption massive de glaces ; glaçons en cube, et non pas des '''glaces''' en cornet.
+ | source=Jean-Marie Bourre, ''Les Aliments de l’intelligence : Et du plaisir'', éditions Odile Jacob, 2001}}
+#* {{exemple | lang=fr
+ | À dix-sept heures, comme un grand nombre d’amoureuses locales, je reçus un ''kori'' à la grenadine. Je croquai la '''glace''' pilée et colorée avec enthousiasme.
+ | source={{Citation/Amélie Nothomb/Ni d’Ève ni d’Adam/2007|66}}}}
+# {{lexique|cuisine|fr}} Préparation servant à [[napper]], à réaliser le [[glaçage]] d’un [[mets]], {{cf|lang=fr|demi-glace}}.
+#* {{exemple | lang=fr | Nappez les pâtisseries avec une '''glace''' de blanc d’œuf sucré.}}
+# Petite [[tache]] d’un [[diamant]].
+# {{lexique|textile|fr}}{{désuet|fr}} Nom donné au <small>XVIII</small>{{e}} siècle à certains [[brocart]]s d’or ou d’argent d’aspect lisse comme un miroir.{{réf|1}}
+# {{Québec|fr}} {{familier|fr}} [[aire|Aire]] elle-même, sur laquelle [[évoluent]] les [[joueurs]] de [[hockey]].
+#* {{exemple|Après une défaite en prolongation vendredi à Sherbrooke, l’entraîneur-chef de l’Océanic de зRimouski Serge Beausoleil a rappelé à ses joueurs les pièges à éviter pour l’affrontement d’aujourd’hui face aux Saguenéens sur leur '''glace''' de dimensions olympiques.|source=Alexandre d’Astous, ''Éviter le piège de la grande glace'', Le Journal de Québec, 20 novembre 2021|lang=fr}}
+# {{lexique|planétologie|fr}} Composé chimique [[volatil#fr|volatil]] tel que l’[[eau#fr|eau]], l’[[ammoniac#fr|ammoniac]] ou le [[méthane#fr|méthane]].
+#* {{exemple||lang=fr}}
+
+==== {{S|synonymes}} ====
+{{(|Miroir (3-4)}}
+* [[miroir]]
+* [[psyché]]
+* [[trumeau]]
+{{)}}
+{{(|Vitrage (3)}}
+* [[vitrage]]
+* [[vitre]]
+* [[vitrine]]
+{{)}}
+{{(|Crème glacée (4)}}
+* [[crème glacée]]
+* [[ice-cream]]
+* [[sorbet]]
+{{)}}
+{{(|Tache d’un diamant (8)}}
+* [[givrure]]
+{{)}}
+
+==== {{S|quasi-synonymes}} ====
+{{(|Eau à l’état solide (1)}}
+* [[gel]]
+* [[givre]]
+{{)}}
+{{(|Miroir (3-4)}}
+* [[réflecteur]]
+* [[rétroviseur]]
+* [[spéculum]]
+{{)}}
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[à glace]]
+* [[à la glace]]
+* [[armoire à glace]]
+* [[barrière de glace]]
+* [[bâton de glace]]
+* [[bouleuse à glace]]
+* [[bris de glace]]
+* [[brise-glace]]
+* [[briser la glace]]
+* [[camion de glace]]
+* [[canot à glace]]
+* [[char à glace]]
+* [[cidre de glace]]
+* [[cornet de glace]]
+* [[cube de glace]]
+* [[cuillère à glace]]
+* [[demi-glace]]
+* [[essuie-glace]]
+* [[être de glace]]
+* [[ferrage à glace]]
+* [[ferré à glace]]
+* [[ferrer à glace]]
+* [[ferrure à glace]]
+* [[géante de glace]]
+* [[glace à l’eau]]
+* [[glace à l’italienne]]
+* [[glace blanche]]
+* [[glace bleue]]
+* [[glace carbonique]]
+* [[glace hexagonale]]
+* [[glace molle]]
+* [[glace royale]]
+* [[glace sans tain]]
+* [[glacer]]
+* [[glacerie]]
+* [[glaceux]]
+* [[glaciaire]]
+* [[glacial]]
+* [[glaciation]]
+* [[glaciel]]
+* [[glacier]]
+* [[glacière]]
+* [[glacigène]]
+* [[glacio-]]
+* [[glaciogène]]
+* [[glaciophobe]]
+* [[glaçogène]]
+* [[glaçon]]
+* [[hockey sur glace]]
+* [[laisser de glace]]
+* [[lave-glace]]
+* [[lève-glace]]
+* [[mer de glace]]
+* [[montagne de glace]]
+* [[pain de glace]]
+* [[pic à glace]]
+* [[pont de glace]]
+* [[rester de glace]]
+* [[rompre la glace]]
+* [[saints de glace]]
+* [[silence de glace]]
+* [[sport de glace]]
+* [[stalactite de glace]]
+* [[sucre glace]]
+* [[turbine à glace]]
+* [[vendre de la glace à un esquimau]]
+* [[visage de glace]]
+* [[vin de glace]]
+* [[voile sur glace]]
+{{)}}
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|neige|eau|restaurant|café (boisson)|ananas|miroir|plage|froid|châtaigne|fleuve|taphonomie}}
+* [[pagophage]], [[pagophagie]], [[pagophagique]]
+* [[sundae]]
+
+==== {{S|traductions}} ====
+{{trad-début|Eau à l’état solide.}}
+* {{T|af}} : {{trad+|af|ys}}
+* {{T|aht}} : {{trad|aht|ten}}
+* {{T|ain}} : {{trad|ain|コンル}}, {{trad|ain|アプ}}
+* {{T|sq}} : {{trad+|sq|akull}}
+* {{T|de}} : {{trad+|de|Eis|n}}
+* {{T|en}} : {{trad+|en|ice}}
+* {{T|ang}} : {{trad-|ang|is}}
+* {{T|ar}} : {{trad+|ar|ثلج|R=ṯalǧ|dif=ثَلْج}}, {{trad-|ar|جَلِيد}}
+* {{T|arz}} : {{trad|arz|تلج|R=talg}}
+* {{T|hy}} : {{trad+|hy|սառույց|tr=saṙuycʿ}}
+* {{T|az}} : {{trad+|az|buz}}
+* {{T|ba}} : {{trad|ba|боҙ}}
+* {{T|eu}} : {{trad+|eu|izotz}}
+* {{T|be}} : {{trad-|be|лёд|tr=ljód}}
+* {{T|br}} : {{trad+|br|skorn}}
+* {{T|bg}} : {{trad+|bg|лед|tr=led}}
+* {{T|ca}} : {{trad+|ca|gel}}, {{trad+|ca|glaç}}
+* {{T|zh}} : {{trad+|zh|冰|R=bīng}}
+* {{T|cjs}} : {{trad|cjs|мус}}
+* {{T|ko}} : {{trad+|ko|얼음|tr=eoreum}}
+* {{T|hr}} : {{trad+|hr|led}}
+* {{T|da}} : {{trad+|da|is}}
+* {{T|dua}} : {{trad|dua|ais}}
+* {{T|es}} : {{trad+|es|hielo}}
+* {{T|eo}} : {{trad+|eo|glacio}}
+* {{T|et}} : {{trad+|et|jää}}
+* {{T|fo}} : {{trad+|fo|ísur}}
+* {{T|fi}} : {{trad+|fi|jää}}
+* {{T|fy}} : {{trad-|fy|iis}}
+* {{T|ga}} : {{trad+|ga|oighear}}
+* {{T|gag}} : {{trad|gag|buz}}
+* {{T|gl}} : {{trad+|gl|xeo}}
+* {{T|ka}} : {{trad-|ka|ყინული|tr=qinuli}}
+* {{T|el}} : {{trad+|el|πάγος|R=págos|m}}
+* {{T|gwi}} : {{trad|gwi|łuu}}
+* {{T|hi}} : {{trad+|hi|बर्फ़|R=barfa}}
+* {{T|mww}} : {{trad|mww|dej khov}}
+* {{T|hu}} : {{trad+|hu|jég}}
+* {{T|sah}} : {{trad|sah|муус}}
+* {{T|io}} : {{trad+|io|glacio}}
+* {{T|id}} : {{trad+|id|es}}
+* {{T|ia}} : {{trad-|ia|glacie}}
+* {{T|iu}} : {{trad-|iu|ᓯᑯ|R=[[siku]]}}, {{trad-|iu|ᓂᓚᒃ|R=[[nilak]]}}
+* {{T|is}} : {{trad+|is|ís}}
+* {{T|ist}} : {{trad|ist|giaso}}
+* {{T|ruo}} : {{trad|ruo|gľåțĕ}}
+* {{T|it}} : {{trad+|it|ghiaccio|m}}
+* {{T|ja}} : {{trad+|ja|氷|tr=kōri}}
+* {{T|krc}} : {{trad|krc|буз}}
+* {{T|kk}} : {{trad-|kk|мұз|tr=muz}}
+* {{T|kjh}} : {{trad|kjh|пус}}
+* {{T|km}} : {{trad+|km|ទឹកកក|tr=tɨk kɑɑk}}
+* {{T|ky}} : {{trad+|ky|муз|tr=muz}}
+* {{T|koi}} : {{trad|koi|йи}}
+* {{T|kum}} : {{trad|kum|буз}}
+* {{T|koy}} : {{trad|koy|tenh}}
+* {{T|lv}} : {{trad+|lv|ledus}}
+* {{T|lt}} : {{trad+|lt|ledas}}
+* {{T|lorrain}} : {{trad|lorrain|guièce}}
+* {{T|mk}} : {{trad+|mk|мраз|tr=mraz}}
+* {{T|ms}} : {{trad+|ms|es}}
+* {{T|crg}} : {{trad|crg|glaas}}
+* {{T|mn}} : {{trad+|mn|мөс|tr=mös}}
+* {{T|nci}} : {{trad|nci|cetl}}
+* {{T|nl}} : {{trad+|nl|ijs}}
+* {{T|niv}} : {{trad|niv|лур̌}}
+* {{T|nog}} : {{trad|nog|буз}}
+* {{T|normand}} : {{trad|normand|gllèche}}
+* {{T|non}} : {{trad|non|íss}}
+* {{T|no}} : {{trad+|no|is}}
+* {{T|oc}} : {{trad+|oc|glaç}}, {{trad+|oc|glaça}}
+* {{T|udm}} : {{trad|udm|йӧ|tr=jö}}
+* {{T|ug}} : {{trad-|ug|مۇز|tr=muz}}
+* {{T|ur}} : {{trad+|ur|یخ}}
+* {{T|uz}} : {{trad+|uz|muz}}
+* {{T|pap}} : {{trad|pap|eis}}
+* {{T|fa}} : {{trad+|fa|یخ|R=yakh}}
+* {{T|pcd}} : {{trad|pcd|glache}}
+* {{T|pl}} : {{trad+|pl|lód}}
+* {{T|pt}} : {{trad+|pt|gelo|m}}
+* {{T|ro}} : {{trad+|ro|gheață}}
+* {{T|ru}} : {{trad+|ru|лёд|tr=ljod}}
+* {{T|se}} : {{trad|se|jiekŋa}}
+* {{T|szw}} : {{trad|szw|es}}
+* {{T|sr}} : {{trad-|sr|лед|tr=led}}
+* {{T|xsr}} : {{trad|xsr|खेउप|R=kheupa}}
+* {{T|sk}} : {{trad+|sk|ľad|m}}
+* {{T|sl}} : {{trad+|sl|led}}
+* {{T|sv}} : {{trad+|sv|is}}
+* {{T|tab}} : {{trad|tab|миркк}}
+* {{T|tg}} : {{trad+|tg|ях|R=jax}}
+* {{T|taa}} : {{trad|taa|łut}}
+* {{T|shy}} : {{trad|shy|ajris}}
+* {{T|kab}} : {{trad|kab|agris|m}}, {{trad|kab|igrisen|p}}
+* {{T|mzb}} : {{trad|mzb|ağres|m|tr=adjres}}
+* {{T|rif}} : {{trad|rif|ağris|m|tr=adjris}}, {{trad|rif|ayris|m}}
+* {{T|tzm}} : {{trad|tzm|agres|m}}
+* {{T|crh}} : {{trad|crh|buz}}
+* {{T|tt}} : {{trad+|tt|боз}}
+* {{T|cs}} : {{trad+|cs|led}}
+* {{T|ckt}} : {{trad|ckt|гилгил|R=gilgil}}
+* {{T|cv}} : {{trad|cv|пăр}}
+* {{T|bo}} : {{trad-|bo|འཁྱགས་པ|tr='khyags pa}}
+* {{T|kim}} : {{trad|kim|тоъш}}
+* {{T|tok}} : {{trad|tok|telo kiwen}}
+* {{T|tourangeau}} : {{trad|tourangeau|ghyax}}
+* {{T|tyv}} : {{trad|tyv|дош}}
+* {{T|tr}} : {{trad+|tr|buz}}
+* {{T|tk}} : {{trad+|tk|buz}}
+* {{T|uk}} : {{trad+|uk|лід|R=lid}}, {{trad-|uk|льодина|f}}, {{trad+|uk|крига|f}}
+* {{T|vi}} : {{trad+|vi|nước đá}}
+* {{T|vo}} : {{trad+|vo|glad}}
+* {{T|yo}} : {{trad-|yo|omi dídì}}, {{trad-|yo|yìnyín}}
+* {{T|esu}} : {{trad|esu|ciku}}
+{{trad-fin}}
+
+{{trad-début|Zéro degré Celsius}}
+* {{T|hr}} : {{trad-|hr|smrzavica}}
+{{trad-fin}}
+
+{{trad-début|Miroir.}}
+* {{T|de}} : {{trad+|de|Spiegel|m}}
+* {{T|en}} : {{trad+|en|mirror}}
+* {{T|ar}} : {{trad+|ar|مِرْآة}}
+* {{T|br}} : {{trad+|br|melezour}}, {{trad-|br|sklasenn}}
+* {{T|ca}} : {{trad+|ca|mirall}}, {{trad+|ca|espill}}
+* {{T|hr}} : {{trad-|hr|ogledalo}}, {{trad+|hr|zrcalo}}
+* {{T|da}} : {{trad+|da|spejl|n}}
+* {{T|es}} : {{trad+|es|espejo}}
+* {{T|eo}} : {{trad+|eo|spegulo}}
+* {{T|io}} : {{trad+|io|spegulo}}
+* {{T|id}} : {{trad+|id|cermin}}
+* {{T|it}} : {{trad+|it|specchio}}
+* {{T|ja}} : {{trad+|ja|鏡|tr=kagami}}
+* {{T|kk}} : {{trad-|kk|айна|tr=ayna}}
+* {{T|lb}} : {{trad-|lb|Spigel|m}}
+* {{T|cmn}} : {{trad-|cmn|镜子|tr=jìngzi|tradi=鏡子}}
+* {{T|no}} : {{trad+|no|speil}}
+* {{T|fa}} : {{trad+|fa|آینه}}
+* {{T|pcd}} : {{trad|pcd|milò}}, {{trad|pcd|mirò}}, {{trad|pcd|glache}}
+* {{T|pt}} : {{trad+|pt|espelho|m}}
+* {{T|ro}} : {{trad+|ro|oglindă}}
+* {{T|ru}} : {{trad+|ru|зеркало|n}}
+* {{T|zdj}} : {{trad|zdj|uɗoo|tr=udoo}}
+* {{T|sk}} : {{trad-|sk|zrkadlo|n}}
+* {{T|sv}} : {{trad+|sv|spegel}}
+* {{T|cs}} : {{trad+|cs|zrcadlo|n}}
+* {{T|tr}} : {{trad+|tr|ayna}}
+{{trad-fin}}
+
+{{trad-début|Petit miroir.}}
+* {{T|de}} : {{trad-|de|Spieglein|n}}
+* {{T|hr}} : {{trad-|hr|ogledalce}}
+* {{T|es}} : {{trad+|es|espejito|m}}
+* {{T|eo}} : {{trad-|eo|speguleto}}
+* {{T|it}} : {{trad+|it|specchietto|m}}
+* {{T|nl}} : {{trad+|nl|spiegeltje|n}}
+* {{T|pcd}} : {{trad|pcd|miroulé}}, {{trad|pcd|mirlé}}
+* {{T|pt}} : {{trad-|pt|espelhinho|m}}
+* {{T|ru}} : {{trad+|ru|зеркальце|n}}
+{{trad-fin}}
+
+{{trad-début|Vitrage.}}
+* {{T|de}} : {{trad-|de|Verglasung|f}}
+* {{T|br}} : {{trad-|br|sklasenn}}
+* {{T|hr}} : {{trad-|hr|staklo}}, {{trad-|hr|staklo}}, {{trad-|hr|staklo}}
+* {{T|io}} : {{trad-|io|vitro-plako}}
+* {{T|ja}} : {{trad+|ja|ガラス|tr=garasu}}, {{trad+|ja|窓ガラス|tr=mado garasu}}
+* {{T|kk}} : {{trad-|kk|әйнек|tr=äynek}}
+* {{T|fa}} : {{trad+|fa|شیشه}}
+* {{T|pcd}} : {{trad|pcd|vériére}}, {{trad|pcd|vitråjhe}}
+* {{T|tr}} : {{trad+|tr|cam}}
+{{trad-fin}}
+
+{{trad-début|Crème glacée.}}
+* {{T|de}} : {{trad+|de|Eiscreme}}, {{trad+|de|Speiseeis|n}}
+* {{T|en}} : {{trad+|en|ice cream}}
+* {{T|ar}} : {{trad-|ar|ايس كريم|R=āys krym}}
+* {{T|ba}} : {{trad|ba|туңдырма}}
+* {{T|eu}} : {{trad+|eu|izozki}}
+* {{T|br}} : {{trad-|br|skornenn}}, {{trad+|br|dienn-skorn}}
+* {{T|ca}} : {{trad+|ca|gelat}}
+* {{T|ko}} : {{trad+|ko|아이스크림|tr=aiseukeurim}}, {{trad+|ko|아이스|tr=aiseu}}
+* {{T|kw}} : {{trad-|kw|dehen rew}}
+* {{T|hr}} : {{trad-|hr|sladoled}}
+* {{T|da}} : {{trad+|da|is}}, {{trad+|da|flødeis}}
+* {{T|es}} : {{trad+|es|helado}}
+* {{T|eo}} : {{trad+|eo|glaciaĵo}}
+* {{T|et}} : {{trad+|et|jäätis}}
+* {{T|fi}} : {{trad+|fi|jäätelö}}, {{trad+|fi|jäde}}
+* {{T|cy}} : {{trad+|cy|hufen iâ|m}}
+* {{T|ka}} : {{trad-|ka|ნაყინი|tr=naqini}}
+* {{T|el}} : {{trad+|el|παγωτό|R=pagotó|n}}
+* {{T|hu}} : {{trad+|hu|fagylalt}}
+* {{T|io}} : {{trad+|io|glacio}}
+* {{T|id}} : {{trad+|id|es krim}}
+* {{T|it}} : {{trad+|it|gelato}}
+* {{T|ja}} : {{trad+|ja|アイスクリーム|tr=aisukurīmu}}, {{trad+|ja|ジェラート|tr=jerāto}}, {{trad+|ja|アイス|tr=aisu}}
+* {{T|kk}} : {{trad-|kk|балмұздақ|tr=balmuzdaq}}
+* {{T|lv}} : {{trad-|lv|saldējums}}
+* {{T|lt}} : {{trad-|lt|ledai|p}}
+* {{T|lb}} : {{trad+|lb|Glace|f}}
+* {{T|cmn}} : {{trad+|cmn|冰淇淋|tr=bīngqílín}}
+* {{T|mn}} : {{trad+|mn|зайрмаг|tr=zajrmag}}, {{trad+|mn|мөхөөлдөс|tr=möxööldös}}
+* {{T|nl}} : {{trad+|nl|ijsje}}
+* {{T|no}} : {{trad+|no|iskrem}}
+* {{T|pap}} : {{trad|pap|eiskrim}}
+* {{T|fa}} : {{trad+|fa|بستنی|R=bastani}}
+* {{T|pcd}} : {{trad|pcd|crinme al-glache}}, {{trad|pcd|glache}}
+* {{T|pl}} : {{trad+|pl|lody}} {{m}} {{p}}
+* {{T|pt}} : {{trad+|pt|sorvete|m}} {{région|Brésil}}, {{trad+|pt|gelado|m}} {{Portugal|nocat=1}}
+* {{T|ro}} : {{trad+|ro|înghețată}}
+* {{T|ru}} : {{trad+|ru|мороженое|tr=morojenoe|n}}
+* {{T|se}} : {{trad|se|lákcajiekŋa}}
+* {{T|sk}} : {{trad-|sk|zmrzlina|f}}
+* {{T|sv}} : {{trad+|sv|glass}}
+* {{T|crh}} : {{trad|crh|dondurma}}
+* {{T|tt}} : {{trad-|tt|туңдырма}}
+* {{T|cs}} : {{trad+|cs|zmrzlina|f}}
+* {{T|tr}} : {{trad+|tr|dondurma}}
+* {{T|uk}} : {{trad-|uk|mорозиво|n|tr=morozyvo}}
+* {{T|yo}} : {{trad-|yo|wàrà dídì aláàdúùn}}
+{{trad-fin}}
+
+{{trad-début|Préparation pour glaçage.}}
+* {{T|de}} : {{trad-|de|Glasieren|n}}
+* {{T|ca}} : {{trad+|ca|glaça|f}}
+* {{T|hr}} : {{trad-|hr|glazura}}, {{trad-|hr|krema}}
+{{trad-fin}}
+
+{{trad-début|Tache d’un diamant.}}
+* {{T|hr}} : {{trad-|hr|nečistoća}}
+{{trad-fin}}
+
+===== {{S|traductions à trier}} =====
+{{trad-début|Traductions à trier suivant le sens}}
+* {{T|sq|trier}} : {{trad+|sq|akull}}
+* {{T|nl|trier}} : {{trad+|nl|ijs}}, {{trad+|nl|consumptie-ijs}}, {{trad+|nl|ijsje}}, {{trad+|nl|ijs}}, {{trad+|nl|ijsco}}
+* {{T|tl|trier}} : {{trad-|tl|yélo}}, {{trad-|tl|surbétes}}
+* {{T|tr|trier}} : {{trad+|tr|buz}}, {{trad+|tr|dondurma}}
+* {{T|zu|trier}} : {{trad+|zu|uayiskhrimu}}
+{{trad-fin}}
+
+=== {{S|nom|fr|num=2}} ===
+{{fr-rég|ɡlas}}
+'''glace''' {{pron|ɡlas|fr}} {{m}}
+# {{argot|fr}} {{désuet|fr}} {{rare|fr}} Contenu d’un [[verre]]{{R|DicoHayard|21}}.
+#* {{exemple | lang=fr
+ | — J’la crève, viens-tu prendre un '''glace''' chez l’bougnat ?
+ | source=Napoléon Hayard, ''Dictionnaire Argot-Français'', Paris, La Maison Hayard, 1907, page 39}}
+
+==== {{S|synonymes}} ====
+{{(}}
+* [[consommation]]
+* [[glacis]]
+* [[rasade]]
+* [[verre]]
+* [[verre à boire]]
+* [[verrée]]
+{{)}}
+
+==== {{S|traductions}} ====
+{{trad-début|Un verre}}
+* {{T|hr}} : {{trad-|hr|čaša}}
+{{trad-fin}}
+
+=== {{S|verbe|fr|flexion}} ===
+{{fr-verbe-flexion|glacer|ind.p.1s=oui|ind.p.3s=oui|sub.p.1s=oui|sub.p.3s=oui|imp.p.2s=oui}}
+'''glace''' {{pron|ɡlas|fr}}
+# ''Première personne du singulier du présent de l’indicatif de'' [[glacer]].
+# ''Troisième personne du singulier du présent de l’indicatif de'' [[glacer]].
+# ''Première personne du singulier du présent du subjonctif de'' [[glacer]].
+# ''Troisième personne du singulier du présent du subjonctif de'' [[glacer]].
+# ''Deuxième personne du singulier de l’impératif de'' [[glacer]].
+
+=== {{S|prononciation}} ===
+* {{pron-rimes|ɡlas|fr}}
+* {{pron|ɡlas|fr}}
+** {{écouter|lang=fr|France (Île-de-France)|titre=une glace|yn.ɡlas|audio=Fr-glace.ogg}}
+* Français méridional : {{pron|ˈɡla.sə|fr}}
+* {{écouter|lang=fr|France|audio=LL-Q150 (fra)-Roll-Morton-glace.wav}}
+* {{écouter|lang=fr|France (Massy)|audio=LL-Q150 (fra)-X-Javier-glace.wav}}
+* {{écouter|lang=fr|France (Toulouse)|audio=LL-Q150 (fra)-Lepticed7-glace.wav}}
+* {{écouter|lang=fr|France (Grenoble)|audio=LL-Q150 (fra)-GAllegre-glace.wav}}
+* {{écouter|lang=fr|France (Vosges)|audio=LL-Q150 (fra)-Penegal-glace.wav}}
+* {{écouter|lang=fr|France (Lyon)|audio=LL-Q150 (fra)-Ltrlg-glace.wav}}
+* {{écouter|lang=fr|France (Vosges)|audio=LL-Q150 (fra)-Poslovitch-glace.wav}}
+* {{écouter|lang=fr|France (Paris)||audio=LL-Q150 (fra)-Ash Crow-glace.wav}}
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-WikiLucas00-glace.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-LoquaxFR-glace.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Madehub-glace.wav}}
+* {{écouter|lang=fr|France (Hérault)||audio=LL-Q150 (fra)-T. Le Berre-glace.wav}}
+* {{écouter|lang=fr|Suisse (Lausanne)||audio=LL-Q150 (fra)-Eihel-glace.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Kaderousse-glace.wav}}
+* {{écouter|lang=fr|France (Metz)||audio=LL-Q150 (fra)-val (Eavq)-glace.wav}}
+* {{écouter|lang=fr|France (Cesseras)||audio=LL-Q150 (fra)-Guilhelma-glace.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-ClasseNoes-glace.wav}}
+* {{écouter|lang=fr|France||audio=LL-Q150 (fra)-Mecanautes-glace.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Fabe56-glace.wav}}
+* {{écouter|Mulhouse (France)||lang=fr|audio=LL-Q150 (fra)-Mathieu Kappler-glace.wav}}
+* {{écouter|||lang=fr|audio=LL-Q150 (fra)-Sagnamadr-glace.wav}}
+* {{écouter|Grenoble (France)||lang=fr|audio=LL-Q150 (fra)-Opsylac-glace.wav}}
+* {{écouter|canton du Valais (Suisse)||lang=fr|audio=LL-Q150 (fra)-LuneMarine (DSwissK)-glace.wav}}
+* {{écouter|Saint-Laurent-de-Cerdans (France)||lang=fr|audio=LL-Q150 (fra)-Helenou66-glace.wav}}
+* {{écouter|Courmayeur (Italie)||niveau=moyen|lang=fr|audio=LL-Q150 (fra)-XANA000-glace.wav}}
+* {{écouter|Québec (Canada)||lang=fr|audio=LL-Q150 (fra)-Mendiaktaitsasoa-glace.wav}}
+* {{écouter|Bordeaux (France)||lang=fr|audio=LL-Q150 (fra)-Bananax47-glace.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-glace.wav}}
+
+=== {{S|voir aussi}} ===
+* {{Le Dico des Ados}}
+* {{WP|Glace}}
+* {{WP|Crème glacée}}
+
+=== {{S|références}}===
+* {{RÉF|1}} {{w|Abel Boyer}}, ''Dictionaire RoyalDictionaire Royal françois − anglois'', tome 1, 1727.
+{{Références}}
+* {{R:Morisot1814}}
+
+[[Catégorie:Noms multigenres en français]]
+
+== {{langue|fur}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|fur}}
+
+=== {{S|nom|fur}} ===
+'''glace''' {{pron||fur}}
+# [[glace#fr|Glace]].
+
+==== {{S|synonymes}} ====
+* [[glaç]]
+
+[[Catégorie:Minéraux en français]]

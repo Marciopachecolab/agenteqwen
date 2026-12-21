@@ -1,0 +1,270 @@
+{{voir|peur-}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{siècle|lang=fr|IX}} Du {{étyl|la|fr|pavor|sens=effroi, épouvante, crainte}} via son accusatif ''pavorem''. Il est passé par les formes intermédiaires ''pavor, pour, peur''. {{date|lang=fr|881}} ''{{lien|pavor|fro}}''.
+
+=== {{S|nom|fr}} ===
+{{fr-rég|pœʁ}}
+[[Fichier:Portret van een man001.jpg|vignette|Sculpture d'une personne ressentant la '''peur'''. (1)]]
+'''peur''' {{pron|pœʁ|fr}} {{f}}
+# [[crainte|Crainte]], [[frayeur]], [[émotion]] [[pénible]] [[produire|produite]] par l’[[idée]] ou la [[vue]] d’un [[danger]].
+#* {{exemple | lang=fr
+ | Aucun être humain ne peut supporter une terreur continuelle : la '''peur''' se retire finalement au second plan de l’esprit ; on l’accepte, on la met en place et on n’en veut plus entendre parler.
+ | source={{Citation/H. G. Wells/La Guerre dans les airs/1921|261}}}}
+#* {{exemple | lang=fr
+ | À peine, dans une halte où se terminait la mission des meneurs de chevaux, je pus remarquer que les gradés qui faisaient le tri des hommes et des chevaux avaient grand’'''peur''' des lieux où ils nous envoyaient. Cette '''peur''' que l’on a de loin, et que j’ai éprouvée quelquefois dans la suite, diffère beaucoup de la vraie '''peur''', mais elle n’est pas moins pénible.
+ | source=[[w:Alain (philosophe)|Alain]], ''Souvenirs de guerre'', Hartmann, 1937, page 14}}
+#* {{exemple | lang=fr
+ | Bientôt tes appels ne seront plus que rauquements de plus en plus sourds, beuglements de désespoir si fatigués qu’ils ne dépasseront plus ta gorge, étranglée de terreur par la furieuse certitude, la '''peur''' atroce et annihilante, la frayeur immonde de périr en Fagne.
+ | source={{Citation/Jean Rogissart/Passantes d’Octobre/1958}}}}
+#* {{exemple | lang=fr
+ | Chez les possédants, l’agitation sociale réveille une vieille hantise particulièrement vivace chez les bourgeois français : la '''peur''' de l’ouvrier.
+ | source=Jacques Delpierrié de Bayac, ''Histoire du Front populaire'', Fayard, 1972, page 13}}
+#* {{exemple | lang=fr
+ | Haï, Épicure le fut et le sera parce qu’il est un des héros de l’humanité. […]. Et si, à sa suite, l’ensemble de l’épicurisme fut maudit, et calomnié comme libertinage dévergondé, c’est parce qu’il guérit de la '''peur''' dont tout pouvoir, religieux ou politique, a besoin !
+ | source=Robert Redeker, ''Les épicuriens, professeurs de liberté'', dans ''[[w:Marianne (magazine)|Marianne]] du 5 au 11 février 2011, pages 72-73}}
+#* {{exemple | lang=fr
+ | Elle est aujourd'hui considérée comme une émotion négative dont il faut se libérer. Elle, c'est la '''peur'''.
+ | source={{w|Jean-Guilhem Xerri}}, ''La vie profonde'', éditions du Cerf, Paris, 2021, page 69}}
+#* {{exemple | lang=fr
+ | Si Paris et Marseille se classent parmi les villes d’Europe dont les routes sont considérées comme étant les moins sûres, c’est notamment à cause du faible sentiment de sécurité qui y règne. Ainsi, 39 % des Parisiens et 51 % des Marseillais sondés admettent avoir '''peur''' de circuler au sein de leur ville de résidence.
+ | source = Clotilde Gaillard, ''Sécurité routière : Paris et Marseille sont-elles vraiment les pires villes d’Europe ?'', L'automobile l'entreprise, 25 septembre 2024
+}}
+# Crainte faible ; [[appréhension]].
+#* {{exemple | lang=fr
+ | J'attends votre première lettre avec une impatience qu'elle ne remplira peut-être point; j'ai bien '''peur''' de l'attendre encore après l'avoir reçue.
+ | source=[[w:Émilie du Châtelet|Madame du Châtelet]], « ''Lettres inédites au [[w:Louis-François-Armand de Vignerot du Plessis de Richelieu|Maréchal de Richelieu]] et à [[w:Jean-François de Saint-Lambert|Saint-Lambert]]'' », dans la ''{{w|Revue des deux Mondes}}'', tome 3, Bruxelles, 1845, page 589}}
+#* {{exemple | lang=fr
+ | – Ce qui est certain, c'est que cette image est restée liée à ce livre et qu'est resté intact le sentiment qu’elle me donnait d'une appréhension, d'une '''peur''' qui n'était pas de la '''peur''' pour de bon, mais juste une '''peur''' drôle, pour s'amuser.
+ | source={{w|Nathalie Sarraute}}, ''{{w|Enfance}}'', Gallimard, 1983, collection Folio, page 48}}
+#* {{exemple | lang=fr
+ | Ah ! oui. J'ai bien '''peur''' que ce soit un cas de mariage en hâte dont ils se repentiront après. Ça fait juste trois ans qu'ils se connaissent. J'ai bien '''peur''' que Peter découvre que les beaux plumages font pas toujours de bons oiseaux. Fanny est très paresseuse, j'en ai '''peur'''.
+ | source={{w|Lucy Maud Montgomery}}, ''Anne au Domaine des peupliers'', traduit de l'anglais par Hélène Rioux, Québec Amérique, 2005, page 212}}
+
+==== {{S|synonymes}} ====
+{{(}}
+* [[affolement]]
+* [[angoisse]]
+* [[anxiété]]
+* [[appréhension]]
+* [[chienne]] {{Québec|nocat=1}}
+* [[crainte]]
+* [[effroi]]
+* [[épouvante]]
+* [[foies]] dans l’expression ''avoir les foies'' {{familier|nocat=1}}
+* [[frayeur]]
+* [[frousse]] {{familier|nocat=1}}
+* [[horreur]]
+* [[inquiétude]]
+* [[jetons]] dans l’expression ''avoir ou ficher les jetons'' {{familier|nocat=1}}
+* [[panique]]
+* [[pétoche]] {{familier|nocat=1}}
+* [[pleutrerie]]
+* [[souleur]]
+* [[terreur]]
+* [[trac]]
+* [[trémeur]]
+* [[trouille]] {{familier|nocat=1}}
+{{)}}
+
+==== {{S|quasi-synonymes}} ====
+* [[comportement de retrait]]
+
+==== {{S|antonymes}} ====
+* [[audace]]
+* [[bravoure]]
+* [[courage]]
+* [[intrépidité]]
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[à faire peur]]
+* [[avoir la peur au ventre]]
+* [[avoir peur]]
+* [[avoir peur de son ombre]]
+* [[avoir peur du garri-babou]]
+* [[blanc de peur]]
+* [[de peur de]]
+* [[de peur que]]
+* [[être blanc de peur]]
+* [[faire peur]]
+* [[grand-peur]], [[grand’peur]]
+* [[maigre à faire peur]]
+* [[mourir de peur]]
+* [[peur bleue]]
+* [[peur de gagner]] {{info lex|sport}}
+* [[peur de la hauteur]]
+* [[peur du gendarme]]
+* [[peur du lendemain]]
+* [[peur rousse]]
+* [[peureusement]]
+* [[peureux]]
+* [[sans peur et sans reproche]]
+* [[vert de peur]]
+{{)}}
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|Halloween|guerre|lâcheté|pandémie|peur|urgence}}
+* {{Thésaurus|fr|peur}}
+
+==== {{S|phrases}} ====
+* [[cet habit fait peur aux larrons, il montre la corde]]
+* [[la peur grossit les objets]]
+* [[on ne guérit pas de la peur]]
+* [[la peur donne des ailes]]
+* [[la peur n’évite pas le danger]]
+
+==== {{S|traductions}} ====
+{{trad-début|Crainte, frayeur, émotion pénible produite par l’idée ou la vue d’un danger}}
+* {{T|de}} : {{trad+|de|Angst}}, {{trad+|de|Furcht|f}}, {{trad+|de|Schreck}}
+* {{T|en}} : {{trad+|en|fear}}
+* {{T|ar}} : {{trad+|ar|خوف}}, {{trad-|ar|خَوْف|tr=khawf}}
+* {{T|ba}} : {{trad|ba|ҡурҡыу}}
+* {{T|eu}} : {{trad-|eu|izu}}, {{trad-|eu|beldur}}, {{trad-|eu|ikara}}, {{trad-|eu|larderia}}
+* {{T|br}} : {{trad+|br|aon|m}}
+* {{T|ca}} : {{trad+|ca|por}}
+* {{T|shi}} : {{trad|shi|ⵜⴰⵡⴷⴰ}}, {{trad|shi|ⵜⵉⴽⵚⵚⴰⴹ}}
+* {{T|kw}} : {{trad-|kw|own}}
+* {{T|es}} : {{trad+|es|miedo}}
+* {{T|eo}} : {{trad+|eo|timo}}
+* {{T|ga}} : {{trad-|ga|faitíos}}, {{trad+|ga|eagla}}
+* {{T|gag}} : {{trad|gag|korku}}
+* {{T|gl}} : {{trad+|gl|medo}}
+* {{T|cy}} : {{trad+|cy|ofn}}
+* {{T|gaulois}} : {{trad|gaulois|obnos}}
+* {{T|ka}} : {{trad-|ka|შიში|tr=šiši}}
+* {{T|got}} : {{trad|got|𐌰𐌲𐌹𐍃|R=aǥis}}
+* {{T|el}} : {{trad+|el|φόβος|tr=fóvos}}
+* {{T|griko}} : {{trad|griko|fo}}, {{trad|griko|fòo}}
+* {{T|hbo}} : {{trad|hbo|יראה|dif=יִרְאָה}}, {{trad|hbo|מורא|dif=מורָא}}, {{trad|hbo|פחד|dif=פַּחַד}}
+* {{T|mww}} : {{trad|mww|ntshai}}
+* {{T|sah}} : {{trad|sah|куттаныы}}, {{trad|sah|куттал}}
+* {{T|io}} : {{trad+|io|pavoro}}
+* {{T|it}} : {{trad+|it|paura|f}}
+* {{T|ja}} : {{trad+|ja|恐怖}}, {{trad+|ja|不安}}
+* {{T|krc}} : {{trad|krc|къоркуу}}, {{trad|krc|къоркъунч}}
+* {{T|kk}} : {{trad-|kk|қорқыныш|tr=qorqınış}}, {{trad-|kk|үрей|tr=ürey}}
+* {{T|kjh}} : {{trad|kjh|хорғыс}}
+* {{T|rw}} : {{trad-|rw|oba}} (ubwoba)
+* {{T|ky}} : {{trad+|ky|коркуу|tr=korkuu}}, {{trad+|ky|коркунуч|tr=korkunuč}}
+* {{T|avk}} : {{trad|avk|vuda}}
+* {{T|kum}} : {{trad|kum|къоркъув}}, {{trad|kum|къоркъунч}}
+* {{T|la}} : {{trad-|la|pavor|f}}
+* {{T|lep}} : {{trad|lep|ᰣᰦᰛᰩᰮ}}
+* {{T|lt}} : {{trad+|lt|baimė}}
+* {{T|lorrain}} : {{trad|lorrain|paw|f}}
+* {{T|mg}} : {{trad+|mg|fatahorana}}
+* {{T|crg}} : {{trad|crg|peur}}
+* {{T|nl}} : {{trad+|nl|angst}}
+* {{T|normand}} : {{trad|normand|peux}}, {{trad|normand|poûr|f}}, {{trad|normand|creinte|f}}, {{trad|normand|trémeur}}
+* {{T|oc}} : {{trad+|oc|paur}}, {{trad-|oc|tremor}}, {{trad-|oc|petega}}, {{trad-|oc|gèrda}}
+* {{T|pln}} : {{trad|pln|miero}}
+* {{T|fa}} : {{trad+|fa|ترس}}
+* {{T|pl}} : {{trad+|pl|strach|m}}
+* {{T|pt}} : {{trad+|pt|medo}}
+* {{T|ro}} : {{trad+|ro|frică|f}}
+* {{T|ru}} : {{trad+|ru|страх|tr=strah|m}}
+* {{T|se}} : {{trad|se|ballu}}
+* {{T|sg}} : {{trad-|sg|mbëtö}}
+* {{T|sat}} : {{trad|sat|ᱵᱚᱛᱚᱨ|tr=batar}}
+* {{T|szw}} : {{trad|szw|n-ε-m-tat}}
+* {{T|swb}} : {{trad|swb|faza}}
+* {{T|zdj}} : {{trad|zdj|uhara}}, {{trad|zdj|harara}}, {{trad|zdj|ushangavu}}, {{trad|zdj|hofu}}
+* {{T|scn}} : {{trad+|scn|paura|f}}, {{trad-|scn|spaventu|m}}
+* {{T|sv}} : {{trad+|sv|rädsla}}, {{trad+|sv|fruktan}}, {{trad+|sv|skrämsel}}
+* {{T|crh}} : {{trad|crh|qorqu}}
+* {{T|cs}} : {{trad+|cs|strach}}
+* {{T|cv}} : {{trad|cv|хăрав}}, {{trad|cv|шик}}, {{trad|cv|хăрани}}, {{trad|cv|шикленни}}
+* {{T|tr}} : {{trad+|tr|korku}}, {{trad+|tr|ürküntü}}
+* {{T|tk}} : {{trad-|tk|gorky}}, {{trad-|tk|wehim}}
+* {{T|wa}} : {{trad+|wa|paw}}, {{trad+|wa|peu}}, {{trad+|wa|sogne}}
+* {{T|yi}} : {{trad+|yi|שרעק}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{pron|pœʁ|fr}}
+** {{écouter|lang=fr|France (Paris)|yn ˈpœːʁ|titre=une peur|audio=Fr-peur.ogg}}
+** {{écouter|lang=fr|France (Vosges)|pœːʁ|audio=LL-Q150 (fra)-LoquaxFR-peur.wav}}
+** {{écouter|lang=fr|France (Lyon)|pœːʁ̥|audio=LL-Q150 (fra)-WikiLucas00-peur.wav}}
+** {{écouter|France (Strasbourg)|pœːʁ|lang=fr|audio=LL-Q150 (fra)-JEP2022-visiteur21 (Madehub)-peur.wav}} 
+** {{écouter|lang=fr|Suisse (canton du Valais)|pøːʁ|audio=LL-Q150 (fra)-DSwissK-peur.wav}}
+* {{CA|nocat=1}} {{pron|pəʁ|fr}}, {{phon|paœ̯ʁ|fr}}
+** {{écouter|lang=fr|France (Vosges)|pəːʁ|audio=LL-Q150 (fra)-Poslovitch-peur.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-peur.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{WP}}
+* {{WQ|peur}}
+* {{Le Dico des Ados}}
+
+=== {{S|références}} ===
+* {{Import:DAF8}}
+* {{R:TLFi}}
+
+[[Catégorie:Sentiments en français]]
+[[Catégorie:Lexique en breton de l’élevage]]
+[[Catégorie:Lexique en cornique de l’élevage]]
+[[Catégorie:Lexique en breton de l’alimentaire]]
+[[Catégorie:Lexique en cornique de l’alimentaire]]
+
+== {{langue|br}} ==
+=== {{S|étymologie}} ===
+: (''[[#br-nom|Nom]]'') À comparer avec les mots ''{{lien|pawr|cy}}'' en gallois, ''{{lien|peurva|kw}}'' en cornique (sens identique).
+: (''[[#br-adv-int|Adverbe interrogatif]]'') {{composé de|m=1|lang=br|pe|sens1=[[quel#Adjectif interrogatif|quel(le)]]|eur|sens2=[[heure#Nom commun|heure]]}}, du {{étyl|xbm|br|mot=pe eur}}{{R|CATH}}<ref>{{R:Deshayes|p=223a}}</ref>.
+
+=== {{S|nom|br}} ===
+{{br-nom|peur|peurioù}}
+'''peur''' {{pron|ˈpøːr|br}} {{m}}
+# [[pâture#Nom commun|Pâture]].
+#* {{exemple | lang=br
+ | En eun nebeut nozveziou, an avel yen hag ar skorn, n'int ket bet pell evit peurflastra an deliou, ar glazvez hag ar '''peuriou''' chomet ken seder betek-hen.
+ | En quelques nuits, le vent froid et la glace ne sont pas longs à laminer les feuilles, la verdure et les pâturages qui étaient restés si frais jusque là.
+ | source=L.B., ''Ar goanv'', in ''{{w|Feiz ha Breiz}}'', 70{{e}} année, {{numéro|1}}, 17 janvier 1934, page 11}}
+#* {{exemple | lang=br
+ | Doareoù da labourat an douar (lod anezho a vez implijet cʼhoazh evel ar marradeg, al labour-douar war suilhadegoù, ar falcʼhat, temzat ar '''peurioù''') koulz hag an digoadañ o deus krignet an douar ha tamm-ha-tamm an douaroù a zo deuet da vezañ treutocʼh-treutañ.
+ | Les façons de travailler la terre (certaines d’entre elles sont encore utilisées comme l’écobuage, l’agriculture sur brûlis, le fauchage, le fumage des pâturages) ainsi que la déforestation ont rongé la terre et les terres se sont appauvries.
+ | source=''Lanneier an Argoad'', site du Parc Naturel Régional d’Armorique →[http://bzh.pnr-armorique.fr/Dizolein/Ar-glad-naturel/Metou-dreistordinal/Lanneier-an-Argoad lien]}}
+
+==== {{S|synonymes}} ====
+* [[peuriñ#Nom commun|peuriñ]]
+* {{lien|peurvan|br}}
+
+=== {{S|adverbe interrogatif|br}} ===
+'''peur''' {{pron|ˈpøːr|br}}
+# [[quand#Adverbe interrogatif|Quand]].
+#* {{exemple | lang=br
+ | « Ha '''peur''' ez aio da vamm da vouzañ e ti da vamm-gozh ? » a cʼhoulenne Jani.
+ | « Et quand ta mère ira-t-elle bouder chez ta grand-mère ? » demandait Jani.
+ | source=[[w:Fant Rozec|F. R. A.]], ''Mercʼhed Brest'', in ''{{w|Gwalarn}}'', {{numéro|152-153}}, septembre-octobre 1942, page 449}}
+#* {{exemple | lang=br
+ | Ne ouzon ket nag e pelecʼh, na '''peur''', na penaos eo marvet Biel an Doenn.
+ | Je ne sais ni où, ni quand, ni comment est mort Biel an Doenn.
+ | source={{Citation/Lan Inizan/Emgann Kergidu/1977|2|143}}}}
+
+==== {{S|synonymes}} ====
+{{(}}
+* {{lien|pe da vare|br}}
+* {{lien|pedavare|br}}
+* {{lien|pegoulz|br}}
+* {{lien|pevare|br}}
+* {{lien|pezavare|br}}
+{{)}}
+
+=== {{S|anagrammes}} ===
+* {{lien|pure|br}}
+* {{lien|repu|br}}
+
+=== {{S|références}} ===
+{{Références}}
+
+== {{langue|kw}} ==
+=== {{S|étymologie}} ===
+: Voir le mot breton.
+
+=== {{S|nom|kw}} ===
+'''peur''' {{pron|ˈpøːʁ|kw}} {{m}}
+# [[pâture|Pâture]].

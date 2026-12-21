@@ -1,0 +1,17 @@
+{
+  "_sobre": "Marca de prefixo na entrada do motor (Fase 3, C2; DECISOES.md D-14 e D-15). r_amuis_n_s conserva o n do prefixo marcado. Sem marca, palavra iniciada por ins-, cons- ou coms- recebe a regra geral (decisão do usuário, Fase 4) e o rastro registra INCERTO. Toda palavra das 24 e da validação iniciada por ins-, cons- ou coms- tem entrada aqui, com a etimologia de dicionário publicado (Gaffiot 2016) e a fonte. prefixo null = o dicionário não dá prefixo. A entrada INSIGNIAS foi acrescentada na Fase 4, depois da medição única da validação (medicoes/validacao_unica_20261220T091435Z.json): a medição foi feita sem esta marca.",
+  "fonte_dicionario": "Gaffiot 2016, texto embutido em https://gaffiot.fr/ (assets/index-V5Aw6CcQ.js, SHA-256 d2384ca1c3a8efe0a5a34b574f2cbb024d576bfaaa1176f2642b1245805e50ba, o mesmo de fichas/fontes_latim/gaffiot.json), baixado de novo em 2026-12-20",
+  "prefixos": {
+    "CONSILIUM": {
+      "prefixo": "con-",
+      "fonte": "skill ch01-notions-de-base.md l. 41 e l. 59: 'em CONSÍLĬU > conseil, ele [o n] resiste por analogia estrutural'; reference-guide.md l. 114; ch13 l. 75 ('Prefixo con-')",
+      "dicionario": "Gaffiot: cōnsĭlĭum 'ĭī, n. (consulo)'; cōnsŭlō sem etimologia no verbete. O dicionário não diz con-; a marca vem da skill (D-1: a skill vem antes do dicionário)."
+    },
+    "INSIGNIAS": {
+      "prefixo": "in-",
+      "fonte": "Gaffiot: īnsignĕ 'is, n. (insignis)'; īnsignis 'e (in et signum)'",
+      "dicionario": "Gaffiot, verbetes īnsignĕ e īnsignis (lidos só a cabeça e a etimologia; não é a derivação fonética da palavra)",
+      "acrescentada": "Fase 4, bloco A, lote 1 (2026-12-20), depois da medição única da validação"
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+ "_sobre": "Mudanças em relação à cópia fiel (medicoes/referencia_copia_fiel.json), por correção. Cada palavra que muda precisa estar aqui, com a explicação; regras = as que podem aparecer na primeira etapa diferente. Ver DECISOES.md.",
+ "correcoes": {
+  "C1_boulev_quant": {
+   "descricao": "r_boulev_quant grava a duração nova em .dur e não apaga mais a quantidade clássica .q (ch01 pp. 9–11)",
+   "regras": [
+    "boulev_voc_i",
+    "boulev_voc_u",
+    "boulev_voc_u_final",
+    "u_long_palat"
+   ],
+   "palavras": {
+    "CIVITATEM": "ī inicial átono não vira mais ẹ (a skill: [kiβẹtáte], IIIᵉ s.)",
+    "CONSILIUM": "ĭ tônico livre agora vira ẹ (a skill: [konsẹ́l̮u], IIIᵉ s.)"
+   }
+  },
+  "C2_amuis_n_s": {
+   "descricao": "r_amuis_n_s só apaga n antes de s, nunca antes de f; conserva o n do prefixo marcado em fichas/prefixos.json; sem marca, início ins-/cons-/coms- recebe a regra geral e nota INCERTO (ch01 l. 41, l. 59)",
+   "regras": [
+    "amuis_n_s"
+   ],
+   "palavras": {
+    "INFANTEM": "o n antes de f não cai mais (a skill: [ĭ́nfánte] Iᵉʳ s. av. J.-C., [ẹnfánte] IIIᵉ s.)",
+    "CONSILIUM": "o n do prefixo con- (marcado) fica (skill ch01 l. 59: CONSÍLĬU > conseil, o n resiste)"
+   }
+  },
+  "C3_kg_preconson": {
+   "descricao": "r_kg_preconson não age em grupo inicial de palavra (kl, kr, gl, gr); continua em k + s, t implosivo (ch11 l. 32, l. 74), kr/gr intervocálico (ch11 l. 31, l. 73) e kl/gl intervocálico (ch10 l. 40)",
+   "regras": [
+    "kg_preconson"
+   ],
+   "palavras": {
+    "CLARITATEM": "o kl inicial fica (clarté); antes virava [yl] no IIIᵉ s."
+   }
+  },
+  "C4_velar_l": {
+   "descricao": "r_velar_l não age dentro de ll nem antes de y (ch07 l. 74; ch10 l. 39); l̮ não é afetado",
+   "regras": [
+    "velar_l"
+   ],
+   "palavras": {
+    "CASTELLOS": "o 1º l de ll não vira mais ł; o ł diante de -s (ch07 l. 74) ainda não aparece, porque velar_l (IIIᵉ s. no catálogo) corre antes da simplificação de ll e da queda de -o (VIIᵉ s.): ordem para a Fase 4",
+    "AUCELLOS": "o mesmo caso de ll (-ellos)"
+   }
+  },
+  "F4L3_boulev_voc_e_o_D4": {
+   "descricao": "Fase 4, lote 3: r_boulev_voc_e_o deixa a vogal final átona e, o sem marca de timbre (D-4; ch01 l. 31). A primeira etapa diferente passa a ser a do changement vocalique do IIᵉ s.",
+   "regras": [
+    "boulev_voc_e_o"
+   ],
+   "palavras": {
+    "AUCELLOS": "-os final sem marca: [au̯kę́llos] (IIᵉ s.), como a skill; o resto da C4 continua",
+    "CASTELLOS": "-os final sem marca: [kastę́llos] (IIᵉ s.), como a skill; o resto da C4 continua",
+    "CIVITATEM": "-e final sem marca; boulev_voc_e_o não muda mais nada visível e a 1ª diferença (C1) aparece em boulev_voc_i",
+    "CLARITATEM": "-e final sem marca; a 1ª diferença (antes kl da C3) passa a ser no IIᵉ s.",
+    "MANDUCARE": "-e final sem marca: boulev_voc_e_o não muda nada visível; a etapa seguinte é syncope_pret",
+    "NEPOTEM": "-e final sem marca: [nępọ́te]",
+    "NOCTEM": "-e final sem marca: [nǫ́kte] (IIᵉ s.), como a skill",
+    "OCULOS": "-os final sem marca: [ǫ́klos] (IIᵉ s.), como a skill",
+    "PLACERE": "-e final sem marca: [plakẹ́re] (IIᵉ s.), como a skill",
+    "POTET": "-et final sem marca: [pǫ́tet]",
+    "VIDERE": "-e final sem marca: [βidẹ́re]",
+    "VIGILARE": "-e final sem marca: boulev_voc_e_o não muda nada visível; boulev_voc_i é a etapa seguinte",
+    "VOLERE": "-e final sem marca: [βǫlẹ́re]"
+   }
+  },
+  "F4L3_palat_ty": {
+   "descricao": "Fase 4, lote 3: r_palat_ty escreve a cadeia t̮ > t͜s (e t̮ > yt̮ > yt͜s entre vogais), ch10 l. 45–46",
+   "regras": [
+    "palat_ty"
+   ],
+   "palavras": {
+    "POSTIUS": "sty: [pǫ́st̮us] antes de [pǫ́st͜sus]. A cadeia própria da skill para sty ([pǫ́sțșŭs] > [pǫ́șțșŭs] > [pǫ́șșŭs]) não tem regra no catálogo"
+   }
+  }
+ }
+}

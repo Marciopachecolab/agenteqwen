@@ -1,0 +1,475 @@
+{{voir|Clou}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{date|lang=fr}} Du {{étyl|la|fr|mot=clavus}}.
+
+=== {{S|nom|fr}} ===
+{{fr-rég|klu}}
+{{fr-rég|klu|s=clou|p=cloux|p2=clouz|titre={{archaïsme|nocat=1}}}}
+[[Fichier:Nails.jpg|vignette|150px|Des '''clous''' (sens 1).]]
+[[Fichier:Passage clouté.jpg|vignette|Des clous (sens 5) de [[passage clouté]].]]
+[[Fichier:Blason ville fr Woimbey 55.svg|vignette|120px|Armoiries avec un '''clou''' ''(sens 10)'']]
+[[File:Charleroi - rue du Palais 7 - pierre taillée en pointe-de-diamant - 02.jpg|thumb|Un '''clou'''. (sens 12)]]
+'''clou''' {{pron|klu|fr}} {{m}}
+# [[tige|Tige]] [[rigide]], de fer ou d’autre [[métal]], [[court]]e, [[pointu]]e, et à la [[tête]] [[aplatie]] ou protubérante, qui [[servir|sert]] de [[cheville]] pour [[fixer]] ou à [[pendre]] quelque chose.
+#* {{exemple|Les '''clous''' se fabriquent dans la proportion et le poids indiqués et portent un nom emprunté à leur destination. Les '''clous''' de construction, dont il se fait un emploi considérable dans les villes et les villages, constituent la plus grande partie de cette fabrication; […]. | source=W. Weschniakoff, ''Notice sur l'état actuel de l'industrie domestique en Russie'', Saint-Pétersbourg (Leningrad) : chez Trenké & Fusnot, 1873, page 32|lang=fr}}
+#* {{exemple|[…], il avait chaussé de gros souliers à '''clous''' et il s'était coiffé d'un chapeau à larges bords comme les forts de la halle. |source= {{w|Fortuné du Boisgobey}}, ''Double-Blanc'', tome 2, Paris : chez Plon & Nourrit, 1889, page 113|lang=fr}}
+#* {{exemple|Pour le placer on dérive et on attache deux '''clous''' en pince et deux '''clous''' en talon et on les remplace par des '''clous''' à glace que l'on rive à la même place. | source= {{w|Jean Pierre Mégnin}}, ''Histoire du harnachement et de la ferrure du cheval'', Vincennes : aux Bureaux de l'Éleveur, 1904, page 441|lang=fr}}
+#* {{exemple|[…] ; la gorge nouée, Adeline s'était mise à triturer un petit morceau de cuir qui dépassait d'un '''clou''' tapissier mal fixé au dossier du fauteuil fauve qu'elle regardait avec intensité pour détourner ses larmes. | source=Laurie Pasquier, ''Les Rochers de Garchine'', Éditions Coop Breizh, 1997, chapitre 1|lang=fr}}
+## [[pointe|Pointe]] [[arrimer|arrimée]] par la tête, pour [[menacer]] de [[piquer]] celui qui [[désirer|désire]] [[toucher]] la [[surface]] qui la [[porter|porte]].
+##* {{exemple|Le berger regagna paisiblement les bords de la Nied, s'assit à l'ombre d'un pommier, et se mit à raccommoder le collier à '''clous''' de son chien de garde.|source=Stephen de la Madeleine, ''La cabane et le château'', Paris : chez P.-C. Le Huby, 1847, page 98|lang=fr}}
+# {{populaire|fr}} [[gage|Gage]] au [[mont-de-piété]] ; [[rebut]].
+#* {{exemple|Tout ce qu'elle possédait elle l'a mis au '''clou''' ou vendu loque à loque. |source= {{w|Émile Gaboriau}}, ''Le crime d’Orcival'', Paris : chez E. Dentu, 1867, page 368|lang=fr}}
+#* {{exemple | lang=fr
+ | Tiens, porte ça au '''clou'''.
+ | source={{w|Émile Zola}}, ''L’Assomoir'', 2008, Gallimard, page 19}}
+#* {{exemple | lang=fr
+ | — Royanny ! il est sorti pour voir si on voudrait lui prendre son pantalon au '''''clou''''' de la Contrescarpe, on n’en a pas voulu ''au Condé''. »
+ | source={{w|Jules Vallès}}, ''{{ws|Le Bachelier|Le Bachelier}}'', G. Charpentier, 1889}}
+#* {{exemple|lang=fr|
+Si le miracle ne se produisait pas, eh bien ! je porterais au '''clou''' les quelques bijoux d’or qui me restaient de la succession de ma tante Isabelle. Les bijoux de ma tante chez ma tante !
+|source={{w|Léo Malet}}, ''{{w|Fièvre au Marais}}'', 1955, réédition Le Livre de Poche, 1972, page 11}}
+# {{figuré|fr}} [[clou du spectacle|Clou du spectacle]], la [[partie]] la plus [[attrayant]]e d’un [[spectacle]], ce à quoi le [[succès]] [[sembler|semble]] [[attacher|attaché]].
+#* {{exemple | lang=fr
+ | Ribadier. — Ah ! Oui ! Très drôle ! C’est le '''clou''', ça ! Nous y comptons beaucoup !
+ | source={{w|Georges Feydeau}}, ''{{ws|Le Système Ribadier|Le Système Ribadier}}'', 1892, acte II, scène 4}}
+#* {{exemple | lang=fr
+ | On comptait sur vous pour un prêt, le prêt d'un tableau constituant, paraît-il, le '''clou''' de votre collection.
+ | source={{w|Pierre Souvestre}} et {{w|Marcel Allain}}, ''{{w|Fantômas|Fantômas, La Guêpe rouge}}'', 1912, {{w|Éditions Robert Laffont}}, Bouquins, tome 5, page 644}}
+#* {{par analogie|nocat}} — {{exemple|lang=fr|  Mais le '''clou''' de la journée, c'est le bombardement, soudain et sans avertissement, de la ville. […] les premiers obus, tombés à 4 heures du soir, causent une surprise et une panique très grandes |source= R.P. Paul Christoff, ''Journal du [[w:Siège d'Andrinople (1912-1913)|siège d’Andrinople]] : notes quotidiennes d’un assiégé'', Paris : chez Henri Charles-Lavauzelle, 1914, p. 63}}
+#* {{exemple|La fête nautique commençait l'après-midi ; autour d'une tribune d'honneur installée sur un monticule plus de deux mille personnes massées sur les berges du fleuve se passionnaient pour les tournois, […], mais on attendait le '''clou''' de la fête qui allait porter à son comble l'émotion de la foule. |source=Maurice Corbel, ''Les boulangers de la chimie : Chronique de l'usine et des travailleurs de Saint-Gobain à Saint-Fons, 1937-1944'', Lyon : Fédérop & Librairie nouvelle, 1983, chapitre 9|lang=fr}}
+#* {{exemple | lang=fr
+ | Un peu plus tard aurait lieu une soirée disco avec un DJ mondialement connu, puis le '''clou''' de la soirée : un feu d’artifice grandiose, visible depuis le pont supérieur du yacht.
+ | source=Chantelle Shaw, ''La rançon de la passion'', 2018}}
+# {{lexique|militaire|fr}} [[punition|Punition]] de la [[salle]] de [[police]].
+#* {{exemple|— Rasseyez-vous, cria le général... Le premier qui bouge, je le fiche au '''clou '''! |source=Paul Ginisty & Maurice Quatrelles L'Épine, ''Chronique parisienne des six derniers mois d'empire'', Paris : chez P. Lafitte, 1912, page 317|lang=fr}}
+#* {{exemple|— (Le sergent.) Qu'est-ce que vous m’embêtez; fichez-moi ces deux hommes-là au '''clou''' jusqu'à ce qui se reconnaissent. |source=Alexis Bouvier, « ''Pilliou, le fusilier du 101{{e|me}}'' », dans ''Les Refrains du soldat'', Paris : chez A. Huré, 1865, page 7 |lang=fr}}
+# [[aspérité|Aspérité]] [[appliquer|appliquée]] à la [[chaussée]], servant de [[signalisation]] au [[trafic]] [[routier]].
+#* {{exemple|[…] qu'avant les grandes bandes blanches qui permettent de traverser les rues en toute quiétude ou de se faire écraser dans son droit, il y avait de jolis '''clous''' argentés qui délimitaient les passages pour piétons. |source={{w|Jacques Rouland}}, ''Le parti d'en rire'', dans ''Les fous rires de «La Caméra cachée»'', Éditions Acropole, 1989|lang=fr}}
+#* {{exemple|Déjà, tante Suzanne déballait un objet rond, plat, légèrement bombé, couleur d'argent. Un '''clou''' de passage clouté. Eh oui, un de ces '''clous''' dont la récente implantation avait soulevé tant de protestations.|source=Suzanne Darcémont, ''Tendre comme le souvenir'', Éditions LGP Itinéraire, 1992|lang=fr}}
+# {{par extension|fr}} {{au pluriel|fr}} [[passage clouté|Passage clouté]] ; [[passage protégé]].
+#* {{exemple|Il poussa M. Bégonia qui dut remonter le trottoir jusqu'aux feux, passer aux '''clous''' et revenir le long du trottoir opposé. |source= Anne Pierjean, ''Cher Monsieur Bégonia'', Éditions Magnard, 1976, chapitre 1|lang=fr}}
+#* {{exemple|Lorsque nous les voyons aller, venir, se rendre à leur travail, traverser aux '''clous''', tourner à gauche, marcher vite, courir parfois puis s'arrêter juste devant la porte […]. |source=Évelyne Bertrand-Kommer, ''Des yeux pour voir'', Paris : SOS éditions, 1982, chapitre 3|lang=fr}}
+# {{lexique|marbrerie|fr}} Partie dure qui se trouve dans le [[marbre]] et qui rappelle les [[nœud]]s qui sont dans le [[bois]] ; [[durillon]] du marbre.
+#* {{exemple|lang=fr|Les ''nœuds'' de couleur de cendre, dans le marbre blanc, s'appellent ''émeril''. Les ouvriers donnent le nom de '''''clous''''' aux ''nœuds'' des autres marbres. |source=
+« ''Nœuds de marbre'' », dans l’''Encyclopédie méthodique'' ; ''Architecture'', par {{w|Antoine Chrysostome Quatremère de Quincy}}, tome 3, Paris : chez Veuve Agasse, 1825, page 20}}
+#* {{exemple | lang=fr
+ | Partie dure qui se rencontre dans les marbres blancs, et qu'on est obligé d'écraser avec la marteline : on les nomme aussi émeril ; dans les marbres de couleur, les nœuds s'appellent '''clous'''.
+ | source=Louis Theodore Pernot, ''Guide pratique du constructeur'', Éd. J. Hetzel, 1904}}
+# {{lexique|médecine|fr}} {{ellipse|fr}} [[caillot|Caillot]] sanguin, [[thrombus]]. {{cf|lang=fr|clou plaquettaire|clou fibrino-plaquettaire}}
+#* {{exemple | lang=fr
+ | Cependant, le '''clou''' est mou et peut facilement se rompre; il est le précurseur du caillot sanguin, bien plus pérenne.
+ | source=Anne Waugh, Allison Grant, Julie Cosserat, ''Ross et Wilson. Anatomie et physiologie normales et pathologiques'', Elsevier Health Sciences, 2019, page 73}}
+# {{info lex|médecine}} {{désuet|nocat}} Ancien nom des [[leishmaniose]]s cutanées dont les symptômes étaient de gros boutons (clous) sur la peau.
+#* {{exemple|M. Alix assimile complètement le '''clou''' de Biskra à l’ecthyma cachectique; nous ne saurions admettre cette assimilation au point de vue des lésions cutanées qui sont très différentes dans les deux dermatoses; […].|source= {{w|Alphonse Laveran}}, « ''Contribution à l'étude du bouton de Biskra'' », dans les ''Annales de dermatologie et de syphiligraphie'', Éditions G. Masson, 1880, page 192|lang=fr}}
+#* {{exemple|Il ne considère comme analogues que les '''clous''' de Gafsa et de Biskra, car les résultats publiés récemment sur le '''clou''' d'Alep s'éloignent beaucoup de ce qui est admis pour le '''clou''' de Gafsa. |source= ''Société de biologie : séance du 22 octobre 1887'', dans la ''Gazette hebdomadaire de médecine et de chirurgie'', {{n°|43}} du 28 octobre 1887, {{2e|série}}, tome 24, Paris : chez G. Masson, 1887, page 702|lang=fr}}
+# {{lexique|médecine|fr}} {{familier|fr}} [[furoncle|Furoncle]].
+#* {{exemple | lang=fr
+ | Hein ! au cou ! Qu’est-ce que tu me chantes ! un '''clou''' au cou ! Est-ce que ça compte ça ? Est-ce que ça empêche le service, ça, un '''clou''' au cou ? Voudrait être dispensé de cheval pour un '''clou''' au cou !
+ | source={{w|Georges Feydeau}}, ''{{w|Le Dindon}}'', 1896, acte II, scène 5}}
+#* {{exemple|[…], vous seriez venu me trouver pour une maladie du foie ou un '''clou''' à la fesse, ou une maladie honteuse, excusez-moi (il lui tapota la cuisse), je disais cela sans mauvaise part, et je saurais ainsi ce qui vous tracasse de toute la journée, votre point faible. |source= {{w|Michel Polac}}, ''La vie incertaine'', Librairie Gallimard, 1956 & Éditions Neige & Ginko éditeur, 2007, page 89|lang=fr}}
+#* {{exemple | lang=fr
+ | &nbsp; ''Dimanche 5 janvier 1941'' – Papa avait un '''clou''' dans la nuque et n’a pas pu venir.
+ | source={{w|Benoîte Groult|Benoîte}} et {{w|Flora Groult|Flora}} Groult, ''Journal à quatre mains'', Denoël, 1962, page 125}}
+# {{meubles héraldiques|fr}} [[meuble|Meuble]] représentant l’élément de fixation du même nom dans les [[armoiries]]. Il est généralement représenté sous une forme [[antique]], c’est-à-dire comme une pyramide très longue à base carrée, pointe vers le bas. Il s’agit le plus souvent d'une [[apocope]] de l’expression [[clou de la Passion]] faisant référence à la [[crucifixion]] du [[Christ]].
+#* ''Parti : au {{1er|d’azur}} à la colombe fondant d’argent tenant dans son bec une ampoule d’or, au {{2e|d’or}} à la tour de gueules ouverte du champ, maçonnée de sable et chargée d’un '''clou''' d’argent ; enté en pointe d’argent à la roue de moulin de gueules, qui est de la commune de Woimbey de la Meuse'' {{cf|lang=fr}} illustration « armoiries avec un clou »
+# {{lexique|architecture|fr}} Ornement architectural décorant généralement un mur, c'est d'une pyramide très aplatie, on le nomme aussi ''pointe de diamant''
+# {{familier|fr}} {{ironique|fr}} [[biclou|Biclou]].
+#* {{exemple| Roland avait pris une bicyclette dans une ferme, un vieux '''clou''' rouillé dont le pédalier grinçait. |source=Armand Lanoux, ''Adieu la vie, adieu l'amour ...'', Éditions Albin Michel, 1977, page 97|lang=fr}}
+#* {{exemple|Waldo fixa laborieusement un pédalier — récupéré sur un vieux '''clou''' — à une machine à laver hors service et assembla ainsi un lave-linge à pédale où l'on pouvait bourrer une fois par semaine les hardes multicolores de la bande, […]. |source= {{w|Lionel Astruc}}, ''Les sept cabanes'', Domaine du Possible/Actes Sud, 2023|lang=fr}}
+#* {{exemple|Je pense à mon vélo dans la soute. Avec lui, il y a douze ans, j’ai fait le tour du monde. Depuis, je suis attaché à ce '''clou'''.|source={{w|Sylvain Tesson}}, ''Éloge de l’énergie vagabonde'', 2020|lang=fr}}
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[arbre à clous]]
+* [[arrache-clou]]
+* [[art des clous et des fils]]
+* [[avant-clou]]
+* [[bande de roulement cloutée]]
+* [[biclou]]
+* [[cassé comme un clou]]
+* [[chanter comme un clou]]
+* [[chasse-clou]]
+* [[chaussette à clous]], [[chaussettes à clous]]
+* [[clou à bateau]]
+* [[clou à béton]]
+* [[clou à crochet]]
+* [[clou à ferrer]]
+* [[clou à finir]]
+* [[clou à garnir]]
+* [[clou à patte]]
+* [[clou à plusieurs pointes]]
+* [[clou à sabot]]
+* [[clou à tête demi-ronde]]
+* [[clou à tête large]]
+* [[clou anti-usure]]
+* [[clou carré]]
+* [[clou cavalier]]
+* [[clou cranté]]
+* [[clou d’Alep]]
+* [[clou d’alpiniste]]
+* [[clou d’argile]]
+* [[clou de Biskra]]
+* [[clou de coffreur]]
+* [[clou de consécration]]
+* [[clou de décoration]]
+* [[clou de fondation]]
+* [[clou de girofle]]
+* [[clou de la Passion]]
+* [[clou de la Sainte-Croix]]
+* [[clou de rue]]
+* [[clou découpé]]
+* [[clou d’or]]
+* [[clou d’Orient]]
+* [[clou du spectacle]]
+* [[clou fibrino-plaquettaire]]
+* [[clou forgé]]
+* [[clou plaquettaire]]
+* [[clou pointe cassée]]
+* [[clou sans tête]]
+* [[clou semence]]
+* [[clou sur bande]]
+* [[clou tête d’homme]]
+* [[clou tête plate]]
+* [[clou torsadé]]
+* [[clouable]]
+* [[clouage]]
+* [[cloué au lit]]
+* [[cloué sur place]]
+* [[clouement]]
+* [[clouer]]
+* [[cloueur]]
+* [[clouet]]
+* [[cloueuse]]
+* [[clouter]]
+* [[clouterie]]
+* [[cloutier]]
+* [[cogner des clous]]
+* [[compter les clous de la porte]]
+* [[compter pour des clous]]
+* [[dans les clous]]
+* [[déclouage]]
+* [[déclouer]]
+* [[des clous]] !
+* [[désenclouer]]
+* [[enclouage]]
+* [[enclouer]]
+* [[encloueur]]
+* [[enclouure]]
+* [[enfoncer le clou]]
+* [[être au clou]]
+* [[être dans les clous]]
+* [[gras comme un cent de clous]]
+* [[gras comme un clou]]
+* [[maigre comme un clou]]
+* [[mettre au clou]]
+* [[ne pas valoir un clou]]
+* [[ne tenir ni à clou ni à cheville]]
+* [[ne tenir ni à fer ni à clou]]
+* [[pare-clous]]
+* [[passage clouté]]
+* [[pistolet à clous]]
+* [[planche à clous]]
+* [[planter son clou]]
+* [[pneu à clous]]
+* [[ranger ses clous]]
+* [[reclouer]]
+* [[renclouer]]
+* [[river son clou]]
+* [[saint clou]]
+* [[se peigner avec un clou]]
+* [[soulier à clous]]
+* [[tapis clouté]]
+* [[tête-de-clou]]
+* [[tire-clous]]
+* [[un clou chasse l’autre]]
+* [[vieux clou]]
+{{)}}
+
+==== {{S|apparentés}} ====
+* [[clavette]]
+* [[clé]]
+
+==== {{S|phrases}} ====
+* [[il ne manque pas un clou]]
+* [[maigre comme un cent de clous]]
+* [[un clou chasse l’autre]]
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|tonneau|couteau (outil)|héraldique|plogging}}
+* [[œillet]]
+* [[marteau]], [[vis]], [[crochet]]
+
+==== {{S|hyponymes}} ====
+* [[pointe]] (1)
+* [[semence]] (1)
+
+==== {{S|traductions}} ====
+{{trad-début|Tige rigide, courte et pointue|1}}
+* {{T|af}} : {{trad+|af|spyker}}
+* {{T|sq}} : {{trad+|sq|gozhdë}}
+* {{T|de}} : {{trad+|de|Nagel}}
+* {{T|nds}} : {{trad+|nds|Nagel}}
+* {{T|en}} : {{trad+|en|nail}}, {{trad+|en|spike}}, {{trad+|en|stud}}
+* {{T|ar}} : {{trad-|ar|مسمار}}
+* {{T|hy}} : {{trad+|hy|մեխ|tr=mex}}
+* {{T|az}} : {{trad+|az|mıx}}
+* {{T|eu}} : {{trad-|eu|iltze}}
+* {{T|bar}} : {{trad|bar|Nogl|m}}
+* {{T|be}} : {{trad-|be|цвік|tr=tsvik}}
+* {{T|br}} : {{trad+|br|tach|m}}
+* {{T|bg}} : {{trad+|bg|гвоздей|tr=gvozdej}}
+* {{T|ca}} : {{trad+|ca|clau}}
+* {{T|zh}} : {{trad+|zh|钉子|tr=dīngzi|tradi=釘子}}, {{trad+|zh|钉|tr=dīng|tradi=釘}}, {{trad+|zh|𰀀|tr=zuì}}
+* {{T|cjs}} : {{trad|cjs|позуғ}}
+* {{T|ko}} : {{trad+|ko|못|tr=mos|tradi=釘}}
+* {{T|co}} : {{trad-|co|chjodu}}
+* {{T|crk}} : {{trad|crk|sakahikan}}
+* {{T|hr}} : {{trad-|hr|čavao}}
+* {{T|da}} : {{trad+|da|søm|n}}, {{trad-|da|nagle|c}}, {{trad+|da|dykker|c}}
+* {{T|es}} : {{trad+|es|clavo}}
+* {{T|eo}} : {{trad-|eo|najlo}}
+* {{T|et}} : {{trad-|et|nael}}
+* {{T|fi}} : {{trad+|fi|naula}}
+* {{T|gd}} : {{trad-|gd|tarag}}
+* {{T|ga}} : {{trad+|ga|tairne}}
+* {{T|gl}} : {{trad+|gl|cravo}}
+* {{T|cy}} : {{trad+|cy|hoelen}}
+* {{T|ka}} : {{trad-|ka|ლურსმანი|tr=lursmani}}
+* {{T|el}} : {{trad+|el|καρφί|tr=karfí}}, {{trad+|el|ήλος}}
+* {{T|grc}} : {{trad|grc|ἧλος|tr=hêlos}}
+* {{T|hu}} : {{trad+|hu|szeg}}
+* {{T|io}} : {{trad+|io|klovo}}
+* {{T|id}} : {{trad+|id|paku}}
+* {{T|ia}} : {{trad-|ia|clavo}}
+* {{T|is}} : {{trad+|is|nagli|m}}
+* {{T|it}} : {{trad+|it|chiodo}}, {{trad-|it|chiovo}}
+* {{T|ja}} : {{trad+|ja|釘|tr=kugi}}
+* {{T|kk}} : {{trad-|kk|шеге|tr=şege}}
+* {{T|avk}} : {{trad|avk|cepta}}
+* {{T|lo}} : {{trad+|lo|ເລັບ}}
+* {{T|la}} : {{trad-|la|clavus}}
+* {{T|lv}} : {{trad-|lv|nagla}}
+* {{T|lt}} : {{trad+|lt|vinis}}
+* {{T|mk}} : {{trad-|mk|шајка|tr=šajka}}
+* {{T|ms}} : {{trad-|ms|paku}}
+* {{T|crg}} : {{trad|crg|kloo}}
+* {{T|nl}} : {{trad+|nl|nagel}}, {{trad+|nl|spijker}}
+* {{T|niv}} : {{trad|niv|чровс}}, {{trad|niv|тровр̌}}
+* {{T|normand}} : {{trad|normand|cllou}}, {{trad|normand|cliou}}
+* {{T|no}} : {{trad+|no|spiker}}
+* {{T|oc}} : {{trad+|oc|clau}}, {{trad+|oc|clavèl}}, {{trad-|oc|tacha}}, {{trad-|oc|tacheta}}, {{trad-|oc|malhau}}
+* {{T|pcd}} : {{trad|pcd|cloe}}, {{trad|pcd|dache}}, {{trad|pcd|aficò}}, {{trad|pcd|clo}}
+* {{T|pl}} : {{trad+|pl|gwóźdź}}
+* {{T|pt}} : {{trad+|pt|cravo}}, {{trad+|pt|prego|m}}
+* {{T|ro}} : {{trad+|ro|cui}}
+* {{T|ru}} : {{trad+|ru|гвоздь|tr=gvozdʹ}}
+* {{T|se}} : {{trad|se|spiikkár}}, {{trad|se|spigir}}
+* {{T|sr}} : {{trad+|sr|klin}}
+* {{T|swb}} : {{trad|swb|mushumari}}
+* {{T|zdj}} : {{trad|zdj|msumari}}
+* {{T|sk}} : {{trad-|sk|klinec}}
+* {{T|sl}} : {{trad+|sl|žebelj}}
+* {{T|sv}} : {{trad+|sv|nagel}}, {{trad+|sv|spik}}
+* {{T|tl}} : {{trad-|tl|pako}}
+* {{T|cs}} : {{trad+|cs|hřebík}}
+* {{T|th}} : {{trad+|th|ตะปู|tr=dtà-bpuu}}
+* {{T|kim}} : {{trad|kim|ӄадағ}}
+* {{T|tr}} : {{trad+|tr|çivi}}, {{trad+|tr|mıh}}
+* {{T|uk}} : {{trad+|uk|цвях}}
+* {{T|vi}} : {{trad+|vi|đinh|tradi=釘}}
+{{trad-fin}}
+
+{{trad-début|Partie la plus attrayante d’un spectacle|3}}
+* {{T|de}} : {{trad+|de|Clou|m}}
+* {{T|bar}} : {{trad|bar|Clou|m}}
+* {{T|eo}} : {{trad+|eo|kerno}}
+* {{T|it}} : {{trad-|it|clou|m}}
+* {{T|pcd}} : {{trad|pcd|utèie}}
+{{trad-fin}}
+
+{{trad-début|Bouton de giroflier}}
+* {{T|en}} : {{trad+|en|clove}}
+* {{T|zh}} : {{trad+|zh|丁香花|tr=dīngxiānghuā}}
+* {{T|eo}} : {{trad-|eo|kariofilo}}
+* {{T|it}} : {{trad+|it|chiodo di garofano|m}}
+* {{T|pcd}} : {{trad|pcd|cloe `d jénofe}}
+* {{T|pl}} : {{trad+|pl|goździk}}
+{{trad-fin}}
+
+{{trad-début|Marque de signalisation routière|5}}
+* {{T|en}} : {{trad+|en|button}}
+{{trad-fin}}
+
+{{trad-début|Pointe inversée menaçante}}
+* {{T|en}} : {{trad+|en|spike}}, {{trad+|en|stud}}
+* {{T|pl}} : {{trad+|pl|ćwiek}}
+{{trad-fin}}
+
+===== {{S|traductions à trier}} =====
+{{trad-début}}
+* {{T|hr}} : {{trad-|hr|jamčevina|tr=(2)}}, {{trad-|hr|kaucija|tr=(2)}}, {{trad-|hr|polog|tr=(2)}}
+* {{T|fo|trier}} : {{trad-|fo|seymur}}
+* {{T|fy|trier}} : {{trad-|fy|spiker}}
+* {{T|gd|trier}} : {{trad-|gd|tarag}}
+* {{T|ms|trier}} : {{trad-|ms|paku}}
+* {{T|nl|trier}} : {{trad+|nl|draadnagel}}
+* {{T|pap|trier}} : {{trad|pap|klabo}}, {{trad|pap|klabu}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{pron|klu|fr}}
+** {{écouter|lang=fr|France|klu|audio=Fr-clou.ogg}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-GrandCelinien-clou.wav}}
+* {{écouter|lang=fr|France (Lyon)|audio=LL-Q150 (fra)-Ltrlg-clou.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines1-clou.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines2-clou.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines3-clou.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines5-clou.wav}}
+* {{écouter|lang=fr||audio=LL-Q150 (fra)-Aemines4-clou.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines6-clou.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-LoquaxFR-clou.wav}}
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-WikiLucas00-clou.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-Poslovitch-clou.wav}}
+* {{écouter|canton du Valais (Suisse)||lang=fr|audio=LL-Q150 (fra)-DSwissK-clou.wav}}
+* {{écouter|Céret (France)||lang=fr|audio=LL-Q150 (fra)-Fabricio Cardenas (Culex)-clou.wav}}
+* {{écouter|Somain (France)||lang=fr|audio=LL-Q150 (fra)-Jérémy-Günther-Heinz Jähnick-clou.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-clou.wav}}
+* {{écouter|Bourg-en-Bresse (France)||lang=fr|audio=LL-Q150 (fra)-Lyokoï-clou.wav}}
+* {{écouter|Lyon (France)||lang=fr|audio=LL-Q150 (fra)-DMontagne en résidence-clou.wav}}
+* {{écouter|Alsace (France)||lang=fr|audio=LL-Q150 (fra)-Le Commissaire-clou.wav}}
+* {{écouter|Limoges (France)||lang=fr|audio=LL-Q150 (fra)-Alacoolwiki-Clou.wav}}
+* {{écouter|Limoges (France)||lang=fr|audio=LL-Q150 (fra)-Zélie (Alacoolwiki)-Clou.wav}}
+
+==== {{S|homophones|fr}} ====
+* [[Cloux]]
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{WP}}
+* {{Thésaurus|fr|héraldique}}
+* {{WP|Liste des meubles héraldiques}}
+* {{Commons|Category:Nails in heraldry|Clous en héraldique}}
+
+=== {{S|références}} ===
+* {{R:TLFi}}
+* {{R:Littré}}
+* {{R:Morisot1814}}
+
+[[Catégorie:Lexique en français de la maréchalerie]]
+[[Catégorie:Lexique en français de l’argent]]
+
+== {{langue|frp}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|bas latin|frp|mot=clavem}}, accusatif de ''{{lien|clavis|la}}'' « clé, loquet, barre ».
+
+=== {{S|nom|frp}} ===
+'''clou''' {{pron|klu|frp}} {{f}}
+# {{valdôtain}} [[clé#fr|Clé]].
+
+==== {{S|notes}} ====
+Forme du valdôtain d’Étroubles, Saint-Oyen.
+
+==== {{S|variantes dialectales}} ====
+{{)}}
+{{(|Val d’Aoste}}
+* {{lien|cllaa|frp}} ''(valdôtain de Valpelline)''
+* {{lien|clla|frp}} ''(valdôtain d’Aoste, Aymavilles (Vieyes), La Thuile, Nus (Chef-Lieu), Quart, Valgrisenche)''
+* {{lien|cllo|frp}} ''(valdôtain d’Arvier, Avise, Aymavilles, Charvensod, Nus, Saint-Marcel, Saint-Nicolas, Torgnon, Villeneuve)''
+* {{lien|clló|frp}} ''(valdôtain de Verrayes)''
+* {{lien|cllou|frp}} ''(valdôtain de Bionaz, Doues, Valpelline, Valsavarenche)''
+* {{lien|clo|frp}} ''(valdôtain de Valtournenche)''
+* {{lien|hià|frp}} ''(valdôtain de Courmayeur)''
+* {{lien|hllo|frp}} ''(valdôtain d’Introd, Rhêmes-Saint-Georges)''
+* {{lien|hlla|frp}} ''(valdôtain de Morgex)''
+* {{lien|hlloou|frp}} ''(valdôtain de La Salle)'' 
+* {{lien|quià|frp}} ''(valdôtain d’Arnad, Ayas, Brusson, Challand-Saint-Anselme, Challand-Saint-Victor, Champdepraz, Montjovet (Adret-Saint-Germain), Perloz, Saint-Vincent)''
+* {{lien|quió|frp}} ''(valdôtain d’Antey-Saint-André, Issogne, La Magdeleine)''
+* {{lien|quioù|frp}} ''(valdôtain de Pontboset)''
+* {{lien|tcha|frp}} ''(valdôtain de Champorcher, Fontainemore)''
+* {{lien|tcho|frp}} ''(valdôtain de Cogne (Chef-Lieu))''
+{{)}}
+{{(|Piémont}}
+* {{lien|clâ|frp}} ''(francoprovençal de Jaillons, Val de Suse)''
+{{)}}
+{{(|Suisse romande}}
+* {{lien|klà|frp}} ''(valaisan d’Anniviers)''
+* {{lien|cla|frp}} ''(valaisan de Savièse)''
+* {{lien|cliâ|frp}} ''(valaisan d’Hérémence)''
+* {{lien|kló|frp}} ''(valaisan de la vallée de Trient)''
+* {{lien|klô|frp}} ''(valaisan de Martigny-Ville)''
+* {{lien|clliâ|frp}} ''(vaudois)''
+{{)}}
+{{(|Savoie}}
+* {{lien|kla’|frp}} ''(savoyard de Bourg-Saint-Maurice)''
+* {{lien|klâ|frp}} ''(savoyard de Billième, Chambéry, Cordon, Esserts-Blay, Entremont en Chartreuse, Montagny vers Bozel, Les Gets, Peisey-Nancroix, Tignes, Mâcot-la-Plagne)''
+* {{lien|klyâ|frp}} ''(savoyard de l’Albanais, Albertville, Annecy, Arvillard, Chamonix, Compôte en Bauges, Cohennoz, Les Contamines-Montjoie, Cordon, La Balme-de-Sillingy, La Giettaz, Leschaux, Saint-Martin-de-la-Porte, Saint-Pierre-d’Albigny, Thônes, Tignes, Villards-sur-Thônes)''
+* {{lien|klya’|frp}} ''(savoyard de Bellecombe-en-Bauges)''
+* {{lien|klyo’|frp}} ''(savoyard de Reignier)''
+* {{lien|kyâ|frp}} ''(savoyard de Bonneval en Tarentaise)''
+* {{lien|kyo’|frp}} ''(savoyard des Avanchers)''
+* {{lien|tlâ|frp}} ''(savoyard d’Habère-Poche)''
+* {{lien|tlo’|frp}} ''(savoyard de Saxel, Bellevaux)''
+* {{lien|tlyâ|frp}} ''(savoyard de Saxel, Ballaison)''
+{{)}}
+{{(|Bugey}}
+* {{lien|kl̮ā́|frp}} ''(francoprovençal de Matafelon, Corveissiat, Arnans, Giron, Saint-Germain-de-Joux, Montanges, Lancrans, Vouvray, Saint-Martin-du-Fresne, Montgriffon, Combe d’Evuaz)''
+* {{lien|klā́|frp}} ''(francoprovençal de Culoz)''
+* {{lien|kl̮å|frp}} ''(francoprovençal de Culoz)''
+* {{lien|kl̮aꭒ|frp}} ''(francoprovençal de Cleyzieu)''
+* {{lien|klå|frp}} ''(francoprovençal de Leymont, Torcieu, Virieu-le-Grand, Lhuis, Peyrieu, Rignat, Lacoux, Poncin, Saint-Martin-du-Mont, Druillat, Pont-d’Ain, Chalamont, Thézillieu, Cleyzieu)''
+* {{lien|kl̮ā́r|frp}} ''(francoprovençal de Groissiat, Matalefon, Montanges, Apremont, Montréal-la-Cluse, Nurieux, Ceignes)''
+* {{lien|klaͤr|frp}} ''(francoprovençal du Poizat)''
+* {{lien|kl̮år|frp}} ''(francoprovençal de Géovreissiat, Brion, Rougemont, Varambon)''
+* {{lien|kl̮œ̀|frp}} ''(francoprovençal d’Égey)''
+* {{lien|tyå|frp}} ''(francoprovençal de Saint-Sorlin, loyettes)''
+* {{lien|t̮yå|frp}} ''(francoprovençal de Chazey)''
+* {{lien|t̮yó|frp}} ''(francoprovençal de Château-Gaillard)''
+{{)}}
+{{(|Bresse}}
+* {{lien|kló|frp}} ''(bressan de Chavannes)''
+* {{lien|kl̮o|frp}} ''(bressan de Priay)''
+* {{lien|kl̮ó|frp}} ''(bressan de Treffort, Meillonnas, Saint-Jean-sur-Veyle, Tossiat, Revonnas, Ceyzériat, Jasseron, Certines, Chalamont, Dompierre, Montceaux)''
+* {{lien|ç̑ár|frp}} ''(bressan de Boz)''
+* {{lien|ç̑lå|frp}} ''(bressan du Plantay)''
+* {{lien|ç̑lò|frp}} ''(bressan de Mionnay)''
+* {{lien|ç̑ló|frp}} ''(bressan de Saint-Jean-sur-Veyle)''
+* {{lien|ç̑l̮ó|frp}} ''(bressan de Replonges, Saint-Paul-de-Varax, Saint-Nizier-le-Désert, Versailleux, Villars-les-Dombes)''
+* {{lien|l̮œ|frp}} ''(bressan de Courtes)''
+* {{lien|lʸô|frp}} ''(bressan de Coligny)''
+{{)}}
+{{(|Lyonnais}}
+* {{lien|kliô|frp}} ''(lyonnais)''
+* {{lien|quiô|frp}} ''(francoprovençal des Monts du Lyonnais)''
+{{)}}
+{{(|Forez}}
+* {{lien|klă|frp}} ''(forézien de Burdignes)''
+{{)}}
+{{(|Dauphiné}}
+* {{lien|kl̮ă|frp}} ''(dauphinois de Séchilienne, Saint-Barthélemy-de-Séchilienne, Saint-Pierre-de-Méaroz, Isère, La Garde, Oisans, Beausemblant, Laveyron, Saint_Uze, Drôme, Saint-Marcel-lès-Annonay, Saint-Cyr, Andance, Ardèche)''
+* {{lien|klă|frp}} ''(dauphinois de Lans, La Mure, Isère, Allemond, Livet, Bourg-d’Oisans, Oisans)''
+* {{lien|klā́|frp}} ''(dauphinois de Morêtel-de-Mailles, Theys, Saint-Hilaire-du-Touvet, Barraux, Chapareillan, Haute-Jarrie, Isére, Livet, Oisans)''
+* {{lien|klaꭒ|frp}} ''(dauphinois de Villar-d’Arène, La Grave, Mizoën, Besse, Clavans, Mont-de-Lans, Huez, Oisans, Bellegarde, Bouvières, Rémuzat, Verclause, Drôme)''
+* {{lien|kl̮àꭒ|frp}} ''(dauphinois de Saint-Hilaire-du-Touvet, Isére, Venosc, Oisans, Mirabel-aux-Baronnies, Drôme)''
+* {{lien|kl̮ā́ꭒ|frp}} ''(dauphinois de Saint-Christophe, Oisans)''
+* {{lien|kl̮aꭒ|frp}} ''(dauphinois de Saint-Julien-du-Gua, Ardèche)''
+* {{lien|kl̮aͤ|frp}} ''(dauphinois de Prélenfrey, Isére)''
+* {{lien|klå|frp}} ''(dauphinois de Leyrieu, Isére)''
+* {{lien|kyœ̆|frp}} ''(dauphinois de Montrigaud, Drôme)''
+* {{lien|k̯aꭒn|frp}} ''(dauphinois d’Auris, Oisans)''
+* {{lien|ç̑l̮ă|frp}} ''(dauphinois de La Morte, Siévoz, Isère, Livet, Oulles, Oisans)''
+* {{lien|ç̑l̮aꭒ|frp}} ''(dauphinois de Valjouffrey, Entraigues, Le Périer, Chantelouve, Valbonnais, Isère)''
+* {{lien|t̮yå|frp}} ''(dauphinois de Parmillieu, Isère)''
+* {{lien|t̮yaꭒ|frp}} ''(dauphinois d’Avignonet, Tréminis, Isère)''
+{{)}}
+{{(|Jura français}}
+* {{lien|kl̮ā́|frp}} ''(jurassien d’Aromas)''
+* {{lien|t̮yå|frp}} ''(jurassien des Rousses)''
+* {{lien|tyé|frp}} ''(jurassien de Bois-d’Amont)''
+{{)}}
+
+=== {{S|références}} ===
+*[https://www.patoisvda.org/moteur-de-recherche/clef%20%28cl%C3%A9%29_1555_2/?sq=1&wsl=2&ricerca=cl%C3%A9 Dictionnaire du valdôtain]

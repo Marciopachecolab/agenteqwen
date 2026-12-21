@@ -1,0 +1,23 @@
+{
+ "titulo": "nigrum",
+ "link": "https://fr.wiktionary.org/wiki/nigrum",
+ "cabecas_la": [
+  "'''nigrum''' {{pron||la}} {{n|la}}, {{la-décl-2}}",
+  "'''nigrum''' {{pron||la}}"
+ ],
+ "definicoes_la": [
+  "# [[noir#fr-nom|Noir]], couleur noire.",
+  "# ''{{nominatif|la}} neutre singulier de'' [[niger#la-adj|niger]].",
+  "# ''{{vocatif|la}} neutre singulier de'' [[niger#la-adj|niger]].",
+  "# ''{{accusatif|la}} masculin et neutre singulier de'' [[niger#la-adj|niger]]."
+ ],
+ "pron_la": [],
+ "tabela_la": [
+  "nigrum",
+  "nigra",
+  "nigrī",
+  "nigrōrum",
+  "nigrō",
+  "nigrīs"
+ ]
+}

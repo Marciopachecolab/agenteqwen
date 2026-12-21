@@ -1,0 +1,204 @@
+{{voir|aïder}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|la|fr|mot=adjutare|sens=aider}}.
+
+=== {{S|verbe|fr}} ===
+'''aider''' {{pron|e.de|ɛ.de|fr}} {{t|fr}} {{conj|grp=1|fr}} {{lien pronominal|'}}
+# [[faciliter|Faciliter]] l’[[accomplissement]] d’une [[action]].
+#* {{exemple | lang=fr
+ | Les carnitines '''aident''' au transport des acides gras à longue chaîne du cytoplasme aux mitochondries, ce qui peut augmenter la production d'énergie dans les cellules et combattre la fatigue.
+ | source=F. Comhaire & A. Mahmoud, « ''Nutrition anti-vieillissement et compléments alimentaires'' », chap. II.4.14 de ''Traité d'andrologie à l'usage des cliniciens'', ouvrage coordonné par Wolf-Bernhard Schill, Roger Mieusset & Frank H. Comhaire, traduction française supervisée par Roger Mieusset, Springer Verlag, 2008, page 569}}
+#* {{exemple | lang=fr
+ | Aussi, lorsque, après avoir franchi une porte vitrée immense, donnant sur un vestibule un peu moins vaste que le Square du temple, nous nous engageâmes dans un large escalier aux marches déclives, usées et traîtresses, mais qu’une rampe remarquablement ciselée '''aidait''' à gravir sans péril, je me contentai, toujours prudent, d’admirer l’élégante rampe en silence.
+ | source=Léo Malet, ''L’Ours et la Culotte'', 1955, chapitre VIII}}
+# Faciliter l’accomplissement d’une action accomplie par quelqu’un.
+#* {{exemple | lang=fr | J’'''aide''' mon frère à porter ses cartons.}}
+# ({{tr-dir|fr}}) Secourir, [[améliorer]] la [[condition]] de quelqu’un.
+#* {{exemple | lang=fr | Elle '''aide''' souvent les sans-abris.}}
+# Peut aussi s’employer pour des [[chose]]s.
+#* {{exemple | lang=fr | Cette méthode '''aide''' la mémoire.}}
+# {{pronl|fr}} Utiliser, se servir de.
+#* {{exemple | lang=fr | Il s’'''aide''' de la rampe pour monter l’escalier.}}
+# [[appuyer|Appuyer]] l'action d'un autre.
+#* {{exemple | lang=fr
+ | Lorsqu’il est fatigué de rêver à Marion et au bonheur qui sera le leur, il songe à ceux qui, au cours de ces dernières années, l’'''ont aidé'''.
+ | source={{w|Charles Exbrayat}}, ''Les Bonheurs courts'', tome 1 : ''La Lumière du matin'', éd. Albin Michel, 1981}}
+#* {{exemple | lang=fr | '''Aidez'''-vous les uns les autres.}}
+
+{{note}} Au temps de l’Encyclopédie, le verbe ''aider'' était transitif indirect :
+* ''Il faut que les piqueurs aient l’œil à terre dans tous les lieux où ils croiront de pouvoir en revoir, afin d’'''aider à''' leurs chiens & s’assurer que c’est le cerf de la meute qu’ils chassent […]'' {{source|''Encyclopédie ou Dictionnaire universel raisonné des connaissances'', tome 42, 1775, page 19}}
+
+==== {{S|dérivés}} ====
+* [[aider à]]
+* [[s’aider de]]
+
+==== {{S|phrases}} ====
+* [[aide-toi, le ciel t’aidera]] ''(il faut commencer par agir, quand on veut venir à bout de quelque chose)''
+* [[aidez-vous]] ''(agissez, donnez-vous le mouvement nécessaire)''
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|coopération|football}}
+
+==== {{S|traductions}} ====
+{{trad-début|Sens général}}
+* {{T|af}} : {{trad+|af|help}}, {{trad-|af|assisteer}}
+* {{T|de}} : {{trad+|de|helfen}}
+* {{T|en}} : {{trad+|en|help}}, {{trad+|en|aid}}, {{trad+|en|assist}}, {{trad+|en|benefit}}, {{trad+|en|accommodate}}, {{trad+|en|attend to}}, {{trad+|en|advance}}, {{trad+|en|avail}}, {{trad+|en|support}}
+* {{T|ang}} : {{trad-|ang|helpan}}, {{trad-|ang|helpan}}
+* {{T|ar}} : {{trad+|ar|ساعد|tr=sāʕada}}, {{trad+|ar|سَاعَدَ}}, {{trad+|ar|أَعَانَ}}
+* {{T|az}} : {{trad+|az|kömək etmək}}, {{trad-|az|yardım etmək}}
+* {{T|bm}} : {{trad|bm|dɛmɛ}}
+* {{T|brabançon}} : {{trad|brabançon|ëlpe}}
+* {{T|br}} : {{trad+|br|sikour}}, {{trad+|br|skoazellañ}}, {{trad+|br|gwarediñ}}
+* {{T|ca}} : {{trad+|ca|ajudar}} ; {{trad+|ca|auxiliar}} ; {{trad+|ca|socórrer}}, {{trad+|ca|assistir}}
+* {{T|shi}} : {{trad|shi|ⴰⵡⵙ}}
+* {{T|gcf}} : {{trad|gcf|rédé}}
+* {{T|hr}} : {{trad+|hr|pomoći}}, {{trad+|hr|pomagati}}
+* {{T|da}} : {{trad+|da|hjælpe}}
+* {{T|dog}} : {{trad|dog|barr}}
+* {{T|es}} : {{trad+|es|ayudar}}, {{trad+|es|auxiliar}} ; {{trad+|es|asistir}}
+* {{T|eo}} : {{trad-|eo|asisti}}, {{trad+|eo|helpi}}
+* {{T|fo}} : {{trad+|fo|hjálpa}}, {{trad+|fo|hjálpa}}, {{trad-|fo|ganga til handa}}
+* {{T|fi}} : {{trad+|fi|auttaa}}
+* {{T|vls}} : {{trad|vls|neuken}}
+* {{T|frp}} : {{trad|frp|ajuar}}, {{trad|frp|aidier}}, {{trad|frp|ajutar}}
+* {{T|gd}} : {{trad-|gd|cuidich}}
+* {{T|gl}} : {{trad+|gl|axudar}}
+* {{T|gallo}} : {{trad|gallo|aïder}}
+* {{T|ka}} : {{trad-|ka|დახმარება|tr=daxmareba}}
+* {{T|el}} : {{trad+|el|βοηθώ}}, {{trad+|el|βοηθάω}}
+* {{T|grc}} : {{trad|grc|βοηθέω|tr=boèthéô}}, {{trad|grc|ὠφελέω|tr=ôphéléô}}, {{trad|grc|συναντιλαμβάνομαι|tr=sunantilambanomai}}
+* {{T|griko}} : {{trad|griko|visò}}
+* {{T|kab}} : {{trad|kab|ɛiwen}}
+* {{T|oc}} : {{trad+|oc|sostar}}
+* {{T|hsb}} : {{trad+|hsb|asistować}}
+* {{T|haw}} : {{trad|haw|kōkua}}
+* {{T|hbo}} : {{trad|hbo|עזר}}{{m}}
+* {{T|hu}} : {{trad+|hu|segít}}, {{trad+|hu|segít}}
+* {{T|sah}} : {{trad|sah|туһалаа}}
+* {{T|io}} : {{trad+|io|helpar}}
+* {{T|id}} : {{trad+|id|bantu}}, {{trad+|id|membantu}}, {{trad+|id|mendukung}}
+* {{T|iu}} : {{trad-|iu|ᐃᑲᔪᖅ-|R=[[ikajuq-]]}}
+* {{T|is}} : {{trad+|is|hjálpa}}
+* {{T|it}} : {{trad+|it|aiutare}}, {{trad+|it|assistere}}, {{trad+|it|aitare}}, {{trad+|it|atare}}
+* {{T|rw}} : {{trad-|rw|vuna}}
+* {{T|la}} : {{trad-|la|juvo}}, {{trad-|la|adjuvo}}
+* {{T|lt}} : {{trad+|lt|padėti}}
+* {{T|ms}} : {{trad-|ms|bantu}} … {{trad-|ms|membantu}}, {{trad-|ms|bantu}}, {{trad-|ms|membantu}}
+* {{T|mg}} : {{trad+|mg|manampy}}
+* {{T|arn}} : {{trad|arn|kellun}}
+* {{T|yua}} : {{trad|yua|aantik}}
+* {{T|xbm}} : {{trad|xbm|goret}}
+* {{T|nl}} : {{trad+|nl|helpen}}, {{trad+|nl|baten}}, {{trad+|nl|bijstaan}}, {{trad-|nl|ter zijde staan}}, {{trad+|nl|assisteren}}
+* {{T|no}} : {{trad+|no|hjelpe}}, {{trad+|no|hjelpe}}
+* {{T|oc}} : {{trad+|oc|ajudar}}
+* {{T|pap}} : {{trad|pap|asistí}}, {{trad|pap|yuda}}, {{trad|pap|asistí}}, {{trad|pap|yuda}}
+* {{T|fa}} : {{trad+|fa|کمک کردن|tr=komak kardan}}
+* {{T|pcd}} : {{trad|pcd|aidier}}
+* {{T|plodarisch}} : {{trad|plodarisch|hèlfn}}
+* {{T|poitevin-saintongeais}} : {{trad|poitevin-saintongeais|aedàe a}}, {{trad|poitevin-saintongeais|ajhidàe}}, {{trad|poitevin-saintongeais|ajhudàe}}
+* {{T|pl}} : {{trad+|pl|pomagać}}, {{trad+|pl|pomóc}}
+* {{T|pt}} : {{trad+|pt|ajudar}}, {{trad+|pt|auxiliar}}, {{trad+|pt|socorrer}}, {{trad+|pt|assistir}}
+* {{T|ro}} : {{trad+|ro|ajuta}}
+* {{T|ru}} : {{trad+|ru|помочь|tr=pomočʹ}} / {{trad+|ru|помогать|tr=pomogať}}, {{trad+|ru|ассистировать|tr=assistirovať}}
+* {{T|se}} : {{trad|se|veahkehit}}, {{trad|se|ábuhit}}
+* {{T|ses}} : {{trad|ses|gaa}}
+* {{T|srn}} : {{trad|srn|asisteri}}, {{trad|srn|lepi}}, {{trad|srn|stanbay}}, {{trad|srn|yepi}}, {{trad|srn|asisteri}}, {{trad|srn|lepi}}, {{trad|srn|stanbay}}, {{trad|srn|yepi}}
+* {{T|sv}} : {{trad+|sv|biträda}}, {{trad+|sv|hjälpa}}
+* {{T|tl}} : {{trad-|tl|tumúlong}}
+* {{T|cs}} : {{trad+|cs|pomoct}}, {{trad+|cs|pomáhat}}
+* {{T|uk}} : {{trad-|uk|помагати|tr=pomahaty}}, {{trad-|uk|помогти|tr=pomohty}}
+* {{T|xh}} : {{trad|xh|nceda}}
+* {{T|yak}} : {{trad|yak|wapíita-}}
+* {{T|zu}} : {{trad-|zu|-siza}}, {{trad-|zu|-siza}}
+{{trad-fin}}
+
+{{trad-début|Faciliter l’accomplissement d’une action.}}
+* {{T|de}} : {{trad+|de|helfen}}, {{trad+|de|unterstützen}}, {{trad+|de|mithelfen}}
+* {{T|berrichon}} : {{trad|berrichon|ajider}}
+* {{T|champenois}} : {{trad|champenois|eudiai}}
+* {{T|oc}} : {{trad+|oc|ajudar}}, {{trad+|oc|aidar}}
+* {{T|poitevin-saintongeais}} : {{trad|poitevin-saintongeais|ajhidàe}}
+{{trad-fin}}
+
+{{trad-début|Faciliter l’accomplissement d’une action accomplie par quelqu’un.}}
+* {{T|de}} : {{trad+|de|helfen}}, {{trad+|de|unterstützen}}, {{trad+|de|beispringen}}, {{trad+|de|assistieren}}, {{trad-|de|zur Hand gehen}}
+* {{T|en}} : {{trad+|en|help}}
+* {{T|eu}} : {{trad-|eu|lagundu}}
+* {{T|berrichon}} : {{trad|berrichon|ajider}}
+* {{T|champenois}} : {{trad|champenois|eudiai}}
+* {{T|hr}} : {{trad+|hr|pomagati}}
+* {{T|frp}} : {{trad|frp|ajuar}}
+* {{T|ga}} : {{trad-|ga|cabhair}}
+* {{T|gallo}} : {{trad|gallo|aïder}}
+* {{T|ia}} : {{trad+|ia|adjutar}}
+* {{T|it}} : {{trad+|it|aiutare}}
+* {{T|ja}} : {{trad+|ja|手伝う}}
+* {{T|kk}} : {{trad-|kk|көмектесу|tr=kömektesüw}}, {{trad-|kk|болысу|tr=bolısuw}}, {{trad-|kk|жәрдемдесу|tr=järdemdesüw}}
+* {{T|avk}} : {{trad|avk|pomá}}
+* {{T|lep}} : {{trad|lep|ᰆᰨᰳ}}, {{trad|lep|ᰞᰬᰰᰊᰩᰱ}}
+* {{T|nl}} : {{trad+|nl|helpen}}
+* {{T|poitevin-saintongeais}} : {{trad|poitevin-saintongeais|ajhidàe}}, {{trad|poitevin-saintongeais|ajhudàe}}, {{trad|poitevin-saintongeais|aedàe a}}
+* {{T|zdj}} : {{trad|zdj|-saidia|dif=usaidia}}, {{trad|zdj|-umɓisa|tr=huumbisa|dif=huumɓisa}}
+* {{T|solrésol}} : {{trad|solrésol|dosido}}
+* {{T|sw}} : {{trad-|sw|-saidia}}
+* {{T|uk}} : {{trad-|uk|піддати|tr=piddaty}}
+{{trad-fin}}
+
+{{trad-début|Secourir.}}
+* {{T|de}} : {{trad+|de|helfen}}, {{trad+|de|unterstützen}}
+* {{T|en}} : {{trad+|en|help}}
+* {{T|eu}} : {{trad-|eu|lagundu}}
+* {{T|champenois}} : {{trad|champenois|eudiai}}
+* {{T|hr}} : {{trad-|hr|priteċi u pomoċ}}
+* {{T|frp}} : {{trad|frp|ajuar}}, {{trad|frp|accordre}}
+* {{T|gallo}} : {{trad|gallo|aïder}}
+* {{T|avk}} : {{trad|avk|grelé}}
+* {{T|nl}} : {{trad+|nl|helpen}}
+* {{T|oc}} : {{trad+|oc|secórrer}}, {{trad+|oc|secorrir}}
+* {{T|zdj}} : {{trad|zdj|-nusuru|dif=unusuru}}
+* {{T|solrésol}} : {{trad|solrésol|dosido}}
+* {{T|sw}} : {{trad-|sw|nusuru|dif=kunusuru}}
+* {{T|ti}} : {{trad-|ti|ሓገዝ}}
+{{trad-fin}}
+
+{{trad-début|Faciliter l’accomplissement d’une action, parlant de choses.}}
+* {{T|de}} : {{trad+|de|helfen}}, {{trad+|de|unterstützen}}
+* {{T|champenois}} : {{trad|champenois|eudiai}}
+{{trad-fin}}
+
+{{trad-début|Utiliser, se servir de.}}
+* {{T|de}} : {{trad+|de|benutzen}}, {{trad+|de|nutzen}}
+{{trad-fin}}
+
+{{trad-début|Appuyer l'action d'un autre.}}
+* {{T|de}} : {{trad+|de|helfen}}, {{trad+|de|unterstützen}}
+* {{T|champenois}} : {{trad|champenois|eudiai}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{pron|ɛ.de|e.de|fr}}
+** {{écouter|France (Paris)|e.de|audio=Fr-aider.ogg|lang=fr}}
+* Français méridional : {{pron|e.ˈde|fr}}
+* Canada : {{pron|ɛː.de|fr}}
+* {{écouter|lang=fr|France (Lyon)|audio=LL-Q150 (fra)-Ltrlg-aider.wav}}
+* {{écouter|lang=fr||audio=LL-Q150 (fra)-Kiminou1-aider.wav}}
+* {{écouter|lang=fr|France (Canet)|audio=LL-Q150 (fra)-Guilhelma-aider.wav}}
+* {{écouter|lang=fr|Canada (Chicoutimi)||audio=LL-Q150 (fra)-Simon Villeneuve-aider.wav}}
+* {{écouter|lang=fr|France (Toulouse)||audio=LL-Q150 (fra)-Lepticed7-aider.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-LoquaxFR-aider.wav}}
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-WikiLucas00-aider.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-Poslovitch-aider.wav}}
+* {{écouter|canton du Valais (Suisse)||lang=fr|audio=LL-Q150 (fra)-DSwissK-aider.wav}}
+* {{écouter|Somain (France)||lang=fr|audio=LL-Q150 (fra)-Jérémy-Günther-Heinz Jähnick-aider.wav}}
+* {{écouter|||lang=fr|audio=LL-Q150 (fra)-Fenakhay-aider.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-aider.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|références}} ===
+* {{R:TLFi}}
+* {{R:DAF8}}

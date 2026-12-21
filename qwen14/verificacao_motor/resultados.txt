@@ -1,0 +1,96 @@
+
+=== 1. Corrida de cantare (qwen3:8b, 16384): regras aplicaveis em cada lista
+turno 4, 500-1200: 49 regras, aplicaveis ['diph_fr_a', 'amuis_fin', 'nasal_a']
+700-700: 1 regras, aplicaveis []
+800-800: 3 regras, aplicaveis []
+900-900: 2 regras, aplicaveis []
+1000-1000: 8 regras, aplicaveis ['nasal_a']
+
+=== 2. submit logo apos fixar a forma latina
+{'status': 'submitted', 'steps': []}
+
+=== 3. Recall no dev (ordem: cantare, bonitate, pugnos, regem, peccatos, cinerem, meliorem, calidum)
+motor original                                 estrito 0.470 | tolerante 0.602 | finais 4/8 | 0.46 1.00 0.18 0.82 0.04 0.80 0.08 0.38
+-- cada correcao sozinha
+a  epenth_t antes de depal                     estrito 0.492 | tolerante 0.624 | finais 4/8 | 0.46 1.00 0.35 0.82 0.04 0.80 0.08 0.38
+b  u final depois de assib_ka                  estrito 0.493 | tolerante 0.625 | finais 4/8 | 0.46 1.00 0.18 0.82 0.04 0.80 0.08 0.56
+c  au (< a + l) > o, XVIe s.                   estrito 0.485 | tolerante 0.618 | finais 5/8 | 0.46 1.00 0.18 0.82 0.04 0.80 0.08 0.50
+d  ditongo nasal oi + n; ts > s                estrito 0.492 | tolerante 0.624 | finais 4/8 | 0.46 1.00 0.35 0.82 0.04 0.80 0.08 0.38
+e  -ths > -ts                                  estrito 0.475 | tolerante 0.607 | finais 4/8 | 0.46 1.00 0.18 0.82 0.08 0.80 0.08 0.38
+f  we_wa nao atua em vogal nasal               estrito 0.470 | tolerante 0.602 | finais 4/8 | 0.46 1.00 0.18 0.82 0.04 0.80 0.08 0.38
+-- acumuladas
++ a  epenth_t antes de depal                   estrito 0.492 | tolerante 0.624 | finais 4/8 | 0.46 1.00 0.35 0.82 0.04 0.80 0.08 0.38
++ b  u final depois de assib_ka                estrito 0.515 | tolerante 0.648 | finais 4/8 | 0.46 1.00 0.35 0.82 0.04 0.80 0.08 0.56
++ c  au (< a + l) > o, XVIe s.                 estrito 0.531 | tolerante 0.663 | finais 5/8 | 0.46 1.00 0.35 0.82 0.04 0.80 0.08 0.69
++ d  ditongo nasal oi + n; ts > s              estrito 0.575 | tolerante 0.707 | finais 5/8 | 0.46 1.00 0.71 0.82 0.04 0.80 0.08 0.69
++ e  -ths > -ts                                estrito 0.580 | tolerante 0.712 | finais 5/8 | 0.46 1.00 0.71 0.82 0.08 0.80 0.08 0.69
++ f  we_wa nao atua em vogal nasal             estrito 0.580 | tolerante 0.712 | finais 6/8 | 0.46 1.00 0.71 0.82 0.08 0.80 0.08 0.69
+-- acumuladas, SEM a correcao b (que nao tem apoio explicito na fonte)
+a + c + d + e + f                              estrito 0.557 | tolerante 0.689 | finais 6/8 | 0.46 1.00 0.71 0.82 0.08 0.80 0.08 0.50
+
+=== 4. Teto com as regras atuais (busca em feixe, largura 400: limite inferior do teto real)
+cantare    0.92
+bonitate   1.00
+pugnos     0.47
+regem      0.82
+peccatos   0.25
+cinerem    1.00
+meliorem   0.50
+calidum    0.62
+media      0.70
+
+=== 5. Percurso por seculo, so com regras aplicaveis
+decisoes por palavra: [13, 15, 10, 13, 19, 17, 17, 14] (min 10, max 19, media 14.8)
+lista por seculo, em caracteres: sem filtro 1461, com filtro 291
+
+=== 6. Etimos de Leonard fora de dev/test: forma final
+punctum          alvo [pwę̃́]    antes [pǫ̃́ṅy]       --  depois [pǫ̃́ṅy]       --  sem b --  (oi nasal)
+cuneum           alvo [kwę̃́]    antes [kü̃́ĩ]        --  depois [kü̃́ĩ]        --  sem b --  (oi nasal)
+*sunniu          alvo [swę̃́]    antes [sǫ́nĩ]        --  depois [sǫ́nĩ]        --  sem b --  (oi nasal)
+pungit           alvo [pwę̃́]    antes [pǫ̃́ṅ]        --  depois [pǫ̃́ṅ]        --  sem b --  (oi nasal)
+caballos         alvo [šœvọ́]    antes [šœβáu̯l]      --  depois [šœβọ́l]       --  sem b --  (a + l)
+talpam           alvo [tọ́p]     antes [táu̯p]        --  depois [tọ́p]         ok  sem b ok  (a + l)
+albam            alvo [ọ́b]      antes [áu̯b]         --  depois [ọ́b]          ok  sem b ok  (a + l)
+falsum           alvo [fọ́]      antes [fáu̯]         --  depois [fọ́]          ok  sem b ok  (a + l)
+causam           alvo [šọ́z]     antes [šǫ́z]         --  depois [šǫ́z]         --  sem b --  (controle: au latino)
+clavum           alvo [klú]      antes [yláọ]         --  depois [ylọ́]         --  sem b --  (controle: au romanico)
+annos            alvo [ã́]       antes [ã́]           ok  depois [ã́]           ok  sem b ok  (epentese)
+diurnos          alvo [žúR]      antes [žọ́R]         --  depois [žọ́R]         --  sem b --  (epentese)
+mercatum         alvo [maRšẹ́]   antes [męRšẹ́]       --  depois [męRšẹ́]       --  sem b --  (k + a, u final)
+claritatem       alvo [klaRtẹ́]  antes [ylaRtẹ́]      --  depois [ylaRtẹ́]      --  sem b --  (controle)
+fidem            alvo [fwá]      antes [fí]           --  depois [fí]           --  sem b --  (controle: we_wa oral)
+telam            alvo [twál]     antes [twál]         ok  depois [twál]         ok  sem b ok  (controle: we_wa oral)
+infantem         alvo [ãfã́]     antes [œβã́]         --  depois [œβã́]         --  sem b --  (controle)
+murum            alvo [mǘR]      antes [mǘR]          ok  depois [mǘR]          ok  sem b ok  (controle)
+petram           alvo [pyę́R]    antes [pyẹ́dR]       --  depois [pyẹ́dR]       --  sem b --  (controle)
+noctem           alvo [nẅí]      antes [nwá]          --  depois [nwá]          --  sem b --  (controle)
+sanctum          alvo [sę̃́]     antes [sáṅy]         --  depois [sáṅy]         --  sem b --  (controle)
+amicum           alvo [amí]      antes [amíu]         --  depois [amíu]         --  sem b --  (controle)
+formas finais certas: antes 3/22, depois 6/22, depois sem b 6/22
+
+=== 7. Correcoes tiradas so da fonte
+so as 4 da fonte                               estrito 0.470 | tolerante 0.602 | finais 4/8 | 0.46 1.00 0.18 0.82 0.04 0.80 0.08 0.38
+as 4 da fonte + a..f                           estrito 0.580 | tolerante 0.712 | finais 6/8 | 0.46 1.00 0.71 0.82 0.08 0.80 0.08 0.69
+punctum          alvo [pwę̃́]    so fonte [pǫ̃́ṅy]       --  fonte + a..f [pǫ̃́ṅy]       --
+cuneum           alvo [kwę̃́]    so fonte [kœ̣́ĩ]        --  fonte + a..f [kœ̣́ĩ]        --
+*sunniu          alvo [swę̃́]    so fonte [sǫ́nĩ]        --  fonte + a..f [sǫ́nĩ]        --
+pungit           alvo [pwę̃́]    so fonte [pǫ̃́ṅ]        --  fonte + a..f [pǫ̃́ṅ]        --
+caballos         alvo [šœvọ́]    so fonte [šœβál]        --  fonte + a..f [šœβál]        --
+talpam           alvo [tọ́p]     so fonte [táu̯p]        --  fonte + a..f [tọ́p]         ok
+albam            alvo [ọ́b]      so fonte [áu̯b]         --  fonte + a..f [ọ́b]          ok
+falsum           alvo [fọ́]      so fonte [fáu̯]         --  fonte + a..f [fọ́]          ok
+causam           alvo [šọ́z]     so fonte [šǫ́z]         --  fonte + a..f [šǫ́z]         --
+clavum           alvo [klú]      so fonte [kláọ]         --  fonte + a..f [klọ́]         --
+annos            alvo [ã́]       so fonte [ã́]           ok  fonte + a..f [ã́]           ok
+diurnos          alvo [žúR]      so fonte [žọ́R]         --  fonte + a..f [žọ́R]         --
+mercatum         alvo [maRšẹ́]   so fonte [męRšẹ́]       --  fonte + a..f [męRšẹ́]       --
+claritatem       alvo [klaRtẹ́]  so fonte [klaRtẹ́]      ok  fonte + a..f [klaRtẹ́]      ok
+fidem            alvo [fwá]      so fonte [fwá]          ok  fonte + a..f [fwá]          ok
+telam            alvo [twál]     so fonte [twál]         ok  fonte + a..f [twál]         ok
+infantem         alvo [ãfã́]     so fonte [ãfã́]         ok  fonte + a..f [ãfã́]         ok
+murum            alvo [mǘR]      so fonte [mǘR]          ok  fonte + a..f [mǘR]          ok
+petram           alvo [pyę́R]    so fonte [pyẹ́dR]       --  fonte + a..f [pyẹ́dR]       --
+noctem           alvo [nẅí]      so fonte [nwá]          --  fonte + a..f [nwá]          --
+sanctum          alvo [sę̃́]     so fonte [sáṅy]         --  fonte + a..f [sáṅy]         --
+amicum           alvo [amí]      so fonte [amíu]         --  fonte + a..f [amíu]         --
+formas finais certas fora do dev: so fonte 6/22, fonte + a..f 9/22

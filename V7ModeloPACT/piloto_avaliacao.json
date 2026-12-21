@@ -1,0 +1,277 @@
+{
+  "total_runs": 4,
+  "distinct_words": 4,
+  "submitted_rate": 0.0,
+  "structural_ok_rate": 0.0,
+  "final_form_match_rate": 0.0,
+  "completed_word_pass_rate": 0.0,
+  "evaluable_runs": 4,
+  "inconclusive_runs": 0,
+  "word_majority_pass_rate": 0.0,
+  "mean_philological_score": 0.375,
+  "stratified": {
+    "dev_subset": {
+      "runs": 4,
+      "distinct_words": 4,
+      "submitted_rate": 0.0,
+      "structural_ok_rate": 0.0,
+      "final_form_match_rate": 0.0,
+      "completed_word_pass_rate": 0.0,
+      "word_any_pass_rate": 0.0,
+      "word_majority_pass_rate": 0.0,
+      "evaluable_runs": 4,
+      "inconclusive_runs": 0,
+      "mean_philological_score": 0.375
+    },
+    "prior_hibrido_subset": {
+      "runs": 0,
+      "distinct_words": 0,
+      "submitted_rate": 0.0,
+      "structural_ok_rate": 0.0,
+      "final_form_match_rate": 0.0,
+      "completed_word_pass_rate": 0.0,
+      "word_any_pass_rate": 0.0,
+      "word_majority_pass_rate": 0.0,
+      "mean_philological_score": null,
+      "evaluable_runs": 0,
+      "inconclusive_runs": 0
+    },
+    "proveniencia_nao_certificada_subset": {
+      "runs": 0,
+      "distinct_words": 0,
+      "submitted_rate": 0.0,
+      "structural_ok_rate": 0.0,
+      "final_form_match_rate": 0.0,
+      "completed_word_pass_rate": 0.0,
+      "word_any_pass_rate": 0.0,
+      "word_majority_pass_rate": 0.0,
+      "mean_philological_score": null,
+      "evaluable_runs": 0,
+      "inconclusive_runs": 0
+    }
+  },
+  "evaluations": [
+    {
+      "latin": "[bonitáte]",
+      "target": "bonté",
+      "block": "A_dev",
+      "partition": "dev",
+      "focus": "syncope_pret vs sonorisation",
+      "run_id": 1,
+      "submitted": false,
+      "turns_used": 28,
+      "trace_steps": 0,
+      "estimated_overhead_turns": 28,
+      "structural_ok": false,
+      "final_form_match": false,
+      "completed_word_pass": false,
+      "philological_score": 0.5,
+      "checks": [
+        {
+          "name": "chronology_monotonic",
+          "status": "PASSED",
+          "detail": "Ordem cronológica crescente preservada."
+        },
+        {
+          "name": "bourciez_and_prosody",
+          "status": "PASSED",
+          "detail": "Notação Bourciez e prosódia válidas em todas as etapas."
+        },
+        {
+          "name": "final_form_matches_trace_end",
+          "status": "PASSED",
+          "detail": "final_form consistente com trace[-1] ([bonitáte])."
+        },
+        {
+          "name": "submission_complete",
+          "status": "FAILED",
+          "detail": "Não submetido após 28 turnos (parou em Latin [bonitáte])."
+        },
+        {
+          "name": "final_form_match",
+          "status": "NOT_REACHED",
+          "detail": "Derivação incompleta (parou em [bonitáte]); esperado ['[bõtẹ́]']."
+        },
+        {
+          "name": "backtrack_and_retry_overhead",
+          "status": "PASSED",
+          "detail": "Etapas líquidas=0, turnos=28, turnos extras=28"
+        },
+        {
+          "name": "bonitate_syncope_before_sonorisation",
+          "status": "NOT_REACHED",
+          "detail": "Percurso interrompido no séc. -2.0 antes da janela esperada (>= 4.2)."
+        },
+        {
+          "name": "bonitate_t_preserved_voiceless",
+          "status": "PASSED",
+          "detail": "/t/ permaneceu surdo."
+        }
+      ]
+    },
+    {
+      "latin": "[púṅnos]",
+      "target": "poings",
+      "block": "A_dev",
+      "partition": "dev",
+      "focus": "palatal_nasal + nasal_oi",
+      "run_id": 1,
+      "submitted": false,
+      "turns_used": 28,
+      "trace_steps": 1,
+      "estimated_overhead_turns": 27,
+      "structural_ok": false,
+      "final_form_match": false,
+      "completed_word_pass": false,
+      "philological_score": 0.0,
+      "checks": [
+        {
+          "name": "chronology_monotonic",
+          "status": "PASSED",
+          "detail": "Ordem cronológica crescente preservada."
+        },
+        {
+          "name": "bourciez_and_prosody",
+          "status": "PASSED",
+          "detail": "Notação Bourciez e prosódia válidas em todas as etapas."
+        },
+        {
+          "name": "final_form_matches_trace_end",
+          "status": "PASSED",
+          "detail": "final_form consistente com trace[-1] ([púṅns])."
+        },
+        {
+          "name": "submission_complete",
+          "status": "FAILED",
+          "detail": "Não submetido após 28 turnos (parou em IVe s.¹ [púṅns])."
+        },
+        {
+          "name": "final_form_match",
+          "status": "NOT_REACHED",
+          "detail": "Derivação incompleta (parou em [púṅns]); esperado ['[pwę̃́]', '[pwẹ̃́]', '[pwę̃]', '[pwẹ̃]']."
+        },
+        {
+          "name": "backtrack_and_retry_overhead",
+          "status": "PASSED",
+          "detail": "Etapas líquidas=1, turnos=28, turnos extras=27"
+        },
+        {
+          "name": "pugnos_palatal_nasal",
+          "status": "FAILED",
+          "detail": "Faltou ṇ palatal."
+        },
+        {
+          "name": "pugnos_nasalization",
+          "status": "NOT_REACHED",
+          "detail": "Percurso interrompido no séc. 4.1 antes da janela esperada (>= 12.0)."
+        }
+      ]
+    },
+    {
+      "latin": "[kálĭdu]",
+      "target": "chaud",
+      "block": "A_dev",
+      "partition": "dev",
+      "focus": "early_syncope + l_vocalization",
+      "run_id": 1,
+      "submitted": false,
+      "turns_used": 11,
+      "trace_steps": 0,
+      "estimated_overhead_turns": 11,
+      "structural_ok": false,
+      "final_form_match": false,
+      "completed_word_pass": false,
+      "philological_score": 1.0,
+      "checks": [
+        {
+          "name": "chronology_monotonic",
+          "status": "PASSED",
+          "detail": "Ordem cronológica crescente preservada."
+        },
+        {
+          "name": "bourciez_and_prosody",
+          "status": "PASSED",
+          "detail": "Notação Bourciez e prosódia válidas em todas as etapas."
+        },
+        {
+          "name": "final_form_matches_trace_end",
+          "status": "PASSED",
+          "detail": "final_form consistente com trace[-1] ([kálĭdu])."
+        },
+        {
+          "name": "submission_complete",
+          "status": "FAILED",
+          "detail": "Não submetido após 11 turnos (parou em Latin [kálĭdu])."
+        },
+        {
+          "name": "final_form_match",
+          "status": "NOT_REACHED",
+          "detail": "Derivação incompleta (parou em [kálĭdu]); esperado ['[šọ́]']."
+        },
+        {
+          "name": "backtrack_and_retry_overhead",
+          "status": "PASSED",
+          "detail": "Etapas líquidas=0, turnos=11, turnos extras=11"
+        },
+        {
+          "name": "calidu_early_syncope_and_l_voc",
+          "status": "PASSED",
+          "detail": "Síncope precoce + vocalização de l."
+        }
+      ]
+    },
+    {
+      "latin": "[rége]",
+      "target": "roi",
+      "block": "A_dev",
+      "partition": "dev",
+      "focus": "false_palatalization + oi_coalescence",
+      "run_id": 1,
+      "submitted": false,
+      "turns_used": 16,
+      "trace_steps": 1,
+      "estimated_overhead_turns": 15,
+      "structural_ok": false,
+      "final_form_match": false,
+      "completed_word_pass": false,
+      "philological_score": 0.0,
+      "checks": [
+        {
+          "name": "chronology_monotonic",
+          "status": "PASSED",
+          "detail": "Ordem cronológica crescente preservada."
+        },
+        {
+          "name": "bourciez_and_prosody",
+          "status": "PASSED",
+          "detail": "Notação Bourciez e prosódia válidas em todas as etapas."
+        },
+        {
+          "name": "final_form_matches_trace_end",
+          "status": "PASSED",
+          "detail": "final_form consistente com trace[-1] ([rég])."
+        },
+        {
+          "name": "submission_complete",
+          "status": "FAILED",
+          "detail": "Não submetido após 16 turnos (parou em VIe s. [rég])."
+        },
+        {
+          "name": "final_form_match",
+          "status": "NOT_REACHED",
+          "detail": "Derivação incompleta (parou em [rég]); esperado ['[Rwá]', '[rwá]']."
+        },
+        {
+          "name": "backtrack_and_retry_overhead",
+          "status": "PASSED",
+          "detail": "Etapas líquidas=1, turnos=16, turnos extras=15"
+        },
+        {
+          "name": "rege_legem_yod_diphthong",
+          "status": "FAILED",
+          "detail": "Faltou yod/ditongo."
+        }
+      ]
+    }
+  ]
+}

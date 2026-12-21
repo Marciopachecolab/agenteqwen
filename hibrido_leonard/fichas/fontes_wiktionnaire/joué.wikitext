@@ -1,0 +1,48 @@
+{{voir|Jouë|Joué|joue}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{date|lang=fr}} Du participe passé de ''[[jouer]]''.
+
+=== {{S|verbe|fr|flexion}} ===
+{{fr-verbe-flexion|jouer|pp=oui}}
+'''joué''' {{pron|ʒwe|ʒu.e|fr}}
+# ''Participe passé masculin singulier du verbe'' [[jouer]].
+#* {{exemple | lang=fr
+ | Il reste que les rébellions antifiscales, dont il faut maintenant parler, avaient souvent plus d’ampleur et de durée que les troubles frumentaires, qu’elles ont '''joué''' un rôle essentiel dans l’histoire rurale et urbaine de l’Europe d’autrefois et que, en outre, l’imposition ou la menace de nouvelles taxes a souvent servi de détonateur à des mouvements séditieux.
+ | source=Jean Delumeau, ''La Peur en Occident'', 1978, Fayard, page 167}}
+
+=== {{S|adjectif|fr}} ===
+{{fr-accord-rég|ms=joué|pron=ʒwe|pron2=ʒu.e}}
+'''joué''' {{pron|ʒwe|ʒu.e|fr}}
+# Qui est [[en train]] d’être [[jouer|joué]].
+#* {{exemple | lang=fr}}
+
+==== {{S|vocabulaire}} ====
+* [[joué d’avance]]
+
+==== {{S|antonymes}} ====
+* [[injoué]]
+
+==== {{S|dérivés}} ====
+* [[injoué]]
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=fr|France (Brétigny-sur-Orge)|ʒwe|audio=LL-Q150 (fra)-Pamputt-joué.wav}}
+* {{écouter|lang=fr|France (Vosges)|ʒue|audio=LL-Q150 (fra)-LoquaxFR-joué.wav}}
+* {{écouter|lang=fr|France (Lyon)|ʒue|audio=LL-Q150 (fra)-WikiLucas00-joué.wav}}
+* {{écouter|lang=fr|France (Cesseras)|ʒue|audio=LL-Q150 (fra)-Guilhelma-joué.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-joué.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+== {{langue|tourangeau}} ==
+=== {{S|étymologie}} ===
+: {{refnec|lang=tourangeau|Du {{étyl|la|tourangeau|jam|sens=maintenant}}.}}
+
+=== {{S|adverbe|tourangeau}} ===
+'''joué''' {{pron|ʒwe|tourangeau}} {{f}}
+# [[assez|Assez]].
+#* ''Vos en avez '''joué''' fait''.
+#*: ''Vous en avez assez fait''.

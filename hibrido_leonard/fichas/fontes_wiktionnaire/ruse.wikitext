@@ -1,0 +1,199 @@
+{{voir|rusé}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+:{{date|lang=fr}} De l’{{étyl|fro|fr|mot=reuse}}, lui-même dérivé du {{étyl|la|fr|recuso|dif=recusare}}.
+
+=== {{S|nom|fr}} ===
+{{fr-rég|ʁyz}}
+'''ruse''' {{pron|ʁyz|fr}} {{f}}
+# [[procédé|Procédé]] ingénieux utilisé pour [[avoir le dessus]] sur un ennemi, échapper à un [[prédateur]] ou [[abuser]] une [[victime]].
+#* {{exemple | lang=fr
+ | La férocité ancienne tend à être remplacée par la '''ruse''' et beaucoup de sociologues estiment que c'est là un progrès sérieux ; quelques philosophes qui n'ont pas l'habi­tude de suivre les opinions du troupeau, ne voient pas très bien en quoi cela constitue le progrès au point de vue de la morale.
+ | source={{w|Georges Sorel}}, ''Réflexions sur la violence'', Chap.VI, ''La moralité de la violence'', 1908, p.271}}
+#* {{exemple | lang=fr
+ | Privé de tout accommodement, de ses fards, de ses sourires et de ses '''ruses''', le vice a peu de chance de séduire la vertu la plus chancelante.
+ | source={{Citation/Francis Carco/Images cachées/1929|préface}}}}
+#* {{exemple | lang=fr
+ | Toutes les '''ruses''', il les imagine et les déploie avec un machiavélisme qui parfois lui pèse.
+ | source={{w|Michel Droit}}, ''De Lattre, maréchal de France'', Pierre Horay, éditions de Flore, 1952, p.81}}
+#* '''''Ruses''' innocentes'' : Petites [[finesse]]s que l’on emploie sans [[mauvais]]e [[intention]].
+# [[talent|Talent]] qu’a une personne à [[tromper]] [[autrui]].
+#* {{exemple | lang=fr | Ce brigand était plus célèbre pour sa '''ruse''' que pour son courage.}}
+#* {{exemple | lang=fr | Il est plein de '''ruse''' et de malice.}}
+#* {{exemple | lang=fr | Il a de la '''ruse'''.}}
+# {{en particulier}} Les [[détour]]s dont le [[lièvre]], le [[cerf]], le [[renard]], [[etc.]], se [[servir|servent]] quand on les [[chasser|chasse]].
+
+==== {{S|synonymes}} ====
+: ''Procédé ingénieux'' :
+* [[artifice]]
+* [[feinte]]
+* [[fourberie]]
+* [[stratagème]]
+* [[subterfuge]]
+
+: ''Talent'' :
+* [[fourberie]]
+* [[roublardise]]
+
+==== {{S|dérivés}} ====
+* [[ruse de guerre]]
+* [[ruse de Sioux]]
+* [[ruser]]
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|astuce|diable}}
+
+==== {{S|traductions}} ====
+{{trad-début|Procédé ingénieux...|1}}
+* {{T|de}} : {{trad+|de|List}}, {{trad+|de|Irreführung}}, {{trad+|de|Täuschung}}
+* {{T|en}} : {{trad+|en|ruse}}, {{trad+|en|ploy}}, {{trad+|en|trick}}, {{trad+|en|strategem}}, {{trad+|en|subterfuge}}
+* {{T|ar}} : {{trad-|ar|حيله|tr=Hi'la}}, {{trad-|ar|حِيلَة}}
+* {{T|ca}} : {{trad+|ca|ardit}}
+* {{T|hr}} : {{trad-|hr|varka}}, {{trad-|hr|finta}}, {{trad-|hr|trik}}
+* {{T|es}} : {{trad+|es|ardid}}, {{trad+|es|astucia}}, {{trad+|es|ingenio}}, {{trad+|es|estratagema}}
+* {{T|grc}} : {{trad|grc|μηχανή|f|tr=mèkhanè}}
+* {{T|hu}} : {{trad+|hu|csel}}
+* {{T|io}} : {{trad+|io|ruzo}}
+* {{T|it}} : {{trad+|it|trucco}}, {{trad+|it|scaltrezza}}
+* {{T|mdw}} : {{trad|mdw|akolaa}}
+* {{T|nl}} : {{trad+|nl|list|m}}
+* {{T|normand}} : {{trad|normand|engin|m}}
+* {{T|nb}} : {{trad+|nb|knep}}
+* {{T|oc}} : {{trad+|oc|engana|f}}, {{trad+|oc|rusa|f}}, {{trad-|oc|trafega}}, {{trad+|oc|vici}}
+* {{T|pl}} : {{trad+|pl|podstęp}}
+* {{T|pt}} : {{trad+|pt|astúcia|f}}, {{trad+|pt|trapaça}}, {{trad+|pt|embuste}}, {{trad+|pt|truque}}
+* {{T|ro}} : {{trad+|ro|șiret}}
+* {{T|zdj}} : {{trad|zdj|makri}}
+* {{T|ses}} : {{trad|ses|carmay}}
+* {{T|sw}} : {{trad-|sw|hila}}, {{trad+|sw|hadaa}}
+* {{T|tvu}} : {{trad|tvu|mangɛl}}
+{{trad-fin}}
+
+{{trad-début|Talent|2}}
+* {{T|en}} : {{trad+|en|artifice}}, {{trad+|en|guile}}, {{trad+|en|cunning}}, {{trad+|en|craftiness}}, {{péjoratif|nocat=1}} {{trad+|en|foxiness}}, {{trad+|en|wiliness}}
+* {{T|ar}} : {{trad+|ar|مَكْر}}
+* {{T|br}} : {{trad+|br|strobinell|f}}
+* {{T|hr}} : {{trad-|hr|lukavstvo}}
+* {{T|es}} : {{trad-|es|bribonería}}, {{trad+|es|marrullería}}, {{trad+|es|charlatanería}}
+* {{T|eo}} : {{trad-|eo|ruzo}}
+* {{T|el}} : {{trad+|el|πονηριά|R=poniriá|f}}
+* {{T|id}} : {{trad+|id|akal}}
+* {{T|it}} : {{trad+|it|astuzia}}, {{trad+|it|scaltrezza}}
+* {{T|ru}} : {{trad+|ru|хитрость|tr=khitrosť}}
+* {{T|zdj}} : {{trad|zdj|makri}}
+* {{T|ses}} : {{trad|ses|carmay}}
+{{trad-fin}}
+
+=== {{S|verbe|fr|flexion}} ===
+{{fr-verbe-flexion|ruser|ind.p.1s=oui|ind.p.3s=oui|sub.p.1s=oui|sub.p.3s=oui|imp.p.2s=oui}}
+'''ruse''' {{pron|ʁyz|fr}}
+# ''Première personne du singulier du présent de l’indicatif de'' [[ruser]].
+# ''Troisième personne du singulier du présent de l’indicatif de'' [[ruser]].
+# ''Première personne du singulier du présent du subjonctif de'' [[ruser]].
+# ''Troisième personne du singulier du présent du subjonctif de'' [[ruser]].
+# ''Deuxième personne du singulier de l’impératif de'' [[ruser]].
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=fr|France|ʁyz|audio=Fr-ruse.ogg}}
+* {{écouter||ʁyz|lang=fr|audio=Fr-la ruse.ogg}}
+* {{écouter|Lyon (France)||lang=fr|audio=LL-Q150 (fra)-WikiLucas00-ruse.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|références}} ===
+* {{R:DAF8}}
+
+== {{langue|fro}} ==
+=== {{S|nom|fro}} ===
+'''ruse''' {{pron-recons||fro}} {{f}}
+#{{variante de|reuse|fro}}.
+
+==== {{S|dérivés autres langues}} ====
+* {{L|en}} : {{lien|ruse|en}}
+* {{L|fr}} : {{lien|ruse|fr}}
+
+=== {{S|références}} ===
+*{{R:Godefroy}}
+
+== {{langue|en}} ==
+=== {{S|étymologie}} ===
+:De l’{{étyl|fro|en|ruse}}.
+
+=== {{S|nom|en}} ===
+{{en-nom-rég|ɹuːz|s=əz}}
+'''ruse''' {{pron|ɹuːz|en}}
+# [[ruse#fr|Ruse]].
+
+==== {{S|synonymes}} ====
+* {{lien|ploy|en}}
+
+==== {{S|quasi-synonymes}} ====
+* {{lien|shenanigan|en}}
+
+=== {{S|prononciation}} ===
+* {{écouter|{{US|nocat=1}}||lang=en|audio=En-us-ruse.ogg}}
+* {{écouter|{{AU|nocat=1}}||lang=en|audio=En-au-ruse.ogg}}
+* {{écouter|{{UK|nocat=1}}||lang=en|audio=En-uk-ruse.ogg}}
+
+== {{langue|eo}} ==
+=== {{S|étymologie}} ===
+: De ''[[ruso#eo|ruso]]'' (« Russe ») et ''[[-e#eo|-e]]'' (terminaison des adverbes).
+
+=== {{S|adverbe|eo}} ===
+'''ruse''' {{pron|ˈru.se|eo}}
+# À la manière [[russe]].
+# En langue russe.
+#* {{exemple | lang=eo
+ | Libro skribita '''ruse'''.
+ | Un livre écrit en russe.}}
+#* {{exemple | lang=eo
+ | Ĉiuj ŝtataj dokumentoj nepre estas skribataj dulingve: '''ruse''' kaj ĉuvaŝe.
+ | Tous les documents de l’État sont obligatoirement écrits en deux langues : en russe et en tchouvache.
+ | source=« ''La ĉuvaŝa lingvo'' », article de ''Monato''}}
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=eo|Pays-Bas (partie continentale) (Wijchen)|audio=LL-Q143 (epo)-Robin van der Vliet-ruse.wav}}
+* {{écouter|lang=eo|France (Toulouse)|audio=LL-Q143 (epo)-Lepticed7-ruse.wav}}
+
+=== {{S|anagrammes}} ===
+* {{lien|sure|eo}}
+
+== {{langue|avk}} ==
+=== {{S|étymologie}} ===
+: {{avk-arbitraire}}<ref>{{avk-ref-arbitraire}}</ref>.
+
+=== {{S|nom|avk}} ===
+'''ruse''' {{pron|ˈrusɛ|ˈruse|avk}}
+# [[cigare#fr|Cigare]].
+#* {{exemple|lang=avk}}
+
+==== {{S|augmentatifs}} ====
+* {{lien|rusepe|avk}}
+
+==== {{S|diminutifs}} ====
+* {{lien|ruseme|avk}}
+
+==== {{S|dérivés}} ====
+* {{lien|ruseak|avk}}
+* {{lien|ruseekwa|avk}}
+* {{lien|ruseotsa|avk}}
+* {{lien|ruseta|avk}}
+
+=== {{S|adjectif|avk|flexion}} ===
+# ''Forme du participe actif ''[[rus#avk|rus]]'' (« tenant le coup, supportant ») lorsqu'il est soumis à la référence euphonique à un nom se terminant par un e.''
+=== {{S|prononciation}} ===
+* {{écouter|lang=avk|France|ˈrusɛ|audio=ruse (avk).wav}}
+
+=== {{S|anagrammes}} ===
+* {{lien|erus|avk}}
+* {{lien|rues|avk}}
+* {{lien|suer|avk}}
+* {{lien|sure|avk}}
+=== {{S|références}} ===
+* {{Kotapedia|ruse}}
+* {{R:avk-grammaire|p=9}}
+{{Références}}
+
+[[Catégorie:Mots en kotava répertoriés sur Kotapedia]]

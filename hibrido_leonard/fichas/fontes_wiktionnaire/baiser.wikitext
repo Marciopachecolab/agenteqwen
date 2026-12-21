@@ -1,0 +1,511 @@
+{{voir|Baiser}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{siècle|?|lang=fr}} Du {{étyl|la|fr|mot=basio|dif=bāsĭāre}} qui désignait initialement le baiser donné à des personnes respectées, par exemple au père. Le mot s’est rapidement substitué à ''[[suavium#la|suāvĭum]]'' (« baiser d’amour ») et à ''[[osculum#la|oscŭlum]]'' (« petite bouche = arrondissement de la bouche »). Le sens sexuel de '''''baiser''''' est attesté dès le {{siècle2|XII}} siècle.
+
+=== {{S|nom|fr}} ===
+{{fr-rég|bɛ.ze}}
+[[Image:Francesco Hayez 008.jpg|vignette|170px|Un '''baiser''' passionné (1)]]
+'''baiser''' {{pron|bɛ.ze|fr}} {{m}}
+# [[contact|Contact]] de la [[bouche]] sur le [[visage]], sur les [[lèvre]]s, sur [[quelque]] [[partie]] du [[corps]] d’un [[individu]], par [[amitié]], par [[amour]], par [[désir]], par [[civilité]] ou par [[respect]].
+#* {{exemple | lang=fr
+ | Il y avait en outre une dent d’Abeilard et une dent d’Héloïse, deux blanches incisives, qui, du temps où elles étaient recouvertes par leurs lèvres frémissantes, s’étaient peut-être rencontrées dans un '''baiser'''.
+ | source={{w|Alexandre Dumas}}, ''[[s:Les Mille et Un Fantômes|Les Mille et Un Fantômes]]}}
+#* {{exemple | lang=fr
+ | Poète, prends ton luth et me donne un '''baiser'''.
+ | source={{w|Alfred de Musset}}, ''La Nuit de mai''}}
+#* {{exemple | lang=fr
+ | […] Julie se baissa, lui présenta son front, et y reçut le '''baiser''' du soir, ce '''baiser''' machinal, sans amour, espèce de grimace qui lui parut alors odieuse.
+ | source={{Citation/Honoré de Balzac/La Femme de trente ans/1855}}}}
+#* ''Un '''baiser''' ? Un '''baiser''' ? Un '''baiser''' ? Un '''baiser''' ?<br />Pas sur la bouche<br />Un '''baiser''' ? Un '''baiser''' ? Un '''baiser''' ? Un '''baiser''' ?<br />Ça m’effarouche,<br />Pas sur la bouche,<br />Ça l’effarouche<br />La bouche c’est fait pour causer,<br />Pas pour baiser''<br />{{source|Yves Mirande, Albert Villemetz, ''Ta bouche'', opérette, 1920}}
+#* {{exemple | lang=fr | Elle ne me demanda ni une parole, ni un '''baiser'''. Elle vit que je laissais une distance entre nos bouches. | source={{Citation/Pierre Louÿs/Trois filles de leur mère/1926|9}}}}
+#* {{exemple|lang=fr|Vois le '''baiser''' qui cherche à rejoindre l’amour<br>Et l’amour s’enivrer de nos larmes sauvages.|source={{w|Louise de Vilmorin}}, « Souvenir et Plaisir », ''Poèmes'', recueil « Le Sable du sablier » (1945), Gallimard, coll. « Poésie », Paris, 1970, page 53}}
+#* {{exemple | lang=fr | Un '''baiser''' sans moustache, disait-on alors, c’est comme un œuf sans sel ; j’ajoute : et comme le Bien sans Mal, comme ma vie entre 1905 et 1914. | source={{w|Jean-Paul Sartre}}, ''Les mots'', 1964, collection Folio, page 36.}}
+#* {{exemple | lang=fr | Je me pliais en deux pour continuer à rire, puis je m'approchais de mon fils pour lui caresser le front et lui faire un '''baiser'''. |source = Antoine Zapata , ''Je t’offrirai une étoile pour faire un vœu : L’étoffe de Sū P-Cha'', Le Lys Bleu Éditions, 2023}}
+# Geste de [[simulation]] d’un baiser où l’on porte sa main aux lèvres, à l’adresse d’une ou plusieurs personnes.
+#* {{exemple | lang=fr
+ | Les ''girls'' saluaient en ployant les genoux, ainsi que des petites filles qui font la révérence et en envoyant des '''baisers'''.
+ | source={{Citation/Francis Carco/L’Homme de minuit/1938}}}}
+# {{pâtisseries|fr}} {{Belgique|fr}} Sorte de [[meringue]] [[double]], spécialité de la ville belge de [[Malmedy]], en Wallonie.
+#* {{exemple|lang=fr|Les Belges préparent aussi, pour le plus grand bonheur des gourmands, une variété infinie de pâtisseries, dont nombre n'existent qu'en région : le '''baiser''' de Malmedy, le mokken à Gand...|source= « ''Gastronomie'' », dans ''GEOguide Belgique 2017'', Éditions Gallimard Loisirs}}
+
+==== {{S|synonymes}} ====
+''Contact de la bouche sur le visage :''
+* {{région}} {{désuet|nocat=1}} {{term|double sens}} : [[baise]]
+* {{soutenu|nocat=1}} {{rare|nocat=1}} : [[osculation]]
+* {{familier|nocat=1}} {{enfantin|nocat=1}} : [[bec]], [[bécot]], [[bise]], [[bisou]], [[mimi]], [[poutou]]
+
+==== {{S|hyponymes}} ====
+''Contact de la bouche sur le visage :''
+* [[pof]]
+* [[smack]]
+* [[suçon]]
+* {{argot|nocat=1}} : [[baveux]], [[fricassée de museau]], [[galoche]], [[patin]], [[palot]], [[pelle]], [[roulée]]
+
+==== {{S|vocabulaire}} ====
+* {{Thésaurus|fr|baiser}}
+* <u>Parasynonymes</u> : [[accolade]], [[baisement]], [[bécotage]], [[embrassade]], [[étreinte]]
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[baiser à la russe]]
+* [[baiser au vent]]
+* [[baiser colibri]]
+* [[baiser colombin]]
+* [[baiser de Judas]]
+* [[baiser de la mort]]
+* [[baiser de paix]]
+* [[baiser esquimau]]
+* [[baiser fardé]]
+* [[baiser florentin]]
+* [[baiser Lamourette]]
+* [[baiser mouillé]]
+* [[baiser napolitain]]
+* [[baiser papillon]]
+* [[baiser soufflé]]
+* [[baiser volant]]
+* [[baiser volé]]
+* [[benzer]]
+* [[maladie du baiser]] ''(herpès)''
+* [[manger de baisers]]
+* [[Rouge Raiser]], [[rouge Baiser]], [[rouge baiser]], [[rouge-baiser]]
+* [[seiche baisers]]
+* [[voler un baiser]]
+{{)}}
+
+==== {{S|dérivés autres langues}} ====
+{{(|Pâtisserie}}
+* {{L|de}} : {{lien|Baiser|de}}
+* {{L|pl}} : {{lien|beza|pl}}
+* {{L|ro}} : {{lien|bezea|ro}}
+* {{L|tr}} : {{lien|beze|tr}}
+{{)}}
+
+==== {{S|hyponymes}} ====
+* [[baisemain]]
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|af}} : {{trad+|af|kus}}
+* {{T|sq}} : {{trad+|sq|puthje}}
+* {{T|gsw-fr}} : {{trad|gsw-fr|schmùtz}}
+* {{T|de}} : {{trad+|de|Kuss|m}}
+* {{T|en}} : {{trad+|en|kiss}}
+* {{T|br}} : {{trad+|br|pok}}
+* {{T|ca}} : {{trad+|ca|bes}}, {{trad+|ca|besada}}, {{trad+|ca|petó}}
+* {{T|zh}} : {{trad+|zh|吻|R=wěn}}
+* {{T|ko}} : {{trad+|ko|키스|tr=kiseu}}, {{trad+|ko|입맞춤|tr=immatchum}}, {{trad+|ko|뽀뽀|tr=ppoppo}}
+* {{T|kw}} : {{trad-|kw|amm}}
+* {{T|co}} : {{trad+|co|basgiu}}
+* {{T|gcf}} : {{trad|gcf|ba}}, {{trad|gcf|bo}}
+* {{T|da}} : {{trad+|da|kys|n}}
+* {{T|es}} : {{trad+|es|beso}}
+* {{T|osp}} : {{trad|osp|beso}}
+* {{T|eo}} : {{trad+|eo|kiso}}
+* {{T|fo}} : {{trad-|fo|kossur}}
+* {{T|fi}} : {{trad+|fi|suukko}}
+* {{T|fy}} : {{trad+|fy|tút}}
+* {{T|gd}} : {{trad-|gd|pòg}}
+* {{T|ga}} : {{trad+|ga|póg}}
+* {{T|gallo-italique de Sicile}} : {{trad|gallo-italique de Sicile|basgian|m}}, {{trad|gallo-italique de Sicile|basgiunäzz|m}}
+* {{T|cy}} : {{trad+|cy|cusan}}, {{trad-|cy|poc}}
+* {{T|ka}} : {{trad-|ka|კოცნა|tr=koc’na}}
+* {{T|el}} : {{trad+|el|φιλί|R=filí|n}}, {{trad+|el|φίλημα|n|tr=fílima}}
+* {{T|grc}} : {{trad|grc|φίλημα|n|tr=phílêma}}
+* {{T|griko}} : {{trad|griko|fìlima|n}}
+* {{T|hu}} : {{trad+|hu|csók}}
+* {{T|io}} : {{trad+|io|kiso}}
+* {{T|iu}} : {{trad+|iu|ᑯᓂᑉᐳᖅ|R=[[kunippuq]]}}
+* {{T|is}} : {{trad+|is|koss}}
+* {{T|it}} : {{trad+|it|bacio}}
+* {{T|ja}} : {{trad+|ja|キス|tr=kisu}}, {{trad+|ja|口付け|tr=kuchizuke}}, {{trad-|ja|チュー|tr=chū}}
+* {{T|lad}} : {{trad|lad|bezo}}
+* {{T|avk}} : {{trad|avk|kutcara}}
+* {{T|la}} : {{trad-|la|basium}}, {{trad-|la|philema|n}}, {{trad-|la|basiatio|f}}
+* {{T|lep}} : {{trad|lep|ᰆᰫᰭ}}
+* {{T|lv}} : {{trad-|lv|skūpsts|m}}
+* {{T|lt}} : {{trad+|lt|bučinys}}
+* {{T|lorrain}} : {{trad|lorrain|bā|m}}, {{trad|lorrain|bidjo}}
+* {{T|nl}} : {{trad+|nl|kus}}, {{trad+|nl|zoen}}
+* {{T|normand}} : {{trad|normand|bé}}
+* {{T|no}} : {{trad+|no|kyss}}
+* {{T|oc}} : {{trad-|oc|bais}}, {{trad+|oc|poton}}
+* {{T|pap}} : {{trad|pap|sunchi}}
+* {{T|fa}} : {{trad+|fa|بوس}}, {{trad+|fa|ماچ}}
+* {{T|pl}} : {{trad+|pl|pocałunek}}
+* {{T|pt}} : {{trad+|pt|beijo}}
+* {{T|ro}} : {{trad+|ro|sărut}}, {{trad+|ro|pup}}
+* {{T|se}} : {{trad|se|cummá}}
+* {{T|scn}} : {{trad+|scn|vasu|m}}, {{trad-|scn|vasata|m}}
+* {{T|srn}} : {{trad|srn|bosi}}
+* {{T|sv}} : {{trad+|sv|kyss}}, {{trad+|sv|puss}}
+* {{T|cs}} : {{trad+|cs|polibek}}, {{trad+|cs|pusa}}
+* {{T|tr}} : {{trad+|tr|buse}}
+* {{T|uk}} : {{trad-|uk|поцілунок}}, {{trad-|uk|potsilunok}}
+* {{T|wa}} : {{trad+|wa|båjhe|f}}, {{trad+|wa|betch|m}}, {{trad+|wa|boutche|f}}
+{{trad-fin}}
+
+{{trad-début|Pâtisserie}}
+* {{T|pl}} : {{trad+|pl|beza}}
+* {{T|ro}} : {{trad+|ro|bezea}}
+{{trad-fin}}
+
+=== {{S|verbe|fr}} ===
+[[Image:Denis Thatcher Nancy Reagan 1988.jpg|vignette|'''Baiser''' la main. (sens 1)]]
+'''baiser''' {{pron|be.ze|fr}} ou {{pron|bɛ.ze|fr}} {{i|fr}} et {{t|fr}} {{conj|grp=1|nocat=1}}
+# {{transitif|fr}} [[appliquer|Appliquer]] sa [[bouche]] sur le [[visage]], sur les [[lèvres]], sur une [[partie]] du [[corps]] d’une [[personne]], par [[amitié]], par [[amour]], par [[civilité]], par [[respect]]; et [[par extension]], faire le même [[acte]] à un [[objet]] ou à un [[animal]]. — {{usage}} À cause de la prééminence du sens obscène, ce verbe n’est pratiquement plus utilisé actuellement dans cette acception, sauf dans quelques emplois très spécialisés tels que '''''baiser''' la main d’une dame'' ou '''''baiser''' l’anneau d’un évêque''.
+#* (''Sens vieilli'') ''Maîtresse, embrasse-moi, '''baise'''-moi, serre-moi,<br
+/>Haleine contre haleine, échauffe-moi la vie,<br
+/>Mille et mille baisers donne-moi je te prie,<br
+/>Amour veut tout sans nombre, amour n’a point de loi.<br
+/><br
+/>'''Baise''' et rebaise-moi ; belle bouche pourquoi<br
+/>Te gardes-tu là-bas, quand tu seras blêmie,<br
+/>À '''baiser''' (de Pluton ou la femme ou l’amie),<br
+/>N’ayant plus ni couleur, ni rien semblable à toi ?<br
+/><br
+/>En vivant presse-moi de tes lèvres de roses,<br
+/>Bégaie, '''en''' me '''baisant''', à lèvres demi-closes<br
+/>Mille mots tronçonnés, mourant entre mes bras. '' {{source|{{w|Pierre de Ronsard}}, [[s:Maîtresse,_embrasse-moi,_baise-moi,_serre-moi|« Maîtresse, embrasse-moi, '''baise'''-moi, serre-moi », ''Sonnets pour Hélène'']], [[1578 en littérature|1578]]}}
+#* (''Sens vieilli'') ''Viens çà, chère, que je te '''baise''',<br
+/>Que je t’embrasse long et fort,<br
+/>Mon cœur près de ton cœur bat d’aise<br
+/>Et d’amour pour jusqu’à la mort'' {{source|{{w|Paul Verlaine}}, [[s:Chansons_pour_elle/Compagne_savoureuse_et_bonne|« Compagne savoureuse et bonne », ''Chansons pour elle'']], [[1891 en littérature|1891]]}}
+#* {{exemple | lang=fr
+ | Mais, aussitôt après, il tendit sa main à l’ermite. Ce dernier, quelque peu humilié, plia le genou et la '''baisa'''.
+ | source={{Citation/Walter Scott/Ivanhoé/1820}}}}
+#* {{exemple | lang=fr
+ | Et quand je m’approchai du fauteuil de grand’mère pour lui '''baiser''' la main, elle se détourna et cacha sa main sous son mantelet.
+ | source={{w|Léon Tolstoï}}, ''Souvenirs'', 1851-1857, traduction de Ardève Barine, édition 1922}}
+#* {{exemple | lang=fr
+ | Les deux hommes '''se baisèrent''' sur les joues, vigoureusement.
+ | source={{w|Émile Zola}}, ''{{w|Le Docteur Pascal}}'', G. Charpentier, 1893, {{ws|Le Docteur Pascal/12|chapitre XII}}}}
+#* {{exemple|lang=fr|— C’est vrai, ça ? tu m’aimes, tu n’aimes que moi ?… Eh bien ! prends-moi donc, '''baise'''-moi, que je te sente, que tu sois à moi, à moi toujours, jamais à l’autre !|source={{w|Émile Zola}}, ''{{w|Paris (roman)|Les Trois Villes : Paris}}'', 1897}}
+#* {{exemple | lang=fr
+ | Là, tous les notables défilèrent pour lui '''baiser''' la main. Il dit à chacun quelques mots.
+ | source={{w|Out-el-Kouloub}}, ''Zaheira'', dans « Trois contes de l’Amour et de la Mort », 1940}}
+#* {{par extension}} — ''Nous '''baisâmes''' les livres saints et nous sortîmes de la chapelle.'' {{source|{{w|Alexandre Dumas}}, ''[[s:Les Mille et Un Fantômes|Les Mille et Un Fantômes]]}}
+#* {{exemple | lang=fr
+ | Installée près du lit, […] elle '''baisait''', une à une, des images de piété insérées dans un livre vêtu de drap noir.
+ | source={{w|Joris-Karl Huysmans}}, ''[[s:La Cathédrale/II|La Cathédrale]]'', Plon-Nourrit, 1915}}
+# {{intransitif|fr}} {{vulgaire|fr}} {{par euphémisme|fr}} Mettre [[vit]] au [[con]], [[piner]], [[tringler]], [[troncher]]. Tirer un coup de [[trique]].
+#* {{exemple | lang=fr
+ | Car si '''baiser''' est bien, gabahoter est mieux !
+ | source={{w|Joris Karl Huysmans}}, « Sonnet saignant », in ''Le Nouveau Parnasse Satyrique du dix-neuvième siècle'', 1881}}
+#* {{exemple | lang=fr
+ | Quand je '''baise''', la peur que j'ai d'être enceinte me coupe toute envie de jouir. Je n'aime pas '''baiser'''.
+ | source={{Citation/Pierre Louÿs/Trois filles de leur mère/1926|4}}}}
+#* {{exemple | lang=fr
+ | Colbert disait un jour à Monsieur de Louvois : « Que n’ai-je '''baisé''' plus quand '''baiser''' je pouvois ? »
+ | source={{w|Tristan Bernard}}, in ''Pour tout l’or des mots'', par {{w|Claude Gagnière}}, Paris, 1996, Éditions Robert Laffont, collection « Bouquins »}}
+#* {{exemple | lang=fr
+ | Pour '''baiser''' à mort, les back-rooms c'était le paradis. On y passait de la techno ou du vieux krautrock, […]. Fabio pouvait '''baiser''' des heures.
+ | source=Thomas Gunzig, ''Kuru'', Éditions Au Diable Vauvert, 2005, chapitre 4}}
+#* {{exemple | lang=fr
+ | C’est très bien qu’ils se soucient de leur coupe de cheveux, de leurs pompes et de leurs fringues et qu’ils veuillent tous, à quinze ans, passez-moi l’expression, '''baiser''' à tire-larigot, c’est logique, non ?
+ | source={{w|Leonardo Padura}}, ''Vents de carême'', Métailié, Paris, 2006}}
+#* {{exemple | lang=fr
+ | Et si ma femme me fait pas confiance elle devient casse-burnes, et si elle devient casse-burnes, je m'éloigne, et si je m'éloigne trop, je finis par aller '''baiser''' ailleurs.
+ | source=Juliette Bouchet, ''Le Double des corps'', Robert Laffont, 2015}}
+# {{transitif|fr}} {{lexique|sexualité|fr}} [[posséder|Posséder]], [[prendre]] [[sexuellement]].
+#* ''Aristocrates, vous voilà dans le bahut,<br
+/>Je '''baiserons'''{{SIC}} vos femmes et vous serez cocus,<br
+/>Aristocrates, je vous vois tous cornus.'' {{source|Anonyme, ''Le Tombeau des aristocrates'', 1791}}
+#* {{exemple | lang=fr
+ | Personne n’y avait rien compris à cet abandon et surtout pas la fille elle-même, parce qu'il avait pris pourtant bien du plaisir à la '''baiser'''.
+ | source={{w|Louis-Ferdinand Céline}}, ''{{w|Voyage au bout de la nuit}}'', Denoël et Steele, Paris, 1932}}
+# {{par extension|fr}} [[avoir|Avoir]] en son [[pouvoir]], [[dominer]], [[tromper]], [[berner]], [[piéger]], [[posséder]] quelqu’un. {{usage}} Cette acception transporte tous les sens dérivés du verbe ''[[sodomiser]]'' : [[avoir en son pouvoir|avoir quelqu’un en son pouvoir]], le [[dominer]], l’[[avoir]], le [[posséder]], et aussi [[vaincre]], [[l’emporter]], [[tromper]], [[piéger]], [[voler]], etc.
+#* {{exemple | lang=fr | L’enfoiré croyait m’avoir, mais je l’ai bien '''baisé'''.}}
+#* ''Si la révolution qui abat tout d’un coup est hors de portée, le goutte-à-goutte des fermetures, lui, est bien réel, continu, et il peut être le support d’un début d’alternative anti-capitaliste qui, pour ainsi dire, cheminerait en creusant le capitalisme de l’intérieur. Si on veut, on pourrait appeler ça aussi : '''baiser''' le capital dans son sommeil.'' {{source|{{w|Frédéric Lordon}}, ''in'' {{w|Lionel Maurel}}, ''Survivre dans les ruines (numériques) du capitalisme'', 6 novembre 2018|lien=https://scinfolex.com/2018/11/06/survivre-dans-les-ruines-numeriques-du-capitalisme/}} {{note}} Dans cet exemple, tous les mots principaux renvoient à la [[sodomie]] : ''[[enfoiré]]'' est une variante affaiblie d’''[[enculé]]'' ; ''[[avoir]]'' et '''baiser''' sont des variantes de ''sodomiser''.
+# [[casser|Casser]], [[détériorer]], [[abîmer]].
+#* ''En forçant sur l’écrou, j’ai '''baisé''' le filetage''.
+# {{argot|fr}} [[boire|Boire]].
+#* {{exemple|[[baiser la fillette]].|lang=fr}}
+# {{argot|fr}} [[bousiller|Bousiller]], [[saboter]], [[réduire en bouillie]], [[réduire en cendres]].
+#* {{exemple|lang=fr}}
+#* {{exemple|baiser une bière.|lang=fr}}
+==== {{S|notes}} ====
+: Depuis le milieu du {{siècle2|XX}} siècle, le sens « avoir des relations sexuelles » l’emporte sur l’autre ; pour éviter cette ambigüité l’usage privilégie « [[embrasser]] » pour « donner un baiser ».
+
+==== {{S|synonymes}} ====
+{{(|Donner un baiser}}
+* [[embrasser]] ''(Parasynonyme utilisé couramment comme synonyme)''
+* [[bécoter]] {{familier|nocat=1}}
+* [[becqueter]] {{familier|nocat=1}}
+* [[biser]] {{désuet|nocat=1}}
+* [[bisouter]] {{familier|nocat=1}}
+* [[faire mimi]] {{enfantin|nocat=1}}
+* [[bécot|faire un bécot]], [[bise|une bise]], [[bisou|un bisou]], [[mimi|un mimi]], [[poutou|un poutou]] {{familier|nocat=1}}
+* [[rouler une pelle|rouler une galoche, un palot, un patin, une pelle]] {{vulgaire|nocat=1}}
+* [[sucer la pomme|sucer la pomme, la pêche, le museau]] {{vulgaire|nocat=1}}
+{{)}}
+*''prendre sexuellement'' : {{l|sauter|fr}}
+
+==== {{S|quasi-synonymes}} ====
+''Donner un baiser :''
+* <u>Parasynonymes</u> : [[accoler]], [[embrasser]], [[enlacer]], [[étreindre]], [[presser sur son cœur]], [[serrer dans ses bras]], [[sauter au cou]]
+
+{{(|Avoir des relations sexuelles}}
+* [[connaître]] {{info lex|religion}}
+* [[couchailler]] {{familier|nocat=1}}
+* [[coucher]]
+* [[bête à deux dos|faire la bête à deux dos]] {{figuré|nocat=1}}
+* [[faire n’golo n’golo]] {{par plaisanterie|nocat=1}}
+* [[fauter]] {{par euphémisme|nocat=1}}
+* [[forniquer]]
+* [[foutre]] {{vieilli|nocat=1}}
+* [[grivoiser]]
+* [[niquer]] {{vulgaire|nocat=1}}
+* [[s’envoyer en l’air]]
+* [[tirer un coup]], [[tirer son coup]] {{vulgaire|nocat=1}}
+* [[tirer sa crampe]]
+{{)}}
+
+{{(|Posséder sexuellement}}
+* [[fourrer]] {{vulgaire|nocat=1}}
+* [[niquer]] {{vulgaire|nocat=1}}
+* [[taper dans la motte]] {{vulgaire|nocat=1}}
+{{)}}
+
+{{(|Dominer, tromper}}
+* [[avoir]]
+* [[baiser la gueule]]
+* [[chourrer]], [[chouraver]] {{familier|nocat=1}}
+* [[l’emporter]]
+* [[enculer]] {{figuré|nocat=1}} {{vulgaire|nocat=1}}
+* [[enfoncer]] {{figuré|nocat=1}}
+* [[faire un petit dans le dos]] {{populaire|nocat=1}}
+* [[sodomiser]] {{figuré|nocat=1}}
+* [[trahir]]
+* [[vaincre]]
+* [[voler]]
+{{)}}
+
+{{(|Casser quelque chose}}
+* [[foirer]]
+* [[niquer]] {{familier|nocat=1}}
+{{)}}
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[baisable]]
+* [[baise]]
+* [[baiseur]]
+* [[baise-en-ville]]
+* [[baiser cloacal]]
+* [[baiser comme un lapin]]
+* [[baiser la fillette]]
+* [[baiser les mains à]]
+* [[baiser le cul de la vieille]]
+* [[baiser le cul du Diable quand il est frette]] {{QC|nocat=1}}
+* [[baiser le derrière de la vieille]] ''(perdre sans prendre un seul point)''
+* [[baiser les pouces en croix]]
+* [[baiser Fanny]]
+* [[baisodrome]]
+* [[baisoter]]
+* [[baisotter]]
+** [[baisottement]]
+* [[faire baiser les verges]]
+* [[je-ne-baise-plus]]
+* [[machine à baiser]]
+* [[rouge Baiser]]
+* [[se faire baiser]]
+{{)}}
+
+==== {{S|traductions}} ====
+{{trad-début|Donner un baiser}}
+* {{T|af}} : {{trad+|af|soen}}
+* {{T|gsw-fr}} : {{trad|gsw-fr|schmùtz}}
+* {{T|de}} : {{trad+|de|küssen}}
+* {{T|aan}} : {{trad|aan|basirius}}
+* {{T|en}} : {{trad+|en|kiss}}
+* {{T|ang}} : {{trad-|ang|cyssan}}
+* {{T|ar}} : {{trad+|ar|قَبَّلَ}}
+* {{T|ary}} : {{trad|ary|قبلة}}
+* {{T|ca}} : {{trad+|ca|besar}}
+* {{T|zh}} : {{trad+|zh|吻|R=wěn}}
+* {{T|ko}} : {{trad+|ko|키스하다|tr=kiseuhada}}, {{trad-|ko|입맞추다|tr=immatchuda}}
+* {{T|co}} : {{trad+|co|basgià}}
+* {{T|hr}} : {{trad-|hr|poljubiti}}
+* {{T|da}} : {{trad+|da|kysse}}
+* {{T|es}} : {{trad+|es|besar}}, {{trad+|es|follar}}
+* {{T|eo}} : {{trad+|eo|kisi}}
+* {{T|fo}} : {{trad-|fo|kyssa}}
+* {{T|fi}} : {{trad+|fi|suudella}}
+* {{T|fy}} : {{trad-|fy|patsje}}, {{trad+|fy|tútsje}}
+* {{T|el}} : {{trad+|el|φιλώ|R=filó}}
+* {{T|grc}} : {{trad|grc|καταφιλέω|tr=kataphiléō}}
+* {{T|he}} : {{trad-|he|לנשק|tr=lenashek}}
+* {{T|hu}} : {{trad+|hu|csókol}}
+* {{T|id}} : {{trad+|id|mencium}}, {{trad+|id|mengecup}}
+* {{T|is}} : {{trad+|is|kyssa}}
+* {{T|it}} : {{trad+|it|baciare}}
+* {{T|ja}} : {{trad-|ja|キスする|tr=kisusuru}}, {{trad-|ja|口付けする|tr=kuchizukesuru}}, {{trad-|ja|チューする|tr=chūsuru}}
+* {{T|kk}} : {{trad-|kk|сүю|tr=süyüw}}
+* {{T|avk}} : {{trad|avk|kutcá}}
+* {{T|la}} : {{trad-|la|basiare}}, {{trad-|la|osculari}}
+* {{T|yua}} : {{trad|yua|ts’u’uts’}}, {{trad|yua|ts’u’uts’ik}}
+* {{T|nl}} : {{trad+|nl|kussen}}, {{trad+|nl|zoenen}}
+* {{T|normand}} : {{trad|normand|baisi}}
+* {{T|no}} : {{trad+|no|kysse}}
+* {{T|oc}} : {{trad-|oc|baisar}}, {{trad+|oc|potonejar}}, {{trad+|oc|potonar}}
+* {{T|pap}} : {{trad|pap|kusinchi}}, {{trad|pap|sunchi}}
+* {{T|poitevin-saintongeais}} : {{trad|poitevin-saintongeais|bijhe}}
+* {{T|pl}} : {{trad+|pl|całować}}
+* {{T|pt}} : {{trad+|pt|beijar}}
+* {{T|ro}} : a {{trad+|ro|săruta}}
+* {{T|ru}} : {{trad+|ru|целовать|tr=celovatʹ}}
+* {{T|swb}} : {{trad|swb|unuka}}
+* {{T|scn}} : {{trad+|scn|vasari}}, {{trad-|scn|baciari}}
+* {{T|srn}} : {{trad|srn|bosi}}
+* {{T|sv}} : {{trad+|sv|kyssa}}, {{trad+|sv|pussa}}
+* {{T|sw}} : {{trad-|sw|kubusu}}
+* {{T|tl}} : {{trad-|tl|halik}}
+* {{T|tr}} : {{trad+|tr|öpmek}}, (Cinsel anlamda) {{trad-|tr|becermek}}, {{trad+|tr|düzmek}}
+* {{T|uk}} : {{trad+|uk|цілувати|R=tsilouvaty}}, {{trad+|uk|цілуватися|R=tsilouvatysia}}
+* {{T|wa}} : {{trad+|wa|båjhî}}
+{{trad-fin}}
+
+{{trad-début|Avoir des relations sexuelles}}
+* {{T|af}} : {{trad-|af|naai}}
+* {{T|de}} : {{trad+|de|ficken}}, {{trad+|de|aalen}}
+* {{T|en}} : {{trad+|en|make love}}, {{trad+|en|have sex}} {{courant|nocat=1}}, {{trad+|en|fuck}} {{vulgaire|nocat=1}}
+* {{T|ar}} : {{trad-|ar|ينيك|R=yanyk}}, {{trad-|ar|ناك|R=nāka}}
+* {{T|ary}} : {{trad|ary|علاقة جنسية}}, {{trad|ary|جماع أو جامع}}, {{trad|ary|نكح}}
+* {{T|hy}} : {{trad-|hy|քունել|tr=qunel}}, {{trad-|hy|քունվել|tr=qunvel}}
+* {{T|bs}} : {{trad-|bs|jebati}}
+* {{T|br}} : {{trad-|br|fouzhañ}}, {{trad-|br|fouzhiñ}}
+* {{T|bg}} : {{trad+|bg|еба|tr=eba}}, {{trad+|bg|шибам|tr=šibam}}, {{trad+|bg|чукам|tr=čukam}}
+* {{T|ca}} : {{trad+|ca|follar}}
+* {{T|zh}} : {{trad+|zh|幹|R=gàn}}, {{trad+|zh|搞|R=gǎo}}, {{trad+|zh|操|R=cào|tradi=肏}}
+* {{T|ko}} : {{trad+|ko|씹하다|tr=ssiphada}}
+* {{T|co}} : {{trad-|co|chjavà}}, {{trad-|co|futte}}
+* {{T|gcf}} : {{trad|gcf|koké}}
+* {{T|rcf}} : {{trad|rcf|koké}}
+* {{T|hr}} : {{trad-|hr|ljubiti}}
+* {{T|da}} : {{trad+|da|kneppe}}, {{trad+|da|bolle}}, {{trad-|da|pule}}
+* {{T|es}} : {{trad+|es|follar}} {{vulgaire|nocat=1}}, {{trad+|es|joder}} {{vulgaire|nocat=1}}
+* {{T|eo}} : {{trad-|eo|fiki}} {{vulgaire|nocat=1}}, {{trad+|eo|seksumi}} {{courant|nocat=1}}, {{trad+|eo|amori}}, {{trad-|eo|koiti}}
+* {{T|fi}} : {{trad+|fi|naida}}, {{trad+|fi|panna}}, {{trad+|fi|nussia}}
+* {{T|gaulois}} : {{trad|gaulois|oip-}}
+* {{T|el}} : {{trad+|el|γαμώ|R=gamó}} {{vulgaire|nocat=1}}, {{trad+|el|συνουσιάζομαι|R=sinusiázome}}
+* {{T|grc}} : {{trad|grc|βινέω|tr=binéô}}, {{trad|grc|σπλεκόω|tr=splekóô}}
+* {{T|he}} : {{trad-|he|זיין|R=ziyen}}, {{trad+|he|דפק|R=dafaq}}
+* {{T|hi}} : {{trad+|hi|चोदना|R=chodna}}
+* {{T|hu}} : {{trad+|hu|baszik}}, {{trad-|hu|baszni}}, {{trad-|hu|megbaszni}}
+* {{T|is}} : {{trad+|is|ríða}}
+* {{T|it}} : {{trad+|it|scopare}}, {{trad+|it|trombare}}, {{trad+|it|fottere}}, {{trad+|it|chiavare}}
+* {{T|ja}} : {{trad+|ja|寝る|tr=neru}}, {{trad-|ja|エッチする|tr=etchisuru}}
+* {{T|kk}} : {{trad-|kk|сігу|tr=sigüw}}
+* {{T|avk}} : {{trad|avk|walikrá}}
+* {{T|mg}} : {{trad+|mg|milely}}
+* {{T|plt}} : {{trad|plt|manao firaisana ara-nofo}}
+* {{T|mlv}} : {{trad|mlv|bēl}}
+* {{T|nl}} : {{trad+|nl|vozen}}, {{trad+|nl|wippen}}, {{trad+|nl|naaien}} {{vulgaire|nocat=1}}, {{trad+|nl|copuleren}}, {{trad+|nl|neuken}} {{vulgaire|nocat=1}}, {{trad-|nl|seks hebben}}, {{trad+|nl|vossen}}
+* {{T|normand}} : {{trad|normand|astiquaer}}, {{trad|normand|baisaer}}, {{trad|normand|caraumbolaer}}, {{trad|normand|caressaer}}, {{trad|normand|lapinaer}}
+* {{T|no}} : {{trad+|no|pule}}, {{trad+|no|knulle}}
+* {{T|oc}} : {{trad+|oc|bicar}}
+* {{T|fa}} : {{trad+|fa|گائیدن|R=gāʾydan}}
+* {{T|pl}} : {{trad+|pl|pierdolić}}, {{trad+|pl|pieprzyć}} {{vulgaire|nocat=1}}, {{trad+|pl|jebać}}, {{trad+|pl|ruchać}}
+* {{T|pt}} : {{trad+|pt|foder}}, {{trad+|pt|montar}}, {{trad-|pt|pinar}}, {{trad+|pt|comer}}, {{trad+|pt|transar}}, {{trad+|pt|trepar}}
+* {{T|ro}} : a {{trad+|ro|fute}}
+* {{T|ru}} : {{trad+|ru|ебать|tr=ebat’}} {{vulgaire|nocat=1}}, {{trad+|ru|ебаться|tr=ebat’sia}}, {{trad+|ru|сношаться|tr=snochat’sia}} {{vulgaire|nocat=1}}, {{trad+|ru|трахать|tr=trakhat’}} {{vulgaire|nocat=1}}, {{trad+|ru|трахаться|tr=trakhat’sia}} {{désuet|nocat=1}}, {{trad+|ru|еть|tr=et’}}, {{trad+|ru|ети|tr=eti}}, {{trad-|ru|заниматься сексом|tr=zanimat’sia seksom}} {{courant|nocat=1}}
+* {{T|se}} : {{trad|se|hoigat}}
+* {{T|sa}} : {{trad+|sa|यभति|R=yabhati}}
+* {{T|scn}} : {{trad+|scn|fùttiri}}
+* {{T|sk}} : {{trad-|sk|jebať}}, {{trad-|sk|drbať}}, {{trad-|sk|šukať}}, {{trad-|sk|trtkať}}, {{trad-|sk|pichať}}, {{trad-|sk|mrdať}}
+* {{T|sl}} : {{trad+|sl|fukati}}
+* {{T|tr}} : {{trad+|tr|seks yapmak}}, {{trad+|tr|fırçalamak}}, {{trad+|tr|elleşmek}}, {{trad+|tr|kapışmak}}, {{trad+|tr|kayışmak}}
+* {{T|uk}} : {{trad-|uk|трахати|R=trakhaty’}}, {{trad-|uk|трахатися|R=trakhatysya}}, {{trad+|uk|грати|R=hraty}},{{trad-|uk|займатися сексом|R=zaymatysya seksom}}
+* {{T|wa}} : {{trad+|wa|båjhî}}, {{trad+|wa|cougnî}}, {{trad+|wa|ahessî}}, {{trad+|wa|coûtchî}}
+{{trad-fin}}
+
+{{trad-début|Dominer, tromper}}
+* {{T|en}} : {{trad+|en|screw over}} {{vulgaire|nocat=1}}, {{trad+|en|fuck over}}
+* {{T|ary}} : {{trad|ary|زنا ، زل، ارتكب الفاحشة}}
+* {{T|hr}} : {{trad-|hr|sjebati znanje}}
+* {{T|es}} : {{trad+|es|joder}}
+* {{T|fi}} : {{trad+|fi|panna}}
+* {{T|it}} : {{trad+|it|fottere}}, {{trad+|it|inculare}}
+* {{T|avk}} : {{trad|avk|resté}}
+* {{T|oc}} : {{trad+|oc|sarclar}}
+* {{T|poitevin-saintongeais}} : {{trad|poitevin-saintongeais|vrdoesàe}}
+* {{T|pl}} : {{trad+|pl|spieprzyć}}, {{trad+|pl|spierdolić}}, {{trad+|pl|zjebać}}
+* {{T|scn}} : {{trad+|scn|fùttiri}}
+* {{T|wa}} : {{trad+|wa|djonde}}
+{{trad-fin}}
+
+===== {{S|traductions à trier}} =====
+{{trad-début}}
+* {{T|af|trier}} : {{trad+|af|soen}}, {{trad+|af|neuk}}, {{trad+|af|neuk}}
+* {{T|en|trier}} : {{trad+|en|screw}}
+* {{T|ang|trier}} : {{trad-|ang|cyssan}}
+* {{T|co|trier}} : {{trad+|co|basgiu}}
+* {{T|fo|trier}} : {{trad-|fo|kyssa}}, {{trad-|fo|hava samlegu við}}
+* {{T|fi|trier}} : {{trad+|fi|suudella}}
+* {{T|fy|trier}} : {{trad-|fy|patsje}}, {{trad+|fy|tútsje}}
+* {{T|hbo|trier}} : {{trad|hbo|נשק|dif=נשׁק}}
+* {{T|hu|trier}} : {{trad+|hu|csókol}}
+* {{T|is|trier}} : {{trad+|is|kyssa}}
+* {{T|it|trier}} : {{trad+|it|baciare}}
+* {{T|yua|trier}} : {{trad|yua|ts’u’uts’}}, {{trad|yua|ts’u’uts’ik}}, {{trad|yua|ts’iis}}, {{trad|yua|topik}}
+* {{T|no|trier}} : {{trad+|no|kysse}}
+* {{T|pap|trier}} : {{trad|pap|kusinchi}}, {{trad|pap|sunchi}}, {{trad|pap|hunga}}, {{trad|pap|kohe}}, {{trad|pap|koi}}, {{trad|pap|kue}}, {{trad|pap|limpia}}, {{trad|pap|hunga}}
+* {{T|pl|trier}} : {{trad+|pl|całować}}
+* {{T|pt|trier}} : {{trad+|pt|beijar}}, {{trad+|pt|copular}}, {{trad+|pt|transar}}, {{trad+|pt|coitar}}
+* {{T|ro|trier}} : {{trad+|ro|săruta}}
+* {{T|srn|trier}} : {{trad|srn|bosi}}
+* {{T|sv|trier}} : {{trad+|sv|kyssa}}, {{trad+|sv|pussa}}
+* {{T|tl|trier}} : {{trad-|tl|halik}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=fr|France|bɛ.ze|audio=Fr-baiser.ogg}}
+* {{écouter|lang=fr|France (Toulouse)|audio=LL-Q150 (fra)-Lepticed7-baiser.wav}}
+* {{écouter|lang=fr|France (Lyon)|audio=LL-Q150 (fra)-Ltrlg-baiser.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines1-baiser.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines2-baiser.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines3-baiser.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines5-baiser.wav}}
+* {{écouter|lang=fr||audio=LL-Q150 (fra)-Aemines4-baiser.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines6-baiser.wav}}
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-WikiLucas00-baiser.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-LoquaxFR-baiser.wav}}
+* {{écouter|Cornimont (France)||lang=fr|audio=LL-Q150 (fra)-Poslovitch-baiser.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-baiser.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{WP}}
+* {{Vikidia}}
+* [https://web.archive.org/web/20150829004852/http://www.tv5monde.com/cms/chaine-francophone/lf/Merci-Professeur/p-17081-Embrasser-et-baiser.htm?episode=167 Explication de Bernard Cerquiglini en images]
+
+=== {{S|références}} ===
+* {{R:TLFi}}
+
+[[Catégorie:Verbes ergatifs en français]]
+[[Catégorie:Euphémismes en français]]
+
+== {{langue|gallo}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|gallo}}
+
+=== {{S|nom|gallo}} ===
+{{gallo-rég|s=baiser}}
+'''baiser''' {{pron||gallo}} {{m}} {{gallo-non normalisé}}
+# {{Fougères|gallo}} [[partie|Partie]] non cuite d’un [[pain]] (du fait de contact pendant la cuisson).
+
+==== {{S|variantes}} ====
+* {{lien|baisure|gallo}}
+
+=== {{S|verbe|gallo}} ===
+'''baiser''' {{pron||gallo}} {{conjugaison|lang=gallo|groupe=1}} {{gallo-graphie|francisante}}
+# [[battre|Battre]], [[attraper]].
+# [[vider|Vider]] dans une [[écope]].
+
+=== {{S|références}} ===
+* {{R:Orain|ortho=baiser|p=6}}
+* {{R:Trémeur|vue=b}}

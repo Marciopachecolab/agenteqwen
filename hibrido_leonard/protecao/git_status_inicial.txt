@@ -1,0 +1,19 @@
+# Estado do repositorio principal antes de criar hibrido_leonard (2026-12-20T04:42:34-03:00)
+# Nota: a linha '?? hibrido_leonard/' foi retirada em 2026-12-20. Ela entrou porque o '>' criou
+# este arquivo dentro da pasta nova antes do 'git status'. A pre-checagem, rodada antes do mkdir, nao a tinha.
+branch: feat/v3-consolidation
+HEAD: 656060ea5c549a8da3773205f9f39dfdc6dbc505
+stash: 0 entradas
+--- git status --short
+ M configs/qwen8b_boost_v3_writer.json
+ M tests/test_agent_v3_writer.py
+?? "Infrorma\303\247\303\265es hist\303\263ricas.docx"
+?? executar_qwen14b_local.py
+?? preparar_versao_notebook.py
+?? qwen14/
+?? run-8b-loop6-colab.ipynb
+?? runs/agent/qwen8b_boost_v3_writer/20261219T011000923036Z_11c39d95/
+?? runs/agent/qwen8b_boost_v3_writer/20261219T030749281449Z_539aca2b/
+?? runs/agent/qwen8b_boost_v3_writer/20261219T033304791877Z_cc75a685/
+?? runs/agent/qwen8b_boost_v3_writer/20261219T065632143102Z_1712db49/
+?? tests/test_executar_qwen_local.py

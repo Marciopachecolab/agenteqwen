@@ -1,0 +1,2752 @@
+{
+ "_sobre": "Gerado por fichas/gerar_validacao.py. Não editar à mão.",
+ "fichas": [
+  {
+   "n": 1,
+   "etimo": "ADJUTARE",
+   "formas_indice": "`AIDIER > AIDER`",
+   "pagina": "55–56",
+   "capitulo": 5,
+   "id": "ADJUTARE",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "aider",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "aider": {
+     "link": "https://fr.wiktionary.org/wiki/aider",
+     "api": [
+      "e.de",
+      "ɛ.de"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[ẹdẹ́]",
+    "[ędẹ́]"
+   ],
+   "variantes": [
+    "[ẹdẹ́]",
+    "[ędẹ́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "catalogo_v3"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 3,
+   "etimo": "AMICUM",
+   "formas_indice": "`AMI`",
+   "pagina": "112",
+   "capitulo": 8,
+   "id": "AMICUM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "ami",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "ami": {
+     "link": "https://fr.wiktionary.org/wiki/ami",
+     "api": [
+      "a.mi"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[amí]"
+   ],
+   "variantes": [
+    "[amí]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "verificar_motor"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 4,
+   "etimo": "ANIMAM",
+   "formas_indice": "`ÂME`",
+   "pagina": "71–72",
+   "capitulo": 6,
+   "id": "ANIMAM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "âme",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "âme": {
+     "link": "https://fr.wiktionary.org/wiki/%C3%A2me",
+     "api": [
+      "ɑm",
+      "am"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[ấm]",
+    "[ám]"
+   ],
+   "variantes": [
+    "[ấm]",
+    "[ám]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "catalogo_v3"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 6,
+   "etimo": "BASIARE",
+   "formas_indice": "`BAISIER, BAISER`",
+   "pagina": "52–53",
+   "capitulo": 4,
+   "id": "BASIARE",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "baiser",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "baiser": {
+     "link": "https://fr.wiktionary.org/wiki/baiser",
+     "api": [
+      "bɛ.ze"
+     ],
+     "outras_pronuncias_na_pagina": [
+      "be.ze"
+     ],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[bęzẹ́]"
+   ],
+   "variantes": [
+    "[bęzẹ́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "catalogo_v3"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 7,
+   "etimo": "*BASSIARE",
+   "formas_indice": "`BAISSIER, BAISSER`",
+   "pagina": "152–153",
+   "capitulo": 10,
+   "id": "BASSIARE",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "baisser",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "baisser": {
+     "link": "https://fr.wiktionary.org/wiki/baisser",
+     "api": [
+      "be.se",
+      "bɛ.se"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[bẹsẹ́]",
+    "[bęsẹ́]"
+   ],
+   "variantes": [
+    "[bẹsẹ́]",
+    "[bęsẹ́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "asterisco",
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "catalogo_v3"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 8,
+   "etimo": "BÓNUM",
+   "formas_indice": "`BON`",
+   "pagina": "74",
+   "capitulo": 6,
+   "id": "BONUM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "bon",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "bon": {
+     "link": "https://fr.wiktionary.org/wiki/bon",
+     "api": [
+      "bɔ̃"
+     ],
+     "outras_pronuncias_na_pagina": [
+      "ba.ta.jɔ̃"
+     ],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[bǫ̃́]"
+   ],
+   "variantes": [
+    "[bǫ̃́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "lida: decisão do usuário: contaminação por família (Fase 2 revisada, item 6); além disso, a coluna de fenômenos do índice (ficha 8) foi lida nesta sessão"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 9,
+   "etimo": "CABALLICANTEM",
+   "formas_indice": "`CHEVAUCHANT`",
+   "pagina": "127–128",
+   "capitulo": 10,
+   "id": "CABALLICANTEM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "chevauchant",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "chevauchant": {
+     "link": "https://fr.wiktionary.org/wiki/chevauchant",
+     "api": [
+      "ʃə.vɔ.ʃɑ̃",
+      "ʃvɔ.ʃɑ̃"
+     ],
+     "outras_pronuncias_na_pagina": [
+      "ʃə.vo.ʃɑ̃"
+     ],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[še̥vǫšã́]",
+    "[švǫšã́]"
+   ],
+   "variantes": [
+    "[še̥vǫšã́]",
+    "[švǫšã́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "lida: decisão do usuário: contaminação por família (Fase 2 revisada, item 6)"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 10,
+   "etimo": "CABALLOS",
+   "formas_indice": "`CHEVAUS, CHEVAUX`",
+   "pagina": "90–91",
+   "capitulo": 7,
+   "id": "CABALLOS",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "chevaux",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "chevaux": {
+     "link": "https://fr.wiktionary.org/wiki/chevaux",
+     "api": [
+      "ʃə.vo",
+      "ʃfo"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[še̥vọ́]",
+    "[šfọ́]"
+   ],
+   "variantes": [
+    "[še̥vọ́]",
+    "[šfọ́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "catalogo_v3",
+    "verificar_motor"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 11,
+   "etimo": "CAELUM",
+   "formas_indice": "`CIEL`",
+   "pagina": "121–122",
+   "capitulo": 10,
+   "id": "CAELUM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "ciel",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "ciel": {
+     "link": "https://fr.wiktionary.org/wiki/ciel",
+     "api": [
+      "sjɛl"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[syę́l]"
+   ],
+   "variantes": [
+    "[syę́l]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "catalogo_v3"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 12,
+   "etimo": "CALUMNIAM",
+   "formas_indice": "`CHALONGE, CHALLENGE`",
+   "pagina": "163–164",
+   "capitulo": 11,
+   "id": "CALUMNIAM",
+   "medida": false,
+   "motivo_fora": "decisão do usuário (Fase 2 revisada, item 4): challenge é empréstimo do inglês e chalonge não tem página",
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "challenge",
+   "motivo_palavra": "o índice dá CHALONGE, CHALLENGE; as duas são consultadas",
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "challenge": {
+     "link": "https://fr.wiktionary.org/wiki/challenge",
+     "api": [
+      "tʃa.lɛndʒ",
+      "ʃa.lɑ̃ʒ"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": true,
+     "sem_secao_francesa": false
+    },
+    "chalonge": {
+     "link": "https://fr.wiktionary.org/wiki/chalonge",
+     "api": [],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": true
+    }
+   },
+   "alvos": [
+    "[tšalę́ndž]",
+    "[šalã́ž]"
+   ],
+   "variantes": [
+    "[tšalę́ndž]",
+    "[šalã́ž]"
+   ],
+   "erros_conversao": [],
+   "estado": "INCERTO",
+   "motivo_incerto": "a palavra moderna é empréstimo do inglês, não descende do étimo",
+   "marcas": [
+    "emprestimo_ingles",
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "catalogo_v3"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 13,
+   "etimo": "CAPILLOS",
+   "formas_indice": "`CHEVEUX`",
+   "pagina": "91–92",
+   "capitulo": 7,
+   "id": "CAPILLOS",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "cheveux",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "cheveux": {
+     "link": "https://fr.wiktionary.org/wiki/cheveux",
+     "api": [
+      "ʃə.vø",
+      "ʃfø"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[še̥vœ̣́]",
+    "[šfœ̣́]"
+   ],
+   "variantes": [
+    "[še̥vœ̣́]",
+    "[šfœ̣́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [],
+   "contaminada_por": [],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 16,
+   "etimo": "CLARITATEM",
+   "formas_indice": "`CLARTÉ`",
+   "pagina": "42",
+   "capitulo": 3,
+   "id": "CLARITATEM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "clarté",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "clarté": {
+     "link": "https://fr.wiktionary.org/wiki/clart%C3%A9",
+     "api": [
+      "klaʁ.te"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[klaRtẹ́]"
+   ],
+   "variantes": [
+    "[klaRtẹ́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "verificar_motor",
+    "negativos"
+   ],
+   "citada_nos_capitulos": false
+  },
+  {
+   "n": 17,
+   "etimo": "CLAVUM",
+   "formas_indice": "`CLOU`",
+   "pagina": "43–44",
+   "capitulo": 3,
+   "id": "CLAVUM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "clou",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "clou": {
+     "link": "https://fr.wiktionary.org/wiki/clou",
+     "api": [
+      "klu"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[klú]"
+   ],
+   "variantes": [
+    "[klú]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "catalogo_v3",
+    "verificar_motor"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 18,
+   "etimo": "COMMEATUM",
+   "formas_indice": "`CONGIÉ, CONGÉ`",
+   "pagina": "161–162",
+   "capitulo": 11,
+   "id": "COMMEATUM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "congé",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "congé": {
+     "link": "https://fr.wiktionary.org/wiki/cong%C3%A9",
+     "api": [
+      "kɔ̃.ʒe"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[kǫ̃žẹ́]"
+   ],
+   "variantes": [
+    "[kǫ̃žẹ́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [],
+   "contaminada_por": [],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 20,
+   "etimo": "CORIUM",
+   "formas_indice": "`CUIR`",
+   "pagina": "153–154",
+   "capitulo": 10,
+   "id": "CORIUM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "cuir",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "cuir": {
+     "link": "https://fr.wiktionary.org/wiki/cuir",
+     "api": [
+      "kɥiʁ"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[kẅíR]"
+   ],
+   "variantes": [
+    "[kẅíR]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [],
+   "contaminada_por": [],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 21,
+   "etimo": "*CORRUPTIATUS",
+   "formas_indice": "`CORROCIEZ > COURROUCÉ`",
+   "pagina": "146–148",
+   "capitulo": 10,
+   "id": "CORRUPTIATUS",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "courroucé",
+   "motivo_palavra": null,
+   "refeita_motivo": "índice, ficha 21: analogia *corruptiat > corroce",
+   "paginas_wiktionnaire": {
+    "courroucé": {
+     "link": "https://fr.wiktionary.org/wiki/courrouc%C3%A9",
+     "api": [
+      "ku.ʁu.se"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[kuRusẹ́]"
+   ],
+   "variantes": [
+    "[kuRusẹ́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "asterisco",
+    "refeita_por_analogia",
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "catalogo_v3",
+    "lida: coluna de fenômenos do índice (ficha 21) lida nesta sessão ao buscar refeitas por analogia"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 23,
+   "etimo": "CUNEUM",
+   "formas_indice": "`COIN`",
+   "pagina": "132–133",
+   "capitulo": 10,
+   "id": "CUNEUM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "coin",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "coin": {
+     "link": "https://fr.wiktionary.org/wiki/coin",
+     "api": [
+      "kwɛ̃"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[kwę̃́]"
+   ],
+   "variantes": [
+    "[kwę̃́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "catalogo_v3",
+    "verificar_motor"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 24,
+   "etimo": "DIURNOS",
+   "formas_indice": "`JORZ, JOURS`",
+   "pagina": "158–159",
+   "capitulo": 11,
+   "id": "DIURNOS",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "jours",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "jours": {
+     "link": "https://fr.wiktionary.org/wiki/jours",
+     "api": [
+      "ʒuʁ"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[žúR]"
+   ],
+   "variantes": [
+    "[žúR]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "verificar_motor"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 25,
+   "etimo": "DULCIAM",
+   "formas_indice": "`DOUCE`",
+   "pagina": "119–120",
+   "capitulo": 10,
+   "id": "DULCIAM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "douce",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "douce": {
+     "link": "https://fr.wiktionary.org/wiki/douce",
+     "api": [
+      "dus"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[dús]"
+   ],
+   "variantes": [
+    "[dús]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "catalogo_v3"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 26,
+   "etimo": "FACTUS",
+   "formas_indice": "`FEZ, FAITS`",
+   "pagina": "171–172",
+   "capitulo": 11,
+   "id": "FACTUS",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "faits",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "faits": {
+     "link": "https://fr.wiktionary.org/wiki/faits",
+     "api": [
+      "fɛ"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[fę́]"
+   ],
+   "variantes": [
+    "[fę́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [],
+   "contaminada_por": [],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 27,
+   "etimo": "FUSIÓNEM",
+   "formas_indice": "`FOISON`",
+   "pagina": "151–152",
+   "capitulo": 10,
+   "id": "FUSIONEM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "foison",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "foison": {
+     "link": "https://fr.wiktionary.org/wiki/foison",
+     "api": [
+      "fwa.zɔ̃"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [
+      "vieilli"
+     ],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[fwazǫ̃́]"
+   ],
+   "variantes": [
+    "[fwazǫ̃́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "forma_antiga_ou_marcada"
+   ],
+   "contaminada_por": [],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 28,
+   "etimo": "GAMBAM",
+   "formas_indice": "`JAMBE`",
+   "pagina": "126–127",
+   "capitulo": 10,
+   "id": "GAMBAM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "jambe",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "jambe": {
+     "link": "https://fr.wiktionary.org/wiki/jambe",
+     "api": [
+      "ʒɑ̃b"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[žã́b]"
+   ],
+   "variantes": [
+    "[žã́b]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "catalogo_v3"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 29,
+   "etimo": "GAUDIAM",
+   "formas_indice": "`JOIE`",
+   "pagina": "58–59",
+   "capitulo": 5,
+   "id": "GAUDIAM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "joie",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "joie": {
+     "link": "https://fr.wiktionary.org/wiki/joie",
+     "api": [
+      "ʒwa"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[žwá]"
+   ],
+   "variantes": [
+    "[žwá]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [],
+   "contaminada_por": [],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 30,
+   "etimo": "GENTEM",
+   "formas_indice": "`GENT` *(subst. fém.)*",
+   "pagina": "123",
+   "capitulo": 10,
+   "id": "GENTEM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "gent",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "gent": {
+     "link": "https://fr.wiktionary.org/wiki/gent",
+     "api": [
+      "ʒɑ̃",
+      "ʒɑ̃t"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [
+      "vieilli"
+     ],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[žã́]",
+    "[žã́t]"
+   ],
+   "variantes": [
+    "[žã́]",
+    "[žã́t]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "forma_antiga_ou_marcada",
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "catalogo_v3"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 31,
+   "etimo": "GENTILES",
+   "formas_indice": "`GENTIS, GENTILS`",
+   "pagina": "97",
+   "capitulo": 7,
+   "id": "GENTILES",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "gentils",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "gentils": {
+     "link": "https://fr.wiktionary.org/wiki/gentils",
+     "api": [
+      "ʒɑ̃.ti"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[žãtí]"
+   ],
+   "variantes": [
+    "[žãtí]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "catalogo_v3"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 32,
+   "etimo": "*GENUCULOS",
+   "formas_indice": "`GENOUZ, GENOUX`",
+   "pagina": "96",
+   "capitulo": 7,
+   "id": "GENUCULOS",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "genoux",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "genoux": {
+     "link": "https://fr.wiktionary.org/wiki/genoux",
+     "api": [
+      "ʒə.nu"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[že̥nú]"
+   ],
+   "variantes": [
+    "[že̥nú]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "asterisco"
+   ],
+   "contaminada_por": [],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 33,
+   "etimo": "GLACIAM",
+   "formas_indice": "`GLACE`",
+   "pagina": "120–121",
+   "capitulo": 10,
+   "id": "GLACIAM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "glace",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "glace": {
+     "link": "https://fr.wiktionary.org/wiki/glace",
+     "api": [
+      "ɡlas"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[glás]"
+   ],
+   "variantes": [
+    "[glás]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "catalogo_v3"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 34,
+   "etimo": "HONÓREM",
+   "formas_indice": "`ONOR, ENOR, ANOR > HONNEUR`",
+   "pagina": "40–41",
+   "capitulo": 3,
+   "id": "HONOREM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "honneur",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "honneur": {
+     "link": "https://fr.wiktionary.org/wiki/honneur",
+     "api": [
+      "ɔ.nœʁ"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[ǫnœ̨́R]"
+   ],
+   "variantes": [
+    "[ǫnœ̨́R]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "catalogo_v3"
+   ],
+   "citada_nos_capitulos": false
+  },
+  {
+   "n": 37,
+   "etimo": "INSIGNIAS",
+   "formas_indice": "`ENSEIGNES`",
+   "pagina": "140–141",
+   "capitulo": 10,
+   "id": "INSIGNIAS",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "enseignes",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "enseignes": {
+     "link": "https://fr.wiktionary.org/wiki/enseignes",
+     "api": [
+      "ɑ̃.sɛɲ"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[ãsę́n̮]"
+   ],
+   "variantes": [
+    "[ãsę́n̮]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "catalogo_v3"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 38,
+   "etimo": "ITERUM",
+   "formas_indice": "`OIRRE, ERRE`",
+   "pagina": "37–38",
+   "capitulo": 3,
+   "id": "ITERUM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "erre",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "erre": {
+     "link": "https://fr.wiktionary.org/wiki/erre",
+     "api": [
+      "ɛʁ"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[ę́R]"
+   ],
+   "variantes": [
+    "[ę́R]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [],
+   "contaminada_por": [],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 39,
+   "etimo": "JOCATUM",
+   "formas_indice": "`JOÉ, JOUÉ`",
+   "pagina": "156–157",
+   "capitulo": 11,
+   "id": "JOCATUM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "joué",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "joué": {
+     "link": "https://fr.wiktionary.org/wiki/jou%C3%A9",
+     "api": [
+      "ʒwe",
+      "ʒu.e"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[žwẹ́]",
+    "[žuẹ́]"
+   ],
+   "variantes": [
+    "[žwẹ́]",
+    "[žuẹ́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "catalogo_v3"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 40,
+   "etimo": "JUXTARE",
+   "formas_indice": "`JOSTER/JOUTER`",
+   "pagina": "172–173",
+   "capitulo": 11,
+   "id": "JUXTARE",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "jouter",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "jouter": {
+     "link": "https://fr.wiktionary.org/wiki/jouter",
+     "api": [
+      "ʒu.te"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[žutẹ́]"
+   ],
+   "variantes": [
+    "[žutẹ́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [],
+   "contaminada_por": [],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 41,
+   "etimo": "LAUDARE",
+   "formas_indice": "`LOUER`",
+   "pagina": "24–25",
+   "capitulo": 2,
+   "id": "LAUDARE",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "louer",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "louer": {
+     "link": "https://fr.wiktionary.org/wiki/louer",
+     "api": [
+      "lwe",
+      "lu.e"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[lwẹ́]",
+    "[luẹ́]"
+   ],
+   "variantes": [
+    "[lwẹ́]",
+    "[luẹ́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "catalogo_v3"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 43,
+   "etimo": "MACULAM",
+   "formas_indice": "`MAILLE`",
+   "pagina": "144",
+   "capitulo": 10,
+   "id": "MACULAM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": {
+    "palavra": "maille",
+    "api": "maj",
+    "citacao": "Prononciation et orthographe [mɑ:j] et [-a-]",
+    "link": "https://www.cnrtl.fr/definition/maille",
+    "arquivo": "fichas/fontes_tlfi/maille.html"
+   },
+   "palavra_moderna": "maille",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "maille": {
+     "link": "https://fr.wiktionary.org/wiki/maille",
+     "api": [
+      "mɑj"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[mấy]",
+    "[máy]"
+   ],
+   "variantes": [
+    "[mấy]",
+    "[máy]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "catalogo_v3",
+    "lida: exemplos históricos do TLFi (maclie) apareceram na saída ao extrair a pronúncia de maille (Fase 2 revisada, item 5)"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 46,
+   "etimo": "MEDIUM",
+   "formas_indice": "`MI`",
+   "pagina": "47–48",
+   "capitulo": 4,
+   "id": "MEDIUM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "mi-",
+   "motivo_palavra": "a página mi do Wiktionnaire é a nota musical (etimologia: Hino de São João Batista), não descende de MEDIUM; consulto o prefixo mi-",
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "mi-": {
+     "link": "https://fr.wiktionary.org/wiki/mi-",
+     "api": [
+      "mi"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[mí]"
+   ],
+   "variantes": [
+    "[mí]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "catalogo_v3"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 47,
+   "etimo": "MELIUS",
+   "formas_indice": "`MIEUX`",
+   "pagina": "98–99",
+   "capitulo": 7,
+   "id": "MELIUS",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "mieux",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "mieux": {
+     "link": "https://fr.wiktionary.org/wiki/mieux",
+     "api": [
+      "mjø"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[myœ̣́]"
+   ],
+   "variantes": [
+    "[myœ̣́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "lida: decisão do usuário: contaminação por família (Fase 2 revisada, item 6)"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 48,
+   "etimo": "MERCATUM",
+   "formas_indice": "`MARCHIÉ, MARCHÉ`",
+   "pagina": "124–125",
+   "capitulo": 10,
+   "id": "MERCATUM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "marché",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "marché": {
+     "link": "https://fr.wiktionary.org/wiki/march%C3%A9",
+     "api": [
+      "maʁ.ʃe"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[maRšẹ́]"
+   ],
+   "variantes": [
+    "[maRšẹ́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "verificar_motor"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 49,
+   "etimo": "MÍTTERE",
+   "formas_indice": "`METTRE`",
+   "pagina": "29",
+   "capitulo": 3,
+   "id": "MITTERE",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "mettre",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "mettre": {
+     "link": "https://fr.wiktionary.org/wiki/mettre",
+     "api": [
+      "mɛtʁ"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[mę́tR]"
+   ],
+   "variantes": [
+    "[mę́tR]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [],
+   "contaminada_por": [],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 50,
+   "etimo": "MONTANEAM",
+   "formas_indice": "`MONTAGNE`",
+   "pagina": "134–135",
+   "capitulo": 10,
+   "id": "MONTANEAM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "montagne",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "montagne": {
+     "link": "https://fr.wiktionary.org/wiki/montagne",
+     "api": [
+      "mɔ̃.taɲ"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[mǫ̃tán̮]"
+   ],
+   "variantes": [
+    "[mǫ̃tán̮]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [],
+   "contaminada_por": [],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 51,
+   "etimo": "NAUSEAM",
+   "formas_indice": "`NOISE`",
+   "pagina": "114",
+   "capitulo": 8,
+   "id": "NAUSEAM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "noise",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "noise": {
+     "link": "https://fr.wiktionary.org/wiki/noise",
+     "api": [
+      "nwaz"
+     ],
+     "outras_pronuncias_na_pagina": [
+      "nɔjz"
+     ],
+     "registros_primeira_acepcao": [
+      "vieilli",
+      "littéraire"
+     ],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[nwáz]"
+   ],
+   "variantes": [
+    "[nwáz]",
+    "[nwá]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "forma_antiga_ou_marcada"
+   ],
+   "contaminada_por": [],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 52,
+   "etimo": "NEGARE",
+   "formas_indice": "`NOIIER` *(refait en `NIER`)*",
+   "pagina": "57–58",
+   "capitulo": 5,
+   "id": "NEGARE",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "nier",
+   "motivo_palavra": null,
+   "refeita_motivo": "índice, ficha 52: refeito em nier",
+   "paginas_wiktionnaire": {
+    "nier": {
+     "link": "https://fr.wiktionary.org/wiki/nier",
+     "api": [
+      "nje"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[nyẹ́]"
+   ],
+   "variantes": [
+    "[nyẹ́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "refeita_por_analogia",
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "catalogo_v3",
+    "lida: coluna de fenômenos do índice (ficha 52) lida nesta sessão ao buscar refeitas por analogia"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 54,
+   "etimo": "NIGRUM",
+   "formas_indice": "`NOIR`",
+   "pagina": "169–170",
+   "capitulo": 11,
+   "id": "NIGRUM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "noir",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "noir": {
+     "link": "https://fr.wiktionary.org/wiki/noir",
+     "api": [
+      "nwaʁ",
+      "nwɑʁ"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[nwáR]",
+    "[nwấR]"
+   ],
+   "variantes": [
+    "[nwáR]",
+    "[nwấR]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [],
+   "contaminada_por": [],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 58,
+   "etimo": "OCULUM",
+   "formas_indice": "`ŒIL`",
+   "pagina": "50–51",
+   "capitulo": 4,
+   "id": "OCULUM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "œil",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "œil": {
+     "link": "https://fr.wiktionary.org/wiki/%C5%93il",
+     "api": [
+      "œj"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[œ̨́y]"
+   ],
+   "variantes": [
+    "[œ̨́y]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "lida: decisão do usuário: contaminação por família (Fase 2 revisada, item 6)"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 59,
+   "etimo": "PACARE",
+   "formas_indice": "`PAIIER, PAYER`",
+   "pagina": "167–168",
+   "capitulo": 11,
+   "id": "PACARE",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "payer",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "payer": {
+     "link": "https://fr.wiktionary.org/wiki/payer",
+     "api": [
+      "pe.je",
+      "pɛ.je"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[pẹyẹ́]",
+    "[pęyẹ́]"
+   ],
+   "variantes": [
+    "[pẹyẹ́]",
+    "[pęyẹ́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [],
+   "contaminada_por": [],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 60,
+   "etimo": "PALOS",
+   "formas_indice": "`PEUS/PIEUS, PIEUX`",
+   "pagina": "93",
+   "capitulo": 7,
+   "id": "PALOS",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "pieux",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "pieux": {
+     "link": "https://fr.wiktionary.org/wiki/pieux",
+     "api": [
+      "pjø"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[pyœ̣́]"
+   ],
+   "variantes": [
+    "[pyœ̣́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [],
+   "contaminada_por": [],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 61,
+   "etimo": "PAUCUM",
+   "formas_indice": "`POU, PEU`",
+   "pagina": "64",
+   "capitulo": 5,
+   "id": "PAUCUM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "peu",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "peu": {
+     "link": "https://fr.wiktionary.org/wiki/peu",
+     "api": [
+      "pø"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[pœ̣́]"
+   ],
+   "variantes": [
+    "[pœ̣́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "catalogo_v3"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 62,
+   "etimo": "PAVÓREM",
+   "formas_indice": "`PEOR, PEUR`",
+   "pagina": "103–104",
+   "capitulo": 8,
+   "id": "PAVOREM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "peur",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "peur": {
+     "link": "https://fr.wiktionary.org/wiki/peur",
+     "api": [
+      "pœʁ"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[pœ̨́R]"
+   ],
+   "variantes": [
+    "[pœ̨́R]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "lida: derivação parcial lida no exemplo trabalhado do cap. 9 (p. 104): [pœ̣́], [pœ̨́ʀ]"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 63,
+   "etimo": "PETRAM",
+   "formas_indice": "`PIERRE`",
+   "pagina": "33",
+   "capitulo": 3,
+   "id": "PETRAM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "pierre",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "pierre": {
+     "link": "https://fr.wiktionary.org/wiki/pierre",
+     "api": [
+      "pjɛʁ"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[pyę́R]"
+   ],
+   "variantes": [
+    "[pyę́R]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "verificar_motor"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 65,
+   "etimo": "PLAGAM",
+   "formas_indice": "`PLAIE`",
+   "pagina": "166–167",
+   "capitulo": 11,
+   "id": "PLAGAM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "plaie",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "plaie": {
+     "link": "https://fr.wiktionary.org/wiki/plaie",
+     "api": [
+      "plɛ"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[plę́]"
+   ],
+   "variantes": [
+    "[plę́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [],
+   "contaminada_por": [],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 67,
+   "etimo": "PRECARE",
+   "formas_indice": "`PREIER, PROIER`",
+   "pagina": "67–68",
+   "capitulo": 5,
+   "id": "PRECARE",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "prier",
+   "motivo_palavra": "o índice (ficha 67) diz: refeito em prier (XIVᵉ s.)",
+   "refeita_motivo": "índice, ficha 67: refeito em prier (XIVᵉ s.)",
+   "paginas_wiktionnaire": {
+    "prier": {
+     "link": "https://fr.wiktionary.org/wiki/prier",
+     "api": [
+      "pʁi.je"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[pRiyẹ́]"
+   ],
+   "variantes": [
+    "[pRiyẹ́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "refeita_por_analogia",
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "lida: exemplo trabalhado do cap. 5 (pp. 67–68), lido na Fase 2 ao extrair as 24"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 68,
+   "etimo": "PRECAT",
+   "formas_indice": "`PRIE`",
+   "pagina": "61",
+   "capitulo": 5,
+   "id": "PRECAT",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "prie",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "prie": {
+     "link": "https://fr.wiktionary.org/wiki/prie",
+     "api": [
+      "pʁi"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[pRí]"
+   ],
+   "variantes": [
+    "[pRí]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "lida: decisão do usuário: contaminação por família (Fase 2 revisada, item 6)"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 69,
+   "etimo": "PREHENSIÓNEM",
+   "formas_indice": "`PRISON`",
+   "pagina": "187–188",
+   "capitulo": 13,
+   "id": "PREHENSIONEM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "prison",
+   "motivo_palavra": null,
+   "refeita_motivo": "índice, ficha 69: e inicial > i por analogia com pris/prīsī",
+   "paginas_wiktionnaire": {
+    "prison": {
+     "link": "https://fr.wiktionary.org/wiki/prison",
+     "api": [
+      "pʁi.zɔ̃"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[pRizǫ̃́]"
+   ],
+   "variantes": [
+    "[pRizǫ̃́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "refeita_por_analogia",
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "lida: coluna de fenômenos do índice (ficha 69) lida nesta sessão ao buscar refeitas por analogia"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 71,
+   "etimo": "*PROPEANUM",
+   "formas_indice": "`PROCHAIN`",
+   "pagina": "83–84",
+   "capitulo": 6,
+   "id": "PROPEANUM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "prochain",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "prochain": {
+     "link": "https://fr.wiktionary.org/wiki/prochain",
+     "api": [
+      "pʁɔ.ʃɛ̃"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[pRǫšę̃́]"
+   ],
+   "variantes": [
+    "[pRǫšę̃́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "asterisco"
+   ],
+   "contaminada_por": [],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 73,
+   "etimo": "PUNGIT",
+   "formas_indice": "`POINT`",
+   "pagina": "139",
+   "capitulo": 10,
+   "id": "PUNGIT",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "point",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "point": {
+     "link": "https://fr.wiktionary.org/wiki/point",
+     "api": [
+      "pwɛ̃"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[pwę̃́]"
+   ],
+   "variantes": [
+    "[pwę̃́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "catalogo_v3",
+    "verificar_motor"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 74,
+   "etimo": "RATIONEM",
+   "formas_indice": "`RAISON`",
+   "pagina": "149–150",
+   "capitulo": 10,
+   "id": "RATIONEM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "raison",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "raison": {
+     "link": "https://fr.wiktionary.org/wiki/raison",
+     "api": [
+      "ʁɛ.zɔ̃"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[Ręzǫ̃́]"
+   ],
+   "variantes": [
+    "[Ręzǫ̃́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [],
+   "contaminada_por": [],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 75,
+   "etimo": "REFUSAT",
+   "formas_indice": "`REÜSE, RUSE`",
+   "pagina": "113",
+   "capitulo": 8,
+   "id": "REFUSAT",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "ruse",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "ruse": {
+     "link": "https://fr.wiktionary.org/wiki/ruse",
+     "api": [
+      "ʁyz"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[Rǘz]"
+   ],
+   "variantes": [
+    "[Rǘz]",
+    "[Rǘ]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [],
+   "contaminada_por": [],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 78,
+   "etimo": "SANCTUM",
+   "formas_indice": "`SAINT`",
+   "pagina": "137–138",
+   "capitulo": 10,
+   "id": "SANCTUM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "saint",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "saint": {
+     "link": "https://fr.wiktionary.org/wiki/saint",
+     "api": [
+      "sɛ̃"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[sę̃́]"
+   ],
+   "variantes": [
+    "[sę̃́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "verificar_motor"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 80,
+   "etimo": "SERVIENTEM",
+   "formas_indice": "`SERGENT`",
+   "pagina": "162–163",
+   "capitulo": 11,
+   "id": "SERVIENTEM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "sergent",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "sergent": {
+     "link": "https://fr.wiktionary.org/wiki/sergent",
+     "api": [
+      "sɛʁ.ʒɑ̃"
+     ],
+     "outras_pronuncias_na_pagina": [
+      "sɛʁʒ"
+     ],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[sęRžã́]"
+   ],
+   "variantes": [
+    "[sęRžã́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [],
+   "contaminada_por": [],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 81,
+   "etimo": "SÉRVUM",
+   "formas_indice": "`SERF`",
+   "pagina": "30",
+   "capitulo": 3,
+   "id": "SERVUM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "serf",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "serf": {
+     "link": "https://fr.wiktionary.org/wiki/serf",
+     "api": [
+      "sɛʁf",
+      "sɛʁ"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[sę́Rf]",
+    "[sę́R]"
+   ],
+   "variantes": [
+    "[sę́Rf]",
+    "[sę́R]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [],
+   "contaminada_por": [],
+   "citada_nos_capitulos": false
+  },
+  {
+   "n": 82,
+   "etimo": "*SUNNIU",
+   "formas_indice": "`SOIN`",
+   "pagina": "135–136",
+   "capitulo": 10,
+   "id": "SUNNIU",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "soin",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "soin": {
+     "link": "https://fr.wiktionary.org/wiki/soin",
+     "api": [
+      "swɛ̃"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[swę̃́]"
+   ],
+   "variantes": [
+    "[swę̃́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "asterisco",
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "verificar_motor"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 83,
+   "etimo": "*TALIATU",
+   "formas_indice": "`TAILLIÉ, TAILLÉ`",
+   "pagina": "142",
+   "capitulo": 10,
+   "id": "TALIATU",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": {
+    "palavra": "taillé",
+    "api": "ta.je",
+    "citacao": "Prononciation et orthographe [tɑje], [ta-]",
+    "link": "https://www.cnrtl.fr/definition/taill%C3%A9",
+    "arquivo": "fichas/fontes_tlfi/taillé.html"
+   },
+   "palavra_moderna": "taillé",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "taillé": {
+     "link": "https://fr.wiktionary.org/wiki/taill%C3%A9",
+     "api": [
+      "tɑ.je"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[tâyẹ́]",
+    "[tayẹ́]"
+   ],
+   "variantes": [
+    "[tâyẹ́]",
+    "[tayẹ́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "asterisco",
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "lida: exemplos históricos do TLFi (taillié, talié, tailliez) apareceram na saída ao extrair a pronúncia de taillé/tailler (Fase 2 revisada, item 5)"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 84,
+   "etimo": "ÚNUM",
+   "formas_indice": "`UN`",
+   "pagina": "78–79",
+   "capitulo": 6,
+   "id": "UNUM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "un",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "un": {
+     "link": "https://fr.wiktionary.org/wiki/un",
+     "api": [
+      "œ̃"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[œ̨̃́]"
+   ],
+   "variantes": [
+    "[œ̨̃́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [],
+   "contaminada_por": [],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 85,
+   "etimo": "*USTIUM",
+   "formas_indice": "`HUIS`",
+   "pagina": "60",
+   "capitulo": 5,
+   "id": "USTIUM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "huis",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "huis": {
+     "link": "https://fr.wiktionary.org/wiki/huis",
+     "api": [
+      "ɥi"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [
+      "vieilli",
+      "littéraire"
+     ],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[ẅí]"
+   ],
+   "variantes": [
+    "[ẅí]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [
+    "asterisco",
+    "forma_antiga_ou_marcada",
+    "contaminada"
+   ],
+   "contaminada_por": [
+    "catalogo_v3"
+   ],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 86,
+   "etimo": "VICINUM",
+   "formas_indice": "`VOISIN`",
+   "pagina": "76–77",
+   "capitulo": 6,
+   "id": "VICINUM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "voisin",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "voisin": {
+     "link": "https://fr.wiktionary.org/wiki/voisin",
+     "api": [
+      "vwa.zɛ̃"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[vwazę̃́]"
+   ],
+   "variantes": [
+    "[vwazę̃́]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [],
+   "contaminada_por": [],
+   "citada_nos_capitulos": true
+  },
+  {
+   "n": 89,
+   "etimo": "VIRTÚTEM",
+   "formas_indice": "`VERTU`",
+   "pagina": "31",
+   "capitulo": 3,
+   "id": "VIRTUTEM",
+   "medida": true,
+   "motivo_fora": null,
+   "pronuncia_tlfi": null,
+   "palavra_moderna": "vertu",
+   "motivo_palavra": null,
+   "refeita_motivo": null,
+   "paginas_wiktionnaire": {
+    "vertu": {
+     "link": "https://fr.wiktionary.org/wiki/vertu",
+     "api": [
+      "vɛʁ.ty"
+     ],
+     "outras_pronuncias_na_pagina": [],
+     "registros_primeira_acepcao": [],
+     "emprestimo_ingles": false,
+     "sem_secao_francesa": false
+    }
+   },
+   "alvos": [
+    "[vęRtǘ]"
+   ],
+   "variantes": [
+    "[vęRtǘ]"
+   ],
+   "erros_conversao": [],
+   "estado": "ok",
+   "motivo_incerto": null,
+   "marcas": [],
+   "contaminada_por": [],
+   "citada_nos_capitulos": true
+  }
+ ]
+}

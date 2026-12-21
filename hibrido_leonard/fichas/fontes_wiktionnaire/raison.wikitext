@@ -1,0 +1,340 @@
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{siècle|XII}}{{R|TLFi}} Du {{étyl|la|fr|mot=ratio|dif=ratio, rationem|sens=compte, calcul, raisonnement}}{{R|Littré}}, en {{étyl|fro|fr|mot=raisne}}.
+
+=== {{S|nom|fr}} ===
+{{fr-rég|ʁɛ.zɔ̃}}
+'''raison''' {{pron|ʁɛ.zɔ̃|fr}} {{f}}
+# {{au singulier}} [[faculté|Faculté]] [[intellectuel]]le par laquelle l’[[homme]] [[connaître|connaît]], [[juge]] et se [[conduit]] ; [[entendement]].
+#* {{exemple | lang=fr
+ | Ce principe de la philosophie cartésienne, ''je pense, donc je suis'', est ce que les adversaires du cartésianisme ont attaqué avec le plus de persévérance; et cela se conçoit, car ce principe admis, l'autorité de la conscience et de la '''raison''' s'ensuit nécessairement.
+ | source=Jules Simon, ''Introduction de: « Œuvres de Descartes »'', édition Charpentier à Paris, 1845}}
+#* {{exemple | lang=fr
+ | Nous aurions pu discuter à l'infini sans tomber d'accord sur la nécessité qu'évoquait l'inspecteur. C'était, en effet, plus au sentiment qu'à la '''raison''' qu'il appartenait, somme toute, de nous départager.
+ | source={{Citation/Francis Carco/Messieurs les vrais de vrai/1927}}}}
+#* {{exemple | lang=fr
+ | L’esprit de l’islam n'est pas rationnel, au sens grec du terme, puisque Dieu était au-delà de la '''raison''' et que « Son ordonnance de l'univers » devait être acceptée et non expliquée.
+ | source=Panayiotis Jerasimof Vatikiotis, ''L’Islam et l’État'', 1987, traduction d’Odette Guitard, 1992}}
+#* {{exemple | lang=fr
+ | Souvent, l'instance pour connaître le monde et prendre le contrôle de soi-même a été désignée sous le nom de « '''raison''' ». Celle-ci s'inscrit dans une structure hiérarchique où elle se trouve à représenter le plus haut de l'esprit, alors que les autres instances, imagination, mémoire, perception, sensation, se situent de l'autre côté, en direction du corps.
+ | source=Pierre Bertrand, ''Éloge de la fragilité'', éditions Liber, Montréal, 2000, page 121}}
+#* {{exemple | lang=fr | Sa '''raison''' s’affaiblit. — Sa '''raison''' s’égare. — Un être privé de '''raison'''. — Il a recouvré la '''raison'''.}}
+# {{au singulier}} {{en particulier}} {{lexique|philosophie|fr}} Ensemble de [[principe]]s [[philosophique]]s de la [[connaissance]] ou de l'[[action]]
+#* {{exemple | lang=fr
+ | L'âme de Wesley avait besoin d'un feu plus vif. Un jour (24 mai 1738), dans une sorte d’illumination, il entrevit la vraie foi qui est un lien vivant et non une opération de la '''raison'''.
+ | source={{w|André Maurois}}, ''Histoire de l'Angleterre'', Fayard & C{{e|ie}}, 1937, page 600}}
+#* {{exemple | lang=fr
+ | Si Gobineau a été l'objet du dégoût, de la crainte, de l’ostracisme de nos « rationalistes », c'est qu'il s'est élevé à la fois contre leurs faux raisonnements et contre leur absurde principe de la primauté de la '''raison'''.
+ | source={{w|Louis Thomas}}, ''Arthur de Gobineau, inventeur du racisme (1816-1882)'', Paris : Mercure de France, 1941, page 33}}
+#* {{exemple | lang=fr
+ | Luther blâmait la '''raison''' d'être « une belle putain » et la « fiancée du diable ». Il écrivait : « Il n'existe sur Terre, parmi tous les périls, rien de plus dangereux qu'une '''raison''' adroite et bien pourvue, surtout si elle s'occupe de questions spirituelles qui touchent à l'âme et à Dieu ».
+ | source=David E. Walker, ''La pauvreté de la foi'', dans ''{{w|Le Québec sceptique}}'', {{n°|21}}, hiver 1992, page 32}}
+# {{au singulier}} [[faculté|Faculté]] de [[raisonner]], d’[[établir]] des [[démonstration]]s, d’[[administrer]] des [[preuve]]s.
+#* {{exemple | lang=fr | La '''raison''' discursive.}}
+#* {{exemple | lang=fr | La '''raison''' géométrique.}}
+# {{au singulier}} Le [[bon sens]], le bon [[usage]] de la '''raison''', la [[sagesse]], la [[justesse]] d’[[esprit]].
+#* ''La parfaite '''raison''' fuit toute extrémité,<br />Et veut que l’on soit sage avec sobriété.'' {{source|{{w|Molière}}, ''[[w:Le Misanthrope ou l'Atrabilaire amoureux|Le Misanthrope]]'', ''Philinte'', ''acte I'', ''scène I'', 1667}}
+#* {{exemple | lang=fr
+ | Il faut que la '''raison''' domine tous nos actes. Or, que nous dit la '''raison''' : c’est que si le colonel Everest et ses compagnons, harassés par un voyage pénible, manquant peut-être du nécessaire, perdus dans cette solitaire contrée, ne nous trouvaient pas au lieu de rendez-vous, nous serions blâmables à tous égards.
+ | source={{w|Jules Verne}}, ''[[s:Aventures de trois Russes et de trois Anglais|Aventures de trois Russes et de trois Anglais]]'', 1872}}
+# {{au singulier}} Ce qui est de [[devoir]], de [[droit]], d’[[équité]], de [[justice]].
+#* {{exemple|lang=fr|La femelle n’assiste plus à des combats sanglants et la '''raison''' dit que cela est beaucoup mieux.|source={{w|Madeleine Pelletier}}, {{WS|''La Guerre est-elle naturelle ?''}}, IV, Groupe de propagande par la brochure, 1931, page 11}}
+#* {{exemple | lang=fr | Se rendre à la '''raison'''.}}
+#* {{exemple | lang=fr | Réduire quelqu’un à la '''raison''', le ranger, l’amener, le mettre à la '''raison'''.}}
+#* {{exemple | lang=fr | La droite '''raison''' le veut.}}
+#* {{exemple | lang=fr | C’est la '''raison''' même.}}
+#* {{exemple | lang=fr | C’est '''raison''', c’est bien '''raison''' que chacun soit maître chez soi.}}
+#* {{exemple | lang=fr | Cela est contre tout droit et '''raison''', contre toute '''raison'''.}}
+#* {{exemple | lang=fr | Mettre la '''raison''' de son côté.}}
+#* ''Mettre quelqu’un à la '''raison''''' signifie réduire quelqu’un par la force.
+#* {{exemple | lang=fr
+ | Un homme politique ne doit pas devancer les circonstances. C’est un tort que d’avoir '''raison''' trop tôt. On ne fait pas les affaires avec des penseurs.
+ | source={{w|Anatole France}}, ''{{ws|Le Lys rouge/Texte entier|Le Lys rouge}}'', 1894, réédition Le Livre de Poche, page 327}}
+#* ''Avoir '''raison''','' être fondé dans ce qu’on dit, dans ce qu’on fait.
+#* {{exemple | lang=fr | Vous avez tort, c’est lui qui a '''raison'''.}}
+#* {{exemple | lang=fr | Il a '''raison''' contre vous.}}
+#* {{exemple | lang=fr | C’est un homme qui veut toujours avoir '''raison'''.}}
+#* {{exemple | lang=fr | Ils prétendent tous deux avoir '''raison'''.}}
+#* {{exemple | lang=fr | Il a eu '''raison''' de congédier ce domestique.}}
+#* {{exemple | lang=fr | Il a eu '''raison''' en cela.}}
+#* {{exemple | lang=fr | Vous n’avez pas eu '''raison''' de vous emporter ainsi contre lui.}}
+# {{au singulier}} [[réparation|Réparation]] d’un [[outrage]], d’un [[affront]].
+#* {{exemple | lang=fr | Demander, tirer '''raison''' d’une offense.}}
+#* {{exemple | lang=fr | Demander '''raison''' à quelqu’un.}}
+#* {{exemple | lang=fr | Tirer '''raison''' de quelqu’un.}}
+#* {{exemple | lang=fr | Faire '''raison''' à quelqu’un.}}
+# [[preuve|Preuve]] par [[discours]], par [[argument]].
+#* {{exemple | lang=fr | Forte, puissante '''raison'''.}}
+#* {{exemple | lang=fr | '''Raison''' démonstrative, décisive, péremptoire.}}
+#* {{exemple | lang=fr | '''Raison''' valable.}}
+#* {{exemple | lang=fr | Faible '''raison'''.}}
+#* {{exemple | lang=fr | '''Raison''' plausible, spécieuse.}}
+#* {{exemple | lang=fr | Donnez-nous de meilleures '''raisons'''.}}
+#* {{exemple | lang=fr | Je suis frappé, touché de vos '''raisons'''.}}
+#* {{exemple | lang=fr | Il m’a payé de mauvaises '''raisons'''.}}
+#* {{exemple | lang=fr | Je me rends à vos '''raisons'''.}}
+#* {{exemple|lang=fr|D’ailleurs jamais je n’avais vu maman se rendre à des '''raisons''', avoir l’air seulement de les avoir entendues.|source={{w|François Mauriac}}, ''{{w|Un adolescent d’autrefois}}'', Flammarion, 1969, page 200}}
+# {{ancre|sujet}} [[sujet|Sujet]] ; [[cause]] ; [[motif]].
+#* {{exemple | lang=fr | Il était question dans la complainte d’un assassin qui expose aux juges les '''raisons''' qui l’ont poussé à tuer sa maîtresse. | source={{Citation/Francis Carco/L’Homme de minuit/1938}}}}
+#* {{exemple | lang=fr |Il est venu là pour trouver la '''raison''' du suicide d'une jeune femme. Qu'il fasse son boulot! Il se met à fouiller avec plus de précision, ouvrant les boîtes à chaussures, les tiroirs, les coffrets à souvenirs. | source=  {{w|Yvan Noé}}, ''La peur blême'', chapitre 4, Éditions de l'Arabesque, 1958}}
+#* {{exemple | lang=fr | C’est pourquoi José n’avait pas compris grand-chose aux '''raisons''' fournies par Esprit et qui voulaient qu’on épargnât Castagnier, meurtrier de ses copains, ses copains qui avaient eu confiance en lui.| source=Exbrayat, ''Les Menteuses'', Librairie des Champs-Élysées, 1970, chapitre IV}}
+#* {{exemple|lang=fr|
+– Notre baron, c’est un brave homme et quand on a été un brave homme toute sa vie, on se met pas à tuer les gens sans '''raison'''.<br
+/>– Sans '''raison''', sans '''raison''', faudrait voir !
+|source={{w|Charles Exbrayat}}, ''{{w|Au Trois Cassoulets}}'', Librairie des Champs-Élysées, 1971, pages 52-53}}
+#* {{exemple|lang=fr| Aujourd'hui, la moitié des communautés amish de Pennsylvanie ne pratiquent plus la culture du tabac pour des '''raisons''' morales : est-il concevable de cultiver une plante dangereuse pour la santé de l'homme ? |source=Jacques Légeret, ''L'énigme amish : Vivre au XXI{{e}} siècle comme au XVII{{e}}'', chapitre 22 : ''L'agriculture'', Éditions Labor et Fides, 2000}}
+#* {{exemple | lang=fr | Catherine Guillouard, la PDG de la RATP, va quitter ses fonctions, « pour '''raisons''' personnelles », ont annoncé, jeudi, le gouvernement et l’entreprise publique. | source=journal ''20 minutes'', édition Paris-IDF, 2 septembre 2022, page 2}}
+# {{lexique|droit|fr}} [[titre|Titre]]s et [[prétention]]s qu’une [[personne]] peut avoir. On l’emploie [[principalement]] dans ces [[phrase]]s :
+#* {{exemple | lang=fr | Céder ses droits, noms, '''raisons''' et actions; être subrogé aux droits, noms, '''raisons''' et actions de quelqu’un.}}
+#* {{exemple|'''raison''' sociale
+|lang=fr}}
+# {{lexique|droit|fr}} [[dénomination|Dénomination]] d’une [[société]] par les noms des [[associé]]s, [[énoncé]]s de la manière [[prévoir|prévue]] par l’[[acte]] d’[[association]] pour [[signer]] toutes les [[pièce]]s [[commercial]]es.
+#* {{exemple | lang=fr | Cette maison de banque est sous la '''raison''', sous la '''raison''' sociale Gautier, Lefèvre et compagnie.}}
+# {{désuet|fr}} La [[part]] d’un associé dans le [[fonds]] d’une [[société]] de [[commerce]].
+#* {{exemple | lang=fr | Sa '''raison''' est d’un tiers, d’un cinquième.'' En ce sens il a vieilli; on dit : ''Son intérêt, sa part est de tant.}}
+# {{lexique|mathématiques|fr}} [[différence|Différence]] ou [[quotient]] de [[deux]] termes [[consécutif]]s, dans une [[progression]] [[suite arithmétique|arithmétique]] ou [[suite géométrique|géométrique]].
+#* {{exemple | lang=fr
+ | 1=''Dans le deuxième cas, montrer que le mouvement est uniformément accéléré en vérifiant que la vitesse varie linéairement avec le temps (v = at + b) ou, ce qui est équivalent, en vérifiant que les intervalles entre les points forment une progression arithmétique de '''raison''' r = a(Δt){{e|2}}''.
+ | source=Roger Duffait, ''Expériences de physique: CAPES de sciences physiques'', Éditions Bréal, {{2e|édition}}, 1996, page 213}}
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[à juste raison]]
+* [[à plus forte raison]]
+* [[à raison]]
+* [[à raison de]]
+* [[à telle fin que de raison]]
+* [[à tort ou à raison]]
+* [[âge de raison]]
+* [[avoir des raisons]]  
+* [[avoir raison]]
+* [[avoir raison de]]   
+* [[avoir ses raisons]]
+* [[brise-raison]]
+* [[chercher des raisons]]  
+* [[comme de raison]]
+* [[contre-raison]]
+* [[demander raison]]
+* [[déraison]]
+* [[donner raison]]
+* [[en raison de]]
+* [[entendre raison]] 
+* [[entre le cœur et la raison]]
+* [[entreprise à raison individuelle]]
+* [[faire raison]]
+* [[livre de raison]]  
+* [[mariage de raison]]
+* [[mettre à la raison]]
+* [[mouche-sans-raison]]
+* [[ni rime ni raison]]
+* [[n’y avoir aucune raison]]
+* [[parler raison]]  
+* [[perdre la raison]]
+* [[plus que de raison]]
+* [[pour raison de quoi]]
+* [[pour une raison ou pour une autre]]
+* [[pour valoir ce que de raison]]
+* [[raison de plus]]
+* [[raison d’État]]
+* [[raison d’être]]
+* [[raison directe]]
+* [[raison du plus fort]]
+* [[raison inverse]]
+* [[raison sociale]]
+* {{lien|raisonner|fr}}
+* [[rendre raison]]  
+* [[rendre raison]]  
+* [[revenir à la raison]]
+*{{l|sans raison|fr}}
+* [[sans rime ni raison]]
+* [[tirer raison]]
+{{)}}
+
+==== {{S|phrases}} ====
+* [[comparaison n’est pas raison]]
+* [[il faut raison garder]]
+* [[il faut savoir raison garder]]
+* [[la raison du plus fort est toujours la meilleure]]
+* [[le cœur a ses raisons que la raison ignore]]
+* [[le cœur a ses raisons que la raison ne connaît pas]]
+* [[le cœur a ses raisons que la raison ne connaît point]]
+* [[t’as raison]]
+* [[tu as raison]]
+* [[y a pas de raison]]
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|droits humains|réponse}}
+
+==== {{S|traductions}} ====
+{{trad-début|Faculté intellectuelle par laquelle l’homme connaît, juge et se conduit|1}}
+* {{T|de}} : {{trad+|de|Vernunft|f}}
+* {{T|en}} : {{trad+|en|reason}}
+* {{T|eu}} : {{trad-|eu|arrazoi}}
+* {{T|br}} : {{trad+|br|poell|m}}, {{trad+|br|skiant|f}}
+* {{T|ca}} : {{trad+|ca|raó}}
+* {{T|hr}} : {{trad+|hr|razum}}
+* {{T|da}} : {{trad-|da|fornuft}}
+* {{T|es}} : {{trad+|es|razón|f}}
+* {{T|fi}} : {{trad+|fi|järki}}
+* {{T|gallo}} : {{trad|gallo|ràézon}}
+* {{T|id}} : {{trad+|id|nalar}}, {{trad+|id|rasio}}
+* {{T|it}} : {{trad+|it|ragione}}
+* {{T|avk}} : {{trad|avk|ova}}
+* {{T|lep}} : {{trad|lep|ᰠᰮᰶ}}, {{trad|lep|ᰠᰦᰭ}}
+* {{T|lorrain}} : {{trad|lorrain|râhon|f}}, {{trad|lorrain|rohon|f}}, {{trad|lorrain|rajo|f}}, {{trad|lorrain|rôjon|f}}
+* {{T|nl}} : {{trad+|nl|rede|f}}
+* {{T|niv}} : {{trad|niv|ӄ’оӻа}}
+* {{T|oc}} : {{trad+|oc|rason}}
+* {{T|ryu}} : {{trad|ryu|心}}, {{trad|ryu|芯}}, {{trad|ryu|しん|tr=shin}}, {{trad|ryu|筋}}, {{trad|ryu|しじ|tr=shiji}}
+* {{T|pl}} : {{trad+|pl|rozum}}
+* {{T|pt}} : {{trad+|pt|razão}}
+* {{T|se}} : {{trad|se|jierbmi}}
+* {{T|zdj}} : {{trad|zdj|âkili}}
+* {{T|scn}} : {{trad+|scn|raggiuni}}
+* {{T|solrésol}} : {{trad|solrésol|domilafa}}, {{trad|solrésol|d'omilafa}}
+* {{T|sv}} : {{trad+|sv|förnuft}}
+* {{T|cs}} : {{trad+|cs|rozum}}
+* {{T|tourangeau}} : {{trad|tourangeau|airzon}}
+* {{T|uk}} : {{trad+|uk|розум|tr=rozum}}
+{{trad-fin}}
+
+{{trad-début|Ce qui est de devoir, de droit, d’équité, de justice|5}}
+* {{T|de}} : {{trad+|de|Recht|n}}
+* {{T|hr}} : {{trad+|hr|pravo}}
+* {{T|pl}} : {{trad+|pl|racja}}
+* {{T|swb}} : {{trad|swb|haki}}
+* {{T|zdj}} : {{trad|zdj|haki}}
+* {{T|sv}} : {{trad+|sv|rätt}}
+* {{T|uk}} : {{trad+|uk|рація|tr=racija}}
+{{trad-fin}}
+
+{{trad-début|Réparation d’un outrage, d’un affront|6}}
+* {{T|hr}} : {{trad-|hr|pravda}}
+* {{T|sv}} : {{trad+|sv|förklaring}}, {{trad+|sv|upprättelse}}
+{{trad-fin}}
+
+{{trad-début|Sujet, cause, motif|8}}
+* {{T|de}} : {{trad+|de|Grund|m}}
+* {{T|ar}} : {{trad-|ar|سبب|tr=sabab}}
+* {{T|br}} : {{trad+|br|abeg|m}}
+* {{T|ca}} : {{trad+|ca|raó}}, {{trad+|ca|causa}}, {{trad+|ca|motiu}}
+* {{T|zh}} : {{trad+|zh|所为|tr=suǒwèi|tradi=所為}}
+* {{T|kw}} : {{trad-|kw|acheson}}
+* {{T|co}} : {{trad-|co|ragiòne}}
+* {{T|hr}} : {{trad+|hr|razlog}}
+* {{T|es}} : {{trad+|es|razón|f}}, {{trad+|es|causa}}, {{trad+|es|motivo}}
+* {{T|eo}} : {{trad+|eo|kialo}}
+* {{T|id}} : {{trad+|id|alasan}}
+* {{T|it}} : {{trad+|it|ragione}}
+* {{T|ja}} : {{trad+|ja|所為|tr=sei}}, {{trad+|ja|所為|tr=shoi}}
+* {{T|avk}} : {{trad|avk|lazava}}
+* {{T|lac}} : {{trad|lac|bʌꞌwir}}
+* {{T|lep}} : {{trad|lep|ᰊᰰᰶ}}, {{trad|lep|ᰊᰰᰶᰌᰩᰭ}}
+* {{T|nl}} : {{trad+|nl|reden|f}}
+* {{T|oc}} : {{trad+|oc|rason}}, {{trad+|oc|causa}}, {{trad+|oc|motiu}}
+* {{T|ryu}} : {{trad|ryu|当てぃ}}, {{trad|ryu|あてぃ|tr=ati}}
+* {{T|pt}} : {{trad+|pt|razão}}
+* {{T|se}} : {{trad|se|sivva}}
+* {{T|sg}} : {{trad+|sg|ndâ}}
+* {{T|zdj}} : {{trad|zdj|mana}}, {{trad|zdj|saɓaɓu}}
+* {{T|scn}} : {{trad+|scn|raggiuni}}
+* {{T|sv}} : {{trad+|sv|skäl}}, {{trad+|sv|orsak}}, {{trad+|sv|grund}}
+* {{T|ta}} : {{trad+|ta|காரணம்|tr=kāraṇam}}
+* {{T|vi}} : {{trad-|vi|sở vi|tradi=所為}}
+{{trad-fin}}
+
+{{trad-début|Différence ou quotient de deux termes consécutifs d’une progression|12}}
+* {{T|en}} : {{trad+|en|common difference}} (différence), {{trad+|en|common ratio}} (quotient)
+{{trad-fin}}
+
+===== {{S|traductions à trier}} =====
+{{trad-début|Traductions à trier suivant le sens}}
+* {{T|af}} : {{trad+|af|rede}}
+* {{T|sq|trier}} : {{trad+|sq|arsye}}
+* {{T|de}} : {{trad+|de|Grund}}, {{trad+|de|Vernunft}}, {{trad+|de|Verstand}}, {{trad+|de|Rationalität}}, {{trad-|de|Vernunftgemäßheit}}
+* {{T|en}} : {{trad-|en|logical reasoning}}, {{trad+|en|reason}}, {{trad+|en|because of}} ("en raison de"), {{trad+|en|due to}} ("en raison de")
+* {{T|ko}} : {{trad+|ko|이성|tr=iseong}}
+* {{T|hr}} : {{trad+|hr|um}}
+* {{T|eo}} : {{trad-|eo|kaŭzo}} ou {{trad+|eo|kialo}}
+* {{T|fi}} : {{trad+|fi|järki}}
+* {{T|el}} : {{trad+|el|δίκιο|n|tr=díkio}}, {{trad+|el|λόγος|m|tr=lójos}}
+* {{T|io}} : {{trad+|io|raciono}}
+* {{T|ln}} : {{trad-|ln|bwányá}}
+* {{T|lorrain|trier}} : {{trad|lorrain|rohon|f}}
+* {{T|nl}} : {{trad+|nl|rede}}, {{trad+|nl|verstand}}
+* {{T|pl}} : {{trad+|pl|rozum}}, {{trad+|pl|racja}}
+* {{T|ro}} : {{trad+|ro|rațiune}}
+* {{T|ru}} : {{trad+|ru|причина|tr=pričina}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{pron|ʁɛ.zɔ̃|ʁe.zɔ̃|fr}}
+* {{pron-rimes|ʁɛ.zɔ̃|fr}}
+* {{écouter|lang=fr|France|ʁɛ.zɔ̃|audio=Fr-raison.ogg}}
+* {{écouter|lang=fr|France|ʁɛzɔ̃|audio=LL-Q150 (fra)-Fhala.K-raison.wav}}
+* {{écouter|lang=fr|France (Paris)|ʁɛzɔ̃|audio=LL-Q150 (fra)-GrandCelinien-raison.wav}}
+* {{écouter|lang=fr|France (Vosges)|ʁɛzɔ̃|audio=LL-Q150 (fra)-Poslovitch-raison.wav}}
+* {{écouter|lang=fr|France (Vosges)|ʁɛzɔ̃|audio=LL-Q150 (fra)-LoquaxFR-raison.wav}}
+* {{écouter|lang=fr|Suisse (Lausanne)|ʁɛzɔ̃|audio=LL-Q150 (fra)-Eihel-raison.wav}}
+* {{écouter|Vendée (France)|ʁɛ.zɔ̃|lang=fr|audio=LL-Q150 (fra)-Sartus85-raison.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{WP}}
+* {{Wikiquote}}
+
+=== {{S|références}} ===
+* {{R:DAF8}}
+{{Références}}
+[[Catégorie:Lexique en français de la philosophie]]
+
+== {{langue|fro}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|la|fro|ratio}}. {{date|lang=fro|vers 980}} ''{{lien|raizun|fro}}''.
+
+=== {{S|nom|fro}} ===
+'''raison''' {{pron-recons||fro}} {{f}}
+# [[parole|Parole]], [[propos]], [[discours]].
+#* {{exemple | lang=fro
+ | Or fine cest '''raisun'''
+ | Ici finit ce discours
+ | source=Ph. de Thaon, ''Bestiaire'', [https://books.google.co.uk/books?id=M2gAAAAAcAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false page 97], édition de Thomas Wright}}
+#* ''Mettre a '''raison''','' adresser la parole à, interpeller.
+#* ''Mettre a '''raison''' pourquoi,'' demander pourquoi.
+# [[langage|Langage]], [[langue]].
+#* {{exemple | lang=fro
+ | en Latine '''raisun'''
+ |
+ | source=Ph. de Thaon, ''Livre des Creatures'', [https://books.google.co.uk/books?id=M2gAAAAAcAAJ&printsec=frontcover&source=gbs_ge_summary_r&cad=0#v=onepage&q&f=false page 67], édition de Thomas Wright}}
+# Façon de s’exprimer, [[expression]], [[tournure]].
+#* {{exemple|lang=fro}}
+# {{lexique|littérature|fro}} [[composition|Composition]] [[poétique]].
+#* {{exemple|lang=fro}}
+# [[raisonnement|Raisonnement]].
+#* {{exemple|lang=fro}}
+# [[parole|Parole]] [[donnée]], [[promesse]].
+#* {{exemple|lang=fro}}
+# [[prière|Prière]].
+#* {{exemple|lang=fro}}
+# [[justice|Justice]], [[droit]].
+#* ''avoir sa '''raison''' de,'' avoir raison de.
+#* ''Contre '''raison''','' injustement.
+# Droit, [[revendication]].
+#* {{exemple|lang=fro}}
+# [[raison#fr|Raison]] (faculté).
+#* ''estre de '''raison''','' être calme, en possession de ses facultés mentales.
+# [[moyen|Moyen]], [[méthode]].
+#* {{exemple|lang=fro}}
+# [[taux|Taux]], [[proportion]], [[ratio]].
+#* ''a tres grande '''raison''','' à très bon compte.
+#* ''a '''raison''' de,'' au taux de.
+# [[compte|Compte]].
+#* {{exemple|lang=fro}}
+
+==== {{S|synonymes}} ====
+* [[raisne#fro|raisne]]
+
+=== {{S|références}} ===
+* {{R:Godefroy}}

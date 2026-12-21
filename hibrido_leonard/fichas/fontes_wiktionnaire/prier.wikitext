@@ -1,0 +1,224 @@
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|frm|fr|prier}}, de l’{{étyl|fro|fr|proier}}, ''{{lien|preier|fro}}'', du {{étyl|la|fr|precor|dif=precari}} {{date|lang=fr|881}}.
+
+=== {{S|verbe|fr}} ===
+[[Image:Prayer at Sea.png|vignette|Un homme en train de '''prier'''. (1)]]
+'''prier''' {{pron|pʁi.je|fr}} {{t|fr}} {{conj|grp=1|fr}}
+# [[adorer|Adorer]] la [[divinité]] en lui [[demander|demandant]] une [[grâce]], en la [[remercier|remerciant]] d’une grâce.
+#* {{exemple|lang=fr|Dieu a permis qu'uni au cercle des amis et serviteurs de sa maison ainsi que des autorités de notre ville, j’assistasse '''en priant''' à son dernier soupir. |source= Lettre de Monseigneur l'[[w:Pierre-Hector Coullié|Archevêque de Lyon]] à l'occasion de la [[w:Assassinat de Sadi Carnot|mort de M. Carnot]], dans la ''Semaine religieuse du {{w|Diocèse de Lyon}}'', 1{{re}} année, tome 2, Lyon : Imprimerie Emmanuel Vitte, 1894, p. 124}}
+#* ''La caravane ne s’ébranla qu’après d’interminables adieux: ceux qui restaient '''priaient''' Allah d’accorder sa bénédiction aux voyageurs ''[…] {{source|{{w|Out-el-Kouloub}}, « Zariffa », dans ''Trois Contes de l’Amour et de la Mort'', 1940}}
+#* {{exemple | lang=fr
+ | Les personnes vraiment pieuses doivent se faire un devoir de '''prier''' pour l’Église et d’honorer leur évêque; elles doivent aussi '''prier''' pour l’avantage spirituel et temporel de l’État, et honorer leur Souverain.
+ | source=''Vies des saints pour tous les jours de l’année'', 1846, note de bas de page 526}}
+#* {{exemple | lang=fr
+ | Ah ! les gens qui ne pratiquent pas s’imaginent que rien n’est plus facile que de '''prier'''. Je voudrais bien les y voir !
+ | source={{w|Joris-Karl Huysmans}}, ''[[s:La Cathédrale/IV|La Cathédrale]]'', Plon-Nourrit, 1915}}
+#* '''''Prier''' la Vierge, '''prier''' les saints,'' s’adresser à la Vierge, aux saints, afin qu’ils interviennent pour nous auprès de Dieu.
+#* ''Je '''prie''' Dieu que….'' se dit en forme de souhait.
+#* {{exemple | lang=fr | Je '''prie''' Dieu qu’il vous rende la santé.}}
+#* ''Je '''prie''' Dieu qu’il vous ait en sa sainte garde,'' Formule par laquelle le roi terminait ses lettres.
+# [[demander|Demander]] par [[grâce]], avec une sorte d’[[humilité]] ou au moins de [[déférence]].
+#* {{exemple | lang=fr
+ | Aujourd’hui tout est devenu si confus que les curés prétendent être les meilleurs de tous les démocrates ; ils ont adopté la ''Marseillaise'' pour leur hymne de parti ; et si on les en '''priait''' un peu fort, ils illumineraient pour l'anniversaire du 10 août 1792.
+ | source={{w|Georges Sorel}}, ''Réflexions sur la violence'', Chap.VI, ''La moralité de la violence'', 1908, page 303}}
+#* {{exemple | lang=fr | '''Prier''' quelqu’un de quelque chose, de faire quelque chose.}}
+#* {{exemple | lang=fr | C’est un homme que je vous '''prie''' de protéger.}}
+#* {{exemple | lang=fr | '''Priez'''-le de ma part de venir me parler.}}
+#* ''Il veut '''être prié'''.
+# S’emploie souvent par simple formule de [[civilité]], de façon [[phatique]].
+#* {{exemple | lang=fr | Dites-moi, je vous '''prie''', ce que vous entendez par là.}}
+#* {{exemple | lang=fr | Excusez-moi, je vous '''prie''', si je ne me rends pas à votre invitation.}}
+#* {{exemple | lang=fr | Faites porter cela chez moi, je vous '''prie'''.}}
+#* {{exemple | lang=fr | Remarquez, je vous '''prie''', que….}}
+#* {{exemple | lang=fr | Quelle sera, je vous '''prie''', votre situation ?}}
+#* {{exemple | lang=fr | Ah ! Je t’en '''prie''', je ne veux plus entendre parler de cela.}}
+#* {{exemple | lang=fr | Je vous '''prie''', que cela n’arrive plus.}}
+#* ''Ne recommencez pas, je vous en '''prie'''''.
+# [[inviter|Inviter]] ; [[convier]].
+#* {{exemple|La marquise était restée debout et Solange, qui ne se lassait pas d’admirer sa rayonnante beauté, ne songeait pas à la '''prier '''de s’asseoir ; […]. |source={{w|Fortuné du Boisgobey}}, ''Double-Blanc'', Paris : chez Plon & Nourrit, 1889, p. 84|lang=fr}}
+#* {{exemple | lang=fr
+ | Un jour, causant avec lui dans le palais, ils abordèrent un ministre qui '''pria''' Zadig à souper, et ne '''pria''' point Arimaze.
+ | source={{w|Voltaire}}, ''{{w|Zadig|Zadig ou la Destinée}}'', IV. ''L’envieux'', 1748}}
+#* ''– Devez-vous le revoir ?<br
+/>– Il m''''a prié''' en qualité de secrétaire.'' {{source|{{w|André Gide}}, ''{{w|Les Caves du Vatican}}'', 1914}}
+#* {{exemple | lang=fr
+ | — La princesse Aldobrandi te '''prie''' à une soirée qu’elle donne chez elle demain.
+ | source={{w|Julien Gracq}}, ''{{w|Le Rivage des Syrtes}}'', José Corti, 1951}}
+#* ''Repas, dîner '''prié''','' Repas, dîner auquel on est invité avec quelque cérémonie.
+#* {{exemple | lang=fr
+ | Les jours de dîners '''priés''', Monsieur de C., se substituant à elle, se plongeait dans de longs conciliabules avec Aldegonde, soucieux d’éviter que parussent sur la table certaines combinaisons chères aux cuisinières belges, telles que la poule au riz flanquée de pommes de terre, ou que l’entremets consistât en tarte aux pruneaux.
+ | source={{w|Marguerite Yourcenar}}, ''Souvenirs pieux'', Gallimard, 1974 ; collection Folio, page 20}}
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[priant]]
+* [[prier en grâce]]
+* [[se faire prier]]
+{{)}}
+
+==== {{S|apparentés}} ====
+* [[prière]]
+* [[prie-Dieu]]
+* [[prieuré]]
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|chevalier}}
+
+==== {{S|traductions}} ====
+{{trad-début|Adorer la divinité en lui demandant une grâce, en la remerciant d’une grâce|1}}
+* {{T|de}} : {{trad+|de|beten}}, {{trad+|de|beten|dif=zu ... beten}}, {{trad+|de|anrufen}}
+* {{T|en}} : {{trad+|en|pray}} {{i|nocat=1}}, {{trad+|en|pray|dif=pray to ...}} {{t|nocat=1}}
+* {{T|ba}} : {{trad|ba|намаҙ уҡыу}}, {{trad|ba|ғибәҙәт ҡылыу}}
+* {{T|br}} : {{trad+|br|pediñ}}
+* {{T|kw}} : {{trad+|kw|pysy}}
+* {{T|shi}} : {{trad|shi|ⵥⵥⴰⵍⵍ}}
+* {{T|eo}} : {{trad+|eo|preĝi}}
+* {{T|gallo}} : {{trad|gallo|perier}}
+* {{T|gallo-italique de Sicile}} : {{trad|gallo-italique de Sicile|aprigher}}, {{trad|gallo-italique de Sicile|prigher}}
+* {{T|grc}} : {{trad|grc|προσεύχομαι|tr=proseúkhomai}}
+* {{T|sah}} : {{trad|sah|үҥк}}
+* {{T|krc}} : {{trad|krc|намаз къылыргъа}}, {{trad|krc|намаз этерге}}, {{trad|krc|дууа окъургъа}}, {{trad|krc|табыныргъа}}, {{trad|krc|тилек тилерге}}
+* {{T|kk}} : {{trad-|kk|дұға оқу}}, {{trad-|kk|ғибадат қылу}}, {{trad-|kk|намаз оқу}}, {{trad-|kk|сыйыну}}
+* {{T|ky}} : {{trad-|ky|намаз окуу|tr=namaz okuu}}, {{trad-|ky|дуба кылуу|tr=duba kyluu}}
+* {{T|avk}} : {{trad|avk|bliké}}
+* {{T|kum}} : {{trad|kum|дуа этмек}}, {{trad|kum|ибадат этмек}}, {{trad|kum|намаз къылмакъ}}
+* {{T|la}} : {{trad+|la|oro|dif=ōrō}}
+* {{T|nl}} : {{trad+|nl|bidden}}, {{trad+|nl|bidden|dif=tot ... bidden}}
+* {{T|nog}} : {{trad|nog|намаз кылув}}
+* {{T|oc}} : {{trad+|oc|pregar}}, {{trad-|oc|preguejar}}
+* {{T|ryu}} : {{trad|ryu|崇みーん}}, {{trad|ryu|あがみーん|tr=agamiin}}
+* {{T|pdt}} : {{trad|pdt|bäden}}, {{trad|pdt|bäden|dif=to ... bäden}}
+* {{T|pl}} : {{trad+|pl|modlić}}
+* {{T|pt}} : {{trad+|pt|rezar}}, {{trad+|pt|orar}}
+* {{T|ru}} : {{trad+|ru|молиться|tr=molitsja}}
+* {{T|se}} : {{trad|se|rohkadallat}}
+* {{T|swb}} : {{trad|swb|umia}}
+* {{T|zdj}} : {{trad|zdj|uswali}}, {{trad|zdj|hwomɓa}} (en l'implorant), pour (quelqu'un) : {{trad|zdj|uswalia}}
+* {{T|solrésol}} : {{trad|solrésol|dosoldo}}
+* {{T|sw}} : {{trad-|sw|-sali}}, {{trad-|sw|-sali|dif=kusali kwa ...}}
+* {{T|tl}} : {{trad-|tl|magdasal}}, {{trad-|tl|manalangin}}, {{trad-|tl|ipagdasal}}, {{trad-|tl|ipanalangin}}
+* {{T|crh}} : {{trad|crh|dua etmek}}, {{trad|crh|ibadet etmek}}
+* {{T|cs}} : {{trad-|cs|modlit}}
+* {{T|cv}} : {{trad|cv|кĕлĕ ту}}, {{trad|cv|пуççап}}
+* {{T|tk}} : {{trad-|tk|doga okamak}}, {{trad-|tk|namaz okamak}}
+* {{T|uk}} : {{trad-|uk|молитися|tr=molytysja}}
+* {{T|wa}} : {{trad+|wa|priyî}}
+* {{T|yo}} : {{trad|yo|gbàdúrà}}, {{trad|yo|bẹ̀bẹ̀}}, {{trad|yo|tọrọ}}
+{{trad-fin}}
+
+{{trad-début|Demander par grâce, avec une sorte d’humilité ou au moins de déférence|2}}
+* {{T|de}} : {{trad+|de|bitten}}, {{trad+|de|ersuchen}}
+* {{T|en}} : {{trad+|en|beg}}, {{trad+|en|beseech}}
+* {{T|gallo}} : {{trad|gallo|perier}}
+* {{T|avk}} : {{trad|avk|erudá}}
+* {{T|oc}} : {{trad+|oc|demandar}}
+* {{T|se}} : {{trad|se|bivdit}}
+* {{T|swb}} : {{trad|swb|umia}}
+* {{T|solrésol}} : {{trad|solrésol|dosoldo}}
+* {{T|sw}} : {{trad-|sw|kusihi}}
+* {{T|non}} : {{trad|non|beiða}}
+{{trad-fin}}
+
+{{trad-début|S’emploie souvent par simple formule de civilité, de façon phatique|3}}
+* {{T|en}} : {{trad+|en|pray}} {{vieilli|nocat=1}}, {{trad+|en|bid}} {{vieilli|nocat=1}},
+* {{T|avk}} : {{trad|avk|djiá}}
+{{trad-fin}}
+
+{{trad-début|Inviter, convier|4}}
+* {{T|avk}} : {{trad|avk|djiá}}
+* {{T|solrésol}} : {{trad|solrésol|dosoldo}}
+{{trad-fin}}
+
+===== {{S|traductions à trier}} =====
+{{trad-début}}
+* {{T|af|trier}} : {{trad+|af|bid}}, {{trad+|af|vra}}
+* {{T|sq|trier}} : {{trad+|sq|kërkoj}}
+* {{T|ang|trier}} : {{trad-|ang|biddan}}
+* {{T|ca|trier}} : {{trad+|ca|pregar}}, {{trad+|ca|resar}}, {{trad+|ca|demanar}}
+* {{T|shy|trier}} : {{trad+|shy|yeẓẓul}}
+* {{T|da|trier}} : {{trad+|da|bede}}, {{trad+|da|bede}}
+* {{T|es|trier}} : {{trad+|es|rezar}}, {{trad+|es|orar}}, {{trad+|es|pedir}}, {{trad+|es|rogar}}
+* {{T|eo|trier}} : {{trad+|eo|peti}}
+* {{T|fo|trier}} : {{trad-|fo|biðja}}, {{trad-|fo|biðja}}, {{trad-|fo|biðja um}}
+* {{T|fi|trier}} : {{trad+|fi|rukoilla}}, {{trad+|fi|pyytää}}
+* {{T|fy|trier}} : {{trad-|fy|fersykje}}
+* {{T|got|trier}} : {{trad|got|𐌱𐌹𐌳𐌾𐌰𐌽|R=bidjan}}
+* {{T|el|trier}} : {{trad+|el|αιτώ|R=etó}}, {{trad+|el|προσεύχομαι|R=prosev́khome}}
+* {{T|grc|trier}} : {{trad|grc|λίσσομαι|tr=líssomai}}
+* {{T|griko|trier}} : {{trad|griko|prakalòo}}, {{trad|griko|prakalò}}
+* {{T|he|trier}} : [[להתפלל]] (''lehitpalel'') (1), [[לבקש]] (''levakesh'') (2)
+* {{T|hbo|trier}} : {{trad|hbo|פגע|dif=פּגע}}, {{trad|hbo|פלל|dif=פּלל|m}}
+* {{T|io|trier}} : {{trad+|io|pregar}}
+* {{T|is|trier}} : {{trad+|is|biðja}}, {{trad-|is|biðja um}}
+* {{T|it|trier}} : {{trad+|it|pregare}}, {{trad+|it|chiedere}}
+* {{T|la|trier}} : {{trad+|la|orare}}, {{trad-|la|precare}}, {{trad+|la|petere}}, {{trad-|la|rogare}}
+* {{T|ms|trier}} : {{trad-|ms|bersembahyang}}
+* {{T|nl|trier}} : {{trad+|nl|bidden}}, {{trad+|nl|inroepen}}, {{trad+|nl|verzoeken}}, {{trad+|nl|vragen}}, {{trad+|nl|aanvragen}}
+* {{T|pln|trier}} : {{trad|pln|pirí}}
+* {{T|pap|trier}} : {{trad|pap|resa}}, {{trad|pap|suplicá}}
+* {{T|plodarisch|trier}} : {{trad|plodarisch|petn}}
+* {{T|pl|trier}} : {{trad+|pl|modlić się}}, {{trad+|pl|prosić}}
+* {{T|pt|trier}} : {{trad-|pt|fazer prece}}, {{trad+|pt|orar}}, {{trad+|pt|rezar}}, {{trad+|pt|pedir}}
+* {{T|ro|trier}} : {{trad+|ro|ruga}}, {{trad+|ro|cere}}
+* {{T|se|trier}} : {{trad|se|goardit}}
+* {{T|sr|trier}} : {{trad+|sr|молити}}, {{trad+|sr|замолити}}
+* {{T|srn|trier}} : {{trad|srn|begi}}, {{trad|srn|begi}}
+* {{T|sv|trier}} : {{trad+|sv|bedja}}, {{trad+|sv|anmoda}}, {{trad+|sv|ansöka}}, {{trad+|sv|bedja}}
+* {{T|tl|trier}} : {{trad-|tl|hilíng}}, {{trad-|tl|kahilíngan}}
+* {{T|cs|trier}} : {{trad-|cs|modlit}} (1), {{trad+|cs|prosit}} (2,3)
+* {{T|wa|trier}} : {{trad+|wa|priyî}}
+* {{T|zu|trier}} : {{trad-|zu|-thandaza}}, {{trad-|zu|-cela}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=fr|France <!-- précisez svp la ville ou la région -->|pʁi.je|audio=Fr-prier.ogg}}
+* {{écouter|Somain (France)||lang=fr|audio=LL-Q150 (fra)-Jérémy-Günther-Heinz Jähnick-prier.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{Annexe|Glossaire de l’Église catholique en français}}
+
+=== {{S|références}} ===
+* {{Import:DAF8}}
+
+== {{langue|frm}} ==
+=== {{S|étymologie}} ===
+: De l’{{étyl|fro|frm|proier}}.
+
+=== {{S|verbe|frm}} ===
+'''prier''' {{pron-recons||frm}}
+# [[prier#fr|Prier]].
+
+==== {{S|dérivés autres langues}} ====
+* {{L|fr}} : {{lien|prier|fr}}
+
+=== {{S|références}} ===
+* {{R:DMF}}
+
+== {{langue|gallo}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|gallo}}
+
+=== {{S|verbe|gallo}} ===
+'''prier''' {{pron||gallo}} {{conjugaison|lang=gallo|groupe=1}} {{gallo-graphie|inconnue}}
+# [[inviter|Inviter]].
+
+=== {{S|références}} ===
+* {{R:Trémeur|vue=p}}
+
+== {{langue|ro}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|la|ro}} ''[[Aprilis]]''.
+
+=== {{S|nom|ro}} ===
+{{ro-nom-tab|gen={{m}}|ns=prier|as=prierul|ds=prierului}}
+'''prier''' {{pron||ro}} {{nominatif|ro}} {{accusatif|ro}} {{m}} {{s}}
+# {{populaire|ro}} [[avril|Avril]]
+
+==== {{S|synonymes}} ====
+* [[aprilie]]
+
+[[Catégorie:Verbes de parole en français]]

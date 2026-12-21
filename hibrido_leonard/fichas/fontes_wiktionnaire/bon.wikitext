@@ -1,0 +1,1085 @@
+{{voir/bon}}
+
+== {{langue|conv}} ==
+=== {{S|symbole|conv}} ===
+'''bon'''
+# {{lexique|linguistique|conv}} Code {{w|ISO 639-3}}{{R|SIL}} du [[bine]].
+
+=== {{S|références}} ===
+{{Références}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{lien-ancre-étym|fr|adj}} {{lien-ancre-étym|fr|nom|1}} {{lien-ancre-étym|fr|nom|2}} {{lien-ancre-étym|fr|interj}} {{siècle||lang=fr}} Du {{étyl|frm|fr|bon}}, de l’{{étyl|fro|fr|bon}}, forme proclitique atone qui a remplacé la forme tonique diphtonguée ''{{lien|buen|fro}}'', {{term|Cantilène de sainte Eulalie}} {{lien|''buona''|la|sens=bonne}} (880), du {{étyl|la|fr|bonus|dif=bŏnus}}.
+: {{lien-ancre-étym|fr|nom|3}} {{siècle|lang=fr|XVIII}} Dérivé de l’usage d’écrire ''[[bon à]] (payer), [[bon pour]] (accord)'' sur les documents commerciaux.
+: {{lien-ancre-étym|fr|nom|4}} {{abréviation|de=bataillon|lang=fr|texte='''b'''ataill'''on'''}}.
+
+=== {{S|adjectif|fr}} ===
+{{fr-accord-on|b}}
+'''bon''' {{pron|bɔ̃|fr}}
+# Qui a des [[qualité]]s [[conforme]]s à ce que l’on attendait.
+#* {{exemple | lang=fr | C’est un '''bon''' outil que tu utilises.}}
+#* {{exemple | lang=fr | Quelle '''bonne''' idée !}}
+#* {{exemple | lang=fr | Ce meuble est de '''bon''' goût.}}
+#* {{exemple | lang=fr | Il n’y a rien de '''bon''' dans ce livre.}}
+#* {{exemple | lang=fr | Jean est un '''bon''' marcheur.}}
+# Qui est [[avantageux]] ; [[favorable]] ; [[utile]] ; [[convenable]].
+#* {{exemple | lang=fr
+ | Les cache-nez masculins et féminins sont d'un goût parfait au ''Comptoir des Indes'', et, à cette époque de fin d’année, il est '''bon''' de signaler les dessins les plus séduisants et les plus nouveaux.
+ | source=« ''Revue des magasins'' », dans ''Le Moniteur de la mode: journal du grand monde'', {{n°|50}} du 14 décembre 1873, Paris : chez Adolphe Goubaud & fils, page 2}}
+#* {{exemple|Le monsieur ventripotent qui tient la caisse est en train de servir un digestif à un homme qui semble être un '''bon''' client. | source= Lauriane Ratel, ''J'entends battre trois cœurs'', Éditions Baudelaire, 2023|lang=fr}}
+#* {{exemple | lang=fr | Cela ne présage rien de '''bon'''.}}
+#* {{exemple | lang=fr | Jouir d’une '''bonne''' réputation.}}
+#* {{exemple | lang=fr | Vous arrivez au '''bon''' moment.}}
+#* {{exemple | lang=fr | Être de '''bonne''' humeur.}}
+# [[agréable|Agréable]] pour pratiquer une activité.
+#* {{exemple | lang=fr | Alors l’eau était '''bonne''' ?}}
+#* {{exemple | lang=fr | La neige était '''bonne''' ?}}
+# [[généreux|Généreux]], qui fait le [[bien]].
+#* {{exemple | lang=fr | Cet homme est très '''bon''' avec les autres.}}
+#* {{exemple | lang=fr | Vous êtes trop '''bon'''.}}
+# [[conforme#fr|Conforme]] aux [[norme]]s, à la [[raison]], à la [[justice]], à la [[moral]]e, au [[devoir]], à l’[[honnêteté]].
+#* {{exemple | lang=fr | C’est un '''bon''' père.}}
+#* {{exemple | lang=fr | Faire un '''bon''' usage de sa fortune.}}
+#* {{exemple | lang=fr | Les '''bonnes''' mœurs.}}
+#* {{exemple | lang=fr | Être animé de '''bons''' sentiments.}}
+#* {{exemple | lang=fr | Les hommes de '''bonne''' société se distinguent par leur éducation, leur politesse, leur '''bon''' ton.}}
+#* {{exemple|lang=fr|
+Il ne faut pas lui en vouloir, monsieur. Au fond, elle est '''bonne''' personne.
+|source={{w|Émile Zola}}, ''{{w|Les Mystères de Marseille}}'', {{2e}} partie, chapitre 4, 1867}}
+#* {{exemple|lang=fr|– Tu es '''bon''', mon enfant !<br
+/>Dans sa pensée c'était de son courage qu'elle le louait, mais il lui arrivait souvent de confondre ainsi bravoure et bonté et d'employer un de ces mots pour l'autre.|source={{w|Ernest Pérochon}}, ''{{w|Les Gardiennes (roman)|Les Gardiennes}}'', 1924, réédition Les Moissons, 2021, page 33}}
+# D’un [[goût]] agréable, {{lien|gouteux|fr}}.
+#* {{exemple | lang=fr | As-tu jamais mangé quelque chose d’aussi '''bon''' ?}}
+# {{informel|fr}} Se dit d’une [[blague]] ou d’un [[trait d’humour]] très [[efficace]], qui [[faire|fait]] [[beaucoup]] [[rire]].
+#* {{exemple | lang=fr | Angelo se résolut à conter une plaisanterie. Santa s’arracha un rire avant de s’écrier : <br>– Haha ! Elle est '''bonne''' ! | source={{w|John Kennedy Toole}}, ''{{w|La Conjuration des imbéciles}}'', {{w|Éditions Robert Laffont}}, 1981}}
+#* {{exemple | lang=fr | Haha ! C'est '''bon''', ça ! }}
+# D’une [[certain]]e [[intensité]] ; d'une certaine [[quantité]].
+#* {{exemple|Elle comptait les clous de la porte depuis un '''bon''' moment lorsqu'elle entendit le grincement d'une porte qu'on ouvre et le bruit d'un verrou tiré […]. |source=''Le récit ukrainien soviétique'', traduit de l'ukrainien, Kiev : Éditions Dnipro 1982, p. 454|lang=fr}}
+#* {{exemple | lang=fr
+ | Après lui avoir massé le cuir chevelu pendant une '''bonne''' minute, elle lui remit la tête sous le jet en s'attachant à ne pas crisper les doigts pendant qu'elle le rinçait.
+ | source=Tracy Wolff, ''Un bonheur inattendu'', traduit de l'anglais (USA), Éditions Harlequin, 2013, chapitre 15}}
+#* {{exemple | lang=fr
+ | C’est un long vieillard, mince comme un baliveau, un peu courbé par une '''bonne''' septantaine d’ans.
+ | source={{Citation/Jean Rogissart/Passantes d’Octobre/1958}}}}
+#* {{exemple | lang=fr
+ | Tout d’abord, dans une '''bonne''' partie de la région, la demande intérieure est devenue, beaucoup plus que les exportations, une source prépondérante de croissance.
+ | source=''La situation mondiale de l’alimentation et de l’agriculture 1992'', [[FAO]], 1993, {{ISBN|9789252032267}}, page 66}}
+#* {{exemple | lang=fr
+ | La lentille de mon ordiphone braqué sur elle peine à suivre ses exploits lumineux. J’envoie un petit film à mon fils, avec une '''bonne''' dizaine d’emojis en prime.
+ | source={{w|Christophe Ono-Dit-Biot}}, ''Croire au merveilleux'', Éditions Gallimard, 2017}}
+# {{très familier|fr}} [[attirant#fr|Attirant]] physiquement. Surtout au féminin.
+#* {{exemple | lang=fr
+ | Putain grave comme elle est '''bonne''' !
+ | source=madmoizelle.com, ''« T’es bonne » : analyse du phénomène'', 13 mai 2006}}
+#* {{exemple | lang=fr
+ | Le raisonnement semble logique : « Si je mets une photo de moi avec une meuf '''bonne''', toutes les meufs vont croire que je suis un bogosse irrésistible qui se tape uniquement des meufs '''bonnes''', et vont vouloir me pécho par mimétisme ».
+ | source=Steeve Bourdieu, ''L’Art de la drague 2.0'', Éditions Flammarion, 2015}}
+# {{absolument|fr}} Je te souhaite un bon … {{note}} [[formule de politesse|Formule de politesse]] pour souhaiter quelque chose de bon à l’interlocuteur.
+#* ''— '''Bonne''' journée !<br />— Merci, toi aussi.''
+#* {{exemple | lang=fr | '''Bon''' courage !}}
+# {{QC|fr}} Être [[doué]], [[talentueux]].
+#* {{exemple | lang=fr | J’ai trouvé que cette chanteuse était vraiment '''bonne'''.}}
+# {{Nouvelle-Calédonie|fr}} {{familier|fr}} Qui va bien.
+#* {{exemple | lang=fr | Il est '''bon''' ou quoi ?}}
+
+==== {{S|notes}} ====
+: [[Annexe:Grammaire française:Comparatif et superlatif|Le comparatif et le superlatif]] de supériorité sont irréguliers : ''[[meilleur]]''.
+:* ''Les poires sont '''meilleures''' que les pommes.''
+: {{supplétion|mot=oui|lang=fr|meilleur}}.
+{{adj-antéposé-postposé|antéposé|postposé|ex1=C’est un '''bon''' père, cette personne est douée dans sa fonction.|ex2=C’est un père '''bon''', cette personne a un grand cœur.}}
+
+==== {{S|antonymes}} ====
+* [[nul]]
+* [[mauvais]]
+* [[inbon]]
+
+==== {{S|synonymes}} ====
+{{(|Qui fait le bien}}
+* [[altruiste]]
+* [[clément]]
+* [[généreux]]
+* [[miséricordieux]]
+{{)}}
+{{(|De goût agréable}}
+* [[délicieux]]
+{{)}}
+
+==== {{S|dérivés}} ====
+{{(|colonnes=4}}
+* [[à bon compte]]
+* [[à bon droit]]
+* [[à bon entendeur]]
+* [[à bon entendeur salut]]
+* [[à bon escient]]
+* [[à bon marché]]
+* [[à bon port]]
+* [[abonnir]]
+* [[à la bonne]]
+* [[à quoi bon]]
+* [[archi-bon]]
+* [[arriver à bon port]]
+* [[au bon moment]]
+* [[avoir bon cœur]]
+* [[avoir bon dos]]
+* [[avoir bon marché]]
+* [[avoir bon nez]]
+* [[avoir bon pied, bon œil]]
+* [[avoir bonne presse]]
+* [[avoir de bons et de mauvais quarts d’heure]]
+* [[avoir du bon]]
+* [[avoir du poil au bon endroit]]
+* [[avoir la main bonne]]
+* [[avoir le bon dos]] {{info lex|sports hippiques}}
+* [[avoir une bonne descente]]
+* [[avoir une bonne presse]]
+* [[avoir une bonne tête]]
+* [[BA]], [[B.A.]] (bonne action)
+* [[BCBG]]
+* [[bête à bon Dieu]]
+* [[bon à]]
+* [[bon agir]], [[bon-agir]]
+* [[bon aloi]]
+* [[bon à jeter au fumier]]
+* [[bon à marier]], [[bonne à marier]]
+* [[bon ami]], [[bonne amie]] ''(respectivement « amant » et « maîtresse »)''
+* [[bon an, mal an]]
+* [[bon ange]]
+* [[bon anniversaire]]
+* [[bon apôtre]]
+* [[bon appétit]]
+* [[bon à rien]]
+* [[bon-bec]]
+* [[bon, ben]]
+* [[bon chic bon genre]], [[BCBG]]
+* [[bon-chrétien]]
+* [[bon comme du bon pain]]
+* [[bon comme le bon pain]]
+* [[bon comme le pain]]
+* [[bon courage]]
+* [[bon délire]]
+* [[bon diable]] ''(personne de bon caractère et commode à vivre)''
+* [[bon Dieu]]
+* [[bon Dieu de]]
+* [[bon Dieu de bon Dieu]]
+* [[bon dol]]
+* [[bon enfant]]
+* [[bon fou]] ''(échecs)''
+* [[bon goût]]
+* [[bon gré mal gré]]
+* [[bon-henri]]
+* [[bon Homme]] {{term|Cathare}}
+* [[bon jeu bon argent]]
+* [[bon marché]]
+* [[bon matin]]
+* [[bon mot]]
+* [[bon nombre de]]
+* [[bon-papa]]
+* [[bon pied, bon œil]]
+* [[bon plaisir]]
+* [[bon point]], [[BP]]
+* [[bon pou]]
+* [[bon prince]]
+* [[bon public]]
+* [[bon sang]]
+* [[bon sens]]
+* [[bon teint]]
+* [[bon usage]]
+* [[bon vent]]
+* [[bon vieux temps]]
+* [[bon vivant]]
+* [[bon vouloir]]
+* [[bon voyage]]
+* [[bonace]]
+* [[bonasse]]
+* [[bonbon]]
+* [[bondieusaille]]
+* [[bondieusard]]
+* [[bondieuser]]
+* [[bondieuserie]]
+* [[bonheur]]
+* [[bonheur-du-jour]]
+* [[bonhomie]]
+* [[bonhomme]]
+* [[bonification]]
+* [[bonifié]]
+* [[bonifier]]
+* [[bonjour]]
+* [[bonnard]]
+* [[bonne action]] ''ou'' [[BA]] ''ou'' [[B.A.]]
+* [[bonne âme]]
+* [[bonne amie]]
+* [[bonne année]]
+* [[bonne arrivée]]
+* [[bonne chance]]
+* [[bonne continuation]]
+* [[bonne-dame]]
+* [[bonne Dame]] {{term|Cathare}}
+* [[bonne-encontre]]
+* [[bonne étoile]]
+* [[bonne-femme]]
+* [[bonne femme]]
+* [[bonne foi]]
+* [[bonne fortune]]
+* [[bonne-grâce]]
+* [[bonne heure]]
+* [[bonne journée]]
+* [[bonne lame]]
+* [[bonne limonade]]
+* [[bonne-main]]
+* [[bonne-maman]]
+* [[bonne nuit]]
+* [[bonne parole]]
+* [[bonne pâte]]
+* [[bonne pièce]]
+* [[bonne plume]]
+* [[bonne poire]]
+* [[bonne pomme]]
+* [[bonne pratique]]
+* [[bonne sœur]]
+* [[bonne soirée]]
+* [[bonne ville]]
+* [[bonnement]]
+* [[bonnes gens]]
+* [[bonnes manières]]
+* [[bonnes mœurs]]
+* [[bonnes œuvres]]
+* [[bonnes paroles]]
+* [[bonnes pratiques agricoles]] ''ou'' [[BPA]]
+* [[bonnes résolutions]]
+* [[bons et loyaux services]]
+* [[bons offices]]
+* [[bonsoir]]
+* [[BP]] (bon point)
+* [[BPA]]
+* [[doubleplusbon]]
+* [[de bon aloi]]
+* [[de bon cœur]]
+* [[de bon matin]]
+* [[de bon ton]]
+* [[de bonne famille]]
+* [[de bonne foi]]
+* [[de bonne guerre]]
+* [[de bonne heure]]
+* [[de bonne politique]]
+* [[de bonne prise]]
+* [[de la bonne manière]]
+* [[donner le bon exemple]]
+* [[elle est bien bonne]]
+* [[embonpoint]]
+* [[en avoir de bonnes]]
+* [[en bon]]
+* [[en bon état de marche]]
+* [[en bon père de famille]]
+* [[en bon point]]
+* [[en bon uniforme]]
+* [[en bonne et due forme]]
+* [[en bonne part]]
+* [[en bonnes mains]]
+* [[en de bonnes mains]]
+* [[en dire de bonnes]] ''(dire des choses singulières, extraordinaires, peu vraisemblables)''
+* [[entre de bonnes mains]]
+* [[être à bonne école]] 
+* [[être bon à jeter aux chiens]]
+* [[être bon comme la romaine]]
+* [[être bon public]]
+* [[être de bon aloi]]
+* [[être sur la bonne route]]
+* [[faire bon]]
+* [[faire bon accueil]]
+* [[faire bon ménage]]
+* [[faire bon poids]]
+* [[faire bon poids bonne mesure]]
+* [[faire bonne chère]]
+* [[faire bonne figure]]
+* [[faire bonne garde]]
+* [[faire bonne impression]]
+* [[faire le bon apôtre]]
+* [[fausse bonne idée]]
+* [[goûter bon]]
+* [[il est bon ?]]
+* [[inbon]]
+* [[la bonne blague]]
+* [[le bon Dieu en culotte de velours]]
+* [[louise-bonne]]
+* [[mettre bon ordre]]
+* [[miser sur le bon cheval]]
+* [[n’être bon ni à rôtir, ni à bouillir]]
+* [[n’être même pas bon à jeter aux chiens]]
+* [[plusbon]]
+* [[pour de bon]]
+* [[pour le bon motif]]
+* [[prendre du bon temps]] ''(se divertir, se récréer)''
+* [[revenant-bon]]
+* [[sent-bon]]
+* [[très-bon]]
+* [[toute-bonne]]
+* [[se faire du bon sang]]
+* [[s’en tirer à bon compte]]
+* [[sentir bon]]
+* [[sous bonne escorte]]
+* [[sur un bon pied]]
+* [[tenir bon]]
+* [[tirer le bon numéro]]
+* [[tout de bon]]
+* [[une bonne fois pour toutes]]
+* [[vie bonne]]
+* [[vivre à bon marché]]
+* [[y aller bon cœur bon argent]]
+{{)}}
+
+==== {{S|apparentés}} ====
+* [[bien]]
+* [[boni]]
+* [[bonifier]]
+* [[bonus]]
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|document|guerre|choix}}
+
+==== {{S|phrases}} ====
+{{(}}
+* [[à bon chat, bon rat]]
+* [[à bon vin pas d’enseigne]]
+* [[à bon vin point d’enseigne]]
+* [[à méchant cheval bon éperon]]
+* [[à méchant ouvrier, point de bon outil]]
+* [[à quelque chose malheur est bon]]
+* [[bon cavalier monte à toute main]]
+* [[bon chien chasse de race]]
+* [[bon chien n’aboie pas pour rien]]
+* [[bon sang ne peut mentir]] {{désuet|nocat=1}}
+* [[bon sang ne saurait mentir]]
+* [[bonne terre, mauvais chemins]]
+* [[c’est bon]]
+* [[l’argent est un bon serviteur et un mauvais maitre]] {{ortho1990}}
+* [[l’argent est un bon serviteur et un mauvais maître]]
+* [[l’avare et le cochon ne sont bons qu’après leur mort]]
+* [[il fait bon]] ''(la température est douce, agréable ; se dit d’un endroit où on est agréablement et à son aise)''
+* [[il n’y a si bon cheval qui ne bronche]]
+* [[laissez les bons temps rouler]] ''(Louisiane)''
+* [[le compte est bon]]
+* [[le premier mouvement est toujours le bon]]
+* [[les bons comptes font les bons amis]]
+* [[les bons maitres font les bons valets]] {{ortho1990}}
+* [[les bons maîtres font les bons valets]]
+* [[on fait de bonne soupe dans un vieux pot]]
+* [[qui bon l’achète, bon le boit]]
+* [[son compte est bon]]
+* [[tout est bon dans le cochon]]
+* [[toute vérité n’est pas bonne à dire]]
+* [[toutes les bonnes choses ont une fin]]
+* [[trop bon, trop con]]
+* [[un bon bâilleur en fait bâiller sept]]
+* [[un bon conseil vaut un œil dans la main]]
+{{)}}
+
+==== {{S|traductions}} ====
+{{trad-début|Qui a des qualités conformes à ce que l’on attendait|1}}
+* {{T|af}} : {{trad+|af|goed}}
+* {{T|agq}} : {{trad|agq|elanlo}}
+* {{T|akk}} : {{trad|akk|𒄭|tr=ṭābu}}
+* {{T|de}} : {{trad+|de|gut}}
+* {{T|en}} : {{trad+|en|good}}, {{trad+|en|nice}}, {{trad+|en|okay}}, {{trad+|en|fine}}
+* {{T|ang}} : {{trad+|ang|god}}
+* {{T|ar}} : {{trad-|ar|طيب|m|tr={{transliterator|ar|طيب}}}}, {{trad-|ar|جيد|tr={{transliterator|ar|جيد}}}}
+* {{T|bar}} : {{trad|bar|guad}}
+* {{T|bum}} : {{trad|bum|zam}}
+* {{T|brabançon}} : {{trad|brabançon|goed}}
+* {{T|br}} : {{trad+|br|mat}}, {{trad+|br|da}}
+* {{T|bg}} : {{trad+|bg|добър|tr=dobŭr}}
+* {{T|ca}} : {{trad+|ca|bo}}
+* {{T|shy}} : {{trad+|shy|yeḥla}}
+* {{T|ko}} : {{trad+|ko|좋다|tr=jota}}
+* {{T|ht}} : {{trad|ht|bon}}
+* {{T|dmr}} : {{trad|dmr|raˈvenu}}
+* {{T|da}} : {{trad+|da|god}}
+* {{T|es}} : {{trad+|es|bueno}}
+* {{T|eo}} : {{trad+|eo|bona}}
+* {{T|et}} : {{trad+|et|hea}}
+* {{T|fi}} : {{trad+|fi|hyvä}}
+* {{T|vls}} : {{trad|vls|hoed}}
+* {{T|gallo-italique de Sicile}} : {{trad|gallo-italique de Sicile|ban}}
+* {{T|gaulois}} : {{trad|gaulois|dagos}}
+* {{T|ka}} : {{trad+|ka|კარგი|tr=kargi}}
+* {{T|el}} : {{trad+|el|αγαθός|R=agathós}}
+* {{T|hbo}} : {{trad|hbo|טוב}}
+* {{T|hu}} : {{trad+|hu|jó}}
+* {{T|io}} : {{trad+|io|bona}}
+* {{T|it}} : {{trad+|it|buono}}, {{trad+|it|bravo}}
+* {{T|ja}} : {{trad+|ja|良い|tr=yoi}}, {{trad+|ja|いい|tr=ii}}
+* {{T|ken}} : {{trad|ken|ɛrɨ́tí}}
+* {{T|kog}} : {{trad|kog|həìnʃiʒe}}
+* {{T|avk}} : {{trad|avk|kiewaf}}
+* {{T|ku}} : {{trad+|ku|baş}}, {{trad+|ku|xweş}}
+* {{T|ltg}} : {{trad|ltg|lobs}}
+* {{T|la}} : {{trad+|la|bonus}}
+* {{T|lv}} : {{trad+|lv|labs}}
+* {{T|lt}} : {{trad+|lt|geras}}
+* {{T|mg}} : {{trad+|mg|tsara}}
+* {{T|mcn}} : {{trad|mcn|ŋàá}}
+* {{T|mas}} : {{trad|mas|shíáát}}
+* {{T|nl}} : {{trad+|nl|goed}}
+* {{T|yrk}} : {{trad|yrk|сава}}
+* {{T|normand}} : {{trad|normand|bouon}}, {{trad|normand|bon}}, {{trad|normand|bouôn}}
+* {{T|no}} : {{trad+|no|god}}
+* {{T|oc}} : {{trad+|oc|bon}}
+* {{T|pln}} : {{trad|pln|gueno}}
+* {{T|pap}} : {{trad|pap|bon}}
+* {{T|pcd}} : {{trad|pcd|boin}}
+* {{T|myp}} : {{trad|myp|báaxáí}}
+* {{T|pl}} : {{trad+|pl|dobry}}
+* {{T|pt}} : {{trad+|pt|bom|m}}, {{trad+|pt|boa|f}}
+* {{T|ro}} : {{trad+|ro|bun}}
+* {{T|ru}} : {{trad+|ru|хороший|tr=khorochiï}}
+* {{T|sg}} : {{trad+|sg|nzönî}}
+* {{T|szw}} : {{trad|szw|n-fiε}}
+* {{T|zdj}} : {{trad|zdj|-ema}}
+* {{T|scn}} : {{trad+|scn|bonu}}
+* {{T|fsl}} : {{wikisign|bon}}
+* {{T|sk}} : {{trad+|sk|dobrý}}
+* {{T|sl}} : {{trad+|sl|dober}}
+* {{T|sv}} : {{trad+|sv|god}}, {{trad+|sv|duglig}}, {{trad+|sv|duktig}}
+* {{T|sw}} : {{trad-|sw|-zuri}}
+* {{T|cs}} : {{trad+|cs|dobrý}}, {{trad+|cs|hodný}}
+* {{T|tr}} : {{trad+|tr|iyi}}
+* {{T|uk}} : {{trad+|uk|добрий}}, {{trad+|uk|гарний}}, {{trad-|uk|славний}}, {{trad-|uk|файний}}
+* {{T|vec}} : {{trad-|vec|bòn}}
+{{trad-fin}}
+
+{{trad-début|Qui est avantageux, favorable, utile, convenable|2}}
+* {{T|akk}} : {{trad|akk|𒄭|tr=ṭābu}}
+* {{T|en}} : {{trad+|en|good}}
+* {{T|ko}} : {{trad+|ko|좋다|tr=jota}}
+* {{T|ht}} : {{trad|ht|bon}}
+* {{T|da}} : {{trad+|da|god}}
+* {{T|fi}} : {{trad+|fi|hyvä}}
+* {{T|ka}} : {{trad+|ka|კარგი|tr=kargi}}
+* {{T|it}} : {{trad+|it|buono}}
+* {{T|ja}} : {{trad+|ja|良い|tr=yoi}}, {{trad+|ja|いい|tr=ii}}
+* {{T|kog}} : {{trad|kog|həìnʃiʒe}}
+* {{T|avk}} : {{trad|avk|kiewaf}}
+* {{T|lv}} : {{trad+|lv|labs}}
+* {{T|nl}} : {{trad+|nl|goed}}
+* {{T|yrk}} : {{trad|yrk|сава}}
+* {{T|pl}} : {{trad+|pl|dobry}}
+* {{T|pt}} : {{trad+|pt|bom|m}}
+* {{T|zdj}} : {{trad|zdj|-ema}}
+* {{T|sv}} : {{trad+|sv|god}}, {{trad+|sv|förmånlig}}, {{trad+|sv|lycklig}}
+* {{T|tr}} : {{trad+|tr|iyi}}, {{trad+|tr|uygun}}
+* {{T|uk}} : {{trad+|uk|добрий}}, {{trad-|uk|славний}}
+{{trad-fin}}
+
+{{trad-début|Généreux, bienveillant|4}}
+* {{T|aa}} : {{trad-|aa|meqé}}
+* {{T|de}} : {{trad+|de|gut}}
+* {{T|en}} : {{trad+|en|good}}, {{trad+|en|benevolent}}, {{trad+|en|generous}}
+* {{T|dlm}} : {{trad|dlm|buanu}}
+* {{T|fi}} : {{trad+|fi|hyvä}}, {{trad-|fi|hyväsydäminen}}, {{trad+|fi|hyväntahtoinen}}
+* {{T|ka}} : {{trad+|ka|კარგი|tr=kargi}}
+* {{T|it}} : {{trad+|it|buono}}, {{trad+|it|generoso}}
+* {{T|ja}} : {{trad+|ja|親切|tr=shinsetsu}}
+* {{T|avk}} : {{trad|avk|vonaf}}
+* {{T|mg}} : {{trad+|mg|tsara}}
+* {{T|pl}} : {{trad+|pl|hojny}}
+* {{T|ru}} : {{trad+|ru|добрый|tr=dobryï}}
+* {{T|sv}} : {{trad+|sv|god}}, {{trad+|sv|godhjärtad}}, {{trad+|sv|snäll}}
+* {{T|tr}} : {{trad+|tr|iyi}}
+* {{T|uk}} : {{trad+|uk|добрий}}, {{trad-|uk|милосердний}}, {{trad-|uk|хосний}}
+{{trad-fin}}
+
+{{trad-début|Conforme aux normes, à la raison, à la justice, à la morale, au devoir, à l’honnêteté|5}}
+* {{T|en}} : {{trad+|en|good}}
+* {{T|bar}} : {{trad|bar|guad}}
+* {{T|fi}} : {{trad+|fi|hyvä}}, {{trad+|fi|rehti}}, {{trad+|fi|rehellinen}}
+* {{T|ka}} : {{trad+|ka|კარგი|tr=kargi}}
+* {{T|it}} : {{trad+|it|buono}}
+* {{T|avk}} : {{trad|avk|kiewaf}}
+* {{T|sv}} : {{trad+|sv|god}}, {{trad+|sv|ärlig}}, {{trad+|sv|uppriktig}}
+* {{T|tr}} : {{trad+|tr|iyi}}
+* {{T|uk}} : {{trad+|uk|добрий}}
+{{trad-fin}}
+
+{{trad-début|D’un goût agréable|6}}
+* {{T|akk}} : {{trad|akk|𒄭|tr=ṭābu}}
+* {{T|de}} : {{trad+|de|lecker}}
+* {{T|en}} : {{trad+|en|good}}, {{trad+|en|tasty}}
+* {{T|bar}} : {{trad|bar|guad}}, {{trad|bar|gschmaggig}}
+* {{T|ko}} : {{trad+|ko|맛있다|tr=masitda}}
+* {{T|fi}} : {{trad+|fi|hyvä}}, {{trad+|fi|maukas}}
+* {{T|it}} : {{trad+|it|buono}}
+* {{T|ja}} : {{trad+|ja|美味しい|tr=oishii}}, {{trad+|ja|おいしい|tr=oishii}}, {{trad+|ja|うまい|tr=umai}}
+* {{T|kk}} : {{trad-|kk|дәмді|tr=dämdi}}
+* {{T|avk}} : {{trad|avk|kiewotaf}}
+* {{T|xug}} : {{trad|xug|旨はん}}, {{trad|xug|美味はん}}, {{trad|xug|甘はん}}, {{trad|xug|上手はん}}, {{trad|xug|巧はん}}, {{trad|xug|まーはん}}
+* {{T|lv}} : {{trad-|lv|garšīgs}}
+* {{T|pcd}} : {{trad|pcd|douche à min tchoeur}}
+* {{T|pl}} : {{trad+|pl|smaczny}}
+* {{T|pt}} : {{trad+|pt|bom|m}}
+* {{T|ru}} : {{trad+|ru|вкусный|tr=vkousnyï}}
+* {{T|zdj}} : {{trad|zdj|-ema}}
+* {{T|sv}} : {{trad+|sv|god}}, {{trad+|sv|välsmakande}}
+* {{T|tr}} : {{trad+|tr|iyi}}, {{trad+|tr|hoş}}
+* {{T|uk}} : {{trad+|uk|добрий}}
+* {{T|wls}} : {{trad|wls|kano lelei}} (''uniquement pour la nourriture solide''), {{trad|wls|huʻa lelei}} (''uniquement pour les boissons'')
+{{trad-fin}}
+
+{{trad-début|D’une certaine intensité|7}}
+* {{T|en}} : {{trad+|en|good}}
+* {{T|bar}} : {{trad|bar|guad}}, {{trad|bar|gscheid}}
+* {{T|fi}} : {{trad+|fi|runsas}}, {{trad+|fi|reilu}}, {{trad+|fi|hyvä}}
+* {{T|sv}} : {{trad+|sv|rätt}}, {{trad+|sv|passande}}, {{trad+|sv|lämplig}}
+* {{T|uk}} : {{trad+|uk|добрий}}
+{{trad-fin}}
+
+{{trad-début|Employé dans une formule de politesse pour souhaiter quelque chose de bon à l’interlocuteur|9}}
+* {{T|de}} : {{trad+|de|gut}}
+* {{T|en}} : {{trad+|en|good}}
+* {{T|ar}} : {{trad-|ar|سعيد|tr={{transliterator|ar|سعيد}}}}
+* {{T|bar}} : {{trad|bar|guad}}, {{trad|bar|sche}}
+* {{T|fi}} : {{trad+|fi|hyvä}}
+* {{T|uk}} : {{trad+|uk|добрий}}
+{{trad-fin}}
+
+===== {{S|traductions à trier}} =====
+{{trad-début|À trier}}
+* {{T|ab|trier}} : {{trad-|ab|абзиа}}
+* {{T|sq|trier}} : {{trad+|sq|mirë}}
+* {{T|hy}} : {{trad+|hy|լավ|tr=lav}}
+* {{T|bm|trier}} : {{trad-|bm|sɛbɛ}}, {{trad-|bm|duman}}
+* {{T|zh|trier}} : {{trad+|zh|好|R=hǎo}}
+* {{T|ko|trier}} : {{trad+|ko|좋다|tr=jota}}
+* {{T|fo|trier}} : {{trad+|fo|góður}}
+* {{T|fi|trier}} : {{trad+|fi|hyvä}}
+* {{T|fy|trier}} : {{trad-|fy|goed}}
+* {{T|gd|trier}} : {{trad-|gd|math}}, {{trad-|gd|deagh}}
+* {{T|got|trier}} : {{trad|got|𐌲𐍉𐌸𐍃|R=gōþs}}
+* {{T|sah|trier}} : {{trad|sah|сөп}}
+* {{T|id|trier}} : {{trad+|id|baik}}, {{trad+|id|bagus}}; {{trad+|id|bajik}} (3)
+* {{T|is|trier}} : {{trad+|is|góður}}
+* {{T|ja|trier}} : {{trad+|ja|良い|tr=yoi}}, {{trad+|ja|いい|tr=ii}}
+* {{T|koy|trier}} : {{trad|koy|zooʼ}}
+* {{T|ku|trier}} : {{trad+|ku|baş}}, {{trad+|ku|qenc}}, {{trad+|ku|xweş}}
+* {{T|lep}} : {{trad|lep|ᰣᰦᰛᰤᰫᰮ}}
+* {{T|lb|trier}} : {{trad-|lb|gutt}}
+* {{T|ms|trier}} : {{trad+|ms|bagus}}
+* {{T|yua|trier}} : {{trad|yua|uts}}
+* {{T|udm|trier}} : {{trad|udm|ӟеч}}
+* {{T|se|trier}} : {{trad|se|buorre}}
+* {{T|srn|trier}} : {{trad|srn|bun}}
+* {{T|sv|trier}} : {{trad+|sv|bra}}
+* {{T|sw|trier}} : {{trad-|sw|-ema}}, {{trad-|sw|-zuri}}
+* {{T|tl|trier}} : {{trad-|tl|mabúti}}, {{trad-|tl|magalíng}}, {{trad-|tl|mahúsay}}
+* {{T|tpw|trier}} : {{trad|tpw|catu}}
+* {{T|wym}} : {{trad|wym|güt}}
+* {{T|zu|trier}} : {{trad+|zu|-hle}}
+{{trad-fin}}
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|perle}}
+
+=== {{S|nom|fr|num=1}} ===
+{{fr-inv|bɔ̃}}
+'''bon''' {{pron|bɔ̃|fr}} {{m}} {{s}}
+# Désigne ce qui est [[bon#fr-adj|bon]].
+#* {{exemple | lang=fr | Le beau et le '''bon'''.}}
+#* {{exemple | lang=fr | Il y a du '''bon''' et du mauvais dans ce projet.}}
+#* {{exemple | lang=fr
+ | Aller et venir ; prendre le '''bon''' de l’air, comme nous disons en Provence, d’un air léger et frais qui n’appartient qu’aux Flandres.
+ | source={{w|Léon Daudet}}, ''Souvenirs des milieux littéraires, politiques, artistiques et médicaux/Vingt-neuf mois d’exil'', Grasset, réédition Le Livre de Poche, page 452}}
+#* {{exemple|lang=fr|
+Tout le '''bon''' de la terre a été râpé par les eaux et charrié dans ces parages que la route traverse.
+|source={{w|Jean Giono}}, « Ce que je veux écrire sur la Provence… », 1939, dans ''Provence''}}
+# [[formule|Formule]] qu’on met au [[bas]] de certains [[effet]]s de [[commerce]] pour [[rappeler]] la [[somme]] mentionnée dans le [[corps]] de l’[[écrit]].
+#* {{exemple | lang=fr | '''Bon''' pour accord.}}
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|en}} : {{trad+|en|good}}
+* {{T|pl}} : {{trad+|pl|dobro|n}}
+{{trad-fin}}
+
+{{trad-début|Désigne ce qui est bon|1}}
+* {{T|de}} : {{trad+|de|Gutes|n}}
+* {{T|bar}} : {{trad|bar|Guade|n}}
+* {{T|zdj}} : {{trad|zdj|wema}}
+{{trad-fin}}
+
+=== {{S|nom|fr|num=2}} ===
+{{fr-rég|bɔ̃}}
+'''bon''' {{pron|bɔ̃|fr}} {{m}} {{équiv-pour|lang=fr|une femme|bonne}}
+# Personne bonne.
+#* {{exemple | lang=fr | Récompenser les '''bons''' et punir les méchants.}}
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|en}} : {{trad+|en|good guy}}, {{trad+|en|fair}}
+* {{T|bar}} : {{trad|bar|Guada|m}}, {{trad|bar|Guade|f}}
+* {{T|hbo}} : {{trad|hbo|טוב}}
+{{trad-fin}}
+
+=== {{S|nom|fr|num=3}} ===
+{{fr-rég|bɔ̃}}
+'''bon''' {{pron|bɔ̃|fr}} {{m}}
+# [[document|Document]] qui donne [[droit]] à quelque [[chose]] en [[échange]].
+#* {{exemple | lang=fr | J’ai trouvé un '''bon''' de réduction dans le journal.}}
+#* {{exemple | lang=fr
+ | Elle venait de créer alors ce qu’on nommait des '''bons''' de délégation, de véritables lettres de change à longue date.
+ | source={{w|Émile Zola}}, ''{{w|La Curée}}'', 1871}}
+#* {{exemple|lang=fr|
+Lui, tranquillement, finit par retourner à Reims, où il voulait toucher un '''bon''' de cent francs, qu’il avait reçu de sa sœur Henriette.
+|source={{w|Émile Zola}}, ''{{w|La Débâcle}}'', 1892}}
+#* {{exemple | lang=fr
+ | Capestang se redressa, déchira en quatre le '''bon''' de cinquante mille livres, en laissa tomber les morceaux aux pieds de Concini et se croisa les bras […]
+ | source={{Citation/Michel Zévaco/Le Capitan/1907}}}}
+# [[obligation#fr|Obligation]] financière.
+#* {{exemple | lang=fr
+ | Ces '''bons''' rapporteront 4{{e|1/2}}% net. Ils seront nominatifs, transmissibles par endossement, et seront remboursés dans l’espace de cinq années, à partir de la sixième année, qu’ils auront été émis.
+ | source={{w|Vilfredo Pareto}}, ''Œuvres complètes'', tome 10 : ''Lettres d'Italie - Chroniques sociales et économiques'', sous la direction de Giovanni Busino, Genève : Librairie Droz, 1967, page 71}}
+#* {{exemple | lang=fr
+ | Un détenteur de titres d’actions, '''bons''' d’emprunts, etc., a besoin d’argent liquide mais ne veut pas vendre ses titres. Il demande alors qu’on lui fasse une avance sur ses titres calculée à […] de la valeur des titres, tels qu’ils sont cotés à la bourse au moment de l’avance. Toutes les banques vendent également à leurs clients des « '''bons''' de caisse » de 6 mois ou un an, à intérêt réduit mais cependant intéressant pour ceux qui ne veulent pas prêter leurs capitaux à long terme.
+ | source=J.-A. Lesourd, C. Gérard, ''Histoire économique aux {{siècle2|XIX}} et {{siècle2|XX}} siècles'', tome 1, 1968}}
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[bon à tirer]]
+* [[bon au porteur]]
+* [[bon d’achat]]
+* [[bon d’État]]
+* [[bon de caisse]]
+* [[bon de commande]]
+* [[bon de promis]]
+* [[bon de réduction]]
+* [[bon de transport]] ([[BT]])
+* [[bon-prime]]
+{{)}}
+
+==== {{S|vocabulaire}} ====
+* [[coupon]]
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|de}} : {{trad+|de|Bon}}
+* {{T|en}} : {{trad+|en|coupon}}, {{trad+|en|bond}}, {{trad+|en|voucher}}
+* {{T|bar}} : {{trad|bar|Bon|m}}
+* {{T|es}} : {{trad+|es|bono}}
+* {{T|nl}} : {{trad+|nl|bon}}
+* {{T|wes}} : {{trad|wes|bon}}
+* {{T|pt}} : {{trad+|pt|bônus}}, {{trad+|pt|bónus}}
+* {{T|ru}} : {{trad+|ru|бон|tr=bon}}
+* {{T|cs}} : {{trad+|cs|bon}}
+{{trad-fin}}
+
+=== {{S|nom|fr|num=4}} ===
+'''bon''' {{pron|ba.ta.jɔ̃|fr}} {{m}} {{invar}}, {{abréviation|fr}}
+# {{lexique|militaire|fr}} [[bataillon|Bataillon]].
+
+==== {{S|variantes orthographiques}} ====
+* [[Bon]]
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|en}} : {{trad+|en|Bn}}
+{{trad-fin}}
+
+=== {{S|interjection|fr}} ===
+'''bon''' {{pron|bɔ̃|fr}}
+# [[bien#fr|Bien]], {{ébauche-déf|fr}}
+#* {{exemple | lang=fr | '''Bon''' ! On commence ?}}
+#* {{exemple | lang=fr
+ | '''Bon''', pour Sanofi, cela représente près de huit cents notices à relire et à réécrire, si on compte les différentes formes galéniques…
+ | source=Laurent Bénégui, ''Mon pire ennemi est sous mon chapeau'', Julliard, 2012, chapitre 1}}
+#* {{exemple | lang=fr | '''Bon''', ça va, oui, ça y est ?}}
+# Se dit pour marquer l’[[approbation]], la [[satisfaction]], ou pour mieux [[exprimer]] que l’on a [[compris]], [[entendu]].
+#* {{exemple | lang=fr | Vous lui avez remis ma lettre ? C’est '''bon'''.}}
+#* {{exemple | lang=fr | '''Bon''', '''bon''', cela suffit.}}
+# On s’en sert quelquefois par [[antiphrase]] et pour se [[plaindre]].
+#* {{exemple | lang=fr | C’est '''bon''', je m’en souviendrai.}}
+# Exprime l’[[étonnement]], le [[doute]], l’[[incrédulité]], l’[[insouciance]].
+#* {{exemple | lang=fr | '''Bon''' ! Vous dites qu’il est fâché contre moi ?}}
+# {{ironique|fr}} Permet de [[prétendre]] relativiser un élément [[négatif]], en en présentant un autre.
+#* {{exemple | lang=fr
+ | Là, il faut reconnaître à l’IPJ d’avoir été en avance sur son temps : en diffusant sur Facebook un message appelant à l’émotion et à l’indignation, ne fournissant aucun fait mais se contentant d’une interprétation créative de la réalité, et se concluant par un appel à signer la pétition en faveur de leur pacte, à faire circuler ce message, et à faire un don (mais curieusement pas à en vérifier la véracité, mais '''bon''' on l’a dit : ce ne sont pas des universitaires).
+ | source={{W|Maître Eolas}}, ''Eolas contre Institut pour la Justice : Episode 1. Le Compteur Fantôme.'', 14 janvier 2019|lien=http://www.maitre-eolas.fr/post/2019/01/14/Eolas-contre-Institut-pour-la-Justice-%3A-Episode-1.-Le-Compteur-Fant%C3%B4me.}}
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|gallo-italique de Sicile}} : {{trad|gallo-italique de Sicile|ban}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{pron-rimes|bɔ̃|fr}}
+* {{pron|bɔ̃|fr}}
+* Français méridional : {{pron|bɔŋ|fr}}
+* Canada : {{pron|bõ|fr}}
+* Parler gaga : {{phon|bøɔ̃|fr}} ou {{phon|bøœ̃|fr}}<ref> Jacques Plaine et Jeanluc Epallle, Les Trésors de Toutengaga : ''Dictionnaire gaga-français/français-gaga'', Actes Graphiques, 2019, ISBN 978-2368830628</ref>
+: {{note-dénasalisation}}
+{{(}}
+* {{écouter|lang=fr|France|bɔ̃|audio=Fr-bon.ogg}}
+* {{écouter|lang=fr|France|audio=LL-Q150 (fra)-Roll-Morton-bon.wav}}
+* {{écouter|lang=fr|France (Massy)|audio=LL-Q150 (fra)-X-Javier-bon.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-GrandCelinien-bon.wav}}
+* {{écouter|lang=fr|France (Occitanie)|audio=LL-Q150 (fra)-Arthur Crbz-bon.wav}}
+* {{écouter|lang=fr|France (Toulouse)|audio=LL-Q150 (fra)-Lepticed7-bon.wav}}
+* {{écouter|lang=fr|France (Grenoble)|audio=LL-Q150 (fra)-GAllegre-bon.wav}}
+* {{écouter|lang=fr|France (Vosges)|audio=LL-Q150 (fra)-Poslovitch-bon.wav}}
+* {{écouter|lang=fr|France (Paris)||audio=LL-Q150 (fra)-Ash Crow-bon.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-LoquaxFR-bon.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Madehub-bon.wav}}
+* {{écouter|lang=fr|France (Hérault)||audio=LL-Q150 (fra)-T. Le Berre-bon.wav}}
+* {{écouter|lang=fr|Suisse (Lausanne)||audio=LL-Q150 (fra)-Eihel-bon.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Kaderousse-bon.wav}}
+* {{écouter|lang=fr|France (Metz)||audio=LL-Q150 (fra)-val (Eavq)-bon.wav}}
+* {{écouter|lang=fr|Canada (Shawinigan)||audio=LL-Q150 (fra)-DenisdeShawi-bon.wav}}
+* {{écouter|lang=fr|France (Cesseras)||audio=LL-Q150 (fra)-Guilhelma-bon.wav}}
+{{)}}
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-WikiLucas00-bon.wav}}
+* {{écouter|lang=fr|France||audio=LL-Q150 (fra)-Mecanautes-bon.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Fabe56-bon.wav}}
+* {{écouter|canton du Valais (Suisse)||lang=fr|audio=LL-Q150 (fra)-Vampiro (ClasseNoes)-bon.wav}}
+* {{écouter|Mulhouse (France)||lang=fr|audio=LL-Q150 (fra)-Mathieu Kappler-bon.wav}}
+* {{écouter|||lang=fr|audio=LL-Q150 (fra)-Sagnamadr-bon.wav}}
+* {{écouter|Grenoble (France)||lang=fr|audio=LL-Q150 (fra)-Opsylac-bon.wav}}
+* {{écouter|canton du Valais (Suisse)||lang=fr|audio=LL-Q150 (fra)-LuneMarine (DSwissK)-bon.wav}}
+* {{écouter|Courmayeur (Italie)||niveau=moyen|lang=fr|audio=LL-Q150 (fra)-XANA000-bon.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-bon.wav}}
+
+==== {{S|homophones|fr}} ====
+* {{lien|bond|fr}}
+
+=== {{S|références}} ===
+{{Références}}
+* {{R:DAF8}}
+* {{R:TLFi}}
+* {{R:Larousse}}
+* {{R:Usito}}
+
+[[Catégorie:Supplétions en français]]
+[[Catégorie:Documents en français]]
+
+== {{langue|fro}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|la|fro|bonus}}.
+
+=== {{S|adjectif|fro}} ===
+{{fro-adj|mss=bons|msp=bon|mrs=bon|mrp=bons|fs=bone|fp=bones|n=bon}}
+'''bon''' {{pron|bõn|fro}}
+# [[bon#fr|Bon]].
+#* {{exemple | lang=fro
+ | Qui bien l'aimë et bien le sert / '''Bon''' guerredon de lui desert
+ | source=''Vie de Saint Nicolas'', 1135-1150}}
+
+=== {{S|références}} ===
+* {{R:DMF}}
+* {{R:FEW}}
+* WACE, ''Vie de sainte Marguerite, Conception de Nostre Dame et Vie de Saint Nicolas'', édition bilingue, Publication, traduction, présentation et notes par Françoise Le Saux et Nathalie Bragantini-Maillard, édition Honoré Champion, Paris, 2019, p. 378-379.
+
+== {{langue|pro}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|la|pro|bonus}}.
+
+=== {{S|adjectif|pro}} ===
+'''bon'''
+# [[bon#fr|Bon]].
+# [[grand|Grand]], fort.
+# [[franc|Franc]], vrai, véritable.
+# [[agréable|Agréable]], amusant.
+# Expression d’estime ou d’égards.
+#* {{exemple | lang=pro
+ | Lonc temps estet ab En Rambaut, et restet en Espaigna ab lo '''bon''' rei N’Anfons de Castela et ab lo '''bon''' rei N’Anfons d'Arago, et ab lo '''bon''' comte Raimon de Tolosa.
+ | source=''Vida'' de Peire Rogier (transcription de {{W|Michel Zink}}, ''Les Troubadours - une histoire poétique'', 2013, p. 186)}}
+
+==== {{S|vocabulaire}} ====
+* [[melhor]]
+* [[mielhs]]
+
+=== {{S|références}} ===
+* {{R:Raynouard}}
+
+== {{langue|xno}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|la|xno|bonus}}.
+
+=== {{S|adjectif|xno}} ===
+'''bon''' {{pron||xno}}
+# [[bon#fr|Bon]].
+
+== {{langue|bm}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|bm}}
+
+=== {{S|adjectif|bm}} ===
+'''bon''' {{pron|bòn|bm}}
+# [[gros|Gros]].
+
+==== {{S|dérivés}} ====
+* {{lien|bonya|bm}}
+
+=== {{S|nom|bm}} ===
+'''bon''' {{pron|bón|bm}}
+# [[maison#fr|Maison]], [[chambre]], [[pièce]].
+
+==== {{S|quasi-synonymes}} ====
+* {{lien|soden|bm}}
+
+==== {{S|dérivés}} ====
+* {{lien|bonda|bm}}
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=bm|||audio=LL-Q33243 (bam)-Veloazerty-bon.wav}}
+
+[[Catégorie:Édifices en bambara]]
+[[Catégorie:Lexique en bambara de l’architecture]]
+[[Catégorie:Vie domestique en bambara]]
+
+== {{langue|ca}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|la|ca|bonus}}.
+
+=== {{S|adjectif|ca|flexion}} ===
+'''bon''' {{pron||ca}} {{m}} {{s}}
+# ''Variante de'' {{lien|bo|ca}}.
+
+==== {{S|notes}} ====
+* Utilisé uniquement avant un nom. Sinon, on utilise ''{{lien|bo|ca}}''.
+
+=== {{S|prononciation}} ===
+* {{écouter|Valence (Espagne)||lang=ca|audio=LL-Q7026 (cat)-TaronjaSatsuma-bon.wav}}
+
+== {{langue|champenois}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|champenois}}
+
+=== {{S|nom|champenois}} ===
+'''bon''' {{pron||champenois}}
+# {{Langrois|champenois}} [[bon#fr|Bon]].
+#* {{exemple|lang=champenois}}
+
+=== {{S|références}} ===
+* André Bailly, ''Le Patois du Sud Haut-Marnais'', Éditions Dominique Guéniot, Langres, 2010
+
+== {{langue|kea}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|kea}}
+
+=== {{S|adjectif|kea}} ===
+{{kea-decl-s|bon}}
+'''bon''' {{pron||kea}}
+# {{badiais}} [[bon#fr|Bon]].
+
+==== {{S|variantes}} ====
+* {{lien|bom|kea}}
+
+=== {{S|références}} ===
+* {{R:Veiga|p=xviii}}
+
+== {{langue|ht}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|fr|ht|bon}}.
+
+=== {{S|adjectif|ht}} ===
+'''bon''' {{pron||ht}}
+# Beau
+#* ''Jan se yon '''bon''' gason''.
+#** Jean est un beau garçon.
+# [[#fr|Bon]].
+
+=== {{S|prononciation}} ===
+* {{écouter|Hinche (Haïti)||lang=ht|audio=LL-Q33491 (hat)-Cherlie Saintilus-bon.wav}}
+
+== {{langue|dux}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|dux}}
+
+=== {{S|nom|dux}} ===
+'''bon''' {{pron||dux}}
+# {{lexique|anatomie|dux}} [[dos#fr|Dos]].
+#* {{exemple|lang=dux}}
+
+=== {{S|prononciation}} ===
+{{ébauche-pron-audio|dux}}
+
+=== {{S|références}} ===
+* {{R:LisonsDuungooma}}
+
+== {{langue|id}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|nl|id|bon}}.
+
+=== {{S|nom|id}} ===
+'''bon''' {{pron||id}}
+# [[coupon|Coupon]], [[bon#fr|bon]].
+
+== {{langue|ia}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|ia}}
+
+=== {{S|interjection|ia}} ===
+'''bon''' {{pron|ˈbɔn|ia}}
+# [[bon#fr|Bon]].
+
+== {{langue|yua}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|yua}}
+
+=== {{S|nom|yua}} ===
+'''bon''' {{pron||yua}}
+# [[couleur#fr|Couleur]], [[peinture]].
+
+== {{langue|nl}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|fr|nl|bon}}.
+
+=== {{S|nom|nl}} ===
+'''bon''' {{pron|bɔn|nl}} {{m}}
+{{nl-nom|n.s=bon|n.pl=bonnen|dim.s=bonnetje|dim.pl=bonnetjes}}
+# [[note|Note]], [[facturette]], [[reçu]].
+#* ''zonder '''bon''' geen ruiling'' : échange exclusivement sur présentation du ticket (de caisse).
+#* ''registratie'''bon''''' : bordereau d’enregistrement.
+# [[coupon|Coupon]], {{lien|bon|fr}} (à échanger).
+# [[ticket|Ticket]].
+# [[contravention|Contravention]].
+
+==== {{S|synonymes}} ====
+{{(|Note}}
+* [[nota]]
+* [[bewijs]]
+* [[reçu]]
+{{)}}
+{{(|Coupon}}
+* [[voucher]]
+* [[coupon]]
+{{)}}
+{{(|Ticket}}
+* [[kaartje]]
+* [[biljet]]
+{{)}}
+{{(|Contravention}}
+* [[bekeuring]]
+* [[prent]]
+{{)}}
+
+==== {{S|dérivés}} ====
+* [[aankoopbon]] ''(bon d’achat)''
+* [[bestelbon]] ''(bon de commande)''
+* [[cadeaubon]] ''(chèque cadeau)''
+* [[kantinebon]] ''(ticket de cantine)''
+* [[kortingsbon]] ''(coupon de réduction)''
+* [[maaltijdbon]] ''(ticket repas)''
+* [[waardebon]] ''(titre boursier)''
+
+=== {{S|taux de reconnaissance}} ===
+{{nl-taux|99,7|96,6|pourB=97|pourNL=100}}
+
+=== {{S|prononciation}} ===
+* {{écouter||bɔn|lang=nl|audio=Nl-bon.ogg}}
+
+=== {{S|références}} ===
+{{références}}
+
+== {{langue|oc}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|la|oc|bonus}}.
+
+=== {{S|adjectif|oc}} ===
+'''bon''' {{pron|ˈbun|ˈbu|oc}}
+# [[bon#fr|Bon]].
+#* {{exemple|lang=oc|De '''bons''' amics.|De bons amis.}}
+#* {{exemple|lang=oc|De '''bon''' far.|Facile à faire.}}
+#* {{exemple|lang=oc|De '''bon''' legir.|Facile à lire.}}
+#* {{exemple|lang=oc|Ésser de '''bonas'''.|Être de bonne humeur.}}
+#* {{exemple|lang=oc|Parlar de '''bon'''.|Parler sérieusement.}}
+
+==== {{S|variantes dialectales}} ====
+* [[bòn]] {{oc provençal|nocat=1}}
+
+==== {{S|dérivés}} ====
+* {{lien|a de bon|oc|sens=pour de bon}}
+
+==== {{S|antonymes}} ====
+* {{lien|mal|oc}}
+* {{lien|marrit|oc}}
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=oc|France (Béarn)|audio=LL-Q14185 (oci)-Davidgrosclaude-bon.wav}}
+
+=== {{S|références}} ===
+* {{R:Cantalausa}}
+* {{R:Laux-dict-oc-fr}}
+* {{R:Ubaud}}
+
+== {{langue|pap}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|pt|pap|bom}}.
+
+=== {{S|adjectif|pap}} ===
+'''bon''' {{pron||pap}}
+# [[bon#fr|Bon]].
+
+=== {{S|adverbe|pap}} ===
+'''bon''' {{pron||pap}}
+# [[bien#fr|Bien]].
+
+== {{langue|wes}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|fr|wes|bon}}.
+
+=== {{S|nom|wes}} ===
+'''bon''' {{pron||wes}}
+# [[bon#fr-nom-3|Bon]], [[document]] qui donne droit à quelque chose en échange.
+
+=== {{S|références}} ===
+* {{R:Nkengasong2016|p=5}}
+
+== {{langue|srn}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|nl|srn|boom}}.
+
+=== {{S|nom|srn}} ===
+'''bon''' {{pron||srn}}
+# {{lexique|botanique|srn}} [[arbre#fr|Arbre]].
+
+== {{langue|sv}} ==
+=== {{S|nom|sv|flexion}} ===
+'''bon''' {{pron||sv}}
+# ''Forme dérivée de'' [[bo#sv|bo]].
+
+== {{langue|cs}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|fr|cs|bon}}.
+
+=== {{S|nom|cs}} ===
+{{cs-décl-nom-mi-dur}}
+'''bon''' {{pron|bɔn|cs}} {{m|i}}
+# {{lexique|économie|histoire|cs}} [[bon#fr|Bon]], document ayant une valeur d’échange en usage dans la [[Tchécoslovaquie]] [[communiste]], les biens de consommation étant [[rationné]]s.
+#* {{exemple | lang=cs
+ | Sehnat '''bony''' bylo nejsnazší na ulicích okolo [[tuzex]]ů.
+ | {{trad-exe|cs}}}}
+
+==== {{S|synonymes}} ====
+* {{lien|poukaz|cs}}, {{lien|poukázka|cs}}
+
+==== {{S|apparentés}} ====
+* {{lien|bonita|cs}}
+
+=== {{S|voir aussi}} ===
+* {{WP|lang=cs}}
+
+== {{langue|vec}} ==
+=== {{S|adjectif|vec}} ===
+'''bon''' {{pron||vec}}
+# {{variante de|bòn|vec}}.
+
+== {{langue|wo}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|wo}}
+
+=== {{S|verbe|wo}} ===
+'''bon''' {{pron||wo}}
+# Être [[mauvais]].
+
+=== {{S|prononciation}} ===
+* {{écouter|||lang=wo|audio=Wo-bon.ogg}}
+
+=== {{S|anagrammes}} ===
+* {{lien|nob|wo}}

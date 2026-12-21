@@ -1,0 +1,209 @@
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{siècle|lang=fr|XI}} Du {{étyl|frm|fr}}, de l’{{étyl|fro|fr|baissier}}{{R|MÉNARD}}, du {{étyl|la|fr}} populaire {{recons|lang-mot-vedette=fr|bassiare}}, dérivé de {{lien|''bassus''|sens=bas|la}}.
+
+=== {{S|verbe|fr}} ===
+'''baisser''' {{pron|be.se|fr}} ou {{pron|bɛ.se|fr}} {{t|fr}} ou {{i|fr}} {{conj|grp=1|fr}} {{lien pronominal}}
+# Faire [[descendre]], [[mettre]] plus [[bas]].
+#* {{exemple | lang=fr
+ | Je '''baissai''' la vitre et roulai en écoutant les sons étouffés d’une fin de soirée d'été.
+ | source=Éric Neuhoff, ''La Petite Française'', Albin Michel, 1997, page 21}}
+# {{par extension|fr}} [[incliner|Incliner]] vers le [[sol]].
+#* {{exemple | lang=fr
+ | La fillette '''baissa''' d’abord la tête puis la releva craintivement et nous regarda.
+ | source={{Citation/Francis Carco/Messieurs les vrais de vrai/1927}}}}
+#* {{exemple | lang=fr
+ | Aussitôt l’intrus recula, '''baissa''' les yeux et, relevant les pans de sa pèlerine, affecta de se chauffer.
+ | source={{Citation/Francis Carco/Brumes/1935|87}}}}
+#* {{exemple | lang=fr
+ | A l’époque du procès, cette femme pouvait avoir cinquante ans ; […]; sa voix était mielleuse, elle '''baissait''' la vue comme une vierge; en un mot, c’était une pateline dont l’aspect édifiant aurait suffi pour faire sortir un saint du purgatoire.
+ | source=''Supplément aux Mémoires de Vidocq'', Paris : Librairie centrale de Boulland, 1830, page 9}}
+# {{figuré|fr}} [[amoindrir|Amoindrir]] un [[son]].
+#* {{exemple | lang=fr | '''Baisser''' la voix. — '''Baisser''' un instrument de musique.}}
+# {{figuré|fr}} [[diminuer|Diminuer]] la [[valeur vénale]] d’une [[chose]].
+#* {{exemple | lang=fr | '''Baisser''' le prix d’une marchandise,}}
+# [[diminuer|Diminuer]] de [[hauteur]], [[rendre]] plus bas.
+#* {{exemple | lang=fr | '''Baisser''' une muraille, un toit, une maison.}}
+#* {{absolument}} — ''Au cours de l'année 1915, le blé, après avoir été pendant les premiers mois à 11 fr. 50 et 12 fr. 50 le ''moud'' d'environ 21 kilos, '''baissait''' graduellement jusqu'à 8 fr. 10 et même 7 fr. 30 en juillet et en août.'' {{source|{{w|Maurice de Périgny}}, ''Au Maroc : Fès, la capitale du Nord'', Paris : chez Pierre Roger & C{{e|ie}}, 1917, p. 25}}
+# {{vieilli|fr}} {{rare|fr}} Descendre (une rivière, un fleuve).
+#* {{exemple | lang=fr
+ | Nous nous embarquâmes, ma cousine et moi avec la fille de chambre, dans un petit bateau pour '''baisser''' la Loire.
+ | source=Luillier, ''Voyage du sieur Luillier aux Grandes Indes, avec une instruction pour le commerce des Indes orientales'' ; chez Claude Cellier, Paris, 1705, page 4.}}
+# [[aller|Aller]] en [[diminuer|diminuant]] de [[hauteur]].
+#* {{exemple | lang=fr
+ | Le baromètre '''a baissé''' terriblement pendant la nuit et la matinée. Je m’attends à du gros temps.
+ | source={{w|Alain Gerbault}}, ''À la poursuite du soleil'' ; tome 1 : ''De New-York à Tahiti'', 1929}}
+#* {{exemple | lang=fr | La rivière '''a baissé''' d’un pied.}}
+#* {{exemple | lang=fr | La mer hausse et '''baisse''' deux fois le jour, par l’action du flux et du reflux.}}
+# {{figuré|fr}} [[diminuer|Diminuer]] en intensité, en force.
+#* ''Le jour '''baisse''','' le jour diminue, la nuit commence à venir.
+#* ''Ce vieillard '''baisse''','' il s’affaiblit tous les jours.
+#* ''Ce malade '''baisse''','' son état empire.
+#* ''Sa vue commence à '''baisser''','' sa vue commence à n’être plus aussi bonne.
+#* ''Son génie, son talent, son esprit '''baisse''','' il diminue, il s’affaiblit.
+#* ''Ce vin '''baisse''','' il perd de sa force, de son bouquet.
+#* ''Cette place de commerce '''baisse''','' elle perd de son commerce, de son crédit.
+#* ''Cette marchandise '''baisse''' ; les actions, les rentes '''baissent''' ; les fonds publics '''baissent''', le change '''baisse''' ; '' ils tombent, ils diminuent de prix, de valeur.
+# {{figuré|fr}} {{familier|fr}} …
+#* {{exemple | lang=fr | Les actions de cet homme '''baissent''','' Sa puissance, son crédit, sa réputation diminuent.}}
+#* {{exemple | lang=fr | Son crédit, sa faveur '''baisse'''.}}
+# {{pronl|fr}} S’[[abaisser]], se [[courber]], se faire petit.
+#* {{exemple | lang=fr
+ | Je '''me baissai''' pour ramasser le portefeuille et les cartes de visite qui s’étaient envolées dans le ruisseau.
+ | source={{w|Henry Miller}}, ''L’ancien combattant alcoolique au crâne en planche à lessive'', dans ''Max et les Phagocytes'', traduction par Jean-Claude Lefaure, éditions du Chêne, 1947}}
+#* {{exemple | lang=fr | Il faut se '''baisser''', se '''baisser''' bien bas pour entrer dans cette grotte.}}
+#* {{exemple | lang=fr | '''Baissez'''-vous davantage.}}
+#* {{figuré|fr}} ''C’est un homme qui ne se hausse ni ne se '''baisse''','' il ne s’émeut de rien, il est toujours égal.
+
+==== {{S|antonymes}} ====
+* [[hausser]]
+* [[se hausser]]
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[abaisser]]
+* [[baisse]]
+* [[baissage]]
+* [[baissement]]
+* [[baisser d’un ton]]
+* [[baisser l’oreille]] 
+* [[baisser la tête]]
+* [[baisser le ton]]
+* [[baisser les bras]]
+* [[baisser pavillon]]
+* [[baisser sa garde]]
+* [[baisser son froc]]
+* [[baisser son pantalon]]
+* [[monte et baisse]]
+* [[n’avoir qu’à se baisser et à prendre]]
+* [[rebaisser]]
+* [[surbaisser]]
+{{)}}
+
+==== {{S|phrases}} ====
+* [[chacun est bossu quand il se baisse]]
+* [[il semble qu’il n’y ait qu’à se baisser et à prendre]] ''(se dit d’une chose qui paraît facile et qui ne l’est pas)''
+
+==== {{S|traductions}} ====
+{{trad-début|Faire descendre, mettre plus bas}}
+* {{T|de}} : {{trad-|de|stumpf werden}}, {{trad-|de|abstumpfen}}, {{trad-|de|sich entschärfen}}, {{trad+|de|senken}}, {{trad+|de|herunterlassen}}, {{trad+|de|runterlassen}}
+* {{T|angevin}} : {{trad|angevin|abâchoter}}
+* {{T|en}} : {{trad+|en|descend}}, {{trad+|en|go down}}, {{trad+|en|drop}}, {{trad+|en|sink}}, {{trad+|en|lower}}, {{trad+|en|abate}}
+* {{T|eu}} : {{trad-|eu|apaldu}}, {{trad-|eu|beheititu}}
+* {{T|br}} : {{trad-|br|gouzizañ}}
+* {{T|ca}} : {{trad+|ca|baixar}}
+* {{T|es}} : {{trad+|es|bajar}}
+* {{T|eo}} : {{trad-|eo|mallevi}}
+* {{T|gallo-italique de Basilicate}} : {{trad|gallo-italique de Basilicate|abbascià}}
+* {{T|griko}} : {{trad|griko|skalèo}}
+* {{T|id}} : {{trad+|id|menurunkan}}
+* {{T|it}} : {{trad+|it|abbassare}}, {{trad+|it|abbassarsi}}
+* {{T|avk}} : {{trad|avk|omá}}
+* {{T|oc}} : {{trad+|oc|baissar}}, {{trad-|oc|aclatar}}
+* {{T|pcd}} : {{trad|pcd|abacher}}, {{trad|pcd|rabacher}}, {{trad|pcd|bacher}}
+* {{T|myp}} : {{trad|myp|pigióxio}}, {{trad|myp|bigóxio}}
+* {{T|pt}} : {{trad+|pt|baixar}}
+* {{T|se}} : {{trad|se|njiedjat}}
+* {{T|solrésol}} : {{trad|solrésol|sisolredo}}
+* {{T|cs}} : {{trad+|cs|snížit}}/{{trad+|cs|snižovat}} ; {{trad+|cs|klesnout}}/{{trad+|cs|klesat}} ; {{trad-|cs|sklonit}}/{{trad-|cs|sklánět}} ; {{trad-|cs|ubýt}}/{{trad-|cs|ubývat}} ; {{trad+|cs|sklopit}}/{{trad-|cs|sklápět}}
+* {{T|wa}} : {{trad+|wa|baxhî}}
+{{trad-fin}}
+
+{{trad-début|Incliner vers le sol.|2}}
+* {{T|de}} : {{trad+|de|senken}}
+* {{T|eo}} : {{trad-|eo|mallevi}}
+* {{T|it}} : {{trad+|it|abbassare}}, {{trad+|it|chinare}}
+* {{T|avk}} : {{trad|avk|blagá}}
+* {{T|swb}} : {{trad|swb|unyamisa}}
+* {{T|zdj}} : {{trad|zdj|-nyamiza|dif=unyamiza}}, {{trad|zdj|-sisa|dif=usisa}}
+{{trad-fin}}
+
+{{trad-début|Amoindrir un son}}
+* {{T|de}} : {{trad+|de|dämpfen}}
+* {{T|en}} : {{trad+|en|turn down}}, {{trad+|en|abate}}, {{trad+|en|lower}}
+* {{T|ar}} : {{trad-|ar|خَفَّضَ}}, {{trad-|ar|غَضَّ}}
+* {{T|ca}} : {{trad+|ca|baixar}}
+* {{T|es}} : {{trad+|es|bajar}}
+* {{T|eo}} : {{trad-|eo|malakriĝi}}, {{trad-|eo|mallaŭtigi}}
+* {{T|fi}} : {{trad+|fi|hiljentää}}
+* {{T|id}} : {{trad+|id|mengecilkan}}, {{trad-|id|melirihkan}}
+* {{T|it}} : {{trad+|it|abbassare}}
+* {{T|avk}} : {{trad|avk|omá}}
+* {{T|oc}} : {{trad+|oc|baissar}}
+* {{T|pt}} : {{trad+|pt|baixar}}
+* {{T|zdj}} : {{trad|zdj|-shashiza|dif=ushashiza}}, {{trad|zdj|-ledjeza|dif=uledjeza}}, {{trad|zdj|-sisa|dif=usisa}}
+* {{T|wa}} : {{trad+|wa|baxhî}}
+{{trad-fin}}
+
+===== {{S|traductions à trier}} =====
+{{trad-début|À trier}}
+* {{T|af|trier}} : {{trad-|af|daal}}
+* {{T|br}} : {{trad+|br|izelaat}}
+* {{T|hbo|trier}} : {{trad|hbo|קלל|mf}}
+* {{T|hu|trier}} : {{trad+|hu|leenged}}
+* {{T|io|trier}} : {{trad+|io|diminutar}}
+* {{T|nl|trier}} : {{trad+|nl|dalen}}, {{trad+|nl|zakken}}, {{trad+|nl|verzakken}}, {{trad+|nl|wegzakken}}, {{trad+|nl|zinken}}, {{trad-|nl|laten zakken}}, {{trad+|nl|neerlaten}}, {{trad+|nl|strijken}}, {{trad+|nl|vellen}}
+* {{T|normand}} : {{trad|normand|croqui}}
+* {{T|se|trier}} : {{trad|se|luoitit}} (8), {{trad|se|luoitádit}}
+* {{T|srn|trier}} : {{trad|srn|saka}}
+* {{T|sv}} : {{trad+|sv|sänka}} (1,2,4), {{trad+|sv|slå ned}} (1, 2, 3, 4), {{trad+|sv|fälla}} (ned) (1, 2, 4), {{trad-|sv|stämma ned}} (3), {{trad-|sv|göra lägre}} (5), {{trad+|sv|sjunka}} (7), {{trad+|sv|falla}} (7), {{trad+|sv|avtaga}} (7), {{trad-|sv|böja sig}} (1: pr)
+* {{T|tr|trier}} : {{trad+|tr|alçalmak}}
+{{trad-fin}}
+
+=== {{S|nom|fr}} ===
+{{fr-rég|bɛ.se}}
+'''baisser''' {{pron|bɛ.se|fr}} {{m}}
+# {{rare|fr}} Action de baisser (généralement un [[rideau]]).
+#* {{exemple | lang=fr
+ | '''Baisser''' de rideau général jeudi pour les commerçants bressauds
+ | source=Titre du journal {{w|Vosges Matin}}, {{1er|juin}} 2016}}
+
+==== {{S|dérivés}} ====
+* [[baisser de rideau]]
+
+==== {{S|antonymes}} ====
+* [[lever]]
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=fr|France|be.se|audio=Fr-baisser.ogg}}
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-WikiLucas00-baisser.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-LoquaxFR-baisser.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-baisser.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* [[tête]]
+
+=== {{S|références}} ===
+<references>
+{{R|MÉNARD|{{R:DEHLF}}}}
+</references>
+* {{Import:DAF8}}
+
+[[Catégorie:Verbes ergatifs en français]]
+[[Catégorie:Verbes de mouvement en français]]
+
+== {{langue|fro}} ==
+=== {{S|verbe|fro}} ===
+'''baisser''' {{pron-recons||fro}} {{t|fro}} {{conjugaison|fro}}
+# {{variante de|baissier|fro}}.
+#* {{exemple|lang=fro}}
+
+=== {{S|références}} ===
+*{{R:Godefroy}}
+
+== {{langue|angevin}} ==
+
+=== {{S|étymologie}} ===
+: {{ébauche-étym|angevin}}
+
+=== {{S|verbe|angevin}} ===
+'''baisser''' {{pron||angevin}} {{conjugaison|1=angevin|groupe=1}}
+# {{Segré|angevin}} [[baisser#fr|Baisser]] la tête d'un animal.
+
+==== {{S|synonymes}} ====
+* {{lien|baisse|angevin}}
+=== {{S|références}} ===
+* {{R:Ménière|p=235|vue=245}}

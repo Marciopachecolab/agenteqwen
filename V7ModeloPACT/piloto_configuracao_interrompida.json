@@ -1,0 +1,61 @@
+{
+  "config": {
+    "model": "qwen3:8b",
+    "auditor_model": null,
+    "base_url": "http://localhost:11434",
+    "temperature": 0.2,
+    "num_ctx": 8192,
+    "auditor_num_ctx": 4096,
+    "num_predict": 768,
+    "enable_thinking": false,
+    "timeout_sec": 120,
+    "seed": null,
+    "top_p": null,
+    "top_k": null
+  },
+  "max_turns": 28,
+  "use_auditor": true,
+  "runs": 1,
+  "suite": [
+    {
+      "block": "A_dev",
+      "latin": "[bonitáte]",
+      "target": "bonté",
+      "focus": "syncope_pret vs sonorisation"
+    },
+    {
+      "block": "A_dev",
+      "latin": "[púṅnos]",
+      "target": "poings",
+      "focus": "palatal_nasal + nasal_oi"
+    }
+  ],
+  "code_sha256": {
+    "piloto_v7.py": "656329c8760506d3c19fd640008bdb209f144f2d938b468317a8dc50995763a7",
+    "pact_panphon_agent.py": "bc484eb482c45ed9d4c5eb901438b930aade34ff03fc508d52a5fe861c57cfed",
+    "run_suite_v2.py": "b3c90c5acb9a9587a9befdfb8f677519842d2c851d7570d6fa4fb459206b7556",
+    "evaluate_suite_v2.py": "1aeeebb04cd717750a3ba96676999d01b444e9c9f72fa4646d0be657266e7ad8"
+  },
+  "ollama": {
+    "version": "0.40.16",
+    "models": [
+      {
+        "name": "qwen3:8b",
+        "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "qwen3",
+          "families": [
+            "qwen3"
+          ],
+          "parameter_size": "8.2B",
+          "quantization_level": "Q4_K_M",
+          "context_length": 40960,
+          "embedding_length": 4096,
+          "runner": "ggml"
+        }
+      }
+    ]
+  }
+}

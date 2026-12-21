@@ -1,0 +1,27 @@
+{
+ "titulo": "nox",
+ "link": "https://fr.wiktionary.org/wiki/nox",
+ "cabecas_la": [
+  "'''nox''' {{pron|noks|la}} {{f}}"
+ ],
+ "definicoes_la": [
+  "# [[nuit|Nuit]].",
+  "# [[repos|Repos]] de la nuit, sommeil, songe, rêve.",
+  "# Nuit éternelle, [[mort]], ombres des morts ; les [[enfers]].",
+  "# [[ombrage|Ombrage]], [[obscurité]], [[ténèbre]]s."
+ ],
+ "pron_la": [
+  "noks"
+ ],
+ "tabela_la": [
+  "nox",
+  "noctēs",
+  "noctĕm",
+  "noctĭs",
+  "noctiŭm",
+  "noctī",
+  "noctĭbŭs",
+  "noctĕ",
+  "noctu"
+ ]
+}

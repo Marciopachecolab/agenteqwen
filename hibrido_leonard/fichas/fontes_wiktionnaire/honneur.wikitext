@@ -1,0 +1,248 @@
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|la|fr|mot=honor}} (même sens). En ancien français ''onor, enor, eneur'', refaits en ''honneur'' d’après le latin. Le double ''n'' vient d’une [[prononciation]] du [[moyen]] [[français]] (le premier ''n'' servant à noter la nasalisation du {{pron|o|fr}} en {{pron|õ|fr}}, et le deuxième servant à noter le {{pron|n|fr}}). Les mots savants tels que ''[[honorer]], [[honorable]]'', ''[[honorifique]]'', etc. ont été directement empruntés au latin, ce qui explique qu’ils n’aient qu’un seul ''n''.
+: En latin, ''honor'' avait aussi bien la signification de « sentiment concernant la [[morale]] de quelqu’un ou d’un groupe » que de « charges administratives » ; de ce dernier sens, aujourd’hui presque disparu (''briguer les honneurs''), viennent un grand nombre d’expressions contenant un mot dérivé d’''honneur'', et se rapportant aux charges et aux titres des [[magistrat]]s ou du personnel administratif (''titre honorifique'', ''la dame d’honneur'', etc.), ou à la reconnaissance des qualités professionnelles de quelqu’un (''les honneurs militaires'', ''en l’honneur de quelqu’un'', etc.). Les deux sens ont toujours été très liés et se sont influencés dès le latin.
+
+=== {{S|nom|fr}} ===
+{{fr-rég|ɔ.nœʁ}}
+'''honneur''' {{h muet}} {{pron|ɔ.nœʁ|fr}} {{m}}
+# [[sentiment|Sentiment]] d’une [[dignité]] [[moral]]e, [[estimer|estimée]] plus [[haut]] que tous les biens, et qui [[porter|porte]] [[certain]]es [[personne]]s à des [[action]]s [[loyal]]es, [[noble]]s et [[courageux|courageuses]].
+#* {{exemple | lang=fr
+ | Don Alonse -- Comme l’'''honneur''' est infiniment plus précieux que la vie, c’est ne devoir rien proprement, que d’être redevable de la vie à qui nous a ôté l’'''honneur'''
+ | source={{w|Molière}}, ''Don Juan'', acte III scène 4}}
+#* {{exemple | lang=fr
+ | […] je suis d’une vieille race chrétienne dont les ancêtres n’ont jamais failli ; l’'''honneur''' a toujours dans ma maison été considéré comme le premier bien, cet '''honneur''' que mes aïeux m’ont transmis intact et que je me suis efforcé de conserver pur, mon fils premier-né, l’héritier de mon nom, vient de le souiller d’une tache indélébile.
+ | source={{Citation/Gustave Aimard/Les Trappeurs de l’Arkansas/1858}}}}
+#* {{exemple|lang=fr|
+On dit que tout trahit, même Bazaine, ce grand espoir, ce rempart dont l’écroulement serait notre ruine. Trahir ! l’'''honneur''' français serait aux prises dans les faibles têtes avec l’'''honneur''' militaire ! Celui-ci serait la fidélité au maître qui commandait hier ; l’autre ne compterait pas !
+| source={{w|George Sand}}, ''Journal d'un voyageur pendant la guerre'', 1871, pages 105-105}}
+#* {{exemple | lang=fr
+ | L’'''honneur''' voulait qu’on résistât jusqu’à la dernière extrémité.
+ | source={{Citation/Alfred Barbou/Les Trois Républiques françaises/1879}}}}
+## Par manière de [[serment]].
+##* {{exemple | lang=fr | Je l’atteste sur l’'''honneur'''.}}
+# {{spécialement|fr}} {{vieilli|fr}} [[pudicité|Pudicité]], [[chasteté]], [[souci]] de se [[respecter]] soi-même, en parlant des [[femme]]s ou des [[fille]]s.
+#* {{exemple | lang=fr | C’est une femme d’'''honneur''', sans '''honneur'''.}}
+# [[estime|Estime]], [[considération]], [[renom]] ou [[éclat]] qui [[suivre|suivent]] les [[talent]]s ou les [[vertu]]s.
+#* {{exemple | lang=fr
+ | Par sa floribondité, l’éclat de ses fleurs et sa légèreté, cette plante est très en '''honneur''' dans les jardins […].
+ | source=B. {{smcp|Vercier}}, ''La Culture des Fleurs'', Hachette, 1932, éd. 1967, page 128}}
+#* {{exemple | lang=fr
+ | Je grelotte de trouille à cette pensée. Le chemin de la gloire et de l’'''honneur''' est celui que j'ai toujours adopté. Ça m'a valu du reste bien des emmouscaillements !
+ | source={{w|Frédéric Dard}}, ''San Antonio : Tout le plaisir est pour moi'', Fleuve Noir, 1959}}
+#* {{exemple | lang=fr
+ | Il publia, en 1706, un recueil, ''Cent Vues de Venise'', aux planches incisées avec une maestria qui lui fait le plus grand '''honneur''' et lui assure, aujourd'hui encore, l'admiration des iconophiles collectionneurs.
+ | source=Octave {{smcp|Uzanne}}, ''{{w|Canaletto}}'', Parkstone International, 2015}}
+# Estime qu’on [[obtenir|obtient]] non seulement des autres, mais qu’on peut avoir de [[soi-même]].
+#* {{exemple|lang=fr|
+Cette manœuvre dura deux mois sans relâche ; j’étais fatigué, j’avais la poitrine brisée, j’en crachais le sang, mais j’en vins à bout à mon '''honneur'''.
+|source={{w|Jean-Roch Coignet}}, « ''Les cahiers du capitaine Coignet (1799-1815)'' », Hachette, 1899, page 42}}
+#* {{exemple | lang=fr
+ | Des imbéciles qui se retrouvaient en tôle{{sic}} parce qu'il fallait faire sa fête à la fauteuse et trucider le séducteur. Pour l’'''honneur''' ! Mon œil pensait Lekbir.
+ | source=Ahmed Tazi, ''Le jardin andalou'', Paris : Éditions EDDIF & Association Non Lieu, 2006, page 85}}
+#* {{exemple|lang=fr|— Monsieur, vous êtes un contre dix, l’'''honneur''' est sauf et vous pouvez vous rendre sans honte.|source={{w|Léon Bloy}}, ''Le grand Polaque, dans ''{{ws|Sueur de Sang/Le grand Polaque|Sueur de sang}}'', 1893}}
+# {{familier|fr}} {{par plaisanterie|fr}} En [[plaisanter|plaisantant]].
+#* {{exemple | lang=fr | Ne jouer que pour l’'''honneur''', ne jouer que l’'''honneur''' : jouer sans engager d’argent et seulement pour passer le temps.}}
+# [[fierté|Fierté]].
+#* {{exemple | lang=fr
+ | Mon département a eu l’'''honneur''' de donner naissance au père de l’Entomologie; l’illustre Latreille.
+ | source={{w|Edmond Perrier}}, préface à Le ''Faune de France - Coléoptères'' de {{w|Alexandre Acloque}}, Baillière, 1896}}
+#* {{exemple | lang=fr
+ | N'oubliez pas la brillante auricule ; <br>Soignez aussi la riche renoncule, <br>Et la tulipe, '''honneur''' de nos jardins : […].
+ | source={{w|Évariste de Parny}}, « ''Les Fleurs'' », dans le recueil ''Œuvres d'Évariste Parny'', tome 1, Paris : chez Debray, impr. Didot l'aîné, 1808, page 178}}
+# Action, [[démonstration]] [[extérieur]]e, [[égard]]s par lesquels on fait connaître la [[vénération]], le [[respect]], l’estime qu’on a pour la dignité ou pour le [[mérite]] de quelqu’un. Dans ce sens, on l’emploie souvent au pluriel.
+#* {{exemple | lang=fr
+ | […], la tante alla prendre Gaspard dans son berceau pour le faire participer au toast que l’on portait en son '''honneur'''.
+ | source={{w|André Dhôtel}}, ''Le Pays où l’on n’arrive jamais'', 1955}}
+#* {{exemple | lang=fr
+ | En ouvrant la séance, M. Hibon, président sortant, adresse ses remerciements pour le grand '''honneur''', qui, dit-il, fut fait à un amateur de présider les travaux de la Société en 1936, puis il prie M. Allorge de lui succéder au fauteuil présidentiel.
+ | source=Bulletin de la Société botanique de France, tome 84, page 1, séance du 8 janvier 1937}}
+#* {{ironique|fr}} ''Vous me croyez capable d’une telle action, vous me faites bien de l’'''honneur'''''.
+# [[grâce|Grâce]], [[faveur]] ou [[distinction]]. — {{note}} Il se joint alors à un [[infinitif]] et quelquefois à un nom par la préposition '''[[de]]'''.
+#* {{exemple | lang=fr | Le roi lui a fait l’'''honneur''' de la choisir.}}
+#* {{exemple | lang=fr | Il mérita l’'''honneur''' d’être appelé ''le père de la patrie''.}}
+#* {{exemple | lang=fr | L’'''honneur''' de siéger dans cette assemblée.}}
+#* ''Réclamer l’'''honneur''' du pas,'' c’est-à-dire la [[préséance]].
+## Il se dit très souvent sous cette forme simplement par civilité, par [[compliment]] et comme [[formule]] de [[style]] [[épistolaire]].
+##* {{exemple | lang=fr | Lorsque j’aurai l’'''honneur''' de vous voir.}}
+##* {{exemple | lang=fr | La lettre que vous m’avez fait l’'''honneur''' de m’écrire.}}
+# {{au pluriel}} [[dignité|Dignité]] ; [[charge]].
+#* {{exemple | lang=fr
+ | Si vous aimez le danger, la lutte au bout de laquelle se trouve l’honneur et les '''honneurs''', suivez-moi, entrez avec moi dans ce logis, où affluent princes, diplomates, cardinaux, où vous allez coudoyer tout ce qu’il y a d’illustre au monde.
+ | source={{Citation/Michel Zévaco/Le Capitan/1907}}}}
+#* {{exemple | lang=fr | Aspirer aux '''honneurs''', briguer les '''honneurs'''.}}
+# {{absolument}} {{au pluriel}} [[pièce|Pièce]]s [[principal]]es, comme le [[sceptre]], la [[couronne]], etc., qui servaient à certaines grandes [[cérémonie]]s, telles que le [[sacre]] des rois, leur [[baptême]], leurs [[funérailles]], etc.
+# {{lexique|cartes à jouer|fr}} {{term|souvent au pluriel}} [[figure|Figure]] d’[[atout]], de certains [[jeux de cartes]].
+#* {{exemple | lang=fr
+ | Le camp qui réussi treize levées marque, en plus des tricks que lui valent ces levées, 40 points pour ce grand chelem dans la colonne des '''honneurs'''.
+ | source=Frans Gerver, ''Le guide Marabout de Tous les Jeux de Cartes'', Verviers : Gérard & {{C°}}, 1966, page 101}}
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[affaire d’honneur]]
+* [[arme d’honneur]]
+* [[bandit d’honneur]]
+* [[baroud d’honneur]]
+* [[bras d’honneur]]
+* [[champ d’honneur]]
+* [[code d’honneur]]
+* [[cour d’honneur]]
+* [[crime d’honneur]]
+* [[d’honneur]] ''(parole d’honneur)''
+* [[déclaration sur l’honneur]]
+* [[demi-honneur]]
+* [[dette d’honneur]]
+* [[doigt d'honneur]]
+* [[en quel honneur]]
+* [[en tout bien et en tout honneur]]
+* [[en tout bien et tout honneur]]
+* [[en tout bien tout honneur]]
+* [[être en honneur]]
+* [[faire honneur]]
+* [[faire honneur à la table]]
+* [[faire les honneurs de]]
+* [[femme d’honneur]]
+* [[garçon d’honneur]]
+* [[garde d’honneur]]
+* [[gens d’honneur]]
+* [[gluon d’honneur]]
+*[[haie d’honneur]]
+* [[homme d’honneur]]
+* [[honneurs de la guerre]]
+* [[honneurs du pied]]
+* [[honneurs funèbres]]
+* [[larron d’honneur]]
+* [[Légion d’honneur]]
+* [[ma parole d’honneur]]
+* [[mettre en honneur]]
+* [[mettre un point d’honneur]]
+* [[mourir au lit d’honneur]]
+* [[n’y avoir ni honneur ni profit]]
+* [[parole d’honneur]]
+* [[partie d’honneur]]
+* [[perdre l’honneur]]
+* [[piquer d’honneur]]
+* [[place d’honneur]]
+* [[point d’honneur]]
+* [[président d’honneur]]
+* [[rendre les honneurs]]
+* [[sauf votre honneur]] ''(sauf le respect que je vous dois)''
+* [[sauver l’honneur]]
+* [[se faire un point d’honneur de]]
+* [[se faire honneur]]
+* [[tenir à honneur]]
+* [[terrain d’honneur]]
+* [[vin d’honneur]]
+* [[votre honneur]]
+* [[vrai d’honneur]]
+{{)}}
+
+==== {{S|apparentés}} ====
+* [[honorifique]]
+* [[honoraire]]
+* [[honorabilité]]
+* [[honorable]]
+
+==== {{S|phrases}} ====
+* [[à toi l’honneur]]
+* [[à tout seigneur tout honneur]], [[à tous seigneurs tous honneurs]]
+* [[à vous l’honneur]]
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|chevalier|judo|décoration honorifique}}
+
+==== {{S|synonymes}} ====
+* [[affairer|affaire]]
+* [[dette]]
+* [[guerre]]
+* [[légion]]
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|sq}} : {{trad+|sq|nder}}
+* {{T|de}} : {{trad+|de|Ehre}}
+* {{T|en}} : {{trad+|en|honour}} {{Grande-Bretagne|nocat=1}} ou {{trad+|en|honor}} {{États-Unis|nocat=1}}, {{trad+|en|accolade}} (7)
+* {{T|ang}} : {{trad-|ang|ar}}, {{trad-|ang|weorþmynd}}
+* {{T|ar}} : {{trad+|ar|شرف|tr=sharaf}}
+* {{T|eu}} : {{trad-|eu|ohore}}
+* {{T|br}} : {{trad+|br|enor|m}}
+* {{T|bg}} : {{trad+|bg|чест|tr=čest}}
+* {{T|ca}} : {{trad+|ca|honor}}, {{trad+|ca|honra}}
+* {{T|ko}} : {{trad+|ko|명예|tr=myeongye}}
+* {{T|da}} : {{trad+|da|ære}}
+* {{T|es}} : {{trad+|es|honor}}
+* {{T|eo}} : {{trad-|eo|honoro}}
+* {{T|et}} : {{trad+|et|au}}
+* {{T|fo}} : {{trad-|fo|heiður}}
+* {{T|fi}} : {{trad+|fi|kunnia}}
+* {{T|fy}} : {{trad-|fy|eare}}
+* {{T|gallo-italique de Sicile}} : {{trad|gallo-italique de Sicile|anaur}}, {{trad|gallo-italique de Sicile|onaur}}
+* {{T|el}} : {{trad+|el|τιμή|R=timí|f}}
+* {{T|hbo}} : {{trad|hbo|כבוד|dif=כָּבוד|m}}, {{trad|hbo|שאת|dif=שְׂאֵת|f}}
+* {{T|hu}} : {{trad+|hu|tisztelet}}
+* {{T|io}} : {{trad+|io|honoro}}
+* {{T|it}} : {{trad+|it|onore}}
+* {{T|ja}} : {{trad+|ja|名誉|tr=meiyo}}
+* {{T|ku}} : {{trad+|ku|namûs}}
+* {{T|la}} : {{trad-|la|honor}}
+* {{T|lv}} : {{trad+|lv|gods}}
+* {{T|lt}} : {{trad-|lt|garbė}}
+* {{T|crg}} : {{trad|crg|oneur}}
+* {{T|nl}} : {{trad+|nl|eer}}, {{trad+|nl|hulde}}
+* {{T|normand}} : {{trad|normand|houneu}}
+* {{T|no}} : {{trad+|no|ære}}
+* {{T|oc}} : {{trad+|oc|onor}}
+* {{T|pap}} : {{trad|pap|honor}}
+* {{T|pl}} : {{trad+|pl|zaszczyt}}, {{trad+|pl|honor}}, {{trad+|pl|cześć}}
+* {{T|pt}} : {{trad+|pt|decoro}}, {{trad+|pt|honra}}
+* {{T|ro}} : {{trad+|ro|onoare}}
+* {{T|ru}} : {{trad+|ru|честь|tr=čest'}}
+* {{T|se}} : {{trad|se|goargu}}, {{trad|se|gudni}}, {{trad|se|árvu}}
+* {{T|sk}} : {{trad-|sk|česť}}
+* {{T|sl}} : {{trad+|sl|čast}}
+* {{T|ses}} : {{trad|ses|beeray}}
+* {{T|srn}} : {{trad|srn|grani}}
+* {{T|sv}} : {{trad+|sv|heder}}, {{trad+|sv|honnör}}, {{trad+|sv|ära}}
+* {{T|cs}} : {{trad+|cs|čest}}, {{trad+|cs|pocta}}
+* {{T|tr}} : {{trad+|tr|namus}}, {{trad+|tr|şeref}}
+* {{T|yo}} : {{trad|yo|ọlá}}
+{{trad-fin}}
+
+{{trad-début|Grâce, faveur ou distinction}}
+* {{T|eo}} : {{trad-|eo|honoraĵo}}
+* {{T|fi}} : {{trad+|fi|kunnia}}
+* {{T|avk}} : {{trad|avk|poruca}}
+* {{T|zdj}} : {{trad|zdj|sheo}}
+* {{T|solrésol}} : {{trad|solrésol|r'efare}}
+{{trad-fin}}
+
+=== {{S|interjection|fr}} ===
+'''honneur''' {{pron|ɔ.nœʁ|fr}}
+# {{informel|fr}} {{familier|fr}} [[au revoir|Au revoir]].
+#* {{exemple|lang=fr|« Savez-vous ce qu’ils diront ? Ils vous appelleront républicain ; c’est par là que le bât ''nous'' blesse, ajouta-t-il finement, et savez-vous la réponse ? Un beau portrait de Louis-Philippe à cheval, dans un riche cadre d’or, que vous placerez là, au-dessus de la commode, à la place d’honneur ; sur quoi, bien du plaisir, '''honneur''' ! » Et il se leva avec peine du canapé. — À bon entendeur un mot suffit, et vous ne m’avez pas l’air si gauche ; '''honneur''' ! » C’était la façon de saluer du colonel.|source={{w|Stendhal}}, ''{{w|Lucien Leuwen}}'', 1834}}
+#* {{exemple|lang=fr|Et le maréchal le congédia de la main, en disant :<br
+/>— '''Honneur''' !|source={{w|Stendhal}}, ''{{w|Lucien Leuwen}}'', 1834}}
+
+=== {{S|prononciation}} ===
+* {{pron|ɔ.nœʁ|fr}}
+* {{écouter|lang=fr|France <!-- précisez svp la ville ou la région -->|ɔ.nœʁ|audio=Fr-honneur.ogg}}
+* {{écouter|lang=fr|Suisse (canton du Valais)|audio=LL-Q150 (fra)-DSwissK-honneur.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-Poslovitch-honneur.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-LoquaxFR-honneur.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-ClasseNoes-honneur.wav}}
+* {{écouter|Somain (France)||lang=fr|audio=LL-Q150 (fra)-Jérémy-Günther-Heinz Jähnick-honneur.wav}}
+* {{écouter|Rennes (France)||lang=fr|audio=LL-Q150 (fra)-VIGNERON-honneur.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-honneur.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{WP}}
+* {{Le Dico des Ados}}
+* {{Wikiquote}}
+
+=== {{S|références}} ===
+* {{Import:DAF8}}
+
+[[Catégorie:Sentiments en français]]
+[[Catégorie:Lexique en français de la morale]]

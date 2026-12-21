@@ -1,0 +1,992 @@
+{{voir|Noir}}
+
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: {{siècle|XII|lang=fr}} Du {{étyl|frm|fr|noir}}, de l’{{étyl|fro|fr|noir}}, {{circa|1100}} {{lien|''neir''|fro}}, du {{étyl|la|fr|niger|dif=nĭger|sens=noir}}.
+
+=== {{S|adjectif|fr}} ===
+{{fr-accord-rég|nwaʁ|pron2=nwɑʁ}}
+[[Fichier:Fire salamander (Salamandra Salamandra).jpg|vignette|Une salamandre '''noire''' tachetée de jaune. (1)]]
+[[Fichier:Rivière de Baille-Argent (de nuit).jpg|vignette|Nuit '''noire''' à la rivière de Baille-Argent. (2)]]
+[[Fichier:A cup of black tea with biscuits.jpg|vignette|Une tasse de thé '''noir'''. (3)]]
+[[Fichier:Reverend Allen Allensworth.jpg|vignette|Portrait photographique d’un pasteur '''noir'''. (5)]]
+[[Fichier:Chimneysweep.png|vignette|Un ramoneur '''noir''' de suie. (8)]]
+'''noir''' {{pron|nwaʁ|nwɑʁ|fr}}
+# Qui [[absorber|absorbe]] toute la [[lumière visible]] qu’il reçoit, donne l’impression d’[[obscurité]] ; la plus [[sombre]] des [[couleur]]s.
+#* {{exemple | lang=fr
+ | Les Liméniennes ont toutes de belles couleurs, les lèvres d’un rouge vif, de beaux cheveux '''noirs''' et bouclés naturellement, des yeux '''noirs''' d’une expression indéfinissable d’esprit, de fierté et de langueur […]
+ | source={{w|Flora Tristan}}, ''{{ws|Les Femmes de Lima}}'', dans Revue de Paris, tome 32, 1836}}
+#* {{exemple | lang=fr
+ | En robe '''noire''' comme toujours, parce qu’elle croyait qu’en '''noir''' on est toujours bien et que c’est ce qu’il y a de plus distingué, elle avait le visage excessivement rouge comme chaque fois qu’elle venait de manger.
+ | source={{w|Marcel Proust}}, ''{{w|Un amour de Swann}}'', 1913, réédition Le Livre de Poche, page 25}}
+# Sans [[lumière]], [[obscur]], [[sombre]].
+#* {{exemple|lang=fr|Il faisait '''noir''', intensément '''noir''', et mes yeux ouverts étaient comme des yeux fermés.|source={{w|Marguerite Burnat-Provins}}, ''{{WS|Le Livre pour toi}}'', [https://fr.wikisource.org/wiki/Le_Livre_pour_toi/Il_faisait_noir,_intens%C3%A9ment_noir XVII. « Il faisait noir, intensément noir »], E. Sansot et Cie, 1907, page 37}}
+#* {{exemple|lang=fr|
+J’essaie de scruter les ténèbres pour y trouver quelque silhouette de connaissance, mais la nuit est '''noire-noire''' et la pluie me coule sur les yeux.
+|source={{w|Jacques Perret (écrivain)|Jacques Perret}}, ''Le Caporal épinglé'', Gallimard, 1947, page 9}}
+# {{par extension}} Qui [[approcher|approchent]] de cette [[couleur]] relativement.
+#* {{exemple | lang=fr
+ | Le coucher de soleil est d’un gris inquiétant et de gros nuages '''noirs''' s’accumulent vers l’occident.
+ | source={{w|Alain Gerbault}}, ''À la poursuite du soleil'', tome 1, ''De New-York à Tahiti'', 1929}}
+#* {{exemple | lang=fr | Du pain '''noir''' ; raisin '''noir''' ; des yeux '''noirs''' ; du café '''noir'''.}}
+# {{par extension}} [[bronzé|Bronzé]], en parlant de la peau d’une personne.
+#* {{exemple | lang=fr | Il est revenu de vacances avec la peau '''noire'''.}}
+# {{en particulier}} Ayant la peau [[brun|brune]] jusqu’au noir, en parlant d’une personne.
+#* {{exemple | lang=fr
+ | La boxe est très en honneur à Panama. J’assistai à de bons matches et quelques boxeurs '''noirs''' étaient tout près de la meilleure classe mondiale.
+ | source={{w|Alain Gerbault}}, ''À la poursuite du soleil'', tome 1, ''De New-York à Tahiti'', 1929}}
+#* {{exemple | lang=fr
+ | La police attend avec des mitrailleuses et des gaz les grévistes '''noirs''' de Pennsylvanie.
+ | source={{w|Paul Nizan}}, ''Les Chiens de garde'', 1932}}
+#* {{exemple | lang=fr
+ | Tandis que les masseuses '''noires''' entrent en action, les moins bousculées trouvent le temps de manger et de potiner avec les concubines d'autres harems.
+ | source=Jean-Louis Chardans, ''Les harems'', Paris : Éditions Pygmalion, 1979}}
+#* {{exemple | lang=fr
+ | L’année précédente un caramousal fut pris par le fameux chevalier de Malte Romegas qui trouva à son bord 32 esclaves dont la plupart étaient '''noirs''', sauf quelques Turcs ou Maures.
+ | source={{w|François Moureau}}, ''Captifs en Méditerranée ({{siècle2|XVI}}-{{siècle2|XVIII}} siècles) : histoires, récits et légendes'', Presses Paris Sorbonne, 2008, page 158}}
+# Lié à la [[communauté]] noire.
+#* {{exemple | lang=fr
+ | En réduisant la musique '''noire''' à l’expression des révoltes du peuple noir, on risque cependant de ne pas rendre compte de la richesse d’une expression musicale à la fois mondiale et diverse.
+ | source=Yves Raibaud, Musique noire, 2010|lien=https://journals.openedition.org/gc/1072}}
+#* {{exemple | lang=fr
+ | John Boyega, héros de « Star Wars » et virulent défenseur de la cause '''noire'''
+ | source=Samuel Blumenfeld, {{w|Le Monde}}, 2020|lien=https://www.lemonde.fr/m-le-mag/article/2020/06/14/mort-de-george-floyd-john-boyega-heros-de-star-wars-et-virulent-defenseur-de-la-cause-noire_6042802_4500055.html}}
+# {{vieilli|fr}} Qui est [[meurtrir|meurtri]].
+#* ''Être '''noir''' de coups.'' : Avoir la peau toute noire des coups qu’on a reçus.
+# [[sale|Sale]], [[crasseux]].
+#* {{exemple | lang=fr | Lavez vos mains, elles sont toutes '''noires'''.}}
+# [[triste|Triste]], [[morne]], [[mélancolique]], [[irriter|irrité]], [[hostile]], [[lugubre]] ou bien [[funeste]].
+#* {{exemple | lang=fr | Il a une humeur '''noire'''. — Un '''noir''' chagrin. — De '''noirs''' soucis.}}
+#* {{exemple | lang=fr | Pour les podiums, ce sera compliqué aujourd’hui en Ilca : la Rochelaise Pernelle Michon n’est que 8{{e}}, après une journée '''noire''' (18{{e}}, 20{{e}}). | source=journal ''Sud Ouest'', édition Charente-Maritime, 15 juillet 2023, page 27}}
+# {{figuré|fr}} [[néfaste|Néfaste]], [[diabolique]], en parlant des [[crime]]s, des [[mauvais]]es [[action]]s et des personnes qui les [[commettre|commettent]].
+#* {{exemple | lang=fr | […], il m'est arrivé personnellement d'entrer dans un des grands cinémas de Paris et j'ai été indigné et navré des pauvretés et des imbécillités représentées sur l'écran. C'est d'une bêtise '''noire'''. |source= Marc Varenne, « ''Le mouvement bibliographique'' », dans ''La Renaissance : politique, littéraire et artistique'', Paris, 7{{e}} année, n° 20 du 27 septembre 1919, p. 26}}
+#* {{exemple | lang=fr
+ | Dans le théâtre de Hugo, Anne Ubersfeld l’a établi, la puissance du souverain est généralement montrée sous son angle le plus '''noir'''.
+ | source={{w|Florence Naugrette}}, ''Le Théâtre romantique'', 2001}}
+#* {{exemple | lang=fr | Une '''noire''' trahison. — Une malice '''noire'''. — Une '''noire''' ingratitude. — Une '''noire''' calomnie.}}
+#* {{exemple | lang=fr | Fut-il jamais d’action plus '''noire''' ? — Avoir l’âme '''noire'''.}}
+# {{littéraire|fr}} Qui est chargé de [[menace]]s, de [[malheur]].
+#* ''Que je le plains, pécheur, en ton heure dernière !<br
+/>Les maux les plus affreux sont amassés sur toi ;<br
+/>Le '''noir''' enfer, séjour rempli d’effroi,<br
+/>T’attend au bout de la carrière.'' {{source|{{w|Félix Dupanloup}}, ''Mort du pécheur'', dans ''Manuel des petits séminaires et des maisons d’éducation chrétienne'', 1844 (2{{e}} édition), page 106}}
+# {{France|fr}} [[complètement|Complètement]] [[ivre]] d’alcool.
+#* ''« Ma tactique était toc » dit Igor qui s’endort, ivre mort, au comptoir du bar<br>Un Russe blanc qui est '''noir'''<br>Quel bizarre hasard se marrent<br>Les fêtards paillards du bar'' {{source|{{w|Boby Lapointe}}, ''Ta Katie t’a quitté'', 1964}}
+#* {{exemple | lang=fr | Il est complètement '''noir''' !}}
+# {{lexique|sciences|fr}} Qui échappe à la détection, que la science ne peut interpréter.
+#* {{exemple | lang=fr
+ | Pour les physiciens, « voir » signifie donc « entrer en interaction ». Ils vont donc qualifier de « '''noir''' » ce qui résiste à la détection, ce avec quoi l’interaction se fait mal ou ce dont ils ne parviennent pas à capter d’informations avec les moyens à leur disposition.
+ | source={{Lien web|auteur={{w|Roland Lehoucq}}|url=http://www.lemonde.fr/sciences/article/2017/05/31/les-idees-noires-de-la-physique_5136664_1650684.html |titre=Les idées noires de la physique |site=LeMonde.fr |éditeur=Le Monde |en ligne le=31 mai 2017 |consulté le=3 juin 2017}}}}
+
+==== {{S|synonymes}} ====
+;Couleur
+: [[anthracite]]
+;Sans lumière
+: [[foncé]], [[obscur]], [[sombre]], [[stygien]], [[ténébreux]], [[schwarz]]
+;Bronzage
+: [[bronzé]], [[hâlé]]
+;Personne
+: [[mélanoderme]]
+;Triste
+: [[funeste]], [[lugubre]], [[macabre]], [[sinistre]], [[sombre]]
+;Diabolique
+: [[diabolique]], [[effroyable]], [[épouvantable]], [[redoutable]], [[terrible]]
+;Saoul
+: [[ivre]], [[mûr]] {{familier|nocat=1}}, [[rond]] {{familier|nocat=1}}, [[soul]], [[soûl]], [[saoul]]
+
+==== {{S|dérivés}} ====
+{{(|colonnes=4}}
+* [[à traits noirs]]
+* [[abeille noire]]
+* [[agrier noir]] ''(Variété de raisin)''
+* [[aigle noir]]
+* [[aigle noir d’Afrique]]
+* [[aiguillat noir]]
+* [[ail noir]]
+* [[amazone à bec noir]]
+* [[ambre noir]]
+* [[ange noir]]
+* [[angus noir]]
+* [[argent noir]]
+* [[astrild à joues noires]]
+* [[astrild à masque noir]]
+* [[astrild à queue noire]]
+* [[astrild à tête noire]]
+* [[aussi noir que dans le cul d'un four]]
+* [[autour à manteau noir]]
+* [[autour noir]]
+* [[baleine franche noire]]
+* [[baleine noire de l’Atlantique Nord]]
+* [[bar noir]]
+* [[barge à queue noire]] 
+* [[barre noire]]
+* [[bateau noir]]
+* [[baza noir]]
+* [[bête noire]]
+* [[beurre noir]]
+* [[biens noirs]]
+* [[bile noire]]
+* [[blé noir]] ''(sarrasin)''
+* [[bleu-noir]]
+* [[bois noir d'Haïti]]
+* [[blouson noir]]
+* [[bois noir]]
+* [[boite noire]] {{ortho1990}}
+* [[boîte noire]]
+* [[bombay noir]]
+* [[boudin noir]]
+* [[bouillon noir]]
+* [[boule noire]]
+* [[bourdon noir]]
+* [[bovin japonais noir]]
+* [[brachet autrichien noir et feu]]
+* [[brachet noir et feu]]
+* [[brelin noir]] ''(Normandie)''
+* [[breton pie noir]]
+* [[brie noir]]
+* [[buffle noir]]
+* [[buisson noir]]
+* [[cabinet noir]]
+* [[cacatoès noir]]
+* [[Cadre noir]]
+* [[café noir]]
+* [[caïque à ailes noires]]
+* [[caïque à tête noire]]
+* [[caisse noire]]
+* [[carton noir]]
+* [[carvi noir]]
+* [[cenne noire]]
+* [[cépage noir]]
+* [[cèpe à tête noire]]
+* [[céphalophe à bande dorsale noire]]
+* [[cercosporiose noire]]
+* [[chacal à dos noir]]
+* [[chalosse petite noire]] ''(Cépage)''
+* [[chambre noire]]
+* [[chat noir]] ''(personne qui attire ou apporte le malheur)''
+* [[chemise noire]], [[chemises noires]]
+* [[chêne noir]]
+* [[chêne noir de Californie]]
+* [[chien noir]]
+* [[chien d’élan noir]]
+* [[chien d’élan norvégien noir]]
+* [[chocolat noir]]
+* [[cigogne noire]]
+* [[citron noir]]
+* [[cobra à cou noir]]
+* [[code noir]]
+* [[Code noir]]
+* [[colère noire]]
+* [[colin noir]]
+* [[commerce noir]] ''(commerce parallèle, illégal)''
+* [[continent noir]]
+* [[conure à cape noire]]
+* [[corneille noire]]
+* [[corps noir]] ''(corps hypothétique absorbant toute énergie incidente)''
+* [[couleuvrée noire]]
+* [[courbu noir]] ''(Cépage)''
+* [[crotale à queue noire]]
+* [[cuisine noire]]
+* [[cul noir]] ''(Race de cochon)''
+* [[cul noir limousin]] ''(Race de cochon)''
+* [[cumin noir]]
+* [[curry noir]]
+* [[cygne noir]]
+* [[dauphin noir du Chili]]
+* [[dénoircir]]
+* [[dermeste noir]]
+* [[diamant noir]]
+* [[dindon noir de Sologne]]
+* [[dindon noir du Gers]]
+* [[donzelle à nageoires noires]]
+* [[drapeau noir]]
+* [[énergie noire]]
+* [[enfant noir]] ''(enfant non déclaré né en Chine en dehors de la politique de l’enfant unique)''
+* [[épine noire]]
+* [[épinette noire]]
+* [[épingle noire]]
+* [[esturgeon noir]]
+* [[esturgeon noir d’Amérique]]
+* [[faire noir comme dans le cul d’un ours]]
+* [[faucon noir]]
+* [[fauvette à tête noire]]
+* [[fibre noire]]
+* [[film noir]]
+* [[foie noir]]
+* [[folle-noire]]
+* [[forêt noire]]
+* [[framboisier noir]]
+* [[franchir le noir passage]] ''(mourir)''
+* [[fumeur noir]]
+* [[galathée noire]]
+* [[geai à face noire]]
+* [[geai à gorge noire]]
+* [[geai à poitrine noire]]
+* [[gelée noire]]
+* [[gendarme noir]] (''Espèce de champignon'')
+* [[gingembre noir]]
+* [[gobie noir]]
+* [[grallaire à sourcils noirs]]
+* [[grallaire à tête noire]]
+* [[grand anglo-français blanc et noir]] (''Race de chien'')
+* [[grive à gorge noire]]
+* [[gros-noir]]
+* [[gueule noire]]
+* [[guifette noire]]
+* [[guillemot noir]]
+* [[haricot mungo noir]]
+* [[haricot noir]]
+* [[hellébore noir]]
+* [[hirondelle noire]]
+* [[homme en noir]]
+* [[humeur noire]]
+* [[humour noir]]
+* [[idée noire]]
+* [[idées noires]]
+* [[inséparable à collier noir]]
+* [[inséparable à joues noires]]
+* [[jusquiame noire]]
+* [[laveuse noire]]
+* [[lieu noir]]
+* [[lièvre à collier noir]]
+* [[liqueur noire]]
+* [[liste noire]] ''(catalogue des mauvais éléments)''
+* [[littérature noire]]
+* [[lori à calotte noire]]
+* [[lori noir]]
+* [[lumière noire]]
+* [[magie noire]]
+* [[manech tête noire]]
+* [[manière noire]]
+* [[matière noire]]
+*{{l|marché noir|fr}}
+* [[marée noire]]
+* [[martinet noir]]
+* [[méliphage à oreillons noirs]]
+* [[méliphage à plumet noir]]
+* [[méliphage à sourcils noirs]]
+* [[mer Noire]]
+* [[merle à bec noir]]
+* [[merle à poitrine noire]]
+* [[merle noir]]
+* [[mésange à tête noire]]
+* [[mésange noire]]
+* [[messe noire]]
+* [[meunier noir]] ''(Poisson)''
+* [[microglosse noir]]
+* [[milan noir]]
+* [[misère noire]]
+* [[moine noir]] ''(bénédictin)''
+* [[montagne Noire]]
+* [[morelle noire]]
+* [[mort noire]]
+* [[morue noire]]
+* [[mourir dans les cheveux noirs]]
+* [[mouton noir]]
+* [[murier noir]] {{ortho1990}}
+* [[mûrier noir]]
+* [[navet noir]]
+* [[néon noir]]
+* [[n’être pas si diable qu’on est noir]] ''(ne pas être si méchant qu’il le paraît)''
+* [[noblesse noire]]
+* [[noir animal]]
+* [[noir comme dans la gueule du loup]]
+* [[noir comme dans le cul d’une nonne]]
+* [[noir comme dans un four]]
+* [[noir comme dans un four|noir comme le poêle]]
+* [[noir comme dans une taupe]]
+* [[noir comme la sulamite]]
+* [[noir corbacque]]
+* [[noir corbeau]]
+* [[noir d'acétylène]]
+* [[noir de campêche]]
+* [[noir de fumée]]
+* [[noir de jais]]
+* [[noir de lampe]]
+* [[noir de nuit]]
+* [[noir de monde]]
+* [[noir d'ivoire]]
+* [[noir d'os]]
+* [[noir et blanc]]
+* [[noir foncé]]
+* [[noir-museau]]
+* [[noir-ployant]]
+* [[noirâtre]]
+* [[noiraud]]
+* [[noirceur]]
+* [[noircir]]
+* [[noircissement]]
+* [[noircisseur]]
+* [[noircissure]]
+* [[noirement]]
+* [[normalement noir]]
+* [[nuit noire]]
+* [[œuvre au noir]]
+* [[olive chinoise noire]]
+* [[onde noire]] ''(en poésie, le Styx)''
+* [[opération noire]]
+* [[opossum à épaules noires]]
+* [[opossum-souris noir]]
+* [[or noir]]
+* [[ours noir]]
+* [[ours noir argenté]]
+* [[ours noir d’Asie]]
+* [[ours noir de Californie]]
+* [[ours noir de Louisiane]]
+* [[ours noir de Terre-Neuve]]
+* [[ours noir de Vancouver]]
+* [[oursin noir]]
+* [[outrenoir]]
+* [[oxygène noir]]
+* [[papillons noirs]]
+* [[pavillon noir]]
+* [[pain noir]]
+* [[pays noir]]
+* [[perruche à capuchon noir ]]
+* [[perle noire]]
+* [[perroquet noir]]
+* [[perruche à capuchon noir]]
+* [[peste noire]]
+* [[petite robe noire]]
+* [[pétoncle noir]]
+* [[peuplier noir]]
+* [[peuplier noir d’Amérique]]
+* [[pied-noir]]
+* [[pian à oreilles noires]]
+* [[pin noir]]
+* [[pin noir du Japon]]
+* [[pione noire]]
+* [[piqure noire]] {{ortho1990}}
+* [[piqûre noire]]
+* [[pittasome à sourcils noirs]]
+* [[pittasome à tête noire]]
+* [[plectrophane à ventre noir]]
+* [[plonger dans le noir]]
+* [[point noir]]
+* [[poisson-soldat à bande noire]]
+* [[poivre noir]] 
+* [[pot-au-noir]]
+* [[pousser au noir]]
+* [[prison noire]]
+* [[pristiure à bouche noire]]
+* [[problème du cygne noir]]
+* [[puffin cul-noir]]
+* [[radis noir]]
+* [[raisin noir]]
+* [[rat noir]]
+* [[regard noir]]
+* [[renard volant à barbe noire]]
+* [[renard volant noir]]
+* [[rendre noir]] ''(diffamer, faire passer quelqu’un pour méchant, pour criminel)''
+* [[renoircir]]
+* [[requin nez noir]]
+* [[rhinocéros noir]]
+* [[riz noir]]
+* [[robe noire]]
+* [[roman noir]]
+* [[rouge-noir]]
+* [[roussette noire]]
+* [[salaire noir]]
+* [[salamandre noire]]
+* [[sardinelle queue noire]]
+* [[sauce noire]]
+* [[saule noir]]
+* [[savon noir]]
+* [[sel noir]]
+* [[serin à tête noire]]
+* [[série noire]]
+* [[serin à gorge noire]]
+* [[serin à masque noir]]
+* [[serin à tête noire]]
+* [[serran à queue noire]]
+* [[substance noire]]
+* [[sureau noir]]
+* [[suzanne aux yeux noirs]]
+* [[tableau noir]]
+* [[terrier d’agrément anglais noir et feu]]
+* [[tête noire]]
+* [[tête noire de Brive]] ''(Race de pigeon)''
+* [[tétra néon noir]]
+* [[tétra noir]]
+* [[thé noir]]
+* [[torpille noire]] 
+* [[toui à dos noir]]
+* [[troglodyte noir]]
+* [[trou noir]]
+* [[truffe noire]]
+* [[truffe noire d’hiver]]
+* [[truffe noire du Périgord]]
+* [[Tulipe noire]]
+* [[urubu noir]]
+* [[variole noire]]
+* [[vautour noir]]
+* [[vaza noir]]
+* [[veuve noire]]
+* [[viande noire]]
+* [[vierge noire]]
+* [[voile noir]]
+* [[voir tout en noir]] ''(être sujet à prendre les choses du côté fâcheux, à prévoir des événements tristes et funestes)''
+* [[voir vaches noires en bois brulé]] {{ortho1990}}
+* [[voir vaches noires en bois brûlé]]
+* [[vracton croissant noir]] ''(Espèce de poisson)''
+{{)}}
+
+==== {{S|phrases}} ====
+* [[peu importe que le chat soit noir ou blanc pourvu qu’il attrape les souris]]
+
+==== {{S|traductions}} ====
+{{trad-début|Couleur|1}}
+* {{T|abx}} : {{trad|abx|dulot}}
+* {{T|aa}} : {{trad-|aa|datah}}
+* {{T|af}} : {{trad+|af|swart}}
+* {{T|sq}} : {{trad+|sq|zi}}
+* {{T|de}} : {{trad+|de|schwarz}}
+* {{T|alt}} : {{trad|alt|кара}}
+* {{T|en}} : {{trad+|en|black}}
+* {{T|ang}} : {{trad-|ang|blac}}, {{trad-|ang|blæc}}
+* {{T|ar}} : {{trad+|ar|أسود|tr='áswad}}
+* {{T|aae}} : {{trad|aae|zezë}}
+* {{T|hy}} : {{trad-|hy|սեւ|tr=sew}}
+* {{T|az}} : {{trad+|az|qara}}
+* {{T|vbb}} : {{trad|vbb|meˈmehem}}
+* {{T|ba}} : {{trad|ba|ҡара}}
+* {{T|bm}} : {{trad-|bm|fima}}
+* {{T|eu}} : {{trad-|eu|beltz}}
+* {{T|berrichon}} : {{trad|berrichon|noér}}
+* {{T|bth}} : {{trad|bth|singŭt}}
+* {{T|bourbonnais}} : {{trad|bourbonnais|noér}}
+* {{T|bourguignon}} : {{trad|bourguignon|noi}}
+* {{T|br}} : {{trad+|br|du}}
+* {{T|bg}} : {{trad+|bg|черно|tr=černo}}
+* {{T|ca}} : {{trad+|ca|negre|n}}, {{trad+|ca|negra|f}}
+* {{T|ceb}} : {{trad|ceb|itom}}
+* {{T|shy}} : {{trad+|shy|aberkan}}, {{trad+|shy|aɣeggal}}
+* {{T|zh}} : {{trad+|zh|黑|tr=hēi}}, {{trad+|zh|黑色|tr=hēisè}}, {{trad+|zh|黑色的|tr=hēisède}}
+* {{T|cjs}} : {{trad|cjs|қара}}
+* {{T|ko}} : {{trad+|ko|검정|tr=geomjeong}}, {{trad+|ko|검은색|tr=geomeunsaek}}
+* {{T|kw}} : {{trad-|kw|du}}
+* {{T|co}} : {{trad+|co|neru|m}}, {{trad-|co|negru|m}}
+* {{T|créole dominiquais}} : {{trad|créole dominiquais|nwè}}
+* {{T|gcf}} : {{trad|gcf|nwè}}
+* {{T|ht}} : {{trad|ht|nwa}}
+* {{T|lou}} : {{trad|lou|nwar}}, {{trad|lou|nwa}}
+* {{T|gcf-mq}} : {{trad|gcf-mq|nwè}}
+* {{T|rcf}} : {{trad|rcf|nwar}}
+* {{T|acf}} : {{trad|acf|nwè}}
+* {{T|trf}} : {{trad|trf|nwè}}
+* {{T|hr}} : {{trad+|hr|crna}}, {{trad+|hr|crn}}
+* {{T|dmr}} : {{trad|dmr|muˈhan}}
+* {{T|da}} : {{trad+|da|sort}}
+* {{T|dog}} : {{trad|dog|gin-oun}}
+* {{T|es}} : {{trad+|es|negro|m}}, {{trad+|es|negra|f}}
+* {{T|eo}} : {{trad+|eo|nigra}}
+* {{T|et}} : {{trad+|et|must}}
+* {{T|fo}} : {{trad+|fo|svartur}}
+* {{T|fi}} : {{trad+|fi|musta}}
+* {{T|fon}} : {{trad|fon|wiwi}}
+* {{T|fy}} : {{trad+|fy|swart}}
+* {{T|gd}} : {{trad+|gd|dubh}}
+* {{T|ga}} : {{trad+|ga|dubh}}
+* {{T|gag}} : {{trad|gag|kara}}
+* {{T|gallo}} : {{trad|gallo|neir}}
+* {{T|gallo-italique de Sicile}} : {{trad|gallo-italique de Sicile|nar}}, {{trad|gallo-italique de Sicile|nàr}}, {{trad|gallo-italique de Sicile|ne̤rgu}}, {{trad|gallo-italique de Sicile|ne̤ru}}
+* {{T|cy}} : {{trad+|cy|du}}
+* {{T|ka}} : {{trad+|ka|შავი|tr=šavi}}
+* {{T|gdo}} : {{trad|gdo|бечӏер}}
+* {{T|el}} : {{trad+|el|μαύρος|m|tr=mav́ros}}
+* {{T|grc}} : {{trad|grc|μέλας|tr=mélas}}
+* {{T|griko}} : {{trad|griko|mavvro}}
+* {{T|gu}} : {{trad+|gu|કાળો}}
+* {{T|guk}} : {{trad|guk|mahímam}}
+* {{T|gwi}} : {{trad|gwi|zraii}}
+* {{T|he}} : {{trad+|he|שחור}}
+* {{T|hi}} : {{trad+|hi|काला|tr=kālā}}
+* {{T|mww}} : {{trad|mww|dub}}
+* {{T|hu}} : {{trad+|hu|fekete}}
+* {{T|sah}} : {{trad|sah|хара}}
+* {{T|io}} : {{trad+|io|nigra}}
+* {{T|id}} : {{trad+|id|hitam}}
+* {{T|ia}} : {{trad+|ia|nigre}}
+* {{T|is}} : {{trad+|is|svartur}}
+* {{T|ist}} : {{trad|ist|nìro}}
+* {{T|it}} : {{trad+|it|nero}}
+* {{T|ja}} : {{trad+|ja|黒い|tr=kuroi}}
+* {{T|kab}} : {{trad|kab|aberkan}}
+* {{T|kls}} : {{trad|kls|kríṣna}}
+* {{T|krc}} : {{trad|krc|къара}}
+* {{T|kk}} : {{trad+|kk|қара|tr=qara}}
+* {{T|kjh}} : {{trad|kjh|хара}}
+* {{T|ki}} : {{trad|ki|mũirũ}}
+* {{T|rw}} : {{trad-|rw|irabura}}
+* {{T|ky}} : {{trad+|ky|кара|tr=kara}}
+* {{T|avk}} : {{trad|avk|ebeltaf}}
+* {{T|kum}} : {{trad|kum|къара}}
+* {{T|xug}} : {{trad|xug|黒}}, {{trad|xug|くる}}
+* {{T|lac}} : {{trad|lac|ekꞌ}}
+* {{T|la}} : {{trad+|la|ater}}, {{trad+|la|niger}}
+* {{T|lep}} : {{trad|lep|ᰣᰦᰍᰩᰭ}}
+* {{T|lv}} : {{trad+|lv|melns}}
+* {{T|ln}} : {{trad-|ln|mwǐndo}}, {{trad-|ln|mwoyíndo}}
+* {{T|lt}} : {{trad+|lt|juodas}}
+* {{T|lb}} : {{trad-|lb|schwaarz}}
+* {{T|ms}} : {{trad+|ms|hitam}}
+* {{T|mg}} : {{trad+|mg|mainty}}
+* {{T|mnc}} : {{trad|mnc|ᠰᠠᡥᠠᠯᡳᠶᠠᠨ|tr=sahaliyan}}
+* {{T|gv}} : {{trad-|gv|doo}}
+* {{T|yua}} : {{trad|yua|box}}, {{trad|yua|boox}}
+* {{T|mn}} : {{trad+|mn|хар|tr=khar|tradi=ᠬᠠᠷ᠎ᠠ}}
+* {{T|mvf}} : {{trad|mvf|ᠬᠠᠷ᠎ᠠ|tr=qar-a}}
+* {{T|gld}} : {{trad|gld|сахарин|tr=sakharin}}
+* {{T|nl}} : {{trad+|nl|donker}}, {{trad+|nl|zwart}}
+* {{T|nio}} : {{trad|nio|куларәку}}
+* {{T|niv}} : {{trad|niv|вылвылы}}
+* {{T|nog}} : {{trad|nog|кара}}
+* {{T|normand}} : {{trad|normand|nei|m}}, {{trad|normand|neire|f}}
+* {{T|no}} : {{trad+|no|svart}}
+* {{T|ngh}} : {{trad|ngh|ku ǃhoe}}
+* {{T|oc}} : {{trad+|oc|negre}}
+* {{T|ryu}} : {{trad|ryu|黒}}, {{trad|ryu|くるー|tr=kuruu}}, {{trad|ryu|黒さん}}, {{trad|ryu|くるさん|tr=kurusan}}
+* {{T|uz}} : {{trad+|uz|qora}}
+* {{T|pln}} : {{trad|pln|prieto}}
+* {{T|pandunia}} : {{trad|pandunia|siyahe}}
+* {{T|pap}} : {{trad|pap|preto}}, {{trad|pap|pretu}}
+* {{T|fa}} : {{trad+|fa|سياه|tr=syāh}}
+* {{T|pcd}} : {{trad|pcd|noèrt}}
+* {{T|myp}} : {{trad|myp|kopaíai}}
+* {{T|pl}} : {{trad+|pl|czarny|m}}, {{trad-|pl|czarna|f}}, {{trad+|pl|czarne|n}}
+* {{T|pt}} : {{trad+|pt|negro}}, {{trad+|pt|preto}}
+* {{T|ro}} : {{trad+|ro|negru}}
+* {{T|ru}} : {{trad+|ru|чёрный|tr=čórnyj|dif=чё́рный}}
+* {{T|se}} : {{trad|se|čáppat}}
+* {{T|sr}} : {{trad+|sr|црна}}
+* {{T|sh}} : {{trad+|sh|crn}}
+* {{T|zdj}} : {{trad|zdj|-ɗu}}
+* {{T|scn}} : {{trad+|scn|nìuru}}
+* {{T|sk}} : {{trad-|sk|čierny}}
+* {{T|sl}} : {{trad+|sl|črn|m}}, {{trad-|sl|črna|f}}, {{trad-|sl|črno|n}}
+* {{T|srn}} : {{trad|srn|blaka}}
+* {{T|sv}} : {{trad+|sv|svart}}
+* {{T|sw}} : {{trad-|sw|-eusi}}
+* {{T|tl}} : {{trad+|tl|itim}}, {{trad-|tl|maitim}}
+* {{T|tzm}} : {{trad|tzm|ⴰⴱⵔⵔⵛⴰⵏ|tr=abrrcan}}, {{trad|tzm|ⴰⴱⵔⵔⴽⴰⵏ|tr=abrrkan}}, {{trad|tzm|ⴰⴱⵅⵅⴰⵏ|tr=abxxan}}
+* {{T|ta}} : {{trad+|ta|கருப்பு|tr=karuppu}}
+* {{T|crh}} : {{trad|crh|qara}}, {{trad|crh|siya}}
+* {{T|tt}} : {{trad+|tt|кара}}
+* {{T|cs}} : {{trad+|cs|černý}}
+* {{T|cv}} : {{trad|cv|хура}}
+* {{T|th}} : {{trad+|th|ดำ}}, {{trad+|th|สีดำ}}
+* {{T|tox}} : {{trad|tox|hocht}}
+* {{T|kim}} : {{trad|kim|ӄара}}
+* {{T|tyv}} : {{trad|tyv|кара}}
+* {{T|tsolyáni}} : {{trad|tsolyáni|mikárun}}
+* {{T|tr}} : {{trad+|tr|siyah}} ; {{trad+|tr|kara}}
+* {{T|tk}} : {{trad-|tk|gara}}
+* {{T|vi}} : {{trad+|vi|đen}}
+* {{T|wa}} : {{trad+|wa|noer}}
+* {{T|yi}} : {{trad-|yi|שוואַרץ|tr=shvarts}}
+* {{T|zu}} : {{trad+|zu|-mnyama}}
+{{trad-fin}}
+
+{{trad-début|Sans lumière|2}}
+* {{T|en}} : {{trad+|en|dark}}, {{trad+|en|black}}
+* {{T|it}} : {{trad+|it|buio}}, {{trad+|it|buio}}
+* {{T|kk}} : {{trad-|kk|қараңғы|tr=qarañğı}}
+* {{T|avk}} : {{trad|avk|afiiskaf}}
+* {{T|scn}} : {{trad+|scn|nìuru}}, {{trad+|scn|scuru}}
+{{trad-fin}}
+
+{{trad-début|{{par extension|nocat=1}} Qualifie ce qui approche de la couleur noire|3}}
+* {{T|en}} : {{trad+|en|dark}}
+* {{T|it}} : {{trad+|it|scuro}}
+* {{T|kk}} : {{trad+|kk|қара|tr=qara}}
+* {{T|avk}} : {{trad|avk|ebeltamaf}}
+* {{T|scn}} : {{trad+|scn|nìuru}}, {{trad+|scn|scuru}}
+{{trad-fin}}
+
+{{trad-début|{{par extension|nocat=1}} Qualifie une peau bronzée|4}}
+* {{T|it}} : {{trad+|it|nero}}
+* {{T|scn}} : {{trad+|scn|nìuru}}
+{{trad-fin}}
+
+{{trad-début|{{par extension|nocat=1}} {{en particulier|nocat=1}} Foncé de peau|5}}
+* {{T|en}} : {{trad+|en|black}}
+* {{T|zh}} : {{trad+|zh|黑人|tr=hēirén}}
+* {{T|eo}} : {{trad-|eo|nigrulo}}
+* {{T|grc}} : {{trad|grc|Αἰθιώψ|m|tr=Aithiōps}}
+* {{T|it}} : {{trad+|it|nero}}
+* {{T|oc}} : {{trad+|oc|negre}}
+* {{T|ru}} : {{trad+|ru|чёрный|m|tr=c̆jórnyj}}, {{trad+|ru|негр|m|tr=negr}}, {{trad+|ru|чернокожий|m|tr=c̆ernokóz̆ij}}
+* {{T|zdj}} : {{trad|zdj|-ɗu}}
+* {{T|scn}} : {{trad+|scn|nìuru}}
+* {{T|zu}} : {{trad-|zu|owomdabu}}
+{{trad-fin}}
+
+{{trad-début|{{vieilli|nocat=1}} Meurtri|6}}
+* {{T|en}} : {{trad+|en|black and blue}}
+* {{T|avk}} : {{trad|avk|gebiaf}}
+{{trad-fin}}
+
+{{trad-début|Sale, crasseux|7}}
+* {{T|it}} : {{trad+|it|nero}}
+* {{T|avk}} : {{trad|avk|saljakiraf}}
+* {{T|scn}} : {{trad+|scn|nìuru}}
+{{trad-fin}}
+
+{{trad-début|Triste, morne, mélancolique, irrité, hostile, lugubre|8}}
+* {{T|en}} : {{trad+|en|dark}}
+* {{T|da}} : {{trad-|da|trist}}, {{trad-|da|dyster}}
+* {{T|it}} : {{trad+|it|nero}}, {{trad+|it|cupo}}
+* {{T|avk}} : {{trad|avk|grenyaf}}
+{{trad-fin}}
+
+{{trad-début|{{figuré|nocat=1}} Néfaste|9}}
+* {{T|en}} : {{trad+|en|dark}}
+* {{T|it}} : {{trad+|it|nero}}
+* {{T|avk}} : {{trad|avk|sevekaf}}
+{{trad-fin}}
+
+{{trad-début|{{littéraire|nocat=1}} Chargé de menaces, de malheur|10}}
+* {{T|it}} : {{trad+|it|nero}}
+* {{T|avk}} : {{trad|avk|krijaf}}
+{{trad-fin}}
+
+{{trad-début|{{FR|nocat=1}} Saoul|11}}
+* {{T|de}} : {{trad+|de|blau}}
+* {{T|en}} : {{trad+|en|trashed}}, {{trad+|en|toasted}}, {{trad+|en|blind drunk}}, {{trad+|en|pissed}}
+* {{T|gcf}} : {{trad|gcf|tchad}}, {{trad|gcf|malboulé}}, {{trad|gcf|grenné}}
+* {{T|it}} : {{trad+|it|ubriaco}}
+* {{T|avk}} : {{trad|avk|izakaf}}
+* {{T|oc}} : {{trad+|oc|bandat}}, {{trad-|oc|ebriac}}
+{{trad-fin}}
+
+=== {{S|adverbe|fr}} ===
+{{fr-inv|nwaʁ|pron2=nwɑʁ}}
+'''noir''' {{pron|nwaʁ|nwɑʁ|fr}} {{invariable|fr}}, {{adverbe de manière|fr}}
+# De façon noire.
+
+==== {{S|traductions}} ====
+{{trad-début}}
+{{trad-fin}}
+
+=== {{S|nom|fr|num=1}} ===
+{{fr-rég|nwaʁ|pron2=nwɑʁ}}
+[[Fichier:Color icon black.svg|vignette|Nuances de '''noir'''. (1)]]
+[[Fichier:Dark afternoon at kitchen.jpg|vignette|Une cuisine dans le '''noir'''. (2)]]
+[[Fichier:Night sky in the Alps - panoramio.jpg|vignette|Le '''noir''' de l’espace parsemé d’étoiles. (3)]]
+[[Fichier:Portrait de la Reine Marie-Amélie en deuil, 96.5.jpg|vignette|La reine Marie-Amélie en '''noir'''. (4)]]
+[[Fichier:Black coffee (28588871952).jpg|vignette|Un '''noir'''. (5)]]
+'''noir''' {{pron|nwaʁ|nwɑʁ|fr}} {{m|fr}}
+# [[couleur|Couleur]] de laquelle aucune [[lumière visible]] n’est émise. {{couleur|#000000}}
+#* {{exemple | lang=fr
+ | '''Noir''' des fonds de cale, '''noir''' des gouffres où l’on descend par des échelles de cent mètres, '''noir''' où court la Garonne naissante perdue dans les entrailles de la Maladetta. '''Noir''' d’ébène, '''noir''' de suie, nègres du '''noir''' Niger, et vous petits ramoneurs de mon enfance.
+ | source={{w|Maurice Bedel}}, ''Traité du plaisir'', 1945}}
+#* {{exemple | lang=fr
+ | La teinte de polarisation reste dans les '''noirs''' bleutés lorsque les fibres sont entre-croisées, et monte jusqu'à des couleurs chaudron lorsqu'elles sont parallèles.
+ | source=''Mémoires de l'Université de Strasbourg'' : Service de la carte géologique d'Alsace et de Lorraine, {{n°|2}}, 1928, page 89}}
+# {{par extension}} [[obscurité|Obscurité]].
+#* {{exemple|lang=fr|
+Des flaques d’eau luisaient, étrangement brillantes dans le '''noir''' des maisons, dans le '''noir''' des choses.
+|source={{w|Émile Moselly}}, ''{{w|Terres lorraines}}'', 1907}}
+#* {{exemple | lang=fr
+ | Tout, autour de moi, s’est écroulé en ténèbres. Au milieu de ce '''noir''', je me suis accoudé sur ma table ronde, que la lampe ensoleille.
+ | source={{Citation/Henri Barbusse/L’Enfer/1925}}}}
+#* {{exemple | lang=fr
+ | Nous recommençâmes à descendre dans le brouillard et le '''noir'''. D’autres chefs nous pressaient ; le terrain était inégal et bourbeux ; les chevaux se faisaient tirer.
+ | source={{w|Alain (philosophe)|Alain}}, ''Souvenirs de guerre'', Hartmann, 1937, page 16}}
+#* ''Avoir peur du '''noir''''' ; ''avoir peur dans le '''noir'''''.
+##{{abréviation|fr|de=travail au noir}}.
+##{{abréviation|fr|de=marché noir}}
+# {{en particulier}} Couleur du [[néant]].
+#* {{exemple | lang=fr
+ | Ce '''noir''' profond, pascalien, celui des gouffres et des abîmes, des infinis et des étourdissements, des vortex qui engloutissent et des matières dont on ne sait rien, ce '''noir''' qui semble la couleur du Néant alors qu'il pourrait bien être celle du Tout, ce '''noir''' qui porte la mémoire de tout ce qui fut dans un écho, celui du Big Bang, qui nous renseigne sur la nature de notre univers, dont, soit dit en passant, l'expansion se ralentit, ce '''noir''', donc, est celui du néant qui est le tout, du tout qui est le néant. Il est la couleur de l'une des hypothèses du ''Parménide'' de Platon : le non-être est…
+ | source={{w|Michel Onfray}}, ''Anima'', Albin Michel, 2023, page 24}}
+# {{en particulier}} Couleur du [[deuil]].
+#* {{exemple | lang=fr
+ | […] je regardais les gens entrer dans la cour, les hommes en redingotes sombres, les femmes long voilées de '''noir'''.
+ | source={{w|Octave Mirbeau}}, ''Contes cruels : Mon oncle''}}
+#* {{exemple | lang=fr
+ | ''20 décembre 41'' – Nous décidons avec maman de ne nous mettre en '''noir''' que quand nous rendrons visite à grand-mère. Fi des signes extérieurs de la peine.
+ | source={{w|Benoîte Groult|Benoîte}} et {{w|Flora Groult|Flora}} Groult, ''Journal à quatre mains'', Denoël, 1962, page 198}}
+# {{France|fr}} {{familier|fr}} {{par métonymie|fr}} Tasse de [[café]] sans lait ni crème.
+#* {{exemple | lang=fr | Sers-moi un '''noir''' bien serré, s’il te plaît.}}
+# {{familier|fr}} Peinture de couleur noire.
+#* {{exemple|lang=fr|
+Et, pour plus de sûreté, il revint au quai, demanda à un homme d’équipe un pinceau et un seau de '''noir''', et traça à grandes lettres, sur une énorme caisse en bois, le mot : ''Panama''.
+|source={{w|Paul d’Ivoi}}, ''{{w|Les Cinq Sous de Lavarède}}'', chapitre 2, 1894}}
+# {{France|fr}} [[meurtrissure|Meurtrissure]], [[ecchymose]], [[hématome]].
+#* {{exemple | lang=fr | Il a des '''noirs'''.}}
+# {{lexique|serrurerie|fr}} Partie ni polie ni blanchie à la [[lime]].
+# {{lexique|jardinage|fr}} Maladie [[cryptogamique]] aussi appelée ''[[charbon]]''.
+# {{lexique|chimie|fr}} Substance chimique noire.
+#* {{exemple | lang=fr | Le '''noir''' de platine et le '''noir''' de palladium sont utilisés en chimie comme catalyseurs.}}
+# Point noir au centre d’une [[cible]].
+# {{argot|fr}} [[opium|Opium]].
+#* {{exemple | lang=fr
+ | Certes, j’ai fait un pas de géant en découvrant le trafic de '''noir''' du Rital, mais à quoi cela m’avance-t-il, je vous le demande ?
+ | source={{w|San-Antonio (série)|San-Antonio}}, ''Bas les pattes !'', Éditions Fleuve noir, 1954, chapitre XV}}
+# {{vieilli|fr}} [[douanier|Douanier]] déguisé en civil.
+#* {{exemple | lang=fr
+ | Il évita ainsi deux postes de '''noirs''' encore.
+ | source={{ouvrage |prénom=Maxence |nom=Van der Meersch |titre=La Maison dans la dune |éditeur= |lieu= |année=1932}}}}
+# {{familier|fr}} Tristesse, accès de [[mélancolie]], [[spleen]].
+#* {{exemple|lang=fr|Il avait une honte intime et profonde à s’avouer, mais enfin il fallait bien qu’il s’avouât, qu’il manquait de tendresse pour son père. C’était un tourment pour lui, et un malheur presque plus âpre que ce qu’il appelait, dans ses jours de '''''noir''''', ''avoir été trahi par madame de Chasteller''.|source={{w|Stendhal}}, ''{{w|Lucien Leuwen}}'', 1834}}
+#* {{exemple|lang=fr
+ |« Eh bien ! on a du '''noir''' ? » me dit-elle en venant à moi et en me prenant par le cou.
+ |source={{w|Paul Léautaud}}, ''{{w|Le Petit Ami}}'', 1903, réédition Le Livre de Poche, 1964, page 145}}
+
+==== {{S|synonymes}} ====
+* [[blues]]
+* [[bourdon]]
+* [[cafard]]
+* [[mélancolie]]
+* [[spleen]]
+* [[Vantablack]] (noir absolu)
+
+==== {{S|dérivés}} ====
+*''Couleur'' : [[noir et blanc]]
+*''Obscurité'' : {{l|au noir|fr}}, {{l|travail au noir|fr}}
+*''Café'' : [[petit noir]]
+*''Tristesse'' : [[avoir le noir]], {{l|broyer du noir|fr}}
+{{(|Chimie}}
+* [[noir activé]]
+* [[noir animal]]
+* [[noir d’aniline]]
+* [[noir de fumée]]
+* [[noir de houille]]
+* [[noir de lie]]
+* [[noir de liège]]
+* [[noir de palladium]]
+* [[noir de pêche]]
+* [[noir de platine]]
+* [[noir de sarment]]
+* [[noir de schiste]]
+* [[noir de seiche]]
+* [[noir d’Auvergne]]
+* [[noir d’Allemagne]]
+* [[noir de vigne]]
+* [[noir d’Espagne]]
+* [[noir d’ivoire]]
+* [[noir d’os]]
+* [[noir minéral]]
+{{)}}
+
+==== {{S|traductions}} ====
+{{trad-début|Couleur|1}}
+* {{T|de}} : {{trad+|de|Schwarz}}
+* {{T|en}} : {{trad+|en|black}}
+* {{T|ctc}} : {{trad|ctc|lhshvn}}
+* {{T|zh}} : {{trad+|zh|黑色|tr=hēisè}}
+* {{T|shi}} : {{trad|shi|ⵓⵏⴳⴰⵍ}}
+* {{T|ko}} : {{trad+|ko|검정|tr=geomjeong}}, {{trad+|ko|검은색|tradi=검은色|tr=geomeunsaek}}, {{trad-|ko|블랙|tr=beullaek}}
+* {{T|da}} : {{trad+|da|sort}}
+* {{T|es}} : {{trad+|es|negro}}
+* {{T|ja}} : {{trad+|ja|黒|tr=kuro}}, {{trad+|ja|ブラック|tr=burakku}}
+* {{T|avk}} : {{trad|avk|ebelton}}
+* {{T|mas}} : {{trad|mas|en-kúkúó}}
+* {{T|nl}} : {{trad+|nl|zwart}}
+* {{T|oc}} : {{trad+|oc|negre}}
+* {{T|ryu}} : {{trad|ryu|黒}}, {{trad|ryu|くるー|tr=kuruu}}, {{trad|ryu|黒さん}}, {{trad|ryu|くるさん|tr=kurusan}}
+* {{T|se}} : {{trad|se|čáhppat}}
+* {{T|scn}} : {{trad+|scn|nìuru}}
+* {{T|tsolyáni}} : {{trad|tsolyáni|mikárukh}}
+* {{T|wa}} : {{trad+|wa|noer}}
+{{trad-fin}}
+
+{{trad-début|{{par extension|nocat=1}} Obscurité|2}}
+* {{T|en}} : {{trad+|en|dark}}, {{trad+|en|darkness}}
+* {{T|shy}} : {{trad-|shy|sallas}}, {{trad-|shy|tallast}}
+* {{T|fi}} : {{trad+|fi|pimeä}}
+* {{T|avk}} : {{trad|avk|sugawalkuke}}
+* {{T|oc}} : {{trad+|oc|negre}}
+* {{T|scn}} : {{trad+|scn|nìuru}}
+{{trad-fin}}
+
+{{trad-début|Couleur du deuil|4}}
+* {{T|en}} : {{trad+|en|black}}
+* {{T|aae}} : {{trad|aae|zi}}
+* {{T|gallo}} : {{trad|gallo|neir}}
+* {{T|mww}} : {{trad|mww|dub}}
+* {{T|it}} : {{trad+|it|nero|m}}, {{trad+|it|nero|m}}
+* {{T|avk}} : {{trad|avk|ebelte}}
+* {{T|scn}} : {{trad+|scn|nìuru}}, {{trad-|scn|luttu|m}}
+* {{T|uk}} : {{trad+|uk|чорний}}
+{{trad-fin}}
+
+{{trad-début|{{FR|nocat=1}} {{familier|nocat=1}} {{par métonymie|nocat=1}} Tasse de café sans lait ni crème|5}}
+* {{T|de}} : {{trad+|de|Dunkelheit|f}}
+* {{T|en}} : {{trad+|en|black}}
+* {{T|avk}} : {{trad|avk|orika}}
+* {{T|scn}} : {{trad+|scn|nìuru}}
+{{trad-fin}}
+
+{{trad-début|{{FR|nocat=1}} Meurtrissure, ecchymose, hématome|6}}
+* {{T|it}} : {{trad+|it|livido|m}}
+{{trad-fin}}
+
+{{trad-début|{{info lex|serrurerie}} Partie ni polie ni blanchie à la lime|7}}
+* {{T|avk}} : {{trad|avk|timuk}}
+{{trad-fin}}
+
+{{trad-début|{{info lex|jardinage}} Maladie cryptogamique aussi appelée charbon|8}}
+{{trad-fin}}
+
+{{trad-début|{{info lex|chimie}} Nom de diverses teintures, charbons ou poudres noires|9}}
+{{trad-fin}}
+
+{{trad-début|Point noir au centre d’une cible|10}}
+* {{T|en}} : {{trad+|en|bullseye}}, {{trad+|en|bull's eye}}
+{{trad-fin}}
+
+=== {{S|nom|fr|num=2}} ===
+{{fr-rég|nwaʁ|pron2=nwɑʁ}}
+[[Fichier:032422-dr.davis-350x425.jpg|vignette|Un '''Noir''', professeur émérite de sciences naturelles à St Philip's College à San Antonio, au Texas : le Dr William Conan Davis. (1)]]
+'''noir''' {{pron|nwaʁ|nwɑʁ|fr}} {{m|fr}} {{équiv-pour|lang=fr|une femme|noire}}
+# {{par métonymie|fr}} {{lexique|anthropologie|fr}} [[homme|Homme]] [[mélanoderme]]. {{note}} La majuscule initiale, dans ce sens, est cependant recommandée.
+#* {{exemple | lang=fr
+ | Il n’y a point ici de blancs et il n’y a point de '''noirs''' ; il y a des Africains du Nord, tous coiffés de la chéchia.
+ | source={{Citation/Ludovic Naudeau/La France se regarde/1931}}}}
+## {{Haïti|fr}} {{par métonymie|fr}} {{lexique|anthropologie|fr}} {{lien|homme|fr|dif=Homme}} à la peau noire ayant des {{lien|cheveu crépu|fr|dif=cheveux crépus}}.
+## {{spécialement|fr}} {{désuet|fr}} {{péjoratif|fr}} [[esclave|Esclave]] ou [[serviteur]] à peau noire.
+##* {{exemple | lang=fr
+ | En disant ces mots, il posa sur la table un gros sac de piastres que portait un de ses '''noirs'''.
+ | source={{w|Jacques-Henri Bernardin de Saint-Pierre}}, ''{{w|Paul et Virginie}}'', 1788}}
+##* {{exemple | lang=fr
+ | Juste au moment du 18 brumaire, Burnel se faisait renvoyer de Guyane par les colons, sous l'accusation de négrophilie : en réalité, à un moment où la colonie étant menacée par les Anglais, il envisageait d’armer les '''Noirs'''.
+ | source=Yves Bénot et Marcel Dorigny, ''Rétablissement de l'esclavage dans les colonies françaises - 1802'', Éditions Maisonneuve et Larose, 2003, page 60}}
+## {{États-Unis|fr}} Une catégorie de population différente des [[latino]]s
+##* {{exemple | lang=fr
+ | Parmi les jeunes vivant dans les grandes villes américaines, les jeunes '''noirs''' et latinos sont jusqu'à sept fois plus susceptibles de subir des violences par arme à feu ou d'en être témoins.
+ | source = ''(Violence armée aux Etats-Unis) Cinq faits qui expliquent pourquoi la violence armée a été déclarée crise de santé publique aux États-Unis'', BBC News Mundo, 17 aout 2024}}
+
+==== {{S|variantes orthographiques}} ====
+{{cf|lang=fr|Noir}}
+
+==== {{S|dérivés}} ====
+* {{lien|noirisme|fr}}
+* {{lien|noiriste|fr}}
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fr|cheval|magie|cheveu|ébriété|peau|café (boisson)|genre (cinéma)|œil|nuit|metal (musique)|Halloween|jade|diable|perle|matière fécale|diamant|jaspe|opale|ruban adhésif|fascisme|sombre|fleuve|rideau}}
+
+==== {{S|traductions}} ====
+{{trad-début|homme mélanoderme|1}}
+* {{T|it}} : {{trad+|it|nero}}, {{trad-|it|uomo di colore}}
+* {{T|pln}} : {{trad|pln|nguiní}}
+* {{T|scn}} : {{trad+|scn|nìuru}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{pron-rimes|nwaʁ|fr}}
+* {{pron-rimes|nwɑʁ|fr}}
+* {{pron|nwaʁ|nwɑʁ|fr}}
+** {{écouter|lang=fr|France (Paris)|nwaʁ|audio=Fr-noir.ogg}}
+** {{écouter|France (Paris)|nwaʁ|audio=Fr-Noir.oga|lang=fr}}
+** {{écouter|France (Hérault, Minervois)|nwaʁ|lang=fr|audio=LL-Guilhelma-fr-noir.wav}}
+** {{écouter|lang=fr|France|audio=LL-Q150 (fra)-Roll-Morton-noir.wav}}
+* Canada : {{pron|nwɑʁ|nwɑːʁ|nwɑʊ̯ʁ|fr}}
+* {{écouter|lang=fr|Canada (Québec, Mauricie, Shawinigan)|nweʁ …|titre=Noir. Ah ben, bouleau noir!|audio=Mon noir.ogg}}
+* {{écouter|lang=fr|France (Massy)|audio=LL-Q150 (fra)-X-Javier-noir.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-GrandCelinien-noir.wav}}
+* {{écouter|lang=fr|France (Lyon)|audio=LL-Q150 (fra)-Lyokoï-noir.wav}}
+* {{écouter|lang=fr|France (Toulouse)|audio=LL-Q150 (fra)-Lepticed7-noir.wav}}
+* {{écouter|lang=fr|France (Vosges)|audio=LL-Q150 (fra)-Penegal-noir.wav}}
+* {{écouter|lang=fr|France (Grenoble)|audio=LL-Q150 (fra)-GAllegre-noir.wav}}
+* {{écouter|lang=fr||audio=LL-Q150 (fra)-Justforoc-noir.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines1-noir.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines2-noir.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines3-noir.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines5-noir.wav}}
+* {{écouter|lang=fr||audio=LL-Q150 (fra)-Aemines4-noir.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-Aemines6-noir.wav}}
+* {{écouter|lang=fr|France (Vosges)|audio=LL-Q150 (fra)-Poslovitch-noir.wav}}
+* {{écouter|lang=fr|France (Paris)||audio=LL-Q150 (fra)-Ash Crow-noir.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-LoquaxFR-noir.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Madehub-noir.wav}}
+* {{écouter|lang=fr|France (Hérault)||audio=LL-Q150 (fra)-T. Le Berre-noir.wav}}
+* {{écouter|lang=fr|Suisse (Lausanne)||audio=LL-Q150 (fra)-Eihel-noir.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Kaderousse-noir.wav}}
+* {{écouter|lang=fr|France (Metz)||audio=LL-Q150 (fra)-val (Eavq)-noir.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-ClasseNoes-noir.wav}}
+* {{écouter|lang=fr|France||audio=LL-Q150 (fra)-Mecanautes-noir.wav}}
+* {{écouter|lang=fr|France||audio=LL-Q150 (fra)-Julien Baley-noir.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Fabe56-noir.wav}}
+* {{écouter|lang=fr|France (Avignon)||audio=Prononciation avignon noir.wav|titre=noir}}
+* {{écouter|Mulhouse (France)||lang=fr|audio=LL-Q150 (fra)-Mathieu Kappler-noir.wav}}
+* {{écouter|||lang=fr|audio=LL-Q150 (fra)-Sagnamadr-noir.wav}}
+* {{écouter|Alsace (France)||lang=fr|audio=LL-Q150 (fra)-Le Commissaire-noir.wav}}
+* {{écouter|France||lang=fr|audio=LL-Q150 (fra)-Lunagrouh-noir.wav}}
+* {{écouter|Lyon (France)||lang=fr|audio=LL-Q150 (fra)-WikiLucas00-noir.wav}}
+* {{écouter|Grenoble (France)||lang=fr|audio=LL-Q150 (fra)-Opsylac-noir.wav}}
+* {{écouter|canton du Valais (Suisse)||lang=fr|audio=LL-Q150 (fra)-DSwissK-noir.wav}}
+* {{écouter|Courmayeur (Italie)||niveau=moyen|lang=fr|audio=LL-Q150 (fra)-XANA000-noir.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-noir.wav}}
+* {{écouter|Québec (Canada)||lang=fr|audio=LL-Q150 (fra)-Mendiaktaitsasoa-noir.wav}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|voir aussi}} ===
+* {{Thésaurus|fr|couleur}}
+* {{WP}}
+* {{Le Dico des Ados}}
+
+=== {{S|références}} ===
+* {{R:DAF8}}
+* Micheline Labelle, [https://web.archive.org/web/20201013205229/http://classiques.uqac.ca/contemporains/labelle_micheline/ideologie_de_couleur_en_haiti/labelle_ideologie_couleur.pdf ''Idéologie de couleur et classes sociales en Haïti''], Les Éditions du CIDIHCA (Centre International de Documentation et d'Information Haïtienne Caraïbéenne et Afro-Canadienne), Montréal, Les Presses de l'Université de Montréal, 1987, 393 pages, page 144
+
+[[Catégorie:Couleurs noires en français]]
+[[Catégorie:Couleurs de robes de chevaux en français]]
+
+== {{langue|fro}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|la|fro|niger}}.
+
+=== {{S|adjectif|fro}} ===
+{{fro-adj}}
+'''noir''' {{pron-recons||fro}}
+# [[noir#fr|Noir]].
+# {{figuré|fro}} [[triste#fr|Triste]].
+
+=== {{S|nom|fro}} ===
+'''noir''' {{pron-recons||fro}} {{m}}
+# [[noir#fr|Noir]] (couleur).
+
+==== {{S|variantes}} ====
+* {{lien|nair|fro}} ''(rare)''
+* {{lien|neir|fro}}
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|fro|couleur}}
+
+==== {{S|dérivés autres langues}} ====
+* {{L|fr}} : {{lien|noir|fr}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fro}}
+
+=== {{S|références}} ===
+* {{R:Godefroy|complément=1}}
+
+[[Catégorie:Couleurs en ancien français]]
+[[Catégorie:Idiotismes chromatiques en anglais]]
+
+== {{langue|en}} ==
+
+=== {{S|étymologie}} ===
+: Ellipse de ''{{lien|film noir|en}}'', du {{étyl|fr|en|film noir}}.
+
+=== {{S|adjectif|en}} ===
+'''noir''' {{pron|ˈnwɑː|en}} {{UK|nocat=1}}, {{pron|ˈnwɑɹ|en}} {{US|nocat=1}}
+# {{lexique|cinéma|télévision|en}} {{ellipse|en}} Relatif à un {{lien|film noir|fr}} ou à l’atmosphère associée à ce genre.
+#* {{exemple|lang=en}}
+
+=== {{S|nom|en}} ===
+{{en-nom-rég}}
+'''noir''' {{pron|ˈnwɑː|en}} {{UK|nocat=1}}, {{pron|ˈnwɑɹ|en}} {{US|nocat=1}} {{ellipse|en}}
+# {{lexique|cinéma|télévision|en}} {{indénombrable|en}} {{lien|film noir|fr|dif=Film noir}} (en tant que genre cinématographique).
+#* {{exemple|lang=en}}
+# {{lexique|cinéma|télévision|en}} {{dénombrable|en}} Production dans le style du film noir ; film noir (en tant qu’œuvre).
+#* {{exemple |Several '''noirs''', including “Raw Deal,” have been set here. |sens=Plusieurs films noirs, dont « Marché de brutes », ont été tournés ici. |source= {{article |prénom1=Wendell |nom1=Jamieson |titre=Beyond a Shadow of a Doubt, Nights Are Noir in Fog City |périodique=The New York Times |url=https://www.nytimes.com/2007/01/29/movies/29noir.html |date=2007-01-29 |consulté le=2022-11-25}} |lang=en}}
+
+=== {{S|anagrammes}} ===
+* {{lien|iron|en}}

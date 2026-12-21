@@ -1,0 +1,345 @@
+{{voir/peu}}
+== {{langue|fr}} ==
+=== {{S|étymologie}} ===
+: De l’{{étyl|fro|fr|mot=pou}}, du {{étyl|la|fr|mot=paucum}}. Cognat de l’italien ''{{lien|poco|it}}'', de l’espagnol ''{{lien|poco|es}}'', du portugais ''{{lien|pouco|pt}}'', de l'occitan ''{{lien|pauc|oc}}''.
+: {{supplétion|mot=oui|lang=fr|moins}}.
+
+=== {{S|adverbe|fr}} ===
+{{fr-inv|pø}}
+'''peu''' {{pron|pø|fr}} {{invar}}
+# Presque [[pas#fr-adv|pas]] ; pas [[beaucoup]].
+#* {{exemple|lang=fr| {{pc|M. Dumont}} : Vous me l'avez si souvent promis et vous m'avez toujours si '''peu''' tenu parole, que, dans le doute, je m'abstiens. |source=  « ''Grand-Père et Petit-Fils'' », dans ''Paris et la province'', par {{w|Henry Monnier}}, Paris : chez Garnier frères, 1866, p. 72}}
+#* {{exemple | lang=fr | J’ai '''peu''' mangé.}}
+#* {{exemple | lang=fr | J’aime '''peu''' les proverbes.}}
+# Presque [[pas#fr-adv|pas]] ; pas [[très]].
+#* {{exemple | lang=fr
+ | Il y a des cépages '''peu''' hâtifs qui prudemment n'ont pas « débourré » — et, chose remarquable, ce ne sont pas ceux dits « du pays » qu'on s'obstine, aveuglément, à recommander.
+ | source=''Revue de viticulture'', volume 19, 1903, page 527}}
+#* {{exemple | lang=fr | Ce film est '''peu''' intéressant.}}
+# {{adj-indéf-avec-de}} Presque [[aucun]]. Pas beaucoup.
+#* {{exemple | lang=fr | '''Peu''' de gens le savent.}}
+#* {{exemple | lang=fr | Il arrivera dans '''peu''' de jours.}}
+# {{ellipse|fr}} Peu de choses.
+#* {{exemple | lang=fr
+ | [...] je l'ai suppliée de vous envoyer quelque secours. [...] Elle m'a donc répondu que '''peu''' ne vous servirait à rien, et que, dans la vie simple que vous menez, beaucoup vous embarrasserait.
+ | source={{w|Jacques-Henri {{pc|Bernardin de Saint-Pierre}}}}, ''{{w|Paul et Virginie}}'', 1788}}
+
+==== {{S|notes}} ====
+: On utilise rarement ce mot avec un [[adjectif]] [[monosyllabe]]. On évite habituellement :
+:* ''Un film '''peu''' bon.''
+: Mais on dit plutôt :
+:* ''Un film pas très bon.''
+: En revanche il est assez naturel de dire :
+:* ''Un film '''peu''' intéressant.''
+: Par ailleurs, avant un adjectif à connotation positive, on utilise habituellement la [[litote]] '''''pas très''''', pour éviter de vexer les personnes qui pensent que l’adjectif est pleinement justifié.
+:* ''Un film pas très intéressant.''
+:* ''Il n’est pas très malin.''
+
+: Ce mot est grammaticalement positif mais sémantiquement plutôt négatif, et il peut s’utiliser avec des [[item de polarité négative|items de polarité négative]]<ref>Alain Lecomte, [http://lecomte.al.free.fr/ressources/PARIS8_LSL/CoursSem2-4-2.pdf ''Sémantique''], ''Cours de Licence de Sciences du Langage (L2)'', Université Paris 8.</ref>. Par exemple, ''[[quoi que ce soit]]'' est un item de polarité négative et il ne peut s’utiliser que dans les phrases négatives :
+:* ''Elle n’a pas dit quoi que ce soit d’intéressant.''
+:* ''*Elle a dit quoi que ce soit d’intéressant.'' ([[agrammatical]])
+: Mais ''peu'' peut [[autoriser]] cet item, tandis que les autres adverbes comme ''beaucoup'' ne peuvent pas :
+:* '''''Peu''' de gens ont dit quoi que ce soit d’intéressant.''
+:* ''*Beaucoup de gens ont dit quoi que ce soit d’intéressant.'' ([[agrammatical]])
+
+==== {{S|antonymes}} ====
+* [[beaucoup#fr-adv|beaucoup]] (1)
+* [[très#fr-adv|très]] (2)
+
+==== {{S|dérivés}} ====
+{{(|colonnes=3}}
+* [[avant peu]]
+* [[avant qu’il soit peu]]
+* [[dans peu]]
+* [[d’ici à peu]]
+* [[d’ici peu]]
+* [[depuis peu]]
+* [[être bien peu de chose]]
+* [[goûter peu]]
+* [[ni peu ni prou]]
+* [[peu de chose]]
+* [[peu ou pas]]
+* [[peu ou point]]
+* [[peu ou prou]]
+* [[pour un peu]]
+{{)}}
+
+==== {{S|phrases}} ====
+* [[c’est du peu]]
+
+==== {{S|apparentés}} ====
+* [[paucal]]
+* [[paucité]]
+
+==== {{S|traductions}} ====
+{{trad-début|Presque pas}}
+* {{T|sq}} : {{trad+|sq|pak}}
+* {{T|de}} : {{trad+|de|wenig}}
+* {{T|angevin}} : {{trad|angevin|poi}}
+* {{T|en}} : {{trad+|en|few}} ''(dénombrable)'', {{trad+|en|little}} ''(indénombrable)'', {{trad+|en|hardly}} ''(pas très)''
+* {{T|ar}} : {{trad-|ar|القليل}}
+* {{T|arq}} : {{trad|arq|شويا}}
+* {{T|ca}} : {{trad+|ca|mica}}, {{trad+|ca|poc}}, {{trad+|ca|xic}}
+* {{T|shy}} : {{trad+|shy|drus}}
+* {{T|da}} : {{trad+|da|lidt}}
+* {{T|es}} : {{trad+|es|poco|m}}
+* {{T|eo}}&nbsp;: {{trad+|eo|malmulte}}
+* {{T|vls}} : {{trad|vls|létter}}
+* {{T|gd}} : {{trad-|gd|beagan}}
+* {{T|it}} : {{trad+|it|poco}}, {{trad-|it|po’}}
+* {{T|ja}} : {{trad+|ja|ほとんど|tr=hotondo}} … {{trad+|ja|ない|tr=nai}}
+* {{T|avk}} : {{trad|avk|abicon}}
+* {{T|lep}} : {{trad|lep|ᰀᰦᰮ}}
+* {{T|mt}} : {{trad-|mt|meta}}
+* {{T|moh}} : {{trad|moh|ohstón:ha}}
+* {{T|frm}} : {{trad|frm|poy}}
+* {{T|nl}} : {{trad+|nl|weinig}}, {{trad+|nl|beetje}}
+* {{T|normand}} : {{trad|normand|miot}}
+* {{T|oc}} : {{trad+|oc|pauc}}
+* {{T|pcd}} : {{trad|pcd|mazhmint}}, {{trad|pcd|poe}}, {{trad|pcd|wére}}
+* {{T|myp}} : {{trad|myp|xoíhi}}
+* {{T|pl}} : {{trad+|pl|mało}}
+* {{T|pt}} : {{trad+|pt|pouco}}
+* {{T|ru}} : {{trad+|ru|немного|tr=nemnogo}}
+* {{T|salentin}} : {{trad|salentin|picca}}
+* {{T|se}} : {{trad|se|unnán}}
+* {{T|sc}} : {{trad-|sc|pagu}}
+* {{T|scn}} : {{trad+|scn|picca}}, {{trad+|scn|pocu}}
+* {{T|solrésol}} : {{trad|solrésol|sifa}}
+* {{T|cs}} : {{trad+|cs|málo}}
+* {{T|tr}} : {{trad+|tr|biraz}}
+* {{T|uk}} : {{trad-|uk|трохи|tr=trokhy}}
+* {{T|wa}} : {{trad+|wa|waire}}
+{{trad-fin}}
+
+{{trad-début|Pas beaucoup}}
+* {{T|sq}} : {{trad+|sq|pak}}
+* {{T|en}} : {{trad+|en|not}} … {{trad+|en|much}}
+* {{T|vls}} : {{trad|vls|létter}}
+* {{T|avk}} : {{trad|avk|abicon}}
+* {{T|moh}} : {{trad|moh|ohstón:ha}}
+* {{T|frm}} : {{trad|frm|poy}}
+* {{T|pcd}} : {{trad|pcd|wére}}, {{trad|pcd|pos grànmint}}, {{trad|pcd|rin gràncosse}}
+* {{T|myp}} : {{trad|myp|xoíhi}}
+* {{T|zdj}} : {{trad|zdj|ha ushashi}}
+* {{T|solrésol}} : {{trad|solrésol|sifa}}
+{{trad-fin}}
+
+{{cf|lang=fr|un peu}}
+
+=== {{S|pronom indéfini|fr}} ===
+'''peu''' {{pron|pø|fr}} {{invar}}
+# Peu de gens.
+#* {{exemple | lang=fr | Beaucoup sont appelés mais '''peu''' sont élus.}}
+# Peu de chose.
+#* {{exemple | lang=fr | Se contenter de '''peu'''.}}
+#* {{exemple | lang=fr | Vivre de '''peu'''.}}
+#* {{exemple | lang=fr | '''Peu''' lui suffit.}}
+#* {{exemple|lang=fr|Peu avant dîner, l’oncle Rocheflamme entra en traînant les pieds, comme quelqu’un qui a fini sa vie, mais on ne se dérangea pas pour si '''peu'''.|source={{w|Paul Morand}}, ''{{w|L'Homme pressé (roman)|L’Homme pressé}}'', 1941}}
+#* {{exemple|lang=fr |
+— Eh bien, non, je ne veux pas qu’on me dérange pour si '''peu''' !
+|source={{w|Amin Maalouf}}, ''{{w|Samarcande (roman)|Samarcande}}'', Lattès, 1988, réédition Le Livre de Poche, 2016, page 133}}
+
+==== {{S|antonymes}} ====
+* [[beaucoup#fr-pronom-indéf|beaucoup]]
+
+=== {{S|nom|fr}} ===
+'''peu''' {{pron|pø|fr}} {{m}}, {{au singulier uniquement|fr}}
+# Petite [[quantité]].
+#* {{exemple | lang=fr | Le '''peu''' que j’ai fait pour vous ne mérite pas tant de remerciements, Le '''peu''' qui me reste à vivre.}}
+#* {{exemple | lang=fr | Le '''peu''' de cas qu’on en fait. Son '''peu''' de mérite. Il vit du '''peu''' qu’il a.}}
+#* {{exemple | lang=fr | Excusez mon '''peu''' de mémoire. J’attribue cela au '''peu''' de soin que vous avez eu.}}
+#* {{exemple|lang=fr|Cette nuit-là, il y avait dehors une petite pluie de '''peu''' : donc, de l’encre, et les feuilles faisaient du bruit comme une robe de faille.|source={{w|Jean Giono}}, ''{{w|Un de Baumugnes}}'', Grasset, 1929}}
+#* {{exemple | lang=fr
+ | On venait de supprimer les confitures du petit déjeuner, tout commençait à prendre un goût de '''peu''' et de sucre de raisin…
+ | source={{w|Elsa Triolet}}, ''{{w|Le premier accroc coûte deux cents francs}}'', 1944, réédition Cercle du Bibliophile, page 141}}
+
+==== {{S|notes}} ====
+* ''Le '''peu''' de'' : Suivi d’un nom au pluriel, peut désigner le [[manque]], l’[[absence]]. Il peut aussi signifier ''[[quelques]]''.
+:* Dans le premier cas, l’accord du verbe se fait avec le peu : ''Le '''peu''' de qualités dont il a fait preuve l’a fait éconduire. ''
+:* Dans le second cas, l’accord du verbe se fait avec le nom au pluriel : ''Le '''peu''' de services qu’il a rendus ont paru mériter une récompense.''
+* {{cf|lang=fr|un peu}}.
+* L'usage du '''''peu''''' substantivé au pluriel est extrêmement rare mais attesté chez Albert Caraco qui l'utilise calqué sur le latin ''[[pauci]]'' : "[...] ''ici la mode règne peus qui d'ailleurs et d'autant mieux que la plupart refuseront d'en convenir'' [...]" (''L'Ordre et le sexe'', Préface Aux lecteurs français, p.15 (1970))
+
+==== {{S|dérivés}} ====
+{{(}}
+* [[à peu de chose près]]
+* [[à peu près]]
+* [[aussi peu que]]
+* [[compter pour peu]]
+* [[gens de peu]]
+* [[homme de peu]]
+* [[homme de peu de foi]]
+* [[peu à peu]]
+* [[peu après]]
+* [[peu me chaut]]
+* [[pour peu que]]
+* [[quelque peu]]
+* [[si peu que]]
+* [[si peu que rien]]
+* [[sous peu]]
+* [[tant soit peu]]
+* [[très peu pour moi]]
+* [[un bon peu]]
+* [[un petit peu]]
+* [[un peu]]
+* [[un peu bien]]
+* [[un tout petit peu]]
+{{)}}
+
+==== {{S|traductions}} ====
+{{trad-début}}
+* {{T|en}} : {{trad+|en|few}} (dénombrable), {{trad+|en|little}} (indénombrable)
+* {{T|bm}} : {{trad-|bm|dɔonin}}
+* {{T|eu}} : {{trad+|eu|pixka}}, {{trad-|eu|xapo}}
+* {{T|bar}} : {{trad|bar|Bisl|n}}, {{trad|bar|Bissei|n}} (Bavière)
+* {{T|ca}} : {{trad+|ca|poc}}
+* {{T|shi}} : {{trad|shi|ⵉⵎⵉⴽⴽ}}
+* {{T|co}} : {{trad-|co|pocu}}
+* {{T|dlm}} : {{trad|dlm|pauc}}
+* {{T|da}} : {{trad-|da|smule}}
+* {{T|dog}} : {{trad|dog|usi}}
+* {{T|es}} : {{trad+|es|poco}}
+* {{T|gd}} : {{trad-|gd|beagan|m}}
+* {{T|el}} : {{trad+|el|λίγο}}, {{trad+|el|σμικρῶς}}
+* {{T|io}} : {{trad+|io|poka}}
+* {{T|it}} : {{trad+|it|poco}}
+* {{T|rw}} : {{trad-|rw|ke}}
+* {{T|avk}} : {{trad|avk|tokodama}}
+* {{T|lorrain}} : {{trad|lorrain|paû|m}}, {{trad|lorrain|paw|m}}
+* {{T|oc}} : {{trad+|oc|pauc}}
+* {{T|poitevin-saintongeais}} : {{trad|poitevin-saintongeais|pae}}
+* {{T|pt}} : {{trad-|pt|pouco ''(2)''|m}}, {{trad-|pt|poucos ''(1)''|mp}}, {{trad-|pt|poucas ''(1)''|fp}}
+* {{T|ro}} : {{trad+|ro|pic}}
+* {{T|tr}} : {{trad+|tr|az}}
+* {{T|wa}} : {{trad+|wa|miete|f}}, {{trad+|wa|pô|m}}
+{{trad-fin}}
+
+=== {{S|prononciation}} ===
+* {{pron-rimes|pø|fr}}
+* {{pron|pø|fr}}
+* {{écouter|lang=fr|France <!-- précisez svp la ville ou la région -->|titre=peu à peu|audio=Fr-peu.ogg}}
+* {{écouter||pø|lang=fr|audio=LL-Q150 (fra)-Guilhelma-peu.wav}}
+* {{écouter|lang=fr|France|audio=LL-Q150 (fra)-Roll-Morton-peu.wav}}
+* {{écouter|lang=fr|France (Massy)|audio=LL-Q150 (fra)-X-Javier-peu.wav}}
+* {{écouter|lang=fr|France (Paris)|audio=LL-Q150 (fra)-GrandCelinien-peu.wav}}
+* {{écouter|lang=fr|Suisse (Genève)|audio=LL-Q150 (fra)-Nattes à chat-peu.wav}}
+* {{écouter|lang=fr|France (Toulouse)|audio=LL-Q150 (fra)-Lepticed7-peu.wav}}
+* {{écouter|lang=fr|France (Muntzenheim)|audio=LL-Q150 (fra)-0x010C-peu.wav}}
+* {{écouter|lang=fr|France (Vosges)|audio=LL-Q150 (fra)-Penegal-peu.wav}}
+* {{écouter|lang=fr|Suisse (canton du Valais)|audio=LL-Q150 (fra)-DSwissK-peu.wav}}
+* {{écouter|lang=fr|France (Vosges)|audio=LL-Q150 (fra)-Poslovitch-peu.wav}}
+* {{écouter|lang=fr|France (Montpouillan)|audio=LL-Q150 (fra)-Yug-peu.wav}}
+* {{écouter|lang=fr|France (Paris)||audio=LL-Q150 (fra)-Ash Crow-peu.wav}}
+* {{écouter|lang=fr|France (Vosges)||audio=LL-Q150 (fra)-LoquaxFR-peu.wav}}
+* {{écouter|lang=fr|France (Saint-Berain-sous-Sanvignes)||audio=LL-Q150 (fra)-Chavagne-peu.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Madehub-peu.wav}}
+* {{écouter|lang=fr|France (Hérault)||audio=LL-Q150 (fra)-T. Le Berre-peu.wav}}
+* {{écouter|lang=fr|Suisse (Lausanne)||audio=LL-Q150 (fra)-Eihel-peu.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Kaderousse-peu.wav}}
+* {{écouter|lang=fr|France (Metz)||audio=LL-Q150 (fra)-val (Eavq)-peu.wav}}
+* {{écouter|lang=fr|France||audio=LL-Q150 (fra)-Mecanautes-peu.wav}}
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-Loizbec-peu.wav}}
+* {{écouter|lang=fr|||audio=LL-Q150 (fra)-Fabe56-peu.wav}}
+* {{écouter|Montpellier (France)||lang=fr|audio=LL-Q150 (fra)-GeoMechain-peu.wav}}
+* {{écouter|Mulhouse (France)||lang=fr|audio=LL-Q150 (fra)-Mathieu Kappler-peu.wav}}
+* {{écouter|||lang=fr|audio=LL-Q150 (fra)-Sagnamadr-peu.wav}}
+* {{écouter|Lyon (France)||lang=fr|audio=LL-Q150 (fra)-WikiLucas00-peu.wav}}
+* {{écouter|Grenoble (France)||lang=fr|audio=LL-Q150 (fra)-Opsylac-peu.wav}}
+* {{écouter|Courmayeur (Italie)||niveau=moyen|lang=fr|audio=LL-Q150 (fra)-XANA000-peu.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-peu.wav}}
+* {{écouter|Québec (Canada)||lang=fr|audio=LL-Q150 (fra)-Mendiaktaitsasoa-peu.wav}}
+==== {{S|homophones|fr}} ====
+* [[peut]], [[peux]] {{cf|lang=fr|pouvoir}}
+
+=== {{S|anagrammes}} ===
+{{voir anagrammes|fr}}
+
+=== {{S|références}} ===
+* {{R:TLFi}}
+* {{R:Littré}}
+{{Références}}
+
+[[Catégorie:Adverbes de quantité en français]]
+
+== {{langue|fro}} ==
+=== {{S|nom|fro}} ===
+'''peu''' {{pron-recons||fro}} {{m}}
+# {{variante de|pui|fro}}.
+
+=== {{S|références}} ===
+* {{R:Godefroy|pui}}
+
+== {{langue|ca}} ==
+=== {{S|étymologie}} ===
+: Du {{étyl|la|ca|mot=pes}}.
+
+=== {{S|nom|ca}} ===
+{{ca-rég}}
+'''peu''' {{m}}
+# [[patte|Patte]], [[pied]].
+
+==== {{S|dérivés}} ====
+* {{lien|peu de cabra|ca}}
+
+==== {{S|synonymes}} ====
+* [[petge]], [[pota]]
+
+=== {{S|prononciation}} ===
+* {{écouter|El Prat de Llobregat (Espagne)||lang=ca|audio=LL-Q7026 (cat)-Unjoanqualsevol-peu.wav}}
+
+== {{langue|gallo}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|gallo}}
+
+=== {{S|nom|gallo}} ===
+'''peu''' {{pron||gallo}} {{m}} {{gallo-graphie|inconnue}}
+# [[mamelle|Mamelle]], [[pis]] de la vache.
+
+=== {{S|références}} ===
+* {{R:Trémeur|vue=p}}
+
+== {{langue|oc}} ==
+=== {{S|étymologie}} ===
+: {{ébauche-étym|oc}}
+:{{laé|oc|nom|1}} Du {{étyl|la|oc|pelle}}{{R|Lavalét}}.
+
+=== {{S|nom|oc|num=1}} ===
+{{oc-rég|ˈpew}}
+'''peu''' {{pron|ˈpew|oc}} {{oc-norme classique}} {{f}}
+# {{oc limousin}} {{lexique|anatomie|oc}} [[peau#fr|Peau]].
+
+==== {{S|variantes}} ====
+* [[pel#oc|pel]]
+
+==== {{S|variantes dialectales}} ====
+* [[pèl#oc|pèl]]
+
+=== {{S|nom|oc|num=2}} ===
+{{oc-rég-prov|ˈpew}}
+'''peu''' {{pron|ˈpew|oc}} {{oc-norme classique}} {{f}}
+# {{oc provençal}} {{oc gascon}} {{oc béarnais}} [[cheveu|Cheveu]], [[poil]].
+# {{oc gascon}} {{oc béarnais}} [[chevelure|Chevelure]].
+#* {{exemple | lang=oc
+ | Beth cap de '''peu'''.
+ | Belle, abondante chevelure.}}
+ 
+==== {{S|variantes dialectales}} ====
+* [[pel]] (languedocien)
+* [[piau]] (limousin)
+
+==== {{S|vocabulaire}} ====
+* {{voir thésaurus|oc|anatomie humaine|corps humain}}
+
+=== {{S|article défini|oc|flexion}} ===
+{{oc-accord-mixte|ms=peu|pms=ˈpew|mp=peus|pmp=ˈpews|fs=per la|pfs=ˈpeɾ la|fp=per las|pfp=ˈpeɾ las}}
+'''peu''' {{pron|pew|oc}} {{oc-norme classique}}
+# {{oc gascon}} ''Contraction de'' [[per#oc|per]] ''et'' [[lo#oc|lo]].
+
+=== {{S|références}} ===
+<references/>
+* {{R:Cantalausa}}
+* {{R:Escomessa}}
+* {{R:Guilhemjoan Harrer}}
+* {{Ouvrage|auteur=Eric Chaplain|titre=Dictionnaire Gascon-béarnais Français|sous-titre=ancien et moderne|éditeur=Princi negue|année=2003|pages totales=300|ISBN=2-84618-089-X}}
+* {{R:Palay1933}}

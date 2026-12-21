@@ -1,0 +1,20 @@
+{
+  "name": "qwen14b_agent-period-write",
+  "based_on": "react/loop4/qwen8b_agent-period-write",
+  "change": "same agent, bigger model: qwen3:14b instead of qwen3:8b",
+  "output": "react/loop4",
+  "provider": "kaggle",
+  "model": "qwen3:14b",
+  "prompt": "react-period-write",
+  "agent": true,
+  "tools": [
+    "latin_form",
+    "rules_in_period",
+    "write_form"
+  ],
+  "max_turns": 15,
+  "convert_ipa": true,
+  "sleep": 0,
+  "extra": {},
+  "last_run": "2026-12-18T20:31:47+00:00"
+}

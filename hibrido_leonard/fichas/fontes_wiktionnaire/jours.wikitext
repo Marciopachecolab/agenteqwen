@@ -1,0 +1,39 @@
+{{voir|Jours}}
+
+== {{langue|fr}} ==
+=== {{S|nom|fr|flexion}} ===
+{{fr-rég|ʒuʁ|s=jour}}
+'''jours''' {{pron|ʒuʁ|fr}} {{m}}
+# ''Pluriel de'' [[jour]].
+#* {{exemple | lang=fr
+ | Les '''jours''' de la nouvelle épouse se mirent à couler, uniformes, pareils aux humbles flots ternis qui se succèdent et se confondent dans le lit morne du canal.
+ | source=Out-el-Kouloub, ''Zaheira'', dans ''Trois contes de l’Amour et de la Mort'', 1940}}
+# {{lexique|peinture|fr}} [[touche|Touche]]s les plus [[clair]]es d’un [[tableau]].
+#* {{exemple | lang=fr | Savoir bien mêler les '''jours''' et les ombres.}}
+#* {{exemple | lang=fr | Observez bien les '''jours''' et les ombres.}}
+# Une certaine durée, une certaine époque, par rapport à ce qui s’y passe, aux événements qui la remplissent.
+#* {{exemple | lang=fr | Aux premiers '''jours''' du monde.}}
+#* {{exemple | lang=fr | Elle a connu des '''jours''' meilleurs.}}
+#* {{exemple | lang=fr | Les '''jours''' de notre enfance.}}
+# La vie de quelqu'un.
+#* {{exemple | lang=fr | Je tremblais pour vos '''jours'''.}}
+#* {{exemple | lang=fr | Quand il sera sur ses vieux '''jours'''.}}
+#* {{exemple | lang=fr
+ | Ah ! cher Henry, que vous ai-je fait pour prendre ce soin de mes '''jours''' ?
+ | source={{w|Alfred de Vigny}}, ''{{ws|Cinq-Mars/XVIII|Cinq-Mars}}'', Michel Lévy frères, 1863}}
+
+==== {{S|dérivés}} ====
+* [[de nos jours]]
+* [[beaux jours]]
+* [[Jours heureux]]
+* [[ses jours sont comptés]]
+
+=== {{S|prononciation}} ===
+* {{écouter|lang=fr||audio=Fr-jours.ogg}}
+* {{écouter|lang=fr|France (Muntzenheim)|audio=LL-Q150 (fra)-0x010C-jours.wav}}
+* {{écouter|lang=fr|France (Lyon)||audio=LL-Q150 (fra)-WikiLucas00-jours.wav}}
+* {{écouter|Cornimont (France)||lang=fr|audio=LL-Q150 (fra)-Poslovitch-jours.wav}}
+* {{écouter|Vendée (France)||lang=fr|audio=LL-Q150 (fra)-Sartus85-jours.wav}}
+
+=== {{S|références}} ===
+* {{R:DAF8|jour}}

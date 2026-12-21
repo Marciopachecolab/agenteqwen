@@ -1,0 +1,16 @@
+{
+  "_sobre": "Palavras da validação cuja derivação (ou um trecho dela) foi lida na Fase 4 (regra 9 do usuário; DECISOES.md D-15). fichas/validacao.json está congelado (D-13): estas marcas ficam aqui e só passam para a ficha pelo procedimento dos congelados, por decisão do usuário. Só entram as que ainda não estavam marcadas 'contaminada' na ficha. 'lido' = arquivo e linha da skill.",
+  "palavras": {
+    "VIRTUTEM": {"lido": ["chapters/ch02-voyelles-atones.md l. 74 (e inicial entravé: ẹ > ę, VIRTÚTE > vertu)"], "quando": "Fase 4, bloco A, lote 1"},
+    "MONTANEAM": {"lido": ["chapters/ch10-vraies-palatalisations.md l. 29, l. 85 (n + y intervocálico, MONTÁNĔA > montagne)"], "quando": "Fase 4, bloco A, lote 1"},
+    "RATIONEM": {"lido": ["chapters/ch10-vraies-palatalisations.md l. 46, l. 90 (t + y intervocálico)", "chapters/ch08-consonnes-intervocaliques.md l. 22, l. 53 (sonorização após yod)"], "quando": "Fase 4, bloco A, lote 1"},
+    "FUSIONEM": {"lido": ["chapters/ch10-vraies-palatalisations.md l. 47, l. 59, l. 91 (s + y; abreviamento da inicial)"], "quando": "Fase 4, bloco A, lote 1"},
+    "CORIUM": {"lido": ["chapters/ch10-vraies-palatalisations.md l. 49, l. 93 (r + y, data da ficha CORIUM)"], "quando": "Fase 4, bloco A, lote 1"},
+    "REFUSAT": {"lido": ["chapters/ch08-consonnes-intervocaliques.md l. 33 (Φ > β > Ø, REFÚSAT > AF reüse)"], "quando": "Fase 4, bloco A, lote 1"},
+    "GAUDIAM": {"lido": ["chapters/ch11-fausses-palatalisations.md l. 15, l. 65 (d + y intervocálico, GÁUDIA > joie)"], "quando": "Fase 4, bloco A, lote 1"},
+    "COMMEATUM": {"lido": ["chapters/ch11-fausses-palatalisations.md l. 68 (m + y, COMMEÁTU > congé)"], "quando": "Fase 4, bloco A, lote 1"},
+    "PLAGAM": {"lido": ["reference-guide.md l. 120 (a,e,i + g + a > γ > yy, PLÁGA > plaie)"], "quando": "Fase 4, bloco A, lote 1"},
+    "FACTUS": {"lido": ["chapters/ch11-fausses-palatalisations.md l. 32 (k + t implosivo, FÁCTUS > faits)"], "quando": "Fase 3 (teste da C3, tests/test_motor_correcoes.py); encontrado na Fase 4"},
+    "NIGRUM": {"lido": ["chapters/ch11-fausses-palatalisations.md l. 31 (gr intervocálico, NÍGRU > noir)"], "quando": "Fase 3 (teste da C3, tests/test_motor_correcoes.py); encontrado na Fase 4"}
+  }
+}
