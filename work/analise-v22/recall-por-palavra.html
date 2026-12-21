@@ -1,0 +1,48 @@
+<div id="v22-word-comparison">
+  <h3>Onde as etapas se perdem · oito palavras</h3>
+  <div class="viz-controls">
+    <label class="form-label">Medida
+      <select class="form-select" id="v22-word-metric">
+        <option value="recall">Recall exato das etapas</option>
+        <option value="final">Formas finais corretas</option>
+      </select>
+    </label>
+  </div>
+  <div class="text-small">Lig. = thinking ligado · Des. = thinking desligado · médias das corridas completas</div>
+  <div id="v22-word-plot" data-visualize-await-ready></div>
+  <div class="text-small" id="v22-word-sample" aria-live="polite">8B lig.: n=1 · 8B des.: n=2 · 14B lig.: n=1 · 14B des.: n=2</div>
+</div>
+<script type="application/json" id="v22-word-data">[{"config": "14B · desligado", "word": "cantare", "recall": 38.46, "final": 100.0}, {"config": "14B · desligado", "word": "bonitate", "recall": 100.0, "final": 100.0}, {"config": "14B · desligado", "word": "pugnos", "recall": 58.81999999999999, "final": 100.0}, {"config": "14B · desligado", "word": "regem", "recall": 81.82000000000001, "final": 100.0}, {"config": "14B · desligado", "word": "peccatos", "recall": 12.5, "final": 0.0}, {"config": "14B · desligado", "word": "cinerem", "recall": 80.0, "final": 100.0}, {"config": "14B · desligado", "word": "meliorem", "recall": 33.33, "final": 100.0}, {"config": "14B · desligado", "word": "calidum", "recall": 56.25, "final": 100.0}, {"config": "14B · ligado", "word": "cantare", "recall": 46.150000000000006, "final": 100.0}, {"config": "14B · ligado", "word": "bonitate", "recall": 13.33, "final": 0.0}, {"config": "14B · ligado", "word": "pugnos", "recall": 58.81999999999999, "final": 100.0}, {"config": "14B · ligado", "word": "regem", "recall": 81.82000000000001, "final": 100.0}, {"config": "14B · ligado", "word": "peccatos", "recall": 12.5, "final": 0.0}, {"config": "14B · ligado", "word": "cinerem", "recall": 90.0, "final": 100.0}, {"config": "14B · ligado", "word": "meliorem", "recall": 33.33, "final": 100.0}, {"config": "14B · ligado", "word": "calidum", "recall": 75.0, "final": 100.0}, {"config": "8B · desligado", "word": "cantare", "recall": 46.150000000000006, "final": 100.0}, {"config": "8B · desligado", "word": "bonitate", "recall": 13.33, "final": 0.0}, {"config": "8B · desligado", "word": "pugnos", "recall": 58.81999999999999, "final": 100.0}, {"config": "8B · desligado", "word": "regem", "recall": 81.82000000000001, "final": 100.0}, {"config": "8B · desligado", "word": "peccatos", "recall": 20.830000000000002, "final": 0.0}, {"config": "8B · desligado", "word": "cinerem", "recall": 90.0, "final": 100.0}, {"config": "8B · desligado", "word": "meliorem", "recall": 33.33, "final": 100.0}, {"config": "8B · desligado", "word": "calidum", "recall": 0.0, "final": 0.0}, {"config": "8B · ligado", "word": "cantare", "recall": 38.46, "final": 100.0}, {"config": "8B · ligado", "word": "bonitate", "recall": 80.0, "final": 100.0}, {"config": "8B · ligado", "word": "pugnos", "recall": 58.81999999999999, "final": 100.0}, {"config": "8B · ligado", "word": "regem", "recall": 81.82000000000001, "final": 100.0}, {"config": "8B · ligado", "word": "peccatos", "recall": 16.669999999999998, "final": 0.0}, {"config": "8B · ligado", "word": "cinerem", "recall": 90.0, "final": 100.0}, {"config": "8B · ligado", "word": "meliorem", "recall": 33.33, "final": 100.0}, {"config": "8B · ligado", "word": "calidum", "recall": 43.75, "final": 100.0}]</script>
+<script type="module">
+import * as Plot from "https://persistent.oaistatic.com/plugins/visualize/charts/1.13.7/plot.js"
+const root=document.getElementById("v22-word-comparison");
+const rows=JSON.parse(document.getElementById("v22-word-data").textContent);
+const control=root.querySelector("#v22-word-metric");
+const host=root.querySelector("#v22-word-plot");
+const names={"8B · ligado":"8B · lig.","8B · desligado":"8B · des.","14B · ligado":"14B · lig.","14B · desligado":"14B · des."};
+const words=["cantare","bonitate","pugnos","regem","peccatos","cinerem","meliorem","calidum"];
+let view;
+function draw(metric){
+  if(!["recall","final"].includes(metric))metric="recall";
+  control.value=metric;
+  const data=rows.map(d=>({...d,short:names[d.config],value:d[metric],display:d[metric].toLocaleString("pt-BR",{maximumFractionDigits:1})}));
+  const options={title:metric==="recall"?"Recall exato por palavra (%)":"Acerto da forma final por palavra (%)",
+    height:390,marginLeft:80,marginRight:16,
+    x:{domain:Object.values(names),label:null},y:{domain:words,label:null},
+    color:{domain:[0,100],legend:true,label:"%"},
+    marks:[Plot.cell(data,{x:"short",y:"word",fill:"value",inset:2,tip:true,
+      title:d=>d.word+" · "+d.config+"\n"+d.display+"%"}),
+      Plot.text(data,{x:"short",y:"word",text:"display"})]};
+  if(view)view.update(options);else view=Plot.mount(host,options);
+}
+draw(window.openai?.widgetState?.privateContent?.metric ?? "recall");
+control.addEventListener("change",()=>{
+  draw(control.value);
+  const p=window.openai?.setWidgetState?.({modelContent:{metric:control.value,scope:"V2.2 oito palavras"},privateContent:{metric:control.value}});
+  if(p?.catch)p.catch(()=>{});
+});
+window.addEventListener("openai:set_globals",event=>{
+  const state=event.detail?.globals?.widgetState;
+  if(state)draw(state.privateContent?.metric ?? "recall");
+});
+</script>

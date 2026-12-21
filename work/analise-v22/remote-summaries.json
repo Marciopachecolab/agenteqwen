@@ -1,0 +1,816 @@
+[
+  {
+    "path": "runs/react/loop5/qwen8b_agent-period-apply/dev_evaluation.json",
+    "url": "https://github.com/sara-graca/agregation-agent/blob/main/runs/react/loop5/qwen8b_agent-period-apply/dev_evaluation.json",
+    "blob_sha": "f0eb4287f1b8a2b99354de3d97ef26a23d65fafa",
+    "run": {
+      "name": "qwen8b_agent-period-apply",
+      "based_on": "react/loop2/qwen8b_agent-period",
+      "change": "Loop 5: new tools start_derivation, apply_rule and submit (tools/derivation.py). The model chooses the rules; the code of the heuristic checks their conditions and writes the forms (prompt react-period-apply); max_turns 15 -> 40 because each rule is one call",
+      "output": "react/loop5",
+      "provider": "kaggle",
+      "prompt": "react-period-apply",
+      "agent": true,
+      "tools": [
+        "latin_form",
+        "start_derivation",
+        "rules_in_period",
+        "apply_rule",
+        "submit"
+      ],
+      "max_turns": 40,
+      "convert_ipa": true,
+      "model": "qwen3:8b",
+      "sleep": 0,
+      "extra": {},
+      "last_run": "2026-12-20T14:41:02+00:00"
+    },
+    "summary": {
+      "entries_scored": 8,
+      "entries_total": 8,
+      "no_prediction": [],
+      "latin_form_correct": 6,
+      "final_form_correct": 0,
+      "exact_recall": 0.026,
+      "exact_precision": 0.188,
+      "recall": 0.03,
+      "precision": 0.229,
+      "order": 1,
+      "date_accuracy": 0.667,
+      "etymon_score": 1,
+      "transformation_score": 0.069,
+      "tag_counts": {
+        "diacritic": 16,
+        "missing_chars": 11,
+        "substituted_chars": 5,
+        "parentheses": 2,
+        "unrelated": 1,
+        "stress": 1,
+        "wrong_date": 1
+      }
+    },
+    "words": [
+      {
+        "id": "2016_externe_phon_a",
+        "word": "cantare > chanter",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2017_externe_phon_a",
+        "word": "bonitate > bonté",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2018_externe_phon_a",
+        "word": "pugnos > poinz",
+        "recall": 0.1176,
+        "final": 0
+      },
+      {
+        "id": "2019_externe_phon_a",
+        "word": "regem > rei",
+        "recall": 0.0909,
+        "final": 0
+      },
+      {
+        "id": "2020_externe_phon_a",
+        "word": "peccatos > pechiez",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2021_externe_phon_a",
+        "word": "cinerem > cendre",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2022_externe_phon_a",
+        "word": "meliorem > meillor",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2023_externe_phon_a",
+        "word": "calidum > chaut",
+        "recall": 0,
+        "final": 0
+      }
+    ]
+  },
+  {
+    "path": "runs/react/loop5/qwen8b_agent-period-apply/dev_evaluation_run2.json",
+    "url": "https://github.com/sara-graca/agregation-agent/blob/main/runs/react/loop5/qwen8b_agent-period-apply/dev_evaluation_run2.json",
+    "blob_sha": "dfdb332121a4c8808dd4eda55bd97f2b87896826",
+    "run": {
+      "name": "qwen8b_agent-period-apply",
+      "based_on": "react/loop2/qwen8b_agent-period",
+      "change": "Loop 5: new tools start_derivation, apply_rule and submit (tools/derivation.py). The model chooses the rules; the code of the heuristic checks their conditions and writes the forms (prompt react-period-apply); max_turns 15 -> 40 because each rule is one call",
+      "output": "react/loop5",
+      "provider": "kaggle",
+      "prompt": "react-period-apply",
+      "agent": true,
+      "tools": [
+        "latin_form",
+        "start_derivation",
+        "rules_in_period",
+        "apply_rule",
+        "submit"
+      ],
+      "max_turns": 40,
+      "convert_ipa": true,
+      "model": "qwen3:8b",
+      "sleep": 0,
+      "extra": {},
+      "last_run": "2026-12-20T14:41:02+00:00"
+    },
+    "summary": {
+      "entries_scored": 8,
+      "entries_total": 8,
+      "no_prediction": [],
+      "latin_form_correct": 5,
+      "final_form_correct": 0,
+      "exact_recall": 0.013,
+      "exact_precision": 0.016,
+      "recall": 0.02,
+      "precision": 0.057,
+      "order": 1,
+      "date_accuracy": 1,
+      "etymon_score": 0.75,
+      "transformation_score": 0.047,
+      "tag_counts": {
+        "substituted_chars": 18,
+        "diacritic": 8,
+        "missing_chars": 8,
+        "extra_chars": 4,
+        "stress": 3,
+        "parentheses": 2,
+        "unrelated": 1,
+        "quantity": 1
+      }
+    },
+    "words": [
+      {
+        "id": "2016_externe_phon_a",
+        "word": "cantare > chanter",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2017_externe_phon_a",
+        "word": "bonitate > bonté",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2018_externe_phon_a",
+        "word": "pugnos > poinz",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2019_externe_phon_a",
+        "word": "regem > rei",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2020_externe_phon_a",
+        "word": "peccatos > pechiez",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2021_externe_phon_a",
+        "word": "cinerem > cendre",
+        "recall": 0.1,
+        "final": 0
+      },
+      {
+        "id": "2022_externe_phon_a",
+        "word": "meliorem > meillor",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2023_externe_phon_a",
+        "word": "calidum > chaut",
+        "recall": 0,
+        "final": 0
+      }
+    ]
+  },
+  {
+    "path": "runs/react/loop5/qwen8b_agent-period-apply/dev_evaluation_run3.json",
+    "url": "https://github.com/sara-graca/agregation-agent/blob/main/runs/react/loop5/qwen8b_agent-period-apply/dev_evaluation_run3.json",
+    "blob_sha": "781e872395bdbd03e64794d823d8fa885607835b",
+    "run": {
+      "name": "qwen8b_agent-period-apply",
+      "based_on": "react/loop2/qwen8b_agent-period",
+      "change": "Loop 5: new tools start_derivation, apply_rule and submit (tools/derivation.py). The model chooses the rules; the code of the heuristic checks their conditions and writes the forms (prompt react-period-apply); max_turns 15 -> 40 because each rule is one call",
+      "output": "react/loop5",
+      "provider": "kaggle",
+      "prompt": "react-period-apply",
+      "agent": true,
+      "tools": [
+        "latin_form",
+        "start_derivation",
+        "rules_in_period",
+        "apply_rule",
+        "submit"
+      ],
+      "max_turns": 40,
+      "convert_ipa": true,
+      "model": "qwen3:8b",
+      "sleep": 0,
+      "extra": {},
+      "last_run": "2026-12-20T16:56:29+00:00"
+    },
+    "summary": {
+      "entries_scored": 8,
+      "entries_total": 8,
+      "no_prediction": [],
+      "latin_form_correct": 6,
+      "final_form_correct": 0,
+      "exact_recall": 0.016,
+      "exact_precision": 0.167,
+      "recall": 0.016,
+      "precision": 0.167,
+      "order": null,
+      "date_accuracy": 1,
+      "etymon_score": 0.875,
+      "transformation_score": 0.025,
+      "tag_counts": {
+        "substituted_chars": 15,
+        "missing_chars": 13,
+        "diacritic": 10,
+        "extra_chars": 2,
+        "stress": 2
+      }
+    },
+    "words": [
+      {
+        "id": "2016_externe_phon_a",
+        "word": "cantare > chanter",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2017_externe_phon_a",
+        "word": "bonitate > bonté",
+        "recall": 0.0667,
+        "final": 0
+      },
+      {
+        "id": "2018_externe_phon_a",
+        "word": "pugnos > poinz",
+        "recall": 0.0588,
+        "final": 0
+      },
+      {
+        "id": "2019_externe_phon_a",
+        "word": "regem > rei",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2020_externe_phon_a",
+        "word": "peccatos > pechiez",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2021_externe_phon_a",
+        "word": "cinerem > cendre",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2022_externe_phon_a",
+        "word": "meliorem > meillor",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2023_externe_phon_a",
+        "word": "calidum > chaut",
+        "recall": 0,
+        "final": 0
+      }
+    ]
+  },
+  {
+    "path": "runs/react/loop5/gpt5_agent-period-apply/dev_evaluation.json",
+    "url": "https://github.com/sara-graca/agregation-agent/blob/main/runs/react/loop5/gpt5_agent-period-apply/dev_evaluation.json",
+    "blob_sha": "58c77bd130ba68c497fb40e2d235d6561303a2c3",
+    "run": {
+      "name": "gpt5_agent-period-apply",
+      "based_on": "react/loop5/qwen8b_agent-period-apply",
+      "change": "Loop 5 with GPT-5: same tools, prompt and max_turns as qwen8b_agent-period-apply",
+      "output": "react/loop5",
+      "provider": "azure",
+      "model": "gpt-5",
+      "prompt": "react-period-apply",
+      "agent": true,
+      "tools": [
+        "latin_form",
+        "start_derivation",
+        "rules_in_period",
+        "apply_rule",
+        "submit"
+      ],
+      "max_turns": 40,
+      "convert_ipa": true,
+      "sleep": 1,
+      "extra": {},
+      "last_run": "2026-12-20T12:29:06+00:00"
+    },
+    "summary": {
+      "entries_scored": 8,
+      "entries_total": 8,
+      "no_prediction": [],
+      "latin_form_correct": 6,
+      "final_form_correct": 5,
+      "exact_recall": 0.444,
+      "exact_precision": 0.464,
+      "recall": 0.466,
+      "precision": 0.517,
+      "order": 1,
+      "date_accuracy": 0.894,
+      "etymon_score": 1,
+      "transformation_score": 0.597,
+      "tag_counts": {
+        "diacritic": 35,
+        "missing_chars": 11,
+        "substituted_chars": 11,
+        "extra_chars": 7,
+        "wrong_date": 5,
+        "parentheses": 4,
+        "tie_bar": 3,
+        "unrelated": 2,
+        "stress": 2
+      }
+    },
+    "words": [
+      {
+        "id": "2016_externe_phon_a",
+        "word": "cantare > chanter",
+        "recall": 0.3846,
+        "final": 1
+      },
+      {
+        "id": "2017_externe_phon_a",
+        "word": "bonitate > bonté",
+        "recall": 0.5333,
+        "final": 1
+      },
+      {
+        "id": "2018_externe_phon_a",
+        "word": "pugnos > poinz",
+        "recall": 0.5294,
+        "final": 0
+      },
+      {
+        "id": "2019_externe_phon_a",
+        "word": "regem > rei",
+        "recall": 0.8182,
+        "final": 1
+      },
+      {
+        "id": "2020_externe_phon_a",
+        "word": "peccatos > pechiez",
+        "recall": 0.1667,
+        "final": 1
+      },
+      {
+        "id": "2021_externe_phon_a",
+        "word": "cinerem > cendre",
+        "recall": 0.6,
+        "final": 1
+      },
+      {
+        "id": "2022_externe_phon_a",
+        "word": "meliorem > meillor",
+        "recall": 0.0833,
+        "final": 0
+      },
+      {
+        "id": "2023_externe_phon_a",
+        "word": "calidum > chaut",
+        "recall": 0.4375,
+        "final": 0
+      }
+    ]
+  },
+  {
+    "path": "runs/react/loop6/qwen8b_agent-period-apply-rebuilt/dev_evaluation.json",
+    "url": "https://github.com/sara-graca/agregation-agent/blob/main/runs/react/loop6/qwen8b_agent-period-apply-rebuilt/dev_evaluation.json",
+    "blob_sha": "119e0051fe10d91443772821b8c9c0e91b4ece4a",
+    "run": {
+      "name": "qwen8b_agent-period-apply-rebuilt",
+      "based_on": "react/loop5/qwen8b_agent-period-apply",
+      "change": "Loop 6: same tools, prompt and max_turns as Loop 5, but the context is rebuilt at each turn from the derivation table (steps, current form, refused rules, periods seen, last list of rules) instead of growing with every past call",
+      "output": "react/loop6",
+      "provider": "kaggle",
+      "prompt": "react-period-apply",
+      "agent": true,
+      "tools": [
+        "latin_form",
+        "start_derivation",
+        "rules_in_period",
+        "apply_rule",
+        "submit"
+      ],
+      "context": "rebuilt",
+      "max_turns": 40,
+      "convert_ipa": true,
+      "model": "qwen3:8b",
+      "sleep": 0,
+      "extra": {},
+      "last_run": "2026-12-20T23:56:03+00:00"
+    },
+    "summary": {
+      "entries_scored": 8,
+      "entries_total": 8,
+      "no_prediction": [],
+      "latin_form_correct": 5,
+      "final_form_correct": 0,
+      "exact_recall": 0.04,
+      "exact_precision": 0.156,
+      "recall": 0.04,
+      "precision": 0.156,
+      "order": 1,
+      "date_accuracy": 1,
+      "etymon_score": 0.925,
+      "transformation_score": 0.067,
+      "tag_counts": {
+        "missing_chars": 12,
+        "diacritic": 9,
+        "extra_chars": 6,
+        "substituted_chars": 6,
+        "tie_bar": 1,
+        "unrelated": 1
+      }
+    },
+    "words": [
+      {
+        "id": "2016_externe_phon_a",
+        "word": "cantare > chanter",
+        "recall": 0.2308,
+        "final": 0
+      },
+      {
+        "id": "2017_externe_phon_a",
+        "word": "bonitate > bonté",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2018_externe_phon_a",
+        "word": "pugnos > poinz",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2019_externe_phon_a",
+        "word": "regem > rei",
+        "recall": 0.0909,
+        "final": 0
+      },
+      {
+        "id": "2020_externe_phon_a",
+        "word": "peccatos > pechiez",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2021_externe_phon_a",
+        "word": "cinerem > cendre",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2022_externe_phon_a",
+        "word": "meliorem > meillor",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2023_externe_phon_a",
+        "word": "calidum > chaut",
+        "recall": 0,
+        "final": 0
+      }
+    ]
+  },
+  {
+    "path": "runs/react/loop6/qwen8b_agent-period-apply-rebuilt/dev_evaluation_run2.json",
+    "url": "https://github.com/sara-graca/agregation-agent/blob/main/runs/react/loop6/qwen8b_agent-period-apply-rebuilt/dev_evaluation_run2.json",
+    "blob_sha": "6410db174e92127bdd9e5cec74257a348e3f00a1",
+    "run": {
+      "name": "qwen8b_agent-period-apply-rebuilt",
+      "based_on": "react/loop5/qwen8b_agent-period-apply",
+      "change": "Loop 6: same tools, prompt and max_turns as Loop 5, but the context is rebuilt at each turn from the derivation table (steps, current form, refused rules, periods seen, last list of rules) instead of growing with every past call",
+      "output": "react/loop6",
+      "provider": "kaggle",
+      "prompt": "react-period-apply",
+      "agent": true,
+      "tools": [
+        "latin_form",
+        "start_derivation",
+        "rules_in_period",
+        "apply_rule",
+        "submit"
+      ],
+      "context": "rebuilt",
+      "max_turns": 40,
+      "convert_ipa": true,
+      "model": "qwen3:8b",
+      "sleep": 0,
+      "extra": {},
+      "last_run": "2026-12-20T23:56:04+00:00"
+    },
+    "summary": {
+      "entries_scored": 8,
+      "entries_total": 8,
+      "no_prediction": [],
+      "latin_form_correct": 5,
+      "final_form_correct": 0,
+      "exact_recall": 0.021,
+      "exact_precision": 0.094,
+      "recall": 0.021,
+      "precision": 0.094,
+      "order": null,
+      "date_accuracy": 1,
+      "etymon_score": 0.925,
+      "transformation_score": 0.02,
+      "tag_counts": {
+        "missing_chars": 5,
+        "diacritic": 5,
+        "substituted_chars": 5,
+        "extra_chars": 3,
+        "unrelated": 2,
+        "quantity": 2,
+        "stress": 2
+      }
+    },
+    "words": [
+      {
+        "id": "2016_externe_phon_a",
+        "word": "cantare > chanter",
+        "recall": 0.0769,
+        "final": 0
+      },
+      {
+        "id": "2017_externe_phon_a",
+        "word": "bonitate > bonté",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2018_externe_phon_a",
+        "word": "pugnos > poinz",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2019_externe_phon_a",
+        "word": "regem > rei",
+        "recall": 0.0909,
+        "final": 0
+      },
+      {
+        "id": "2020_externe_phon_a",
+        "word": "peccatos > pechiez",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2021_externe_phon_a",
+        "word": "cinerem > cendre",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2022_externe_phon_a",
+        "word": "meliorem > meillor",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2023_externe_phon_a",
+        "word": "calidum > chaut",
+        "recall": 0,
+        "final": 0
+      }
+    ]
+  },
+  {
+    "path": "runs/react/loop6/qwen8b_agent-period-apply-rebuilt/dev_evaluation_run3.json",
+    "url": "https://github.com/sara-graca/agregation-agent/blob/main/runs/react/loop6/qwen8b_agent-period-apply-rebuilt/dev_evaluation_run3.json",
+    "blob_sha": "e28981ca41557172dd0ea8db60273f5d33cf1522",
+    "run": {
+      "name": "qwen8b_agent-period-apply-rebuilt",
+      "based_on": "react/loop5/qwen8b_agent-period-apply",
+      "change": "Loop 6: same tools, prompt and max_turns as Loop 5, but the context is rebuilt at each turn from the derivation table (steps, current form, refused rules, periods seen, last list of rules) instead of growing with every past call",
+      "output": "react/loop6",
+      "provider": "kaggle",
+      "prompt": "react-period-apply",
+      "agent": true,
+      "tools": [
+        "latin_form",
+        "start_derivation",
+        "rules_in_period",
+        "apply_rule",
+        "submit"
+      ],
+      "context": "rebuilt",
+      "max_turns": 40,
+      "convert_ipa": true,
+      "model": "qwen3:8b",
+      "sleep": 0,
+      "extra": {},
+      "last_run": "2026-12-20T23:56:04+00:00"
+    },
+    "summary": {
+      "entries_scored": 8,
+      "entries_total": 8,
+      "no_prediction": [],
+      "latin_form_correct": 4,
+      "final_form_correct": 0,
+      "exact_recall": 0.069,
+      "exact_precision": 0.17,
+      "recall": 0.069,
+      "precision": 0.17,
+      "order": 1,
+      "date_accuracy": 1,
+      "etymon_score": 0.675,
+      "transformation_score": 0.083,
+      "tag_counts": {
+        "substituted_chars": 11,
+        "missing_chars": 7,
+        "diacritic": 6,
+        "stress": 6,
+        "quantity": 5,
+        "tie_bar": 1,
+        "extra_chars": 1
+      }
+    },
+    "words": [
+      {
+        "id": "2016_externe_phon_a",
+        "word": "cantare > chanter",
+        "recall": 0.4615,
+        "final": 0
+      },
+      {
+        "id": "2017_externe_phon_a",
+        "word": "bonitate > bonté",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2018_externe_phon_a",
+        "word": "pugnos > poinz",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2019_externe_phon_a",
+        "word": "regem > rei",
+        "recall": 0.0909,
+        "final": 0
+      },
+      {
+        "id": "2020_externe_phon_a",
+        "word": "peccatos > pechiez",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2021_externe_phon_a",
+        "word": "cinerem > cendre",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2022_externe_phon_a",
+        "word": "meliorem > meillor",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2023_externe_phon_a",
+        "word": "calidum > chaut",
+        "recall": 0,
+        "final": 0
+      }
+    ]
+  },
+  {
+    "path": "runs/react/loop6/gpt5_agent-period-apply-rebuilt/dev_evaluation.json",
+    "url": "https://github.com/sara-graca/agregation-agent/blob/main/runs/react/loop6/gpt5_agent-period-apply-rebuilt/dev_evaluation.json",
+    "blob_sha": "e802a00ff5878518256809b16c54c239a94bfd0b",
+    "run": {
+      "name": "gpt5_agent-period-apply-rebuilt",
+      "based_on": "react/loop6/qwen8b_agent-period-apply-rebuilt",
+      "change": "Loop 6 with GPT-5: same tools, prompt, context and max_turns as qwen8b_agent-period-apply-rebuilt",
+      "output": "react/loop6",
+      "provider": "azure",
+      "model": "gpt-5",
+      "prompt": "react-period-apply",
+      "agent": true,
+      "tools": [
+        "latin_form",
+        "start_derivation",
+        "rules_in_period",
+        "apply_rule",
+        "submit"
+      ],
+      "context": "rebuilt",
+      "max_turns": 40,
+      "convert_ipa": true,
+      "sleep": 1,
+      "extra": {},
+      "last_run": "2026-12-20T01:22:38+00:00"
+    },
+    "summary": {
+      "entries_scored": 8,
+      "entries_total": 8,
+      "no_prediction": [],
+      "latin_form_correct": 6,
+      "final_form_correct": 2,
+      "exact_recall": 0.386,
+      "exact_precision": 0.384,
+      "recall": 0.398,
+      "precision": 0.413,
+      "order": 1,
+      "date_accuracy": 0.98,
+      "etymon_score": 1,
+      "transformation_score": 0.465,
+      "tag_counts": {
+        "diacritic": 50,
+        "substituted_chars": 17,
+        "missing_chars": 13,
+        "extra_chars": 8,
+        "stress": 5,
+        "parentheses": 3,
+        "tie_bar": 1,
+        "unrelated": 1,
+        "wrong_date": 1
+      }
+    },
+    "words": [
+      {
+        "id": "2016_externe_phon_a",
+        "word": "cantare > chanter",
+        "recall": 0.1538,
+        "final": 0
+      },
+      {
+        "id": "2017_externe_phon_a",
+        "word": "bonitate > bonté",
+        "recall": 0.5333,
+        "final": 0
+      },
+      {
+        "id": "2018_externe_phon_a",
+        "word": "pugnos > poinz",
+        "recall": 0.2353,
+        "final": 0
+      },
+      {
+        "id": "2019_externe_phon_a",
+        "word": "regem > rei",
+        "recall": 0.8182,
+        "final": 1
+      },
+      {
+        "id": "2020_externe_phon_a",
+        "word": "peccatos > pechiez",
+        "recall": 0,
+        "final": 0
+      },
+      {
+        "id": "2021_externe_phon_a",
+        "word": "cinerem > cendre",
+        "recall": 0.7,
+        "final": 1
+      },
+      {
+        "id": "2022_externe_phon_a",
+        "word": "meliorem > meillor",
+        "recall": 0.0833,
+        "final": 0
+      },
+      {
+        "id": "2023_externe_phon_a",
+        "word": "calidum > chaut",
+        "recall": 0.5625,
+        "final": 0
+      }
+    ]
+  }
+]

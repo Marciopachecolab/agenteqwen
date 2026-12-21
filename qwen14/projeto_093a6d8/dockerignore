@@ -1,0 +1,8 @@
+# never in the image
+.env
+.git
+.pixi
+**/__pycache__
+**/*.pyc
+.vscode
+*.pdf

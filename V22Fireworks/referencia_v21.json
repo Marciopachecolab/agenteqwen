@@ -1,0 +1,26 @@
+{
+  "files": {
+    "V21Fireworks/controlado.py": "a3bfa57714c8d49ae52e5cddb95b5265525612cd79c04d7e52eaaab131ac0809",
+    "V21Fireworks/executar.py": "def761b34ddbe58938ba39186b7c06ab47aa79e26d9e6018fc3cd91bc079f576",
+    "V21Fireworks/settings.py": "ff23da9cb64928cb0e61a1c747c4ec6db8c9ae10f35a089ac70bc1f5bd6affc4",
+    "V21Fireworks/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "V21Fireworks/src/client.py": "a348c21b2c53bbab41b3676449b7006eee3682fb2685b65c901e48cd676d1847",
+    "V21Fireworks/src/convert.py": "dd114b2a01221c49cfab98316f605f6a71d5e84c81fc835a7b8949b3a30879be",
+    "V21Fireworks/src/evaluation.py": "97934c225a445510d74f3303ba6020f9be6650d3bf82cb6dc76668fcfc741522",
+    "V21Fireworks/src/prompts.py": "a0464073463ff93049687a49c149d81f9d68cfc20eebfc18ef691fc7c3149b54",
+    "V21Fireworks/src/providers.py": "ad0eca6b4dd2d5aaf1919aae5dacb63eafecf4da6de60bef7e6cf532527c62cf",
+    "V21Fireworks/src/rule_engine.py": "68c381cb59cb02b1da7063eb5e5ca473035a4200b36361a0307be220260755ec",
+    "V21Fireworks/src/run.py": "b03e0a40bf10846217db026d9a7f08a61b5fcc7c6df21c82c3f1189bc747c940",
+    "V21Fireworks/src/schema.py": "7ac99d3cf28b36a4f8fa11bc6a33db78dfd811bf8fff2fd8cbb496339841f7af",
+    "V21Fireworks/src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "V21Fireworks/src/tools/check.py": "be482c413661e1e9c00aa4433fc05ba8982a101503bf1f68c3ff5ebf9eaf46c2",
+    "V21Fireworks/src/tools/derivation.py": "4fd981838333ab1db2df9c6c20ce50865c7b0c2eba933e585388c6f3942b190f",
+    "V21Fireworks/src/tools/latin.py": "81718ceb9c2dc9dafde1626ab0d6d5517fd5a03ea3b5d2e892067e54c171d2ae",
+    "V21Fireworks/src/tools/rules.csv": "656826e48374b343902de91735b5d2abd50bdf40da73d387a51f2898db0021e3",
+    "V21Fireworks/src/tools/rules.py": "74ff86652ef04ac20ecd1f76a162df779f559bda37e178ab7d36f69e6de75c3d",
+    "V21Fireworks/src/tools/rule_filter.py": "3875e9b88bbf99096f28f2ecff9255a1a79d896688a2cc0f8d24592f10124753",
+    "V21Fireworks/src/tools/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "V21Fireworks/data/dataset/phonetics/dev.json": "fd4a7749508d2c19e94963465150f3198e09dc4646b979028d1eeef2ebe31867",
+    "executar_V21Fireworks.py": "7b22711d994089df1f2d08eebc3c5d91cbaac648ef70b522fabc63ab8ee6c36a"
+  }
+}

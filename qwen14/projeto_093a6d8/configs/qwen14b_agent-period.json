@@ -1,0 +1,13 @@
+{
+  "name": "qwen14b_agent-period",
+  "based_on": "agent/qwen14b_agent-latin-rules",
+  "change": "search_rules and get_rule removed (from the tools and the prompt): only latin_form and rules_in_period, as in the 8B period runs (prompt react-period)",
+  "output": "react/loop2",
+  "provider": "kaggle",
+  "model": "qwen3:14b",
+  "prompt": "react-period",
+  "agent": true,
+  "tools": ["latin_form", "rules_in_period"],
+  "max_turns": 15,
+  "convert_ipa": true
+}

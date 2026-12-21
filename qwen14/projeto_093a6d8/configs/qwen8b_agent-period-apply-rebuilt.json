@@ -1,0 +1,13 @@
+{
+  "name": "qwen8b_agent-period-apply-rebuilt",
+  "based_on": "react/loop5/qwen8b_agent-period-apply",
+  "change": "Loop 6: same tools, prompt and max_turns as Loop 5, but the context is rebuilt at each turn from the derivation table (steps, current form, refused rules, periods seen, last list of rules) instead of growing with every past call",
+  "output": "react/loop6",
+  "provider": "kaggle",
+  "prompt": "react-period-apply",
+  "agent": true,
+  "tools": ["latin_form", "start_derivation", "rules_in_period", "apply_rule", "submit"],
+  "context": "rebuilt",
+  "max_turns": 40,
+  "convert_ipa": true
+}

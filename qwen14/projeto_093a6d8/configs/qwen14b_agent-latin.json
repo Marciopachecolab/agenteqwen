@@ -1,0 +1,13 @@
+{
+  "name": "qwen14b_agent-latin",
+  "based_on": "react/loop1/qwen8b_agent-latin",
+  "change": "same agent, bigger model: qwen3:14b instead of qwen3:8b",
+  "output": "react/loop1",
+  "provider": "kaggle",
+  "model": "qwen3:14b",
+  "prompt": "react-latin",
+  "agent": true,
+  "tools": ["latin_form"],
+  "max_turns": 6,
+  "convert_ipa": true
+}

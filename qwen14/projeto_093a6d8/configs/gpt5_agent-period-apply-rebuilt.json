@@ -1,0 +1,20 @@
+{
+  "name": "gpt5_agent-period-apply-rebuilt",
+  "based_on": "react/loop6/qwen8b_agent-period-apply-rebuilt",
+  "change": "Loop 6 with GPT-5: same tools, prompt, context and max_turns as qwen8b_agent-period-apply-rebuilt",
+  "output": "react/loop6",
+  "provider": "azure",
+  "model": "gpt-5",
+  "prompt": "react-period-apply",
+  "agent": true,
+  "tools": [
+    "latin_form",
+    "start_derivation",
+    "rules_in_period",
+    "apply_rule",
+    "submit"
+  ],
+  "context": "rebuilt",
+  "max_turns": 40,
+  "convert_ipa": true
+}

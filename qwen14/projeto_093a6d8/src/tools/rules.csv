@@ -1,0 +1,114 @@
+﻿id,name,change,conditions,date_start,date_end,date_label,after,example,example_source,source,to_check
+amuis_m_final,amuïssement de la consonne finale,m > Ø,-m final des polysyllabes; maintenu dans les monosyllabes (rem > rien),-100,-1,Ier s. av. J.-C.,,honorem: [honṓrem] > [honṓre] (p.40),leonard,S; L p.15,
+amuis_n_s,amuïssement de [n] devant [s],ns > s ; nf > f,"n devant s ou f; maintenu par analogie dans les préfixes in-, con-, com-",-300,-1,"époque archaïque, achevé avant le Ier s. ap. J.-C.",,mansione: [mansióne] > [masióne],leonard,S; L p.15,date_start approximative ('époque archaïque')
+amuis_h,amuïssement de [h],h > Ø,partout (initiale et intérieur),0,99,Ier s.,,honorem: [honṓre] > [onṓre],leonard,"L p.16, p.40",pas sur les pages de Straka fournies
+hiatus_y_w,consonification,"ĭ, ĕ > y ; ŭ > w",voyelle brève atone placée en hiatus devant une autre voyelle,-50,-1,fin du Ier s. av. J.-C.,,medium: [mĕ́dĭŭ] > [mĕ́dyŭ] (p.47),leonard,S (époque classique); L p.14-15,"Straka met aussi '[e],[o] en hiatus > [i],[u]' à l'époque archaïque: étape intermédiaire à garder ?"
+hiatus_accent,déplacement de l'accent,í/ é tonique en hiatus des proparoxytons: l'accent passe sur la voyelle suivante,proparoxyton dont la voyelle tonique est ĭ/ĕ en hiatus (muliere > mulyére),-50,-1,fin du Ier s. av. J.-C.,hiatus_y_w,muliere: [mulíere] > [mulyére],leonard,L p.15,
+b_w_spirant,spirantisation,b > β ; w > β,"b et w intervocaliques (aussi dans les groupes br, wr)",0,99,Ier s.,,clavum: [kláwŭ] > [kláβŭ],leonard,"S (b: fin de la République); L p.102, p.43",
+w_init_beta,spirantisation,w > β,w initial,0,99,Ier s.,,,none,S; L p.176,Straka: 'tend à passer'; pas d'exemple lu
+prothese,voyelle prothétique,Ø > ĭ (> ẹ) devant s + consonne,mot commençant par s + consonne occlusive,100,199,IIe s.,,schola: [skóla] > [iskóla] > [ẹskóla],leonard,S (Ier s.); L p.15,"date: Straka Ier s., Léonard IIe s."
+dy_gy,assimilation,"dy, gy > yy",d ou g devant yod,0,99,Ier s.,hiatus_y_w,adjutare: [adyutáre] > [ayyutáre],leonard,"S; L p.55, p.47",
+lw_rw,renforcement,lw > lb ; rw > rb,w après l ou r,0,99,Ier s.,,,none,S,
+kt_ps,assimilation,kt > tt ; ps > ss,"géminées: maintien, renouvellement, création (groupes consonantiques intérieurs)",0,99,Ier s.,,,none,S,
+boulev_quant,bouleversement quantitatif,V́ libre > V̄́ (allongement) ; autres voyelles brèves,voyelle tonique en syllabe ouverte (libre); les toniques entravées et les atones s'abrègent,200,299,IIIe s.,,basiare: [bays̮áre] > [bays̮ā́re] (p.52),leonard,S (Ier s.); L p.11,
+boulev_voc_e_o,bouleversement vocalique,"ĕ > ę ; ŏ > ǫ ; ē > ẹ ; ō > ọ ; ā, ă > a",toutes positions (les oppositions de quantité deviennent des oppositions d'aperture),100,199,IIe s.,,honorem: [onṓre] > [onọ́re] (p.40),leonard,L p.10,
+boulev_voc_i,bouleversement vocalique,ĭ > ẹ,toutes positions,200,299,IIIe s.,,fidem: [fĭ́de] > [fẹ́de] (p.11),leonard,S (début IIIe); L p.10,
+boulev_voc_u,bouleversement vocalique,ŭ > ọ,ŭ à l'intérieur du mot,300,399,IVe s.,,,none,S (fin IIIe-début IVe); L p.10,
+boulev_voc_u_final,bouleversement vocalique,ŭ > ọ,ŭ final,400,499,Ve s.,boulev_voc_u,ustium: [úys̮s̮ŭ] > [úys̮s̮ọ] (p.60),leonard,L p.10,
+ae_oe,monophtongaison,oe > ẹ (Ier s.) ; ae > ẹ ou ę (Ier-IIe s.),"diphtongues latines ae, oe",0,199,"Ier s. (oe, certains ae) ; IIe s. (ae > ę)",,caelum: [káęlŭ] > [kę́lŭ],leonard,"L p.10, p.121",deux dates selon les mots: à séparer en deux règles ?
+au_monoph,monophtongaison,au̯ > ǫ,"diphtongue au̯ (latine ou romane), toutes positions",450,499,milieu et 2e moitié du Ve s.,,clavum: [kláu̯] > [klǫ́],leonard,"S; L p.10, p.43",Léonard: au̯ > aǫ > ǫ (étape intermédiaire)
+u_long_palat,palatalisation de [u],u > ü,u (ū latin) en toutes positions,700,799,VIIIe s.,,durare: [duráre] > [düráre],leonard,S (IVe s.?); L p.18,date: Straka '[ū] > [u/y]' au IVe s. (lecture du tableau à vérifier); Léonard VIIIe s.
+syncope_pen,amuïssement de la voyelle pénultième atone,V > Ø,"voyelle pénultième atone des proparoxytons. Précoce (dès le latin) entre l/r et consonne et entre m et n; avant le IIIe s. entre n et consonne, dans -culu, ou si cela crée consonne + l/r; sinon au Ve s.",-100,499,entre le Ier s. av. J.-C. et le Ve s.,,animam: [ánĭma] > [ánma] (p.71),leonard,S (archaïque: débuts de la syncope); L p.19,intervalle large: la date dépend du contexte (voir conditions)
+syncope_pret,amuïssement de la voyelle prétonique interne,V > Ø (a > ẹ > e̥ maintenu),"voyelle prétonique interne (contrefinale) autre que a, en syllabe ouverte; en syllabe fermée elle passe à ẹ; a s'affaiblit en ẹ (VIIe s.) puis e̥",200,499,entre le IIIe et le Ve s.,,,none,L p.20,datation relative: avant ou après la sonorisation (fin IVe) selon que la sourde se sonorise ou non
+epenthese,consonne épenthétique,n+r > ndr ; m+r > mbr ; m+l > mbl ; l+r > ldr ; s+r > str ; z+r > zdr,contact de deux consonnes après amuïssement d'une voyelle pénultième ou prétonique,200,399,au plus tard fin IVe s.,syncope_pen,,none,S (fin IIIe-début IVe); L p.179,liste des groupes à compléter (L p.179-181 non lus en entier)
+init_fermeture,fermeture de la voyelle initiale atone,ę > ẹ ; ǫ > ọ,voyelle initiale atone (quelle que soit sa quantité d'origine),300,399,fin IVe s.,boulev_voc_e_o,honorem: [ǫnọ́re] > [ọnọ́re] (p.40),leonard,L p.17,
+velar_l,vélarisation,l > ł,l devant consonne (antéconsonantique),200,299,IIIe s. (l antéconsonantique primaire); sinon dès que l touche une consonne,,,none,L p.89,
+diph_romane_e,diphtongaison spontanée,ę́ > ę́ę > íę,ę ouvert tonique libre,200,299,IIIe s.,boulev_quant,caelum: [kę́lŭ] > [kíęlŭ],leonard,S (début IIIe); L p.32,
+diph_romane_o,diphtongaison spontanée,ǫ́ > ǫ́ǫ > úǫ,ǫ ouvert tonique libre,300,399,IVe s.,boulev_quant,opera: [ǫ́pera] > [úǫpera],leonard,S (fin IIIe-début IVe); L p.34,
+diph_cond_e,diphtongaison conditionnée,"ę́ + y, l̮, n̮ > ę́ę > íę","ę ouvert tonique entravé par yod, l̮ ou n̮",350,399,seconde moitié du IVe s.,boulev_voc_e_o,medium: [mę́yyŭ] > [míęyyŭ],leonard,L p.47,"idem pour ǫ (L p.48, non lu)"
+palat_ky,palatalisation,k + y > k̮ > t̮ > t͜s,"k devant yod, toutes positions (après voyelle: géminée kky)",100,199,IIe s.,hiatus_y_w,dulcia: [dulkya] > [dult͜sa],leonard,S (fin Ier-IIe); L p.119,exemple condensé (3 étapes en une)
+palat_ty,palatalisation,t + y > t̮ > t͜s,t devant yod en position forte; intervocalique: + yod de transition et sonorisation,100,199,IIe s.,hiatus_y_w,corruptiatus: [korrŭptyátŭs] > [korrŭpt̮átŭs],leonard,S; L p.146,
+palat_ly,palatalisation,l + y > l̮,l devant yod,100,199,IIe s.,hiatus_y_w,,none,S; L p.141,Léonard: pas de yod de transition devant l̮ (contrairement à Zink)
+palat_ny,palatalisation,n + y > n̮,n devant yod,100,199,IIe s.,hiatus_y_w,cuneum: [kúnyŭ] > [kún̮ŭ],leonard,S; L p.132,
+palat_sy,palatalisation,s + y > s̮,s devant yod,100,199,IIe s.,hiatus_y_w,basiare: [basyáre] > [bas̮áre],leonard,"S; L p.150, p.52",
+palat_ry,palatalisation,r + y > r̮,r devant yod,250,349,fin IIIe-début IVe s.,hiatus_y_w,,none,S; L p.153 (non lu),à compléter avec L p.153
+palat_ngn,assimilation,ṅn > n̮n̮ (+ yod de transition),groupe ṅn (graphie gn),200,299,IIIe s.,,,none,L p.137,
+yod_transition,yod de transition,V + C̮ > V y C̮,"consonne palatalisée intervocalique (k̮/t̮, s̮, n̮n̮...); pas après consonne; pas devant l̮, n̮ simples selon Léonard",100,399,au moment de la palatalisation,,basiare: [bas̮áre] > [bays̮áre],leonard,"L p.52, p.129, p.150",pas de yod de transition devant l̮ et n̮ selon Léonard (p.46)
+palat_ke,palatalisation,"k + e, i > k̮","k devant e ou i, en position forte (initiale ou après consonne)",200,299,IIIe s.,,caelum: [kíęlŭ] > [k̮íęlŭ],leonard,S (début IIIe); L p.121,
+dental_ke,dentalisation,k̮ > t̮,"k̮ issu de k + e, i (ou + y)",200,299,IIIe s.,palat_ke,,none,L p.121,
+assib_ke,assibilation,t̮ > t͜s,"t̮ issu de k + e, i ou de t/k + y (sifflante)",200,299,IIIe s.,dental_ke,,none,L p.121,
+palat_ke_interv,palatalisation,"V + k + e, i > V y t͜s > (IVe²) V y d͜z",k intervocalique devant e ou i: yod de transition puis sonorisation,200,399,IIIe s.; sonorisation 2e moitié IVe s.,,,none,L p.129,
+spir_g_ei,spirantisation,"V + g + e, i > γ > y > yy",g intervocalique devant e ou i,200,299,IIIe s.,,,none,S (début IIIe); L p.165,rend la voyelle précédente entravée (pas de diphtongaison spontanée)
+y_init,renforcement,y(y) > ḑ > d͜ž,yod initial (graphie i/j),200,299,IIIe s.,,jocatum: [yyokátŭ] > [d͜žokátŭ],leonard,S (début IIIe: [j] initial > [ɟ]); L p.156,
+beta_v,renforcement,β > v,"β entre voyelles palatales ou devant r (br, wr)",200,299,IIIe s.,b_w_spirant,,none,"S (début IIIe); L p.102, p.105",
+beta_amuis,amuïssement,β > Ø,"β au contact d'une voyelle vélaire (o, u)",250,349,fin IIIe-début IVe s.,b_w_spirant,clavum: [kláβŭ] > [kláu̯],leonard,"S; L p.43, p.102",
+g_velaire_amuis,amuïssement,g > Ø,g intervocalique au voisinage d'une voyelle vélaire; g devant u final,250,349,fin IIIe-début IVe s.,,,none,S,pas d'exemple lu
+kg_preconson,fausse palatalisation,"k, g > y",k ou g devant consonne,250,349,fin IIIe-début IVe s.,,factum: [fáktŭ] > [fáytŭ],leonard,"S; L p.48, p.170",Léonard (ch.11) traite k+t et k+s séparément: dates à vérifier p.170
+gm,vocalisation,gm > u̯m,groupe gm,200,299,début et 1re moitié du IIIe s.,,,none,S,lecture du symbole sur le tableau à vérifier
+finale_proparox,affaiblissement de la voyelle finale,V finale > e̥,voyelle finale des proparoxytons,200,299,début IIIe s.,,,none,S,"Straka seul; chez Léonard la finale se maintient en e̥ si la pénultième tombe tard (p.19, p.23)"
+sonorisation,sonorisation,p > b ; t > d ; k > g ; f > β ; s > z,consonne sourde intervocalique (aussi devant r); aussi les affriquées après yod de transition (yt͜s > yd͜z),350,399,fin IVe s.,,ripa: [rípa] > [ríba] (p.106),leonard,S; L p.106,
+g_ou_amuis,amuïssement,g (< k) > Ø,"g issu de k intervocalique devant o, u",350,449,fin IVe-début Ve s.,sonorisation,jocatum: [d͜žogátŭ] > [d͜žoátŭ],leonard,S; L p.111,"exemple reconstruit, à vérifier sur L p.156-157"
+b_v,spirantisation,b (< p) > β > v,b issu de p intervocalique,400,449,1re moitié du Ve s.,sonorisation,ripa: [ríba] > [ríva],leonard,S; L p.106,
+g_a_y,fausse palatalisation,g (< k) > y,"après a, e, i et devant a (k intervocalique sonorisé)",400,449,1re moitié du Ve s.,sonorisation,amica: [amíga] > [amíya],leonard,"S; L p.124, p.167","S ajoute: devant u final, même évolution au milieu/2e moitié du Ve s."
+palat_ka,palatalisation,k + a > k̮,"k devant a, en position forte (initiale ou après consonne); k implosif ne se palatalise pas",400,499,Ve s.,,,none,S (1re moitié Ve); L p.124,
+dental_ka,dentalisation,k̮ > t̮,k̮ issu de k + a,400,499,Ve s.,palat_ka,,none,L p.124,
+assib_ka,assibilation,t̮ > t͜š,"t̮ issu de k + a (chuintante, pas sifflante)",400,499,Ve s.,dental_ka,,none,L p.124,
+palat_ga,palatalisation,g + a > d͜ž,"g devant a, en position forte",400,499,Ve s.,,gamba: [gámba] > [d͜žámba],leonard,S; L p.126 (non lu),étapes intermédiaires à vérifier p.126
+spir_d,spirantisation,d > δ,d intervocalique (y compris issu de t sonorisé),500,599,VIe s.,sonorisation,laudare: [lǫdáęre] > [lǫδáęre] (p.24),leonard,L p.24,Léonard ch.8 §2 (p.107-111) non lu en entier
+diph_fr_a,diphtongaison spontanée,á > áa > áę,a tonique libre (non précédé de palatale),500,599,VIe s.,boulev_quant,laudare: [lǫdáre] > [lǫdáęre] (p.24),leonard,L p.41,
+diph_fr_e,diphtongaison spontanée,ẹ́ > ẹ́ẹ > ẹ́i̯,ẹ fermé tonique libre,500,599,VIe s.,boulev_quant,tela: [tẹ́la] > [tẹ́i̯la],leonard,L p.36,
+diph_fr_o,diphtongaison spontanée,ọ́ > ọ́ọ > ọ́u̯,ọ fermé tonique libre,500,599,VIe s.,boulev_quant,honorem: [onọ́re] > [onọ́ure],leonard,L p.39-40,
+bartsch_1,loi de Bartsch,á > ẹ́ > íẹ,"a tonique libre précédé d'une consonne palatale: fermeture de á en ẹ́ sous l'influence de la palatale, puis diphtongaison en íẹ (Léonard retient cette explication; autre explication: á > áę > íaę > íẹ)",450,599,2e moitié du Ve s. (Léonard p.51-52: Ve-VIe s.),palat_ka,basiare: [bayz̮áre] > [bayz̮íẹre] (p.52),leonard,L p.51-52,
+a_init_palat,fermeture,a > ẹ (VIe s.) > e̥ (XIe s.),a initial libre précédé d'une consonne palatale (entravé: maintenu),500,599,VIe s.,palat_ka,caballos: [t͜šaβállos] > [t͜šẹβállos],leonard,L p.53,"exemple reconstruit, vérifier la fiche"
+e_ferme_palat,fermeture,ẹ́i̯ > íi̯ > í,ẹ fermé tonique libre précédé d'une consonne palatale,500,599,VIe s.,diph_fr_e,,none,L p.53,
+nasal_prefermeture,fermeture,ę > ẹ ; ǫ > ọ ; áę > ái̯,"voyelle devant m, n ou n̮",600,699,VIIe s.,,manum: [máęnu] > [mái̯n],leonard,L p.69,
+monoph_ae,monophtongaison,áę > ę̄́,diphtongue issue de a tonique libre,600,699,VIIe s.,diph_fr_a,"laudare: [lǫδáęre] > [lǫδę́r] (p.24, avec l'amuïssement de la finale)",leonard,L p.41,
+diph_ie_rappr,assimilation,íę > íẹ,diphtongue issue de ę ouvert,600,699,VIIe s.,diph_romane_e,,none,L p.32,
+diph_uo_rappr,assimilation,úǫ > úọ,diphtongue issue de ǫ ouvert,600,699,VIIe s.,diph_romane_o,,none,L p.34,
+amuis_fin,amuïssement de la voyelle finale,V > Ø,"voyelle finale atone autre que a. Exceptions (e̥ de soutien): après consonne + l/r, après syncope tardive de la pénultième, après les affriquées dž/tš, après ł + m/n, yy + r, mn",600,699,VIIe s.,,honorem: [ọnọ́ure] > [ọnọ́ur] (p.40),leonard,L p.23,
+affaib_fin,affaiblissement de la voyelle finale,a > e̥ ; (voyelle de soutien) > e̥,a final; voyelle finale maintenue comme soutien (voir amuis_fin),600,699,VIIe s.,,animam: [ánma] > [ánme̥] (p.71),leonard,L p.23,
+depal,dépalatalisation,t͜š > tš ; t͜s > ts ; d͜ž > dž ; s̮ > s ; n̮ implosif > i̯n,"consonnes palatalisées (sauf l̮ et n̮ intervocalique, qui restent palatales)",600,699,VIIe s.,,basiare: [bayz̮íẹr] > [bayzíẹr] (p.52),leonard,"L p.119, p.124, p.132, p.150","n̮ implosif: i̯ de transition au VIIe, dépalatalisation complète au XIIe s. (L p.132) — à scinder ?"
+gemin,réduction de la géminée,CC > C (yy > y),toutes les géminées; ll après voyelle longue dès la fin du IVe s.; rr maintenu jusqu'au XVIIe s.,600,699,VIIe s.,,ustium: [úys̮s̮ọ] > [úys̮ọ] (p.60),leonard,L p.177,
+assourd,assourdissement,b > p ; d > t ; g > k ; δ > θ ; v > f ; z > s,consonne sonore devenue finale après l'amuïssement de la voyelle finale (l et r: pas de changement),600,699,VIIe s.,amuis_fin,,none,L p.116,
+epenth_t,consonne épenthétique,n̮s > n̮ts,n̮ + s final,600,699,VIIe s.,amuis_fin,,none,L p.137,
+groupe_3c,simplification du groupe consonantique,C1 C2 C3 > C1 C3 ; ttš > tš,groupe de trois consonnes (la médiane s'efface); géminée devant affriquée,600,699,VIIe s.,,,none,L p.179,
+coalesc_y,diphtongue par coalescence,V + y > V i̯,yod devant consonne ou final se vocalise et forme une diphtongue avec la voyelle précédente,800,899,IXe s. (VIIe devant n̮ implosif),gemin,negare: [nẹyíẹr] > [nẹi̯íẹr] (p.57),leonard,"L p.55, p.165",
+labiales_impl,amuïssement,"p, b, v + C > f > Ø ; m + C > n",labiale implosive (surtout devant s ou t),800,899,IXe s.,,capus: [kápos] > [t͜šiéfs] > [t͜šiés],leonard,L p.179,exemple simplifié
+t_final_apres_V,amuïssement de la consonne finale,t > Ø ; θ > Ø,t (ou θ) final après voyelle,800,1099,entre le IXe et le XIe s.,,,none,L p.115,
+nasal_diph_2,nasalisation,V i̯ + n > V ĩ,second élément d'une diphtongue devant consonne nasale,900,999,Xe s.,,,none,L p.69,
+nasal_a,nasalisation,a + n/m > ã,a devant consonne nasale (entravé: début XIe s.; libre: XIe s.),1000,1099,XIe s.,,animam: [ámme̥] > [ãmme̥] (p.71),leonard,L p.71,
+nasal_e,nasalisation,"ẹ, ę + n/m > ẹ̃, ę̃","e devant consonne nasale, positions initiale et tonique",1000,1099,XIe s.,,,none,"L p.69, p.141",
+nasal_e_ouv,action ouvrante de la nasalisation,ẹ̃ > ã (entravé ou initial) ; ẹ̃ tonique libre > ę̃,e nasalisé,1050,1099,fin XIe s.,nasal_e,,none,L p.141,
+nasal_diph_1,nasalisation,premier élément de diphtongue + Ṽ > Ṽ,premier élément d'une diphtongue dont le second est déjà nasalisé,1000,1099,XIe s.,nasal_diph_2,,none,L p.69,
+vocal_l,vocalisation,ł + C > u̯ + C (diphtongue par coalescence),l vélaire devant consonne,1000,1099,XIe s.,velar_l,,none,L p.89,
+ferm_e_long,fermeture,ę̄́ > ẹ̄́,ę long issu de la monophtongaison de áę,1000,1099,XIe s.,monoph_ae,,none,L p.41,
+init_centr,centralisation,ẹ > e̥,ẹ initial atone libre (ẹ entravé s'ouvre en ę au XIIe s.),1000,1099,XIe s.,init_fermeture,venire: [vẹníre] > [ve̥níre],leonard,L p.17,
+ou_eu,différenciation,ọ́u̯ > ẹ́u̯,diphtongue issue de ọ fermé tonique libre,1050,1099,XIe s. (2e moitié),diph_fr_o,honorem: [onọ́ur] > [onẹ́ur],leonard,L p.39-40,
+uo_ue,différenciation,úọ > úę,diphtongue issue de ǫ ouvert,1050,1149,XIe s.²-XIIe s.¹,diph_uo_rappr,,none,L p.34,
+ei_oi,différenciation,ẹ́i̯ > ǫ́i̯,diphtongue issue de ẹ fermé tonique libre (pas dans l'Ouest: anglo-normand ẹi > ęi > ę),1100,1149,XIIe s.¹,diph_fr_e,,none,L p.36,
+oi_ue,assimilation,ǫ́i̯ > úẹ̯,diphtongue ǫi,1100,1199,XIIe s.,ei_oi,,none,L p.36,
+bascule,monophtongaison,V́V > VV́ (úẹ > uẹ́ ; íẹ > iẹ́ ; ṹẹ̃ > ũẹ̃́),diphtongue dont le second élément est plus ouvert que le premier: l'accent passe sur le second (réduction de la diphtongue),1150,1249,XIIe s.²-XIIIe s.¹,,basiare: [bẹzíẹr] > [bẹziẹ́r] (p.52),leonard,"L p.32, p.36",
+consonif,consonification,u > w ; i > y ; ü > ẅ,premier élément d'une diphtongue devenu atone après la bascule de l'accent,1150,1249,XIIe s.²-XIIIe s.¹ (vers 1200),bascule,basiare: [bẹziẹ́r] > [bẹzyẹ́r] (p.52),leonard,"L p.32, p.36, p.60",
+eu_oeu,labialisation,ẹ́u̯ > œ̣́u̯,diphtongue ẹu,1100,1149,XIIe s.¹,ou_eu,honorem: [ọnẹ́ur] > [ọnœ̣́ur] (p.40),leonard,L p.40,
+oeu_oe,monophtongaison,œ̣́u̯ > œ̣́,diphtongue œ̣u: le second élément s'amuït,1175,1249,fin XIIe-XIIIe s.¹,eu_oeu,honorem: [ọ̃nœ̣́ur] > [ọ̃nœ̣́r] (p.40),leonard,L p.40,
+init_ouverture,ouverture,ẹ > ę,ẹ initial atone entravé (par ex. par l̮),1100,1199,XIIe s.,init_fermeture,,none,L p.17,
+ai_e,monophtongaison,ai̯ > ẹi̯ > ę,diphtongue ai (toutes positions),1100,1199,XIIe s.,,adjutare: [ai̯dyẹ́r] > [ẹdyẹ́r],leonard,L p.55-56,
+o_nasal,nasalisation,ọ + n/m > ọ̃,o devant consonne nasale,1100,1199,XIIe s.,,honorem: [ọnœ̣́ur] > [ọ̃nœ̣́ur] (p.40),leonard,L p.69,
+o_nasal_ouv,action ouvrante de la nasalisation,ọ̃ > ǫ̃,o nasalisé,1200,1299,XIIIe s.,o_nasal,honorem: [ọ̃nœ̣́r] > [ǫ̃nœ̣́r] (p.40),leonard,L p.40,
+we_ouv,ouverture,wẹ́ > wę́ (> wá dans la langue populaire),ẹ après w,1200,1299,XIIIe s.,bascule,,none,L p.36,
+reduc_affr,réduction de l’affriquée,tš > š ; ts > s ; dž > ž ; dz > z,toutes les affriquées,1200,1299,XIIIe s.,depal,glacia: [glátse̥] > [gláse̥] (p.121),leonard,"L p.119, p.124, p.156",
+s_final,amuïssement de la consonne finale,s > (z) > Ø,s final (maintenu comme z en liaison),1200,1299,XIIIe s.,,insignias: [ãnsę́n̮e̥s] > [ãnsę́n̮e̥(z)] (p.141),leonard,L p.116,
+t_final_apres_C,amuïssement de la consonne finale,t > Ø,"t final après consonne (ou après y, w, θ)",1200,1299,XIIIe s.,,,none,L p.115,
+s_preconson,amuïssement,s > Ø,s devant consonne à l'intérieur du mot (devant sonore: XIe s.¹; devant sourde: plus tard),1000,1299,XIe s.¹ (devant sonore),,,none,L p.177,date devant sourde non lue (L p.178)
+y_amuis,amuïssement de [y],y > Ø,"yod au contact d'une consonne palatale (š, ž, l̮, n̮)",1200,1299,XIIIe s.,bascule,,none,L p.56,
+l_mouille_y,relâchement de [l̮] en [y],l̮ > y,l mouillé (langue populaire dès le XIIIe s.; généralisé fin XVIIIe s.),1200,1799,XIIIe-XVIIIe s.²,,,none,L p.141,
+hiatus_e,réduction des hiatus,e̥ > Ø (en hiatus) ; ọ en hiatus > w,voyelle en hiatus après effacement d'une consonne intervocalique,1300,1399,XIVe s.,,maturum: [me̥ǘr] > [mǘr],leonard,L p.24,
+r_final,amuïssement de la consonne finale,r > Ø,r final,1300,1399,XIVe s.,,voloir: [vulwár] > [vulwá] (p.75),leonard,L p.116,
+e_central_oe,labialisation,e̥ > œ,e̥ central (final ou initial),1400,1499,XVe s.,,glacia: [gláse̥] > [glásœ] (p.121),leonard,L p.23,
+erasme,réforme érasmienne,œ > ẹ (certains mots) ; u initial > ọ/ǫ (certains mots),"voyelles initiales, 2e moitié du XVIe s.; selon les mots",1550,1599,XVIe s.²,,,none,L p.18,lexical: ne s'applique pas à tous les mots
+loi_position,loi de position,œ̣ > œ̨ ; ẹ > ę (devant consonne articulée),"voyelle tonique: fermée en syllabe ouverte (finale), ouverte devant consonne prononcée",1550,1649,XVIe s.²-XVIIe s.¹,,honorem: [ǫnœ̣́r] > [ǫnœ̨́r] (p.79),leonard,"L p.34, p.40",
+denasal,dénasalisation partielle,Ṽ + n implosive > Ṽ ; Ṽ + n explosive > V + n,voyelle nasale + consonne nasale,1575,1649,fin XVIe-1re moitié XVIIe s.,,honorem: [ǫ̃nœ̣́r] > [ǫnœ̣́r] (p.79),leonard,L p.70,
+retab_fin,rétablissement de la consonne finale,Ø > R (et autres consonnes finales),"restitution savante, sauf infinitifs en -er",1600,1699,XVIIe s.,r_final,voloir: [vulwá] > [vulwáR] (p.75),leonard,L p.116,
+oe_final_amuis,amuïssement,œ > (ə) > Ø,œ final (reste instable après groupe consonantique),1600,1699,XVIIe s.,e_central_oe,,none,L p.23,
+r_uvulaire,changement d’articulation de [r],r > R,r apical > R dorso-uvulaire,1600,1699,XVIIe s.,,honorem: [ǫnœ̨́r] > [ǫnœ̨́R] (p.79),leonard,L p.40,
+we_wa,ouverture,wę́ > wá,"wę (prononciation populaire parisienne dès le XIIIe s., généralisée après la Révolution)",1750,1799,XVIIIe s.²,we_ouv,voloir: [vulwę́r] > [vulwár] (p.75),leonard,L p.39,

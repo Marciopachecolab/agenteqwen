@@ -1,0 +1,29 @@
+{
+  "created_at": "2026-12-21T03:47:07.852888+00:00",
+  "files": {
+    "V2fireworks\\src\\client.py": "a348c21b2c53bbab41b3676449b7006eee3682fb2685b65c901e48cd676d1847",
+    "V2fireworks\\src\\convert.py": "dd114b2a01221c49cfab98316f605f6a71d5e84c81fc835a7b8949b3a30879be",
+    "V2fireworks\\src\\evaluation.py": "97934c225a445510d74f3303ba6020f9be6650d3bf82cb6dc76668fcfc741522",
+    "V2fireworks\\src\\prompts.py": "a0464073463ff93049687a49c149d81f9d68cfc20eebfc18ef691fc7c3149b54",
+    "V2fireworks\\src\\providers.py": "ad0eca6b4dd2d5aaf1919aae5dacb63eafecf4da6de60bef7e6cf532527c62cf",
+    "V2fireworks\\src\\rule_engine.py": "68c381cb59cb02b1da7063eb5e5ca473035a4200b36361a0307be220260755ec",
+    "V2fireworks\\src\\run.py": "b03e0a40bf10846217db026d9a7f08a61b5fcc7c6df21c82c3f1189bc747c940",
+    "V2fireworks\\src\\schema.py": "7ac99d3cf28b36a4f8fa11bc6a33db78dfd811bf8fff2fd8cbb496339841f7af",
+    "V2fireworks\\src\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "V2fireworks\\src\\tools\\check.py": "be482c413661e1e9c00aa4433fc05ba8982a101503bf1f68c3ff5ebf9eaf46c2",
+    "V2fireworks\\src\\tools\\derivation.py": "4fd981838333ab1db2df9c6c20ce50865c7b0c2eba933e585388c6f3942b190f",
+    "V2fireworks\\src\\tools\\latin.py": "81718ceb9c2dc9dafde1626ab0d6d5517fd5a03ea3b5d2e892067e54c171d2ae",
+    "V2fireworks\\src\\tools\\rules.csv": "656826e48374b343902de91735b5d2abd50bdf40da73d387a51f2898db0021e3",
+    "V2fireworks\\src\\tools\\rules.py": "74ff86652ef04ac20ecd1f76a162df779f559bda37e178ab7d36f69e6de75c3d",
+    "V2fireworks\\src\\tools\\rule_filter.py": "3875e9b88bbf99096f28f2ecff9255a1a79d896688a2cc0f8d24592f10124753",
+    "V2fireworks\\src\\tools\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "V2fireworks\\__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "V2fireworks\\controlado.py": "b36feee916500549865663b36cefbe44c78fb6bfc842403309842864b8841492",
+    "V2fireworks\\settings.py": "fd7eef36b123b4e1b6d4b81ea86e3c0e916916cb3d1d4f7efd9c388b890071d6",
+    "V2fireworks\\executar.py": "c455ba3e4bb77f409b6fad0646c5928912dcc8c34f09843a24872390ae719183",
+    "V2fireworks\\auditar.py": "0be79ab59b4dad354fa944eee4a96acc12150ffd44e6f241273200bc23cae7db",
+    "V2fireworks\\data\\dataset\\phonetics\\dev.json": "fd4a7749508d2c19e94963465150f3198e09dc4646b979028d1eeef2ebe31867",
+    "executar_V2fireworks.py": "f3d06b6331149f83a4d52603d0eb8d86748e625cb87314f62c8961dff0b90102"
+  },
+  "note": "Somente fontes V2; resultados em execucao nao sao copiados nem modificados."
+}

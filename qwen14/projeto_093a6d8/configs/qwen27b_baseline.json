@@ -1,0 +1,6 @@
+{
+  "name": "qwen27b",
+  "output": "baselines",
+  "provider": "groq",
+  "prompt": "v1"
+}

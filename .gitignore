@@ -15,3 +15,15 @@ report/build/
 # kept local only
 report/
 .vscode/
+
+# Local environments and generated Fireworks runs
+qwen14/**/.pixi/
+qwen14/execucoes/
+fireworks/execucoes/
+V2fireworks/execucoes/
+V21Fireworks/execucoes/
+V22Fireworks/execucoes/
+work/**/preview-*.png
+work/**/conferir_visual.py
+work/publicacao-validacao/
+work/analise-v22/commit-files.txt

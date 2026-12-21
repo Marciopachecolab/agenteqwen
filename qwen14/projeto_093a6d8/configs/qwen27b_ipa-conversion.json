@@ -1,0 +1,10 @@
+{
+  "name": "qwen27b_ipa-conversion",
+  "based_on": "baselines/qwen27b",
+  "change": "same answers as the baseline (no new API call), with IPA symbols converted to Bourciez notation",
+  "output": "simple_model",
+  "provider": "groq",
+  "prompt": "v1",
+  "reuse_responses": "baselines/qwen27b",
+  "convert_ipa": true
+}

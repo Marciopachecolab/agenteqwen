@@ -1,0 +1,3584 @@
+{
+  "metric": "Macro recall exato das etapas, media por palavra; intervalo observado entre corridas, nao IC.",
+  "stats": [
+    {
+      "label": "14B · ligado",
+      "n": 3,
+      "min": 72.7,
+      "mean": 77.16666666666667,
+      "max": 79.4,
+      "values": [
+        79.4,
+        79.4,
+        72.7
+      ],
+      "final_mean": 100.0,
+      "final_total": 6,
+      "requested_total": 6,
+      "precision_mean": 77.16666666666667,
+      "weighted_recall_mean": 78.66666666666667,
+      "time_mean": 184.48272010001043,
+      "paths": [
+        "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_013015_010920_qwen3_14b_V2.2Fireworks_thinking_ligado_2palavras\\runs\\qwen3_14b_V2.2Fireworks_thinking_ligado\\dev_all_evaluation.json",
+        "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_013444_692331_qwen3_14b_V2.2Fireworks_thinking_ligado_2palavras\\runs\\qwen3_14b_V2.2Fireworks_thinking_ligado\\dev_all_evaluation.json",
+        "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_014000_278539_qwen3_14b_V2.2Fireworks_thinking_ligado_2palavras\\runs\\qwen3_14b_V2.2Fireworks_thinking_ligado\\dev_all_evaluation.json"
+      ],
+      "model": "14B",
+      "thinking": "ligado",
+      "nwords": 2
+    },
+    {
+      "label": "8B · ligado",
+      "n": 3,
+      "min": 36.1,
+      "mean": 46.1,
+      "max": 66.10000000000001,
+      "values": [
+        36.1,
+        66.10000000000001,
+        36.1
+      ],
+      "final_mean": 66.66666666666666,
+      "final_total": 4,
+      "requested_total": 6,
+      "precision_mean": 46.96666666666667,
+      "weighted_recall_mean": 47.5,
+      "time_mean": 220.65016770005846,
+      "paths": [
+        "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_012645_956591_qwen3_8b_V2.2Fireworks_thinking_ligado_2palavras\\runs\\qwen3_8b_V2.2Fireworks_thinking_ligado\\dev_all_evaluation.json",
+        "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_013320_990380_qwen3_8b_V2.2Fireworks_thinking_ligado_2palavras\\runs\\qwen3_8b_V2.2Fireworks_thinking_ligado\\dev_all_evaluation.json",
+        "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_013942_069279_qwen3_8b_V2.2Fireworks_thinking_ligado_2palavras\\runs\\qwen3_8b_V2.2Fireworks_thinking_ligado\\dev_all_evaluation.json"
+      ],
+      "model": "8B",
+      "thinking": "ligado",
+      "nwords": 2
+    },
+    {
+      "label": "14B · desligado",
+      "n": 2,
+      "min": 57.599999999999994,
+      "mean": 57.599999999999994,
+      "max": 57.599999999999994,
+      "values": [
+        57.599999999999994,
+        57.599999999999994
+      ],
+      "final_mean": 87.5,
+      "final_total": 14,
+      "requested_total": 16,
+      "precision_mean": 50.8,
+      "weighted_recall_mean": 59.199999999999996,
+      "time_mean": 198.98568974994123,
+      "paths": [
+        "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_012845_975028_qwen3_14b_V2.2Fireworks_thinking_desligado_8palavras\\runs\\qwen3_14b_V2.2Fireworks_thinking_desligado\\dev_all_evaluation.json",
+        "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_014112_143921_qwen3_14b_V2.2Fireworks_thinking_desligado_8palavras\\runs\\qwen3_14b_V2.2Fireworks_thinking_desligado\\dev_all_evaluation.json"
+      ],
+      "model": "14B",
+      "thinking": "desligado",
+      "nwords": 8
+    },
+    {
+      "label": "14B · ligado",
+      "n": 1,
+      "min": 51.4,
+      "mean": 51.4,
+      "max": 51.4,
+      "values": [
+        51.4
+      ],
+      "final_mean": 75.0,
+      "final_total": 6,
+      "requested_total": 8,
+      "precision_mean": 43.9,
+      "weighted_recall_mean": 52.900000000000006,
+      "time_mean": 843.046881900169,
+      "paths": [
+        "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_012817_399922_qwen3_14b_V2.2Fireworks_thinking_ligado_8palavras\\runs\\qwen3_14b_V2.2Fireworks_thinking_ligado\\dev_all_evaluation.json"
+      ],
+      "model": "14B",
+      "thinking": "ligado",
+      "nwords": 8
+    },
+    {
+      "label": "8B · desligado",
+      "n": 2,
+      "min": 43.0,
+      "mean": 43.0,
+      "max": 43.0,
+      "values": [
+        43.0,
+        43.0
+      ],
+      "final_mean": 62.5,
+      "final_total": 10,
+      "requested_total": 16,
+      "precision_mean": 36.3,
+      "weighted_recall_mean": 43.4,
+      "time_mean": 157.9519164499361,
+      "paths": [
+        "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_013350_288946_qwen3_8b_V2.2Fireworks_thinking_desligado_8palavras\\runs\\qwen3_8b_V2.2Fireworks_thinking_desligado\\dev_all_evaluation.json",
+        "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_013742_468837_qwen3_8b_V2.2Fireworks_thinking_desligado_8palavras\\runs\\qwen3_8b_V2.2Fireworks_thinking_desligado\\dev_all_evaluation.json"
+      ],
+      "model": "8B",
+      "thinking": "desligado",
+      "nwords": 8
+    },
+    {
+      "label": "8B · ligado",
+      "n": 1,
+      "min": 55.400000000000006,
+      "mean": 55.400000000000006,
+      "max": 55.400000000000006,
+      "values": [
+        55.400000000000006
+      ],
+      "final_mean": 87.5,
+      "final_total": 7,
+      "requested_total": 8,
+      "precision_mean": 48.9,
+      "weighted_recall_mean": 56.89999999999999,
+      "time_mean": 810.7561429999769,
+      "paths": [
+        "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_012748_262630_qwen3_8b_V2.2Fireworks_thinking_ligado_8palavras\\runs\\qwen3_8b_V2.2Fireworks_thinking_ligado\\dev_all_evaluation.json"
+      ],
+      "model": "8B",
+      "thinking": "ligado",
+      "nwords": 8
+    }
+  ],
+  "heat": [
+    {
+      "config": "14B · desligado",
+      "word": "cantare",
+      "recall": 38.46,
+      "final": 100.0
+    },
+    {
+      "config": "14B · desligado",
+      "word": "bonitate",
+      "recall": 100.0,
+      "final": 100.0
+    },
+    {
+      "config": "14B · desligado",
+      "word": "pugnos",
+      "recall": 58.81999999999999,
+      "final": 100.0
+    },
+    {
+      "config": "14B · desligado",
+      "word": "regem",
+      "recall": 81.82000000000001,
+      "final": 100.0
+    },
+    {
+      "config": "14B · desligado",
+      "word": "peccatos",
+      "recall": 12.5,
+      "final": 0.0
+    },
+    {
+      "config": "14B · desligado",
+      "word": "cinerem",
+      "recall": 80.0,
+      "final": 100.0
+    },
+    {
+      "config": "14B · desligado",
+      "word": "meliorem",
+      "recall": 33.33,
+      "final": 100.0
+    },
+    {
+      "config": "14B · desligado",
+      "word": "calidum",
+      "recall": 56.25,
+      "final": 100.0
+    },
+    {
+      "config": "14B · ligado",
+      "word": "cantare",
+      "recall": 46.150000000000006,
+      "final": 100.0
+    },
+    {
+      "config": "14B · ligado",
+      "word": "bonitate",
+      "recall": 13.33,
+      "final": 0.0
+    },
+    {
+      "config": "14B · ligado",
+      "word": "pugnos",
+      "recall": 58.81999999999999,
+      "final": 100.0
+    },
+    {
+      "config": "14B · ligado",
+      "word": "regem",
+      "recall": 81.82000000000001,
+      "final": 100.0
+    },
+    {
+      "config": "14B · ligado",
+      "word": "peccatos",
+      "recall": 12.5,
+      "final": 0.0
+    },
+    {
+      "config": "14B · ligado",
+      "word": "cinerem",
+      "recall": 90.0,
+      "final": 100.0
+    },
+    {
+      "config": "14B · ligado",
+      "word": "meliorem",
+      "recall": 33.33,
+      "final": 100.0
+    },
+    {
+      "config": "14B · ligado",
+      "word": "calidum",
+      "recall": 75.0,
+      "final": 100.0
+    },
+    {
+      "config": "8B · desligado",
+      "word": "cantare",
+      "recall": 46.150000000000006,
+      "final": 100.0
+    },
+    {
+      "config": "8B · desligado",
+      "word": "bonitate",
+      "recall": 13.33,
+      "final": 0.0
+    },
+    {
+      "config": "8B · desligado",
+      "word": "pugnos",
+      "recall": 58.81999999999999,
+      "final": 100.0
+    },
+    {
+      "config": "8B · desligado",
+      "word": "regem",
+      "recall": 81.82000000000001,
+      "final": 100.0
+    },
+    {
+      "config": "8B · desligado",
+      "word": "peccatos",
+      "recall": 20.830000000000002,
+      "final": 0.0
+    },
+    {
+      "config": "8B · desligado",
+      "word": "cinerem",
+      "recall": 90.0,
+      "final": 100.0
+    },
+    {
+      "config": "8B · desligado",
+      "word": "meliorem",
+      "recall": 33.33,
+      "final": 100.0
+    },
+    {
+      "config": "8B · desligado",
+      "word": "calidum",
+      "recall": 0.0,
+      "final": 0.0
+    },
+    {
+      "config": "8B · ligado",
+      "word": "cantare",
+      "recall": 38.46,
+      "final": 100.0
+    },
+    {
+      "config": "8B · ligado",
+      "word": "bonitate",
+      "recall": 80.0,
+      "final": 100.0
+    },
+    {
+      "config": "8B · ligado",
+      "word": "pugnos",
+      "recall": 58.81999999999999,
+      "final": 100.0
+    },
+    {
+      "config": "8B · ligado",
+      "word": "regem",
+      "recall": 81.82000000000001,
+      "final": 100.0
+    },
+    {
+      "config": "8B · ligado",
+      "word": "peccatos",
+      "recall": 16.669999999999998,
+      "final": 0.0
+    },
+    {
+      "config": "8B · ligado",
+      "word": "cinerem",
+      "recall": 90.0,
+      "final": 100.0
+    },
+    {
+      "config": "8B · ligado",
+      "word": "meliorem",
+      "recall": 33.33,
+      "final": 100.0
+    },
+    {
+      "config": "8B · ligado",
+      "word": "calidum",
+      "recall": 43.75,
+      "final": 100.0
+    }
+  ],
+  "history": [
+    {
+      "label": "Loop5 · 8B",
+      "n": 3,
+      "min": 1.3,
+      "mean": 1.8333333333333333,
+      "max": 2.6,
+      "values": [
+        2.6,
+        1.3,
+        1.6
+      ],
+      "final_mean": 0.0,
+      "final_total": 0,
+      "requested_total": 24,
+      "precision_mean": 12.366666666666667,
+      "weighted_recall_mean": 2.1999999999999997,
+      "time_mean": 0,
+      "paths": [
+        "runs/react/loop5/qwen8b_agent-period-apply/dev_evaluation.json",
+        "runs/react/loop5/qwen8b_agent-period-apply/dev_evaluation_run2.json",
+        "runs/react/loop5/qwen8b_agent-period-apply/dev_evaluation_run3.json"
+      ],
+      "model": "8B",
+      "stage": "Loop5",
+      "thinking": "nao registrado",
+      "nwords": 8
+    },
+    {
+      "label": "Loop5 · GPT-5",
+      "n": 1,
+      "min": 44.4,
+      "mean": 44.4,
+      "max": 44.4,
+      "values": [
+        44.4
+      ],
+      "final_mean": 62.5,
+      "final_total": 5,
+      "requested_total": 8,
+      "precision_mean": 46.400000000000006,
+      "weighted_recall_mean": 46.6,
+      "time_mean": 0,
+      "paths": [
+        "runs/react/loop5/gpt5_agent-period-apply/dev_evaluation.json"
+      ],
+      "model": "GPT-5",
+      "stage": "Loop5",
+      "thinking": "nao registrado",
+      "nwords": 8
+    },
+    {
+      "label": "Loop6 · 8B",
+      "n": 3,
+      "min": 2.1,
+      "mean": 4.333333333333334,
+      "max": 6.9,
+      "values": [
+        4.0,
+        2.1,
+        6.9
+      ],
+      "final_mean": 0.0,
+      "final_total": 0,
+      "requested_total": 24,
+      "precision_mean": 14.000000000000002,
+      "weighted_recall_mean": 4.333333333333334,
+      "time_mean": 0,
+      "paths": [
+        "runs/react/loop6/qwen8b_agent-period-apply-rebuilt/dev_evaluation.json",
+        "runs/react/loop6/qwen8b_agent-period-apply-rebuilt/dev_evaluation_run2.json",
+        "runs/react/loop6/qwen8b_agent-period-apply-rebuilt/dev_evaluation_run3.json"
+      ],
+      "model": "8B",
+      "stage": "Loop6",
+      "thinking": "nao registrado",
+      "nwords": 8
+    },
+    {
+      "label": "Loop6 · GPT-5",
+      "n": 1,
+      "min": 38.6,
+      "mean": 38.6,
+      "max": 38.6,
+      "values": [
+        38.6
+      ],
+      "final_mean": 25.0,
+      "final_total": 2,
+      "requested_total": 8,
+      "precision_mean": 38.4,
+      "weighted_recall_mean": 39.800000000000004,
+      "time_mean": 0,
+      "paths": [
+        "runs/react/loop6/gpt5_agent-period-apply-rebuilt/dev_evaluation.json"
+      ],
+      "model": "GPT-5",
+      "stage": "Loop6",
+      "thinking": "nao registrado",
+      "nwords": 8
+    },
+    {
+      "label": "FW Loop6 · 14B · ligado",
+      "n": 1,
+      "min": 1.0999999999999999,
+      "mean": 1.0999999999999999,
+      "max": 1.0999999999999999,
+      "values": [
+        1.0999999999999999
+      ],
+      "final_mean": 0.0,
+      "final_total": 0,
+      "requested_total": 8,
+      "precision_mean": 6.2,
+      "weighted_recall_mean": 1.0999999999999999,
+      "time_mean": 0,
+      "paths": [
+        "C:\\desenvolvimento\\agenteqwen\\fireworks\\execucoes\\20261220_230001_655739_qwen3_14b_fireworks_thinking_ligado_8palavras\\runs\\react\\loop6\\qwen3_14b_fireworks_thinking_ligado_loop6\\dev_evaluation.json"
+      ],
+      "model": "14B",
+      "stage": "FW Loop6",
+      "thinking": "ligado",
+      "nwords": 8
+    },
+    {
+      "label": "FW Loop6 · 8B · ligado",
+      "n": 1,
+      "min": 4.5,
+      "mean": 4.5,
+      "max": 4.5,
+      "values": [
+        4.5
+      ],
+      "final_mean": 0.0,
+      "final_total": 0,
+      "requested_total": 8,
+      "precision_mean": 21.7,
+      "weighted_recall_mean": 4.5,
+      "time_mean": 0,
+      "paths": [
+        "C:\\desenvolvimento\\agenteqwen\\fireworks\\execucoes\\20261220_225243_962682_qwen3_8b_fireworks_thinking_ligado_8palavras\\runs\\react\\loop6\\qwen3_8b_fireworks_thinking_ligado_loop6\\dev_evaluation.json"
+      ],
+      "model": "8B",
+      "stage": "FW Loop6",
+      "thinking": "ligado",
+      "nwords": 8
+    },
+    {
+      "label": "V2 · 14B · desligado",
+      "n": 1,
+      "min": 33.6,
+      "mean": 33.6,
+      "max": 33.6,
+      "values": [
+        33.6
+      ],
+      "final_mean": 0.0,
+      "final_total": 0,
+      "requested_total": 8,
+      "precision_mean": 40.6,
+      "weighted_recall_mean": 34.0,
+      "time_mean": 0,
+      "paths": [
+        "C:\\desenvolvimento\\agenteqwen\\V2fireworks\\execucoes\\20261221_001831_429446_qwen3_14b_V2fireworks_thinking_desligado_8palavras\\runs\\qwen3_14b_V2fireworks_thinking_desligado\\dev_all_evaluation.json"
+      ],
+      "model": "14B",
+      "stage": "V2",
+      "thinking": "desligado",
+      "nwords": 8
+    },
+    {
+      "label": "V2 · 14B · ligado",
+      "n": 1,
+      "min": 27.900000000000002,
+      "mean": 27.900000000000002,
+      "max": 27.900000000000002,
+      "values": [
+        27.900000000000002
+      ],
+      "final_mean": 37.5,
+      "final_total": 3,
+      "requested_total": 8,
+      "precision_mean": 26.3,
+      "weighted_recall_mean": 27.900000000000002,
+      "time_mean": 0,
+      "paths": [
+        "C:\\desenvolvimento\\agenteqwen\\V2fireworks\\execucoes\\20261221_001809_990476_qwen3_14b_V2fireworks_thinking_ligado_8palavras\\runs\\qwen3_14b_V2fireworks_thinking_ligado\\dev_all_evaluation.json"
+      ],
+      "model": "14B",
+      "stage": "V2",
+      "thinking": "ligado",
+      "nwords": 8
+    },
+    {
+      "label": "V2 · 8B · desligado",
+      "n": 1,
+      "min": 10.9,
+      "mean": 10.9,
+      "max": 10.9,
+      "values": [
+        10.9
+      ],
+      "final_mean": 0.0,
+      "final_total": 0,
+      "requested_total": 8,
+      "precision_mean": 27.1,
+      "weighted_recall_mean": 10.9,
+      "time_mean": 0,
+      "paths": [
+        "C:\\desenvolvimento\\agenteqwen\\V2fireworks\\execucoes\\20261221_001619_607522_qwen3_8b_V2fireworks_thinking_desligado_8palavras\\runs\\qwen3_8b_V2fireworks_thinking_desligado\\dev_all_evaluation.json"
+      ],
+      "model": "8B",
+      "stage": "V2",
+      "thinking": "desligado",
+      "nwords": 8
+    },
+    {
+      "label": "V2 · 8B · ligado",
+      "n": 1,
+      "min": 40.300000000000004,
+      "mean": 40.300000000000004,
+      "max": 40.300000000000004,
+      "values": [
+        40.300000000000004
+      ],
+      "final_mean": 0.0,
+      "final_total": 0,
+      "requested_total": 8,
+      "precision_mean": 44.9,
+      "weighted_recall_mean": 41.099999999999994,
+      "time_mean": 0,
+      "paths": [
+        "C:\\desenvolvimento\\agenteqwen\\V2fireworks\\execucoes\\20261221_001520_328583_qwen3_8b_V2fireworks_thinking_ligado_8palavras\\runs\\qwen3_8b_V2fireworks_thinking_ligado\\dev_all_evaluation.json"
+      ],
+      "model": "8B",
+      "stage": "V2",
+      "thinking": "ligado",
+      "nwords": 8
+    },
+    {
+      "label": "V2.1 · 14B · desligado",
+      "n": 1,
+      "min": 51.6,
+      "mean": 51.6,
+      "max": 51.6,
+      "values": [
+        51.6
+      ],
+      "final_mean": 75.0,
+      "final_total": 6,
+      "requested_total": 8,
+      "precision_mean": 45.1,
+      "weighted_recall_mean": 52.800000000000004,
+      "time_mean": 0,
+      "paths": [
+        "C:\\desenvolvimento\\agenteqwen\\V21Fireworks\\execucoes\\20261221_011904_694532_qwen3_14b_V2.1Fireworks_thinking_desligado_8palavras\\runs\\qwen3_14b_V2.1Fireworks_thinking_desligado\\dev_all_evaluation.json"
+      ],
+      "model": "14B",
+      "stage": "V2.1",
+      "thinking": "desligado",
+      "nwords": 8
+    },
+    {
+      "label": "V2.1 · 14B · ligado",
+      "n": 1,
+      "min": 58.4,
+      "mean": 58.4,
+      "max": 58.4,
+      "values": [
+        58.4
+      ],
+      "final_mean": 75.0,
+      "final_total": 6,
+      "requested_total": 8,
+      "precision_mean": 50.8,
+      "weighted_recall_mean": 59.5,
+      "time_mean": 0,
+      "paths": [
+        "C:\\desenvolvimento\\agenteqwen\\V21Fireworks\\execucoes\\20261221_010321_182658_qwen3_14b_V2.1Fireworks_thinking_ligado_8palavras\\runs\\qwen3_14b_V2.1Fireworks_thinking_ligado\\dev_all_evaluation.json"
+      ],
+      "model": "14B",
+      "stage": "V2.1",
+      "thinking": "ligado",
+      "nwords": 8
+    },
+    {
+      "label": "V2.1 · 8B · desligado",
+      "n": 3,
+      "min": 40.0,
+      "mean": 43.5,
+      "max": 49.1,
+      "values": [
+        40.0,
+        41.4,
+        49.1
+      ],
+      "final_mean": 54.166666666666664,
+      "final_total": 13,
+      "requested_total": 24,
+      "precision_mean": 36.766666666666666,
+      "weighted_recall_mean": 43.766666666666666,
+      "time_mean": 0,
+      "paths": [
+        "C:\\desenvolvimento\\agenteqwen\\V21Fireworks\\execucoes\\20261221_010347_705274_qwen3_8b_V2.1Fireworks_thinking_desligado_8palavras\\runs\\qwen3_8b_V2.1Fireworks_thinking_desligado\\dev_all_evaluation.json",
+        "C:\\desenvolvimento\\agenteqwen\\V21Fireworks\\execucoes\\20261221_011009_366511_qwen3_8b_V2.1Fireworks_thinking_desligado_8palavras\\runs\\qwen3_8b_V2.1Fireworks_thinking_desligado\\dev_all_evaluation.json",
+        "C:\\desenvolvimento\\agenteqwen\\V21Fireworks\\execucoes\\20261221_011333_319882_qwen3_8b_V2.1Fireworks_thinking_desligado_8palavras\\runs\\qwen3_8b_V2.1Fireworks_thinking_desligado\\dev_all_evaluation.json"
+      ],
+      "model": "8B",
+      "stage": "V2.1",
+      "thinking": "desligado",
+      "nwords": 8
+    },
+    {
+      "label": "V2.1 · 8B · ligado",
+      "n": 1,
+      "min": 56.49999999999999,
+      "mean": 56.49999999999999,
+      "max": 56.49999999999999,
+      "values": [
+        56.49999999999999
+      ],
+      "final_mean": 87.5,
+      "final_total": 7,
+      "requested_total": 8,
+      "precision_mean": 48.8,
+      "weighted_recall_mean": 57.9,
+      "time_mean": 0,
+      "paths": [
+        "C:\\desenvolvimento\\agenteqwen\\V21Fireworks\\execucoes\\20261221_010256_049774_qwen3_8b_V2.1Fireworks_thinking_ligado_8palavras\\runs\\qwen3_8b_V2.1Fireworks_thinking_ligado\\dev_all_evaluation.json"
+      ],
+      "model": "8B",
+      "stage": "V2.1",
+      "thinking": "ligado",
+      "nwords": 8
+    },
+    {
+      "label": "V2.2 · 14B · desligado",
+      "n": 2,
+      "min": 57.599999999999994,
+      "mean": 57.599999999999994,
+      "max": 57.599999999999994,
+      "values": [
+        57.599999999999994,
+        57.599999999999994
+      ],
+      "final_mean": 87.5,
+      "final_total": 14,
+      "requested_total": 16,
+      "precision_mean": 50.8,
+      "weighted_recall_mean": 59.199999999999996,
+      "time_mean": 198.98568974994123,
+      "paths": [
+        "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_012845_975028_qwen3_14b_V2.2Fireworks_thinking_desligado_8palavras\\runs\\qwen3_14b_V2.2Fireworks_thinking_desligado\\dev_all_evaluation.json",
+        "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_014112_143921_qwen3_14b_V2.2Fireworks_thinking_desligado_8palavras\\runs\\qwen3_14b_V2.2Fireworks_thinking_desligado\\dev_all_evaluation.json"
+      ],
+      "model": "14B",
+      "thinking": "desligado",
+      "nwords": 8,
+      "stage": "V2.2"
+    },
+    {
+      "label": "V2.2 · 14B · ligado",
+      "n": 1,
+      "min": 51.4,
+      "mean": 51.4,
+      "max": 51.4,
+      "values": [
+        51.4
+      ],
+      "final_mean": 75.0,
+      "final_total": 6,
+      "requested_total": 8,
+      "precision_mean": 43.9,
+      "weighted_recall_mean": 52.900000000000006,
+      "time_mean": 843.046881900169,
+      "paths": [
+        "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_012817_399922_qwen3_14b_V2.2Fireworks_thinking_ligado_8palavras\\runs\\qwen3_14b_V2.2Fireworks_thinking_ligado\\dev_all_evaluation.json"
+      ],
+      "model": "14B",
+      "thinking": "ligado",
+      "nwords": 8,
+      "stage": "V2.2"
+    },
+    {
+      "label": "V2.2 · 8B · desligado",
+      "n": 2,
+      "min": 43.0,
+      "mean": 43.0,
+      "max": 43.0,
+      "values": [
+        43.0,
+        43.0
+      ],
+      "final_mean": 62.5,
+      "final_total": 10,
+      "requested_total": 16,
+      "precision_mean": 36.3,
+      "weighted_recall_mean": 43.4,
+      "time_mean": 157.9519164499361,
+      "paths": [
+        "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_013350_288946_qwen3_8b_V2.2Fireworks_thinking_desligado_8palavras\\runs\\qwen3_8b_V2.2Fireworks_thinking_desligado\\dev_all_evaluation.json",
+        "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_013742_468837_qwen3_8b_V2.2Fireworks_thinking_desligado_8palavras\\runs\\qwen3_8b_V2.2Fireworks_thinking_desligado\\dev_all_evaluation.json"
+      ],
+      "model": "8B",
+      "thinking": "desligado",
+      "nwords": 8,
+      "stage": "V2.2"
+    },
+    {
+      "label": "V2.2 · 8B · ligado",
+      "n": 1,
+      "min": 55.400000000000006,
+      "mean": 55.400000000000006,
+      "max": 55.400000000000006,
+      "values": [
+        55.400000000000006
+      ],
+      "final_mean": 87.5,
+      "final_total": 7,
+      "requested_total": 8,
+      "precision_mean": 48.9,
+      "weighted_recall_mean": 56.89999999999999,
+      "time_mean": 810.7561429999769,
+      "paths": [
+        "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_012748_262630_qwen3_8b_V2.2Fireworks_thinking_ligado_8palavras\\runs\\qwen3_8b_V2.2Fireworks_thinking_ligado\\dev_all_evaluation.json"
+      ],
+      "model": "8B",
+      "thinking": "ligado",
+      "nwords": 8,
+      "stage": "V2.2"
+    }
+  ],
+  "runs": [
+    {
+      "id": "20261221_012645_956591_qwen3_8b_V2.2Fireworks_thinking_ligado_2palavras",
+      "path": "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_012645_956591_qwen3_8b_V2.2Fireworks_thinking_ligado_2palavras\\runs\\qwen3_8b_V2.2Fireworks_thinking_ligado\\dev_all_evaluation.json",
+      "model": "8B",
+      "thinking": "ligado",
+      "nwords": 2,
+      "summary": {
+        "entries_scored": 2,
+        "entries_total": 2,
+        "no_prediction": [],
+        "latin_form_correct": 2,
+        "final_form_correct": 1,
+        "exact_recall": 0.361,
+        "exact_precision": 0.361,
+        "recall": 0.375,
+        "precision": 0.39,
+        "order": 1.0,
+        "date_accuracy": 0.955,
+        "etymon_score": 1.0,
+        "transformation_score": 0.552,
+        "tag_counts": {
+          "substituted_chars": 13,
+          "diacritic": 5,
+          "extra_chars": 1,
+          "missing_chars": 1,
+          "parentheses": 1,
+          "wrong_date": 1
+        }
+      },
+      "seconds": 339.4444547998719,
+      "calls": 45,
+      "turns": 39,
+      "config": {
+        "name": "qwen3_8b_V2.2Fireworks_thinking_ligado",
+        "variant": "V2.2Fireworks",
+        "provider": "fireworks",
+        "model": "accounts/marciopacheco-rz5eb4/deployments/qwen3-8b-h200",
+        "base_url": "https://api.fireworks.ai/inference/v1",
+        "max_turns": 40,
+        "word_attempts": 1,
+        "http_retries": 6,
+        "extra": {
+          "chat_template_kwargs": {
+            "enable_thinking": true
+          },
+          "temperature": 0.6,
+          "top_p": 0.95,
+          "top_k": 20,
+          "min_p": 0,
+          "parallel_tool_calls": false,
+          "max_tokens": 8192,
+          "context_length_exceeded_behavior": "error"
+        },
+        "periods_years": [
+          [
+            -1000,
+            -1
+          ],
+          [
+            0,
+            199
+          ],
+          [
+            200,
+            399
+          ],
+          [
+            400,
+            599
+          ],
+          [
+            600,
+            799
+          ],
+          [
+            800,
+            999
+          ],
+          [
+            1000,
+            1199
+          ],
+          [
+            1200,
+            1399
+          ],
+          [
+            1400,
+            1599
+          ],
+          [
+            1600,
+            1799
+          ],
+          [
+            1800,
+            1999
+          ],
+          [
+            2000,
+            2099
+          ]
+        ],
+        "convert_ipa": true,
+        "engine_provenance": {
+          "engine": "V22Fireworks/src/rule_engine.py",
+          "engine_sha256": "68c381cb59cb02b1da7063eb5e5ca473035a4200b36361a0307be220260755ec",
+          "rules_sha256": "656826e48374b343902de91735b5d2abd50bdf40da73d387a51f2898db0021e3",
+          "controller_sha256": "151c808aa44d02b37f8a05069dec770c10789786f56ce051e9075e32c16ef675",
+          "historical_policy_sha256": "dba63d7a9c925443e8e3d2d4807e8779bbd5d0a2545e2a31bef6651b87c9d996"
+        },
+        "historical_policy": "intervals-explicit-deferral-v1",
+        "eligibility_policy": "copias integrais; intervalos e origem; adiamentos explicitos; sem consulta ao gabarito",
+        "comparison_note": "Motor, catalogo, amostragem e limite padrao preservados da V2.1; muda a politica temporal e a explicacao."
+      },
+      "counters": {
+        "latin_calls": 2,
+        "rule_calls": 35,
+        "completion_calls": 2,
+        "recovery_calls": 1,
+        "invalid_actions": 1,
+        "visible_changes": 31,
+        "internal_updates": 2,
+        "automatic_period_advances": 24,
+        "eligibility_checks": 849,
+        "cache_hits": 69,
+        "temporal_exclusions": 1,
+        "origin_exclusions": 0,
+        "explicit_deferrals": 1,
+        "factual_steps": 32
+      },
+      "review": [
+        "2017_externe_phon_a"
+      ],
+      "api_start": "2026-12-21T04:26:52.014599+00:00",
+      "api_end": "2026-12-21T04:32:28.534757+00:00",
+      "http_errors": [
+        "HTTP 503: {\"error\":{\"message\":\"Deployment is currently scaled to zero and is scaling up. Please retry your request in a few minutes.\",\"param\":null,\"code\":\"DEPLOYMENT_SCALING_UP\",\"type\":\"error\"},\"request_id\":\"chatcmpl-a93470d8c06d4b56a3c0fbac0be65879\"}",
+        "HTTP 503: {\"error\":{\"message\":\"Deployment is currently scaled to zero and is scaling up. Please retry your request in a few minutes.\",\"param\":null,\"code\":\"DEPLOYMENT_SCALING_UP\",\"type\":\"error\"},\"request_id\":\"chatcmpl-ef7806bbfc9c474ebff5f82ef4bedba7\"}",
+        "HTTP 503: {\"error\":{\"message\":\"Deployment is currently scaled to zero and is scaling up. Please retry your request in a few minutes.\",\"param\":null,\"code\":\"DEPLOYMENT_SCALING_UP\",\"type\":\"error\"},\"request_id\":\"chatcmpl-f0292cd8d7e54f339b9ce513220b3a6a\"}",
+        "HTTP 503: {\"error\":{\"message\":\"Deployment is currently scaled to zero and is scaling up. Please retry your request in a few minutes.\",\"param\":null,\"code\":\"DEPLOYMENT_SCALING_UP\",\"type\":\"error\"},\"request_id\":\"chatcmpl-f860692b9c8a497699839f31a2e3f9db\"}",
+        "HTTP 503: {\"error\":{\"message\":\"Deployment is currently scaled to zero and is scaling up. Please retry your request in a few minutes.\",\"param\":null,\"code\":\"DEPLOYMENT_SCALING_UP\",\"type\":\"error\"},\"request_id\":\"chatcmpl-5488317be6b245babf90fde7453b895a\"}",
+        "HTTP 503: {\"error\":{\"message\":\"Deployment is currently scaled to zero and is scaling up. Please retry your request in a few minutes.\",\"param\":null,\"code\":\"DEPLOYMENT_SCALING_UP\",\"type\":\"error\"},\"request_id\":\"chatcmpl-5217ea05cd2b449dbed6463121edbf5c\"}"
+      ],
+      "words": [
+        {
+          "id": "2017_externe_phon_a",
+          "word": "bonitate > bonté",
+          "recall": 0.1333,
+          "weighted_recall": 0.1333,
+          "final": 0.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2018_externe_phon_a",
+          "word": "pugnos > poinz",
+          "recall": 0.5882,
+          "weighted_recall": 0.6176,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        }
+      ],
+      "choices": [
+        {
+          "id": "2017_externe_phon_a",
+          "latin": "[bŏnĭtā́tĕ]",
+          "final": "[bǫ̃dẹ́]",
+          "decisions": [
+            {
+              "rule_id": "syncope_pret",
+              "after_rule": "sonorisation",
+              "overlap": [
+                350,
+                399
+              ],
+              "reason": "overlapping_relative_chronology",
+              "evidence_form": "[bǫnĭtátę]",
+              "explanation": "Hypothèse d'amuïssement de la voyelle prétonique interne [ĭ] > [e̥] dans [bǫnĭtátę], compatible avec la chronologie chevauchante [350, 399]. La forme actuelle [bǫnĭtátę] montre une syllabe pénultième [ĭtát] qui pourrait subir une syncope prétonique après la sonorisation.",
+              "turn": 3,
+              "verification": "structurally_valid_hypothesis_not_historical_proof"
+            }
+          ]
+        },
+        {
+          "id": "2018_externe_phon_a",
+          "latin": "[púṅnōs]",
+          "final": "[pwę̃́]",
+          "decisions": []
+        }
+      ]
+    },
+    {
+      "id": "20261221_013320_990380_qwen3_8b_V2.2Fireworks_thinking_ligado_2palavras",
+      "path": "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_013320_990380_qwen3_8b_V2.2Fireworks_thinking_ligado_2palavras\\runs\\qwen3_8b_V2.2Fireworks_thinking_ligado\\dev_all_evaluation.json",
+      "model": "8B",
+      "thinking": "ligado",
+      "nwords": 2,
+      "summary": {
+        "entries_scored": 2,
+        "entries_total": 2,
+        "no_prediction": [],
+        "latin_form_correct": 2,
+        "final_form_correct": 2,
+        "exact_recall": 0.661,
+        "exact_precision": 0.687,
+        "recall": 0.675,
+        "precision": 0.716,
+        "order": 1.0,
+        "date_accuracy": 0.955,
+        "etymon_score": 1.0,
+        "transformation_score": 0.809,
+        "tag_counts": {
+          "diacritic": 4,
+          "extra_chars": 2,
+          "missing_chars": 2,
+          "stress": 1,
+          "substituted_chars": 1,
+          "parentheses": 1,
+          "wrong_date": 1
+        }
+      },
+      "seconds": 163.61608450021595,
+      "calls": 36,
+      "turns": 36,
+      "config": {
+        "name": "qwen3_8b_V2.2Fireworks_thinking_ligado",
+        "variant": "V2.2Fireworks",
+        "provider": "fireworks",
+        "model": "accounts/marciopacheco-rz5eb4/deployments/qwen3-8b-h200",
+        "base_url": "https://api.fireworks.ai/inference/v1",
+        "max_turns": 40,
+        "word_attempts": 1,
+        "http_retries": 6,
+        "extra": {
+          "chat_template_kwargs": {
+            "enable_thinking": true
+          },
+          "temperature": 0.6,
+          "top_p": 0.95,
+          "top_k": 20,
+          "min_p": 0,
+          "parallel_tool_calls": false,
+          "max_tokens": 8192,
+          "context_length_exceeded_behavior": "error"
+        },
+        "periods_years": [
+          [
+            -1000,
+            -1
+          ],
+          [
+            0,
+            199
+          ],
+          [
+            200,
+            399
+          ],
+          [
+            400,
+            599
+          ],
+          [
+            600,
+            799
+          ],
+          [
+            800,
+            999
+          ],
+          [
+            1000,
+            1199
+          ],
+          [
+            1200,
+            1399
+          ],
+          [
+            1400,
+            1599
+          ],
+          [
+            1600,
+            1799
+          ],
+          [
+            1800,
+            1999
+          ],
+          [
+            2000,
+            2099
+          ]
+        ],
+        "convert_ipa": true,
+        "engine_provenance": {
+          "engine": "V22Fireworks/src/rule_engine.py",
+          "engine_sha256": "68c381cb59cb02b1da7063eb5e5ca473035a4200b36361a0307be220260755ec",
+          "rules_sha256": "656826e48374b343902de91735b5d2abd50bdf40da73d387a51f2898db0021e3",
+          "controller_sha256": "151c808aa44d02b37f8a05069dec770c10789786f56ce051e9075e32c16ef675",
+          "historical_policy_sha256": "dba63d7a9c925443e8e3d2d4807e8779bbd5d0a2545e2a31bef6651b87c9d996"
+        },
+        "historical_policy": "intervals-explicit-deferral-v1",
+        "eligibility_policy": "copias integrais; intervalos e origem; adiamentos explicitos; sem consulta ao gabarito",
+        "comparison_note": "Motor, catalogo, amostragem e limite padrao preservados da V2.1; muda a politica temporal e a explicacao."
+      },
+      "counters": {
+        "latin_calls": 2,
+        "rule_calls": 32,
+        "completion_calls": 2,
+        "recovery_calls": 0,
+        "invalid_actions": 0,
+        "visible_changes": 30,
+        "internal_updates": 2,
+        "automatic_period_advances": 24,
+        "eligibility_checks": 821,
+        "cache_hits": 64,
+        "temporal_exclusions": 1,
+        "origin_exclusions": 0,
+        "explicit_deferrals": 0,
+        "factual_steps": 31
+      },
+      "review": [],
+      "api_start": "2026-12-21T04:33:25.322298+00:00",
+      "api_end": "2026-12-21T04:36:05.984095+00:00",
+      "http_errors": [],
+      "words": [
+        {
+          "id": "2017_externe_phon_a",
+          "word": "bonitate > bonté",
+          "recall": 0.7333,
+          "weighted_recall": 0.7333,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2018_externe_phon_a",
+          "word": "pugnos > poinz",
+          "recall": 0.5882,
+          "weighted_recall": 0.6176,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        }
+      ],
+      "choices": [
+        {
+          "id": "2017_externe_phon_a",
+          "latin": "[bŏnĭtā́tĕ]",
+          "final": "[bǫ̃tẹ́]",
+          "decisions": []
+        },
+        {
+          "id": "2018_externe_phon_a",
+          "latin": "[púṅnōs]",
+          "final": "[pwę̃́]",
+          "decisions": []
+        }
+      ]
+    },
+    {
+      "id": "20261221_013942_069279_qwen3_8b_V2.2Fireworks_thinking_ligado_2palavras",
+      "path": "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_013942_069279_qwen3_8b_V2.2Fireworks_thinking_ligado_2palavras\\runs\\qwen3_8b_V2.2Fireworks_thinking_ligado\\dev_all_evaluation.json",
+      "model": "8B",
+      "thinking": "ligado",
+      "nwords": 2,
+      "summary": {
+        "entries_scored": 2,
+        "entries_total": 2,
+        "no_prediction": [],
+        "latin_form_correct": 2,
+        "final_form_correct": 1,
+        "exact_recall": 0.361,
+        "exact_precision": 0.361,
+        "recall": 0.375,
+        "precision": 0.39,
+        "order": 1.0,
+        "date_accuracy": 0.955,
+        "etymon_score": 1.0,
+        "transformation_score": 0.552,
+        "tag_counts": {
+          "substituted_chars": 13,
+          "diacritic": 5,
+          "extra_chars": 1,
+          "missing_chars": 1,
+          "parentheses": 1,
+          "wrong_date": 1
+        }
+      },
+      "seconds": 158.88996380008757,
+      "calls": 38,
+      "turns": 38,
+      "config": {
+        "name": "qwen3_8b_V2.2Fireworks_thinking_ligado",
+        "variant": "V2.2Fireworks",
+        "provider": "fireworks",
+        "model": "accounts/marciopacheco-rz5eb4/deployments/qwen3-8b-h200",
+        "base_url": "https://api.fireworks.ai/inference/v1",
+        "max_turns": 40,
+        "word_attempts": 1,
+        "http_retries": 6,
+        "extra": {
+          "chat_template_kwargs": {
+            "enable_thinking": true
+          },
+          "temperature": 0.6,
+          "top_p": 0.95,
+          "top_k": 20,
+          "min_p": 0,
+          "parallel_tool_calls": false,
+          "max_tokens": 8192,
+          "context_length_exceeded_behavior": "error"
+        },
+        "periods_years": [
+          [
+            -1000,
+            -1
+          ],
+          [
+            0,
+            199
+          ],
+          [
+            200,
+            399
+          ],
+          [
+            400,
+            599
+          ],
+          [
+            600,
+            799
+          ],
+          [
+            800,
+            999
+          ],
+          [
+            1000,
+            1199
+          ],
+          [
+            1200,
+            1399
+          ],
+          [
+            1400,
+            1599
+          ],
+          [
+            1600,
+            1799
+          ],
+          [
+            1800,
+            1999
+          ],
+          [
+            2000,
+            2099
+          ]
+        ],
+        "convert_ipa": true,
+        "engine_provenance": {
+          "engine": "V22Fireworks/src/rule_engine.py",
+          "engine_sha256": "68c381cb59cb02b1da7063eb5e5ca473035a4200b36361a0307be220260755ec",
+          "rules_sha256": "656826e48374b343902de91735b5d2abd50bdf40da73d387a51f2898db0021e3",
+          "controller_sha256": "151c808aa44d02b37f8a05069dec770c10789786f56ce051e9075e32c16ef675",
+          "historical_policy_sha256": "dba63d7a9c925443e8e3d2d4807e8779bbd5d0a2545e2a31bef6651b87c9d996"
+        },
+        "historical_policy": "intervals-explicit-deferral-v1",
+        "eligibility_policy": "copias integrais; intervalos e origem; adiamentos explicitos; sem consulta ao gabarito",
+        "comparison_note": "Motor, catalogo, amostragem e limite padrao preservados da V2.1; muda a politica temporal e a explicacao."
+      },
+      "counters": {
+        "latin_calls": 2,
+        "rule_calls": 34,
+        "completion_calls": 2,
+        "recovery_calls": 0,
+        "invalid_actions": 0,
+        "visible_changes": 31,
+        "internal_updates": 2,
+        "automatic_period_advances": 24,
+        "eligibility_checks": 849,
+        "cache_hits": 68,
+        "temporal_exclusions": 1,
+        "origin_exclusions": 0,
+        "explicit_deferrals": 1,
+        "factual_steps": 32
+      },
+      "review": [
+        "2017_externe_phon_a"
+      ],
+      "api_start": "2026-12-21T04:39:46.432926+00:00",
+      "api_end": "2026-12-21T04:42:22.320450+00:00",
+      "http_errors": [],
+      "words": [
+        {
+          "id": "2017_externe_phon_a",
+          "word": "bonitate > bonté",
+          "recall": 0.1333,
+          "weighted_recall": 0.1333,
+          "final": 0.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2018_externe_phon_a",
+          "word": "pugnos > poinz",
+          "recall": 0.5882,
+          "weighted_recall": 0.6176,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        }
+      ],
+      "choices": [
+        {
+          "id": "2017_externe_phon_a",
+          "latin": "[bŏnĭtā́tĕ]",
+          "final": "[bǫ̃dẹ́]",
+          "decisions": [
+            {
+              "rule_id": "syncope_pret",
+              "after_rule": "sonorisation",
+              "overlap": [
+                350,
+                399
+              ],
+              "reason": "overlapping_relative_chronology",
+              "evidence_form": "[bǫnĭtátę]",
+              "explanation": "L'amuïssement de la voyelle prétonique interne pourrait se produire dans un chevauchement avec la sonorisation (fin IVe s.), en conservant la forme [bǫnĭtátę] jusqu'à l'application de la syncope.",
+              "turn": 3,
+              "verification": "structurally_valid_hypothesis_not_historical_proof"
+            }
+          ]
+        },
+        {
+          "id": "2018_externe_phon_a",
+          "latin": "[púṅnōs]",
+          "final": "[pwę̃́]",
+          "decisions": []
+        }
+      ]
+    },
+    {
+      "id": "20261221_013015_010920_qwen3_14b_V2.2Fireworks_thinking_ligado_2palavras",
+      "path": "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_013015_010920_qwen3_14b_V2.2Fireworks_thinking_ligado_2palavras\\runs\\qwen3_14b_V2.2Fireworks_thinking_ligado\\dev_all_evaluation.json",
+      "model": "14B",
+      "thinking": "ligado",
+      "nwords": 2,
+      "summary": {
+        "entries_scored": 2,
+        "entries_total": 2,
+        "no_prediction": [],
+        "latin_form_correct": 2,
+        "final_form_correct": 2,
+        "exact_recall": 0.794,
+        "exact_precision": 0.794,
+        "recall": 0.809,
+        "precision": 0.824,
+        "order": 1.0,
+        "date_accuracy": 0.955,
+        "etymon_score": 1.0,
+        "transformation_score": 0.887,
+        "tag_counts": {
+          "diacritic": 4,
+          "missing_chars": 1,
+          "substituted_chars": 1,
+          "parentheses": 1,
+          "wrong_date": 1
+        }
+      },
+      "seconds": 198.11223430000246,
+      "calls": 37,
+      "turns": 37,
+      "config": {
+        "name": "qwen3_14b_V2.2Fireworks_thinking_ligado",
+        "variant": "V2.2Fireworks",
+        "provider": "fireworks",
+        "model": "accounts/marciopacheco-rz5eb4/deployments/qwen3-14b",
+        "base_url": "https://api.fireworks.ai/inference/v1",
+        "max_turns": 40,
+        "word_attempts": 1,
+        "http_retries": 6,
+        "extra": {
+          "chat_template_kwargs": {
+            "enable_thinking": true
+          },
+          "temperature": 0.6,
+          "top_p": 0.95,
+          "top_k": 20,
+          "min_p": 0,
+          "parallel_tool_calls": false,
+          "max_tokens": 8192,
+          "context_length_exceeded_behavior": "error"
+        },
+        "periods_years": [
+          [
+            -1000,
+            -1
+          ],
+          [
+            0,
+            199
+          ],
+          [
+            200,
+            399
+          ],
+          [
+            400,
+            599
+          ],
+          [
+            600,
+            799
+          ],
+          [
+            800,
+            999
+          ],
+          [
+            1000,
+            1199
+          ],
+          [
+            1200,
+            1399
+          ],
+          [
+            1400,
+            1599
+          ],
+          [
+            1600,
+            1799
+          ],
+          [
+            1800,
+            1999
+          ],
+          [
+            2000,
+            2099
+          ]
+        ],
+        "convert_ipa": true,
+        "engine_provenance": {
+          "engine": "V22Fireworks/src/rule_engine.py",
+          "engine_sha256": "68c381cb59cb02b1da7063eb5e5ca473035a4200b36361a0307be220260755ec",
+          "rules_sha256": "656826e48374b343902de91735b5d2abd50bdf40da73d387a51f2898db0021e3",
+          "controller_sha256": "151c808aa44d02b37f8a05069dec770c10789786f56ce051e9075e32c16ef675",
+          "historical_policy_sha256": "dba63d7a9c925443e8e3d2d4807e8779bbd5d0a2545e2a31bef6651b87c9d996"
+        },
+        "historical_policy": "intervals-explicit-deferral-v1",
+        "eligibility_policy": "copias integrais; intervalos e origem; adiamentos explicitos; sem consulta ao gabarito",
+        "comparison_note": "Motor, catalogo, amostragem e limite padrao preservados da V2.1; muda a politica temporal e a explicacao."
+      },
+      "counters": {
+        "latin_calls": 2,
+        "rule_calls": 33,
+        "completion_calls": 2,
+        "recovery_calls": 0,
+        "invalid_actions": 0,
+        "visible_changes": 31,
+        "internal_updates": 2,
+        "automatic_period_advances": 24,
+        "eligibility_checks": 849,
+        "cache_hits": 66,
+        "temporal_exclusions": 1,
+        "origin_exclusions": 0,
+        "explicit_deferrals": 0,
+        "factual_steps": 32
+      },
+      "review": [],
+      "api_start": "2026-12-21T04:30:19.377041+00:00",
+      "api_end": "2026-12-21T04:33:34.559445+00:00",
+      "http_errors": [],
+      "words": [
+        {
+          "id": "2017_externe_phon_a",
+          "word": "bonitate > bonté",
+          "recall": 1.0,
+          "weighted_recall": 1.0,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2018_externe_phon_a",
+          "word": "pugnos > poinz",
+          "recall": 0.5882,
+          "weighted_recall": 0.6176,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        }
+      ],
+      "choices": [
+        {
+          "id": "2017_externe_phon_a",
+          "latin": "[bŏnĭtā́tĕ]",
+          "final": "[bǫ̃tẹ́]",
+          "decisions": []
+        },
+        {
+          "id": "2018_externe_phon_a",
+          "latin": "[púṅnōs]",
+          "final": "[pwę̃́]",
+          "decisions": []
+        }
+      ]
+    },
+    {
+      "id": "20261221_013444_692331_qwen3_14b_V2.2Fireworks_thinking_ligado_2palavras",
+      "path": "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_013444_692331_qwen3_14b_V2.2Fireworks_thinking_ligado_2palavras\\runs\\qwen3_14b_V2.2Fireworks_thinking_ligado\\dev_all_evaluation.json",
+      "model": "14B",
+      "thinking": "ligado",
+      "nwords": 2,
+      "summary": {
+        "entries_scored": 2,
+        "entries_total": 2,
+        "no_prediction": [],
+        "latin_form_correct": 2,
+        "final_form_correct": 2,
+        "exact_recall": 0.794,
+        "exact_precision": 0.794,
+        "recall": 0.809,
+        "precision": 0.824,
+        "order": 1.0,
+        "date_accuracy": 0.955,
+        "etymon_score": 1.0,
+        "transformation_score": 0.887,
+        "tag_counts": {
+          "diacritic": 4,
+          "missing_chars": 1,
+          "substituted_chars": 1,
+          "parentheses": 1,
+          "wrong_date": 1
+        }
+      },
+      "seconds": 181.7973886001855,
+      "calls": 37,
+      "turns": 37,
+      "config": {
+        "name": "qwen3_14b_V2.2Fireworks_thinking_ligado",
+        "variant": "V2.2Fireworks",
+        "provider": "fireworks",
+        "model": "accounts/marciopacheco-rz5eb4/deployments/qwen3-14b",
+        "base_url": "https://api.fireworks.ai/inference/v1",
+        "max_turns": 40,
+        "word_attempts": 1,
+        "http_retries": 6,
+        "extra": {
+          "chat_template_kwargs": {
+            "enable_thinking": true
+          },
+          "temperature": 0.6,
+          "top_p": 0.95,
+          "top_k": 20,
+          "min_p": 0,
+          "parallel_tool_calls": false,
+          "max_tokens": 8192,
+          "context_length_exceeded_behavior": "error"
+        },
+        "periods_years": [
+          [
+            -1000,
+            -1
+          ],
+          [
+            0,
+            199
+          ],
+          [
+            200,
+            399
+          ],
+          [
+            400,
+            599
+          ],
+          [
+            600,
+            799
+          ],
+          [
+            800,
+            999
+          ],
+          [
+            1000,
+            1199
+          ],
+          [
+            1200,
+            1399
+          ],
+          [
+            1400,
+            1599
+          ],
+          [
+            1600,
+            1799
+          ],
+          [
+            1800,
+            1999
+          ],
+          [
+            2000,
+            2099
+          ]
+        ],
+        "convert_ipa": true,
+        "engine_provenance": {
+          "engine": "V22Fireworks/src/rule_engine.py",
+          "engine_sha256": "68c381cb59cb02b1da7063eb5e5ca473035a4200b36361a0307be220260755ec",
+          "rules_sha256": "656826e48374b343902de91735b5d2abd50bdf40da73d387a51f2898db0021e3",
+          "controller_sha256": "151c808aa44d02b37f8a05069dec770c10789786f56ce051e9075e32c16ef675",
+          "historical_policy_sha256": "dba63d7a9c925443e8e3d2d4807e8779bbd5d0a2545e2a31bef6651b87c9d996"
+        },
+        "historical_policy": "intervals-explicit-deferral-v1",
+        "eligibility_policy": "copias integrais; intervalos e origem; adiamentos explicitos; sem consulta ao gabarito",
+        "comparison_note": "Motor, catalogo, amostragem e limite padrao preservados da V2.1; muda a politica temporal e a explicacao."
+      },
+      "counters": {
+        "latin_calls": 2,
+        "rule_calls": 33,
+        "completion_calls": 2,
+        "recovery_calls": 0,
+        "invalid_actions": 0,
+        "visible_changes": 31,
+        "internal_updates": 2,
+        "automatic_period_advances": 24,
+        "eligibility_checks": 849,
+        "cache_hits": 66,
+        "temporal_exclusions": 1,
+        "origin_exclusions": 0,
+        "explicit_deferrals": 0,
+        "factual_steps": 32
+      },
+      "review": [],
+      "api_start": "2026-12-21T04:34:49.068872+00:00",
+      "api_end": "2026-12-21T04:37:47.955262+00:00",
+      "http_errors": [],
+      "words": [
+        {
+          "id": "2017_externe_phon_a",
+          "word": "bonitate > bonté",
+          "recall": 1.0,
+          "weighted_recall": 1.0,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2018_externe_phon_a",
+          "word": "pugnos > poinz",
+          "recall": 0.5882,
+          "weighted_recall": 0.6176,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        }
+      ],
+      "choices": [
+        {
+          "id": "2017_externe_phon_a",
+          "latin": "[bŏnĭtā́tĕ]",
+          "final": "[bǫ̃tẹ́]",
+          "decisions": []
+        },
+        {
+          "id": "2018_externe_phon_a",
+          "latin": "[púṅnōs]",
+          "final": "[pwę̃́]",
+          "decisions": []
+        }
+      ]
+    },
+    {
+      "id": "20261221_014000_278539_qwen3_14b_V2.2Fireworks_thinking_ligado_2palavras",
+      "path": "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_014000_278539_qwen3_14b_V2.2Fireworks_thinking_ligado_2palavras\\runs\\qwen3_14b_V2.2Fireworks_thinking_ligado\\dev_all_evaluation.json",
+      "model": "14B",
+      "thinking": "ligado",
+      "nwords": 2,
+      "summary": {
+        "entries_scored": 2,
+        "entries_total": 2,
+        "no_prediction": [],
+        "latin_form_correct": 2,
+        "final_form_correct": 2,
+        "exact_recall": 0.727,
+        "exact_precision": 0.727,
+        "recall": 0.742,
+        "precision": 0.757,
+        "order": 1.0,
+        "date_accuracy": 0.955,
+        "etymon_score": 1.0,
+        "transformation_score": 0.847,
+        "tag_counts": {
+          "diacritic": 4,
+          "missing_chars": 2,
+          "stress": 1,
+          "extra_chars": 1,
+          "substituted_chars": 1,
+          "parentheses": 1,
+          "wrong_date": 1
+        }
+      },
+      "seconds": 173.53853739984334,
+      "calls": 37,
+      "turns": 37,
+      "config": {
+        "name": "qwen3_14b_V2.2Fireworks_thinking_ligado",
+        "variant": "V2.2Fireworks",
+        "provider": "fireworks",
+        "model": "accounts/marciopacheco-rz5eb4/deployments/qwen3-14b",
+        "base_url": "https://api.fireworks.ai/inference/v1",
+        "max_turns": 40,
+        "word_attempts": 1,
+        "http_retries": 6,
+        "extra": {
+          "chat_template_kwargs": {
+            "enable_thinking": true
+          },
+          "temperature": 0.6,
+          "top_p": 0.95,
+          "top_k": 20,
+          "min_p": 0,
+          "parallel_tool_calls": false,
+          "max_tokens": 8192,
+          "context_length_exceeded_behavior": "error"
+        },
+        "periods_years": [
+          [
+            -1000,
+            -1
+          ],
+          [
+            0,
+            199
+          ],
+          [
+            200,
+            399
+          ],
+          [
+            400,
+            599
+          ],
+          [
+            600,
+            799
+          ],
+          [
+            800,
+            999
+          ],
+          [
+            1000,
+            1199
+          ],
+          [
+            1200,
+            1399
+          ],
+          [
+            1400,
+            1599
+          ],
+          [
+            1600,
+            1799
+          ],
+          [
+            1800,
+            1999
+          ],
+          [
+            2000,
+            2099
+          ]
+        ],
+        "convert_ipa": true,
+        "engine_provenance": {
+          "engine": "V22Fireworks/src/rule_engine.py",
+          "engine_sha256": "68c381cb59cb02b1da7063eb5e5ca473035a4200b36361a0307be220260755ec",
+          "rules_sha256": "656826e48374b343902de91735b5d2abd50bdf40da73d387a51f2898db0021e3",
+          "controller_sha256": "151c808aa44d02b37f8a05069dec770c10789786f56ce051e9075e32c16ef675",
+          "historical_policy_sha256": "dba63d7a9c925443e8e3d2d4807e8779bbd5d0a2545e2a31bef6651b87c9d996"
+        },
+        "historical_policy": "intervals-explicit-deferral-v1",
+        "eligibility_policy": "copias integrais; intervalos e origem; adiamentos explicitos; sem consulta ao gabarito",
+        "comparison_note": "Motor, catalogo, amostragem e limite padrao preservados da V2.1; muda a politica temporal e a explicacao."
+      },
+      "counters": {
+        "latin_calls": 2,
+        "rule_calls": 33,
+        "completion_calls": 2,
+        "recovery_calls": 0,
+        "invalid_actions": 0,
+        "visible_changes": 31,
+        "internal_updates": 2,
+        "automatic_period_advances": 24,
+        "eligibility_checks": 849,
+        "cache_hits": 66,
+        "temporal_exclusions": 1,
+        "origin_exclusions": 0,
+        "explicit_deferrals": 0,
+        "factual_steps": 32
+      },
+      "review": [],
+      "api_start": "2026-12-21T04:40:04.827159+00:00",
+      "api_end": "2026-12-21T04:42:55.289828+00:00",
+      "http_errors": [],
+      "words": [
+        {
+          "id": "2017_externe_phon_a",
+          "word": "bonitate > bonté",
+          "recall": 0.8667,
+          "weighted_recall": 0.8667,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2018_externe_phon_a",
+          "word": "pugnos > poinz",
+          "recall": 0.5882,
+          "weighted_recall": 0.6176,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        }
+      ],
+      "choices": [
+        {
+          "id": "2017_externe_phon_a",
+          "latin": "[bŏnĭtā́tĕ]",
+          "final": "[bǫ̃tẹ́]",
+          "decisions": []
+        },
+        {
+          "id": "2018_externe_phon_a",
+          "latin": "[púṅnōs]",
+          "final": "[pwę̃́]",
+          "decisions": []
+        }
+      ]
+    },
+    {
+      "id": "20261221_012748_262630_qwen3_8b_V2.2Fireworks_thinking_ligado_8palavras",
+      "path": "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_012748_262630_qwen3_8b_V2.2Fireworks_thinking_ligado_8palavras\\runs\\qwen3_8b_V2.2Fireworks_thinking_ligado\\dev_all_evaluation.json",
+      "model": "8B",
+      "thinking": "ligado",
+      "nwords": 8,
+      "summary": {
+        "entries_scored": 8,
+        "entries_total": 8,
+        "no_prediction": [],
+        "latin_form_correct": 6,
+        "final_form_correct": 7,
+        "exact_recall": 0.554,
+        "exact_precision": 0.489,
+        "recall": 0.569,
+        "precision": 0.519,
+        "order": 1.0,
+        "date_accuracy": 0.875,
+        "etymon_score": 1.0,
+        "transformation_score": 0.718,
+        "tag_counts": {
+          "diacritic": 37,
+          "substituted_chars": 16,
+          "missing_chars": 14,
+          "wrong_date": 6,
+          "stress": 5,
+          "parentheses": 4,
+          "tie_bar": 3,
+          "extra_chars": 3
+        }
+      },
+      "seconds": 810.7561429999769,
+      "calls": 154,
+      "turns": 150,
+      "config": {
+        "name": "qwen3_8b_V2.2Fireworks_thinking_ligado",
+        "variant": "V2.2Fireworks",
+        "provider": "fireworks",
+        "model": "accounts/marciopacheco-rz5eb4/deployments/qwen3-8b-h200",
+        "base_url": "https://api.fireworks.ai/inference/v1",
+        "max_turns": 40,
+        "word_attempts": 1,
+        "http_retries": 6,
+        "extra": {
+          "chat_template_kwargs": {
+            "enable_thinking": true
+          },
+          "temperature": 0.6,
+          "top_p": 0.95,
+          "top_k": 20,
+          "min_p": 0,
+          "parallel_tool_calls": false,
+          "max_tokens": 8192,
+          "context_length_exceeded_behavior": "error"
+        },
+        "periods_years": [
+          [
+            -1000,
+            -1
+          ],
+          [
+            0,
+            199
+          ],
+          [
+            200,
+            399
+          ],
+          [
+            400,
+            599
+          ],
+          [
+            600,
+            799
+          ],
+          [
+            800,
+            999
+          ],
+          [
+            1000,
+            1199
+          ],
+          [
+            1200,
+            1399
+          ],
+          [
+            1400,
+            1599
+          ],
+          [
+            1600,
+            1799
+          ],
+          [
+            1800,
+            1999
+          ],
+          [
+            2000,
+            2099
+          ]
+        ],
+        "convert_ipa": true,
+        "engine_provenance": {
+          "engine": "V22Fireworks/src/rule_engine.py",
+          "engine_sha256": "68c381cb59cb02b1da7063eb5e5ca473035a4200b36361a0307be220260755ec",
+          "rules_sha256": "656826e48374b343902de91735b5d2abd50bdf40da73d387a51f2898db0021e3",
+          "controller_sha256": "151c808aa44d02b37f8a05069dec770c10789786f56ce051e9075e32c16ef675",
+          "historical_policy_sha256": "dba63d7a9c925443e8e3d2d4807e8779bbd5d0a2545e2a31bef6651b87c9d996"
+        },
+        "historical_policy": "intervals-explicit-deferral-v1",
+        "eligibility_policy": "copias integrais; intervalos e origem; adiamentos explicitos; sem consulta ao gabarito",
+        "comparison_note": "Motor, catalogo, amostragem e limite padrao preservados da V2.1; muda a politica temporal e a explicacao."
+      },
+      "counters": {
+        "latin_calls": 8,
+        "rule_calls": 134,
+        "completion_calls": 8,
+        "recovery_calls": 0,
+        "invalid_actions": 0,
+        "visible_changes": 125,
+        "internal_updates": 9,
+        "automatic_period_advances": 96,
+        "eligibility_checks": 3276,
+        "cache_hits": 268,
+        "temporal_exclusions": 1,
+        "origin_exclusions": 0,
+        "explicit_deferrals": 0,
+        "factual_steps": 127
+      },
+      "review": [],
+      "api_start": "2026-12-21T04:27:53.726042+00:00",
+      "api_end": "2026-12-21T04:41:20.220013+00:00",
+      "http_errors": [
+        "HTTP 503: {\"error\":{\"message\":\"Deployment is currently scaled to zero and is scaling up. Please retry your request in a few minutes.\",\"param\":null,\"code\":\"DEPLOYMENT_SCALING_UP\",\"type\":\"error\"},\"request_id\":\"chatcmpl-0fb67ed75cde4fe6838a321d32c2a0b7\"}",
+        "HTTP 503: {\"error\":{\"message\":\"Deployment is currently scaled to zero and is scaling up. Please retry your request in a few minutes.\",\"param\":null,\"code\":\"DEPLOYMENT_SCALING_UP\",\"type\":\"error\"},\"request_id\":\"chatcmpl-73f80f4de853496db85d5f83cc3da449\"}",
+        "HTTP 503: {\"error\":{\"message\":\"Deployment is currently scaled to zero and is scaling up. Please retry your request in a few minutes.\",\"param\":null,\"code\":\"DEPLOYMENT_SCALING_UP\",\"type\":\"error\"},\"request_id\":\"chatcmpl-9ab7e90a967b4771ae5c37645915e397\"}",
+        "HTTP 503: {\"error\":{\"message\":\"Deployment is currently scaled to zero and is scaling up. Please retry your request in a few minutes.\",\"param\":null,\"code\":\"DEPLOYMENT_SCALING_UP\",\"type\":\"error\"},\"request_id\":\"chatcmpl-8bf2ec3f95864404be49b3b3f1c5625e\"}"
+      ],
+      "words": [
+        {
+          "id": "2016_externe_phon_a",
+          "word": "cantare > chanter",
+          "recall": 0.3846,
+          "weighted_recall": 0.3846,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2017_externe_phon_a",
+          "word": "bonitate > bonté",
+          "recall": 0.8,
+          "weighted_recall": 0.8,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2018_externe_phon_a",
+          "word": "pugnos > poinz",
+          "recall": 0.5882,
+          "weighted_recall": 0.6176,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2019_externe_phon_a",
+          "word": "regem > rei",
+          "recall": 0.8182,
+          "weighted_recall": 0.8182,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2020_externe_phon_a",
+          "word": "peccatos > pechiez",
+          "recall": 0.1667,
+          "weighted_recall": 0.1667,
+          "final": 0.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2021_externe_phon_a",
+          "word": "cinerem > cendre",
+          "recall": 0.9,
+          "weighted_recall": 0.9,
+          "final": 1.0,
+          "latin_ok": false,
+          "latin_tags": [
+            "parentheses"
+          ]
+        },
+        {
+          "id": "2022_externe_phon_a",
+          "word": "meliorem > meillor",
+          "recall": 0.3333,
+          "weighted_recall": 0.3333,
+          "final": 1.0,
+          "latin_ok": false,
+          "latin_tags": [
+            "parentheses"
+          ]
+        },
+        {
+          "id": "2023_externe_phon_a",
+          "word": "calidum > chaut",
+          "recall": 0.4375,
+          "weighted_recall": 0.5312,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        }
+      ],
+      "choices": [
+        {
+          "id": "2016_externe_phon_a",
+          "latin": "[kantā́rĕ]",
+          "final": "[šãtẹ́]",
+          "decisions": []
+        },
+        {
+          "id": "2017_externe_phon_a",
+          "latin": "[bŏnĭtā́tĕ]",
+          "final": "[bǫ̃tẹ́]",
+          "decisions": []
+        },
+        {
+          "id": "2018_externe_phon_a",
+          "latin": "[púṅnōs]",
+          "final": "[pwę̃́]",
+          "decisions": []
+        },
+        {
+          "id": "2019_externe_phon_a",
+          "latin": "[rḗgĕm]",
+          "final": "[Rwá]",
+          "decisions": []
+        },
+        {
+          "id": "2020_externe_phon_a",
+          "latin": "[pekkā́tōs]",
+          "final": "[pęšẹ́]",
+          "decisions": []
+        },
+        {
+          "id": "2021_externe_phon_a",
+          "latin": "[kĭ́nĕrĕm]",
+          "final": "[sã́dR]",
+          "decisions": []
+        },
+        {
+          "id": "2022_externe_phon_a",
+          "latin": "[mĕlĭṓrĕm]",
+          "final": "[męyœ̨́R]",
+          "decisions": []
+        },
+        {
+          "id": "2023_externe_phon_a",
+          "latin": "[kắlĭdŭm]",
+          "final": "[šọ́]",
+          "decisions": []
+        }
+      ]
+    },
+    {
+      "id": "20261221_012817_399922_qwen3_14b_V2.2Fireworks_thinking_ligado_8palavras",
+      "path": "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_012817_399922_qwen3_14b_V2.2Fireworks_thinking_ligado_8palavras\\runs\\qwen3_14b_V2.2Fireworks_thinking_ligado\\dev_all_evaluation.json",
+      "model": "14B",
+      "thinking": "ligado",
+      "nwords": 8,
+      "summary": {
+        "entries_scored": 8,
+        "entries_total": 8,
+        "no_prediction": [],
+        "latin_form_correct": 6,
+        "final_form_correct": 6,
+        "exact_recall": 0.514,
+        "exact_precision": 0.439,
+        "recall": 0.529,
+        "precision": 0.468,
+        "order": 1.0,
+        "date_accuracy": 0.881,
+        "etymon_score": 1.0,
+        "transformation_score": 0.674,
+        "tag_counts": {
+          "diacritic": 41,
+          "substituted_chars": 23,
+          "missing_chars": 18,
+          "wrong_date": 5,
+          "parentheses": 5,
+          "stress": 5,
+          "extra_chars": 2,
+          "tie_bar": 1
+        }
+      },
+      "seconds": 843.046881900169,
+      "calls": 157,
+      "turns": 152,
+      "config": {
+        "name": "qwen3_14b_V2.2Fireworks_thinking_ligado",
+        "variant": "V2.2Fireworks",
+        "provider": "fireworks",
+        "model": "accounts/marciopacheco-rz5eb4/deployments/qwen3-14b",
+        "base_url": "https://api.fireworks.ai/inference/v1",
+        "max_turns": 40,
+        "word_attempts": 1,
+        "http_retries": 6,
+        "extra": {
+          "chat_template_kwargs": {
+            "enable_thinking": true
+          },
+          "temperature": 0.6,
+          "top_p": 0.95,
+          "top_k": 20,
+          "min_p": 0,
+          "parallel_tool_calls": false,
+          "max_tokens": 8192,
+          "context_length_exceeded_behavior": "error"
+        },
+        "periods_years": [
+          [
+            -1000,
+            -1
+          ],
+          [
+            0,
+            199
+          ],
+          [
+            200,
+            399
+          ],
+          [
+            400,
+            599
+          ],
+          [
+            600,
+            799
+          ],
+          [
+            800,
+            999
+          ],
+          [
+            1000,
+            1199
+          ],
+          [
+            1200,
+            1399
+          ],
+          [
+            1400,
+            1599
+          ],
+          [
+            1600,
+            1799
+          ],
+          [
+            1800,
+            1999
+          ],
+          [
+            2000,
+            2099
+          ]
+        ],
+        "convert_ipa": true,
+        "engine_provenance": {
+          "engine": "V22Fireworks/src/rule_engine.py",
+          "engine_sha256": "68c381cb59cb02b1da7063eb5e5ca473035a4200b36361a0307be220260755ec",
+          "rules_sha256": "656826e48374b343902de91735b5d2abd50bdf40da73d387a51f2898db0021e3",
+          "controller_sha256": "151c808aa44d02b37f8a05069dec770c10789786f56ce051e9075e32c16ef675",
+          "historical_policy_sha256": "dba63d7a9c925443e8e3d2d4807e8779bbd5d0a2545e2a31bef6651b87c9d996"
+        },
+        "historical_policy": "intervals-explicit-deferral-v1",
+        "eligibility_policy": "copias integrais; intervalos e origem; adiamentos explicitos; sem consulta ao gabarito",
+        "comparison_note": "Motor, catalogo, amostragem e limite padrao preservados da V2.1; muda a politica temporal e a explicacao."
+      },
+      "counters": {
+        "latin_calls": 8,
+        "rule_calls": 136,
+        "completion_calls": 8,
+        "recovery_calls": 0,
+        "invalid_actions": 0,
+        "visible_changes": 126,
+        "internal_updates": 9,
+        "automatic_period_advances": 96,
+        "eligibility_checks": 3304,
+        "cache_hits": 272,
+        "temporal_exclusions": 1,
+        "origin_exclusions": 0,
+        "explicit_deferrals": 1,
+        "factual_steps": 128
+      },
+      "review": [
+        "2017_externe_phon_a"
+      ],
+      "api_start": "2026-12-21T04:28:21.994179+00:00",
+      "api_end": "2026-12-21T04:42:21.614714+00:00",
+      "http_errors": [
+        "HTTP 503: {\"error\":{\"message\":\"Deployment is currently scaled to zero and is scaling up. Please retry your request in a few minutes.\",\"param\":null,\"code\":\"DEPLOYMENT_SCALING_UP\",\"type\":\"error\"},\"request_id\":\"chatcmpl-66e79b4f0b634787b8d8aed9f8dff784\"}",
+        "HTTP 503: {\"error\":{\"message\":\"Deployment is currently scaled to zero and is scaling up. Please retry your request in a few minutes.\",\"param\":null,\"code\":\"DEPLOYMENT_SCALING_UP\",\"type\":\"error\"},\"request_id\":\"chatcmpl-12f161e9e3ad4398b3e7deaddd1943b5\"}",
+        "HTTP 503: {\"error\":{\"message\":\"Deployment is currently scaled to zero and is scaling up. Please retry your request in a few minutes.\",\"param\":null,\"code\":\"DEPLOYMENT_SCALING_UP\",\"type\":\"error\"},\"request_id\":\"chatcmpl-f1abd8735c454452859849252400df11\"}",
+        "HTTP 503: {\"error\":{\"message\":\"Deployment is currently scaled to zero and is scaling up. Please retry your request in a few minutes.\",\"param\":null,\"code\":\"DEPLOYMENT_SCALING_UP\",\"type\":\"error\"},\"request_id\":\"chatcmpl-c6d1590d1c174327968ebc7c31e0f62b\"}",
+        "HTTP 503: {\"error\":{\"message\":\"Deployment is currently scaled to zero and is scaling up. Please retry your request in a few minutes.\",\"param\":null,\"code\":\"DEPLOYMENT_SCALING_UP\",\"type\":\"error\"},\"request_id\":\"chatcmpl-90a4870e373d49918a62fd993319042b\"}"
+      ],
+      "words": [
+        {
+          "id": "2016_externe_phon_a",
+          "word": "cantare > chanter",
+          "recall": 0.4615,
+          "weighted_recall": 0.4615,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2017_externe_phon_a",
+          "word": "bonitate > bonté",
+          "recall": 0.1333,
+          "weighted_recall": 0.1333,
+          "final": 0.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2018_externe_phon_a",
+          "word": "pugnos > poinz",
+          "recall": 0.5882,
+          "weighted_recall": 0.6176,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2019_externe_phon_a",
+          "word": "regem > rei",
+          "recall": 0.8182,
+          "weighted_recall": 0.8182,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2020_externe_phon_a",
+          "word": "peccatos > pechiez",
+          "recall": 0.125,
+          "weighted_recall": 0.125,
+          "final": 0.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2021_externe_phon_a",
+          "word": "cinerem > cendre",
+          "recall": 0.9,
+          "weighted_recall": 0.9,
+          "final": 1.0,
+          "latin_ok": false,
+          "latin_tags": [
+            "parentheses"
+          ]
+        },
+        {
+          "id": "2022_externe_phon_a",
+          "word": "meliorem > meillor",
+          "recall": 0.3333,
+          "weighted_recall": 0.3333,
+          "final": 1.0,
+          "latin_ok": false,
+          "latin_tags": [
+            "parentheses"
+          ]
+        },
+        {
+          "id": "2023_externe_phon_a",
+          "word": "calidum > chaut",
+          "recall": 0.75,
+          "weighted_recall": 0.8438,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        }
+      ],
+      "choices": [
+        {
+          "id": "2016_externe_phon_a",
+          "latin": "[kantā́rĕ]",
+          "final": "[šãtẹ́]",
+          "decisions": []
+        },
+        {
+          "id": "2017_externe_phon_a",
+          "latin": "[bŏnĭtā́tĕ]",
+          "final": "[bǫ̃dẹ́]",
+          "decisions": [
+            {
+              "rule_id": "syncope_pret",
+              "after_rule": "sonorisation",
+              "overlap": [
+                350,
+                399
+              ],
+              "reason": "overlapping_relative_chronology",
+              "evidence_form": "[bǫnẹtátę]",
+              "explanation": "Hypothèse alternative : l'amuïssement de la voyelle prétonique (ĭ > ẹ) pourrait être postérieur à la sonorisation, malgré l'observation actuelle de la forme [bǫnẹtátę]. Cela suppose un chevauchement chronologique entre les deux processus, avec la sonorisation (350–399) précédant la syncope finale.",
+              "turn": 4,
+              "verification": "structurally_valid_hypothesis_not_historical_proof"
+            }
+          ]
+        },
+        {
+          "id": "2018_externe_phon_a",
+          "latin": "[púṅnōs]",
+          "final": "[pwę̃́]",
+          "decisions": []
+        },
+        {
+          "id": "2019_externe_phon_a",
+          "latin": "[rḗgĕm]",
+          "final": "[Rwá]",
+          "decisions": []
+        },
+        {
+          "id": "2020_externe_phon_a",
+          "latin": "[pekkā́tōs]",
+          "final": "[pęšẹ́]",
+          "decisions": []
+        },
+        {
+          "id": "2021_externe_phon_a",
+          "latin": "[kĭ́nĕrĕm]",
+          "final": "[sã́dR]",
+          "decisions": []
+        },
+        {
+          "id": "2022_externe_phon_a",
+          "latin": "[mĕlĭṓrĕm]",
+          "final": "[męyœ̨́R]",
+          "decisions": []
+        },
+        {
+          "id": "2023_externe_phon_a",
+          "latin": "[kắlĭdŭm]",
+          "final": "[šọ́]",
+          "decisions": []
+        }
+      ]
+    },
+    {
+      "id": "20261221_012845_975028_qwen3_14b_V2.2Fireworks_thinking_desligado_8palavras",
+      "path": "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_012845_975028_qwen3_14b_V2.2Fireworks_thinking_desligado_8palavras\\runs\\qwen3_14b_V2.2Fireworks_thinking_desligado\\dev_all_evaluation.json",
+      "model": "14B",
+      "thinking": "desligado",
+      "nwords": 8,
+      "summary": {
+        "entries_scored": 8,
+        "entries_total": 8,
+        "no_prediction": [],
+        "latin_form_correct": 6,
+        "final_form_correct": 7,
+        "exact_recall": 0.576,
+        "exact_precision": 0.508,
+        "recall": 0.592,
+        "precision": 0.538,
+        "order": 1.0,
+        "date_accuracy": 0.875,
+        "etymon_score": 1.0,
+        "transformation_score": 0.731,
+        "tag_counts": {
+          "diacritic": 39,
+          "missing_chars": 18,
+          "substituted_chars": 10,
+          "stress": 5,
+          "wrong_date": 5,
+          "parentheses": 5,
+          "extra_chars": 2,
+          "tie_bar": 1,
+          "unrelated": 1
+        }
+      },
+      "seconds": 242.7586265001446,
+      "calls": 155,
+      "turns": 151,
+      "config": {
+        "name": "qwen3_14b_V2.2Fireworks_thinking_desligado",
+        "variant": "V2.2Fireworks",
+        "provider": "fireworks",
+        "model": "accounts/marciopacheco-rz5eb4/deployments/qwen3-14b",
+        "base_url": "https://api.fireworks.ai/inference/v1",
+        "max_turns": 40,
+        "word_attempts": 1,
+        "http_retries": 6,
+        "extra": {
+          "chat_template_kwargs": {
+            "enable_thinking": false
+          },
+          "temperature": 0.7,
+          "top_p": 0.8,
+          "top_k": 20,
+          "min_p": 0,
+          "parallel_tool_calls": false,
+          "max_tokens": 2048,
+          "context_length_exceeded_behavior": "error"
+        },
+        "periods_years": [
+          [
+            -1000,
+            -1
+          ],
+          [
+            0,
+            199
+          ],
+          [
+            200,
+            399
+          ],
+          [
+            400,
+            599
+          ],
+          [
+            600,
+            799
+          ],
+          [
+            800,
+            999
+          ],
+          [
+            1000,
+            1199
+          ],
+          [
+            1200,
+            1399
+          ],
+          [
+            1400,
+            1599
+          ],
+          [
+            1600,
+            1799
+          ],
+          [
+            1800,
+            1999
+          ],
+          [
+            2000,
+            2099
+          ]
+        ],
+        "convert_ipa": true,
+        "engine_provenance": {
+          "engine": "V22Fireworks/src/rule_engine.py",
+          "engine_sha256": "68c381cb59cb02b1da7063eb5e5ca473035a4200b36361a0307be220260755ec",
+          "rules_sha256": "656826e48374b343902de91735b5d2abd50bdf40da73d387a51f2898db0021e3",
+          "controller_sha256": "151c808aa44d02b37f8a05069dec770c10789786f56ce051e9075e32c16ef675",
+          "historical_policy_sha256": "dba63d7a9c925443e8e3d2d4807e8779bbd5d0a2545e2a31bef6651b87c9d996"
+        },
+        "historical_policy": "intervals-explicit-deferral-v1",
+        "eligibility_policy": "copias integrais; intervalos e origem; adiamentos explicitos; sem consulta ao gabarito",
+        "comparison_note": "Motor, catalogo, amostragem e limite padrao preservados da V2.1; muda a politica temporal e a explicacao."
+      },
+      "counters": {
+        "latin_calls": 8,
+        "rule_calls": 135,
+        "completion_calls": 8,
+        "recovery_calls": 0,
+        "invalid_actions": 0,
+        "visible_changes": 126,
+        "internal_updates": 9,
+        "automatic_period_advances": 96,
+        "eligibility_checks": 3304,
+        "cache_hits": 270,
+        "temporal_exclusions": 1,
+        "origin_exclusions": 0,
+        "explicit_deferrals": 0,
+        "factual_steps": 128
+      },
+      "review": [],
+      "api_start": "2026-12-21T04:28:50.521125+00:00",
+      "api_end": "2026-12-21T04:32:49.922444+00:00",
+      "http_errors": [
+        "HTTP 503: {\"error\":{\"message\":\"Deployment is currently scaled to zero and is scaling up. Please retry your request in a few minutes.\",\"param\":null,\"code\":\"DEPLOYMENT_SCALING_UP\",\"type\":\"error\"},\"request_id\":\"chatcmpl-1261f5940ec148fca51b25ef9b2e78a4\"}",
+        "HTTP 503: {\"error\":{\"message\":\"Deployment is currently scaled to zero and is scaling up. Please retry your request in a few minutes.\",\"param\":null,\"code\":\"DEPLOYMENT_SCALING_UP\",\"type\":\"error\"},\"request_id\":\"chatcmpl-fc8aa150a76344c4a89a071b78cf7975\"}",
+        "HTTP 503: {\"error\":{\"message\":\"Deployment is currently scaled to zero and is scaling up. Please retry your request in a few minutes.\",\"param\":null,\"code\":\"DEPLOYMENT_SCALING_UP\",\"type\":\"error\"},\"request_id\":\"chatcmpl-a3859af5ad99490abc44c8b620216c21\"}",
+        "HTTP 503: {\"error\":{\"message\":\"Deployment is currently scaled to zero and is scaling up. Please retry your request in a few minutes.\",\"param\":null,\"code\":\"DEPLOYMENT_SCALING_UP\",\"type\":\"error\"},\"request_id\":\"chatcmpl-3afc91c363e44cccbd2bd34531f7ca97\"}"
+      ],
+      "words": [
+        {
+          "id": "2016_externe_phon_a",
+          "word": "cantare > chanter",
+          "recall": 0.3846,
+          "weighted_recall": 0.3846,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2017_externe_phon_a",
+          "word": "bonitate > bonté",
+          "recall": 1.0,
+          "weighted_recall": 1.0,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2018_externe_phon_a",
+          "word": "pugnos > poinz",
+          "recall": 0.5882,
+          "weighted_recall": 0.6176,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2019_externe_phon_a",
+          "word": "regem > rei",
+          "recall": 0.8182,
+          "weighted_recall": 0.8182,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2020_externe_phon_a",
+          "word": "peccatos > pechiez",
+          "recall": 0.125,
+          "weighted_recall": 0.125,
+          "final": 0.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2021_externe_phon_a",
+          "word": "cinerem > cendre",
+          "recall": 0.8,
+          "weighted_recall": 0.8,
+          "final": 1.0,
+          "latin_ok": false,
+          "latin_tags": [
+            "parentheses"
+          ]
+        },
+        {
+          "id": "2022_externe_phon_a",
+          "word": "meliorem > meillor",
+          "recall": 0.3333,
+          "weighted_recall": 0.3333,
+          "final": 1.0,
+          "latin_ok": false,
+          "latin_tags": [
+            "parentheses"
+          ]
+        },
+        {
+          "id": "2023_externe_phon_a",
+          "word": "calidum > chaut",
+          "recall": 0.5625,
+          "weighted_recall": 0.6562,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        }
+      ],
+      "choices": [
+        {
+          "id": "2016_externe_phon_a",
+          "latin": "[kantā́rĕ]",
+          "final": "[šãtẹ́]",
+          "decisions": []
+        },
+        {
+          "id": "2017_externe_phon_a",
+          "latin": "[bŏnĭtā́tĕ]",
+          "final": "[bǫ̃tẹ́]",
+          "decisions": []
+        },
+        {
+          "id": "2018_externe_phon_a",
+          "latin": "[púṅnōs]",
+          "final": "[pwę̃́]",
+          "decisions": []
+        },
+        {
+          "id": "2019_externe_phon_a",
+          "latin": "[rḗgĕm]",
+          "final": "[Rwá]",
+          "decisions": []
+        },
+        {
+          "id": "2020_externe_phon_a",
+          "latin": "[pekkā́tōs]",
+          "final": "[pęšẹ́]",
+          "decisions": []
+        },
+        {
+          "id": "2021_externe_phon_a",
+          "latin": "[kĭ́nĕrĕm]",
+          "final": "[sã́dR]",
+          "decisions": []
+        },
+        {
+          "id": "2022_externe_phon_a",
+          "latin": "[mĕlĭṓrĕm]",
+          "final": "[męyœ̨́R]",
+          "decisions": []
+        },
+        {
+          "id": "2023_externe_phon_a",
+          "latin": "[kắlĭdŭm]",
+          "final": "[šọ́]",
+          "decisions": []
+        }
+      ]
+    },
+    {
+      "id": "20261221_013350_288946_qwen3_8b_V2.2Fireworks_thinking_desligado_8palavras",
+      "path": "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_013350_288946_qwen3_8b_V2.2Fireworks_thinking_desligado_8palavras\\runs\\qwen3_8b_V2.2Fireworks_thinking_desligado\\dev_all_evaluation.json",
+      "model": "8B",
+      "thinking": "desligado",
+      "nwords": 8,
+      "summary": {
+        "entries_scored": 8,
+        "entries_total": 8,
+        "no_prediction": [],
+        "latin_form_correct": 5,
+        "final_form_correct": 5,
+        "exact_recall": 0.43,
+        "exact_precision": 0.363,
+        "recall": 0.434,
+        "precision": 0.37,
+        "order": 1.0,
+        "date_accuracy": 0.883,
+        "etymon_score": 0.925,
+        "transformation_score": 0.567,
+        "tag_counts": {
+          "diacritic": 37,
+          "substituted_chars": 26,
+          "missing_chars": 15,
+          "stress": 9,
+          "unrelated": 9,
+          "wrong_date": 5,
+          "quantity": 5,
+          "extra_chars": 4,
+          "parentheses": 1
+        }
+      },
+      "seconds": 160.38025279995054,
+      "calls": 150,
+      "turns": 150,
+      "config": {
+        "name": "qwen3_8b_V2.2Fireworks_thinking_desligado",
+        "variant": "V2.2Fireworks",
+        "provider": "fireworks",
+        "model": "accounts/marciopacheco-rz5eb4/deployments/qwen3-8b-h200",
+        "base_url": "https://api.fireworks.ai/inference/v1",
+        "max_turns": 40,
+        "word_attempts": 1,
+        "http_retries": 6,
+        "extra": {
+          "chat_template_kwargs": {
+            "enable_thinking": false
+          },
+          "temperature": 0.7,
+          "top_p": 0.8,
+          "top_k": 20,
+          "min_p": 0,
+          "parallel_tool_calls": false,
+          "max_tokens": 2048,
+          "context_length_exceeded_behavior": "error"
+        },
+        "periods_years": [
+          [
+            -1000,
+            -1
+          ],
+          [
+            0,
+            199
+          ],
+          [
+            200,
+            399
+          ],
+          [
+            400,
+            599
+          ],
+          [
+            600,
+            799
+          ],
+          [
+            800,
+            999
+          ],
+          [
+            1000,
+            1199
+          ],
+          [
+            1200,
+            1399
+          ],
+          [
+            1400,
+            1599
+          ],
+          [
+            1600,
+            1799
+          ],
+          [
+            1800,
+            1999
+          ],
+          [
+            2000,
+            2099
+          ]
+        ],
+        "convert_ipa": true,
+        "engine_provenance": {
+          "engine": "V22Fireworks/src/rule_engine.py",
+          "engine_sha256": "68c381cb59cb02b1da7063eb5e5ca473035a4200b36361a0307be220260755ec",
+          "rules_sha256": "656826e48374b343902de91735b5d2abd50bdf40da73d387a51f2898db0021e3",
+          "controller_sha256": "151c808aa44d02b37f8a05069dec770c10789786f56ce051e9075e32c16ef675",
+          "historical_policy_sha256": "dba63d7a9c925443e8e3d2d4807e8779bbd5d0a2545e2a31bef6651b87c9d996"
+        },
+        "historical_policy": "intervals-explicit-deferral-v1",
+        "eligibility_policy": "copias integrais; intervalos e origem; adiamentos explicitos; sem consulta ao gabarito",
+        "comparison_note": "Motor, catalogo, amostragem e limite padrao preservados da V2.1; muda a politica temporal e a explicacao."
+      },
+      "counters": {
+        "latin_calls": 8,
+        "rule_calls": 134,
+        "completion_calls": 8,
+        "recovery_calls": 0,
+        "invalid_actions": 0,
+        "visible_changes": 124,
+        "internal_updates": 9,
+        "automatic_period_advances": 96,
+        "eligibility_checks": 3276,
+        "cache_hits": 268,
+        "temporal_exclusions": 1,
+        "origin_exclusions": 0,
+        "explicit_deferrals": 1,
+        "factual_steps": 126
+      },
+      "review": [
+        "2017_externe_phon_a"
+      ],
+      "api_start": "2026-12-21T04:33:54.698430+00:00",
+      "api_end": "2026-12-21T04:36:31.665099+00:00",
+      "http_errors": [],
+      "words": [
+        {
+          "id": "2016_externe_phon_a",
+          "word": "cantare > chanter",
+          "recall": 0.4615,
+          "weighted_recall": 0.4615,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2017_externe_phon_a",
+          "word": "bonitate > bonté",
+          "recall": 0.1333,
+          "weighted_recall": 0.1333,
+          "final": 0.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2018_externe_phon_a",
+          "word": "pugnos > poinz",
+          "recall": 0.5882,
+          "weighted_recall": 0.6176,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2019_externe_phon_a",
+          "word": "regem > rei",
+          "recall": 0.8182,
+          "weighted_recall": 0.8182,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2020_externe_phon_a",
+          "word": "peccatos > pechiez",
+          "recall": 0.2083,
+          "weighted_recall": 0.2083,
+          "final": 0.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2021_externe_phon_a",
+          "word": "cinerem > cendre",
+          "recall": 0.9,
+          "weighted_recall": 0.9,
+          "final": 1.0,
+          "latin_ok": false,
+          "latin_tags": [
+            "parentheses"
+          ]
+        },
+        {
+          "id": "2022_externe_phon_a",
+          "word": "meliorem > meillor",
+          "recall": 0.3333,
+          "weighted_recall": 0.3333,
+          "final": 1.0,
+          "latin_ok": false,
+          "latin_tags": [
+            "parentheses"
+          ]
+        },
+        {
+          "id": "2023_externe_phon_a",
+          "word": "calidum > chaut",
+          "recall": 0.0,
+          "weighted_recall": 0.0,
+          "final": 0.0,
+          "latin_ok": false,
+          "latin_tags": [
+            "stress",
+            "quantity"
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "2016_externe_phon_a",
+          "latin": "[kantā́rĕ]",
+          "final": "[šãtẹ́]",
+          "decisions": []
+        },
+        {
+          "id": "2017_externe_phon_a",
+          "latin": "[bŏnĭtā́tĕ]",
+          "final": "[bǫ̃dẹ́]",
+          "decisions": [
+            {
+              "rule_id": "syncope_pret",
+              "after_rule": "sonorisation",
+              "overlap": [
+                350,
+                399
+              ],
+              "reason": "overlapping_relative_chronology",
+              "evidence_form": "[bǫnẹtátę]",
+              "explanation": "La règle d'amuiissement de la voyelle prétonique interne (syncope_pret) pourrait s'appliquer à la forme [bǫnẹtátę], mais elle est en chevauchement avec la règle de sonorisation. Cette hypothèse est conservée pour révision, car la chronologie relative des transformations est ambiguë.",
+              "turn": 5,
+              "verification": "structurally_valid_hypothesis_not_historical_proof"
+            }
+          ]
+        },
+        {
+          "id": "2018_externe_phon_a",
+          "latin": "[púṅnōs]",
+          "final": "[pwę̃́]",
+          "decisions": []
+        },
+        {
+          "id": "2019_externe_phon_a",
+          "latin": "[rḗgĕm]",
+          "final": "[Rwá]",
+          "decisions": []
+        },
+        {
+          "id": "2020_externe_phon_a",
+          "latin": "[pekkā́tōs]",
+          "final": "[pęšẹ́]",
+          "decisions": []
+        },
+        {
+          "id": "2021_externe_phon_a",
+          "latin": "[kĭ́nĕrĕm]",
+          "final": "[sã́dR]",
+          "decisions": []
+        },
+        {
+          "id": "2022_externe_phon_a",
+          "latin": "[mĕlĭṓrĕm]",
+          "final": "[męyœ̨́R]",
+          "decisions": []
+        },
+        {
+          "id": "2023_externe_phon_a",
+          "latin": "[kālī́dŭm]",
+          "final": "[šœlī́]",
+          "decisions": []
+        }
+      ]
+    },
+    {
+      "id": "20261221_013742_468837_qwen3_8b_V2.2Fireworks_thinking_desligado_8palavras",
+      "path": "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_013742_468837_qwen3_8b_V2.2Fireworks_thinking_desligado_8palavras\\runs\\qwen3_8b_V2.2Fireworks_thinking_desligado\\dev_all_evaluation.json",
+      "model": "8B",
+      "thinking": "desligado",
+      "nwords": 8,
+      "summary": {
+        "entries_scored": 8,
+        "entries_total": 8,
+        "no_prediction": [],
+        "latin_form_correct": 5,
+        "final_form_correct": 5,
+        "exact_recall": 0.43,
+        "exact_precision": 0.363,
+        "recall": 0.434,
+        "precision": 0.37,
+        "order": 1.0,
+        "date_accuracy": 0.883,
+        "etymon_score": 0.925,
+        "transformation_score": 0.567,
+        "tag_counts": {
+          "diacritic": 37,
+          "substituted_chars": 26,
+          "missing_chars": 15,
+          "stress": 9,
+          "unrelated": 9,
+          "wrong_date": 5,
+          "quantity": 5,
+          "extra_chars": 4,
+          "parentheses": 1
+        }
+      },
+      "seconds": 155.52358009992167,
+      "calls": 150,
+      "turns": 150,
+      "config": {
+        "name": "qwen3_8b_V2.2Fireworks_thinking_desligado",
+        "variant": "V2.2Fireworks",
+        "provider": "fireworks",
+        "model": "accounts/marciopacheco-rz5eb4/deployments/qwen3-8b-h200",
+        "base_url": "https://api.fireworks.ai/inference/v1",
+        "max_turns": 40,
+        "word_attempts": 1,
+        "http_retries": 6,
+        "extra": {
+          "chat_template_kwargs": {
+            "enable_thinking": false
+          },
+          "temperature": 0.7,
+          "top_p": 0.8,
+          "top_k": 20,
+          "min_p": 0,
+          "parallel_tool_calls": false,
+          "max_tokens": 2048,
+          "context_length_exceeded_behavior": "error"
+        },
+        "periods_years": [
+          [
+            -1000,
+            -1
+          ],
+          [
+            0,
+            199
+          ],
+          [
+            200,
+            399
+          ],
+          [
+            400,
+            599
+          ],
+          [
+            600,
+            799
+          ],
+          [
+            800,
+            999
+          ],
+          [
+            1000,
+            1199
+          ],
+          [
+            1200,
+            1399
+          ],
+          [
+            1400,
+            1599
+          ],
+          [
+            1600,
+            1799
+          ],
+          [
+            1800,
+            1999
+          ],
+          [
+            2000,
+            2099
+          ]
+        ],
+        "convert_ipa": true,
+        "engine_provenance": {
+          "engine": "V22Fireworks/src/rule_engine.py",
+          "engine_sha256": "68c381cb59cb02b1da7063eb5e5ca473035a4200b36361a0307be220260755ec",
+          "rules_sha256": "656826e48374b343902de91735b5d2abd50bdf40da73d387a51f2898db0021e3",
+          "controller_sha256": "151c808aa44d02b37f8a05069dec770c10789786f56ce051e9075e32c16ef675",
+          "historical_policy_sha256": "dba63d7a9c925443e8e3d2d4807e8779bbd5d0a2545e2a31bef6651b87c9d996"
+        },
+        "historical_policy": "intervals-explicit-deferral-v1",
+        "eligibility_policy": "copias integrais; intervalos e origem; adiamentos explicitos; sem consulta ao gabarito",
+        "comparison_note": "Motor, catalogo, amostragem e limite padrao preservados da V2.1; muda a politica temporal e a explicacao."
+      },
+      "counters": {
+        "latin_calls": 8,
+        "rule_calls": 134,
+        "completion_calls": 8,
+        "recovery_calls": 0,
+        "invalid_actions": 0,
+        "visible_changes": 124,
+        "internal_updates": 9,
+        "automatic_period_advances": 96,
+        "eligibility_checks": 3276,
+        "cache_hits": 268,
+        "temporal_exclusions": 1,
+        "origin_exclusions": 0,
+        "explicit_deferrals": 1,
+        "factual_steps": 126
+      },
+      "review": [
+        "2017_externe_phon_a"
+      ],
+      "api_start": "2026-12-21T04:37:46.906124+00:00",
+      "api_end": "2026-12-21T04:40:19.054468+00:00",
+      "http_errors": [],
+      "words": [
+        {
+          "id": "2016_externe_phon_a",
+          "word": "cantare > chanter",
+          "recall": 0.4615,
+          "weighted_recall": 0.4615,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2017_externe_phon_a",
+          "word": "bonitate > bonté",
+          "recall": 0.1333,
+          "weighted_recall": 0.1333,
+          "final": 0.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2018_externe_phon_a",
+          "word": "pugnos > poinz",
+          "recall": 0.5882,
+          "weighted_recall": 0.6176,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2019_externe_phon_a",
+          "word": "regem > rei",
+          "recall": 0.8182,
+          "weighted_recall": 0.8182,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2020_externe_phon_a",
+          "word": "peccatos > pechiez",
+          "recall": 0.2083,
+          "weighted_recall": 0.2083,
+          "final": 0.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2021_externe_phon_a",
+          "word": "cinerem > cendre",
+          "recall": 0.9,
+          "weighted_recall": 0.9,
+          "final": 1.0,
+          "latin_ok": false,
+          "latin_tags": [
+            "parentheses"
+          ]
+        },
+        {
+          "id": "2022_externe_phon_a",
+          "word": "meliorem > meillor",
+          "recall": 0.3333,
+          "weighted_recall": 0.3333,
+          "final": 1.0,
+          "latin_ok": false,
+          "latin_tags": [
+            "parentheses"
+          ]
+        },
+        {
+          "id": "2023_externe_phon_a",
+          "word": "calidum > chaut",
+          "recall": 0.0,
+          "weighted_recall": 0.0,
+          "final": 0.0,
+          "latin_ok": false,
+          "latin_tags": [
+            "stress",
+            "quantity"
+          ]
+        }
+      ],
+      "choices": [
+        {
+          "id": "2016_externe_phon_a",
+          "latin": "[kantā́rĕ]",
+          "final": "[šãtẹ́]",
+          "decisions": []
+        },
+        {
+          "id": "2017_externe_phon_a",
+          "latin": "[bŏnĭtā́tĕ]",
+          "final": "[bǫ̃dẹ́]",
+          "decisions": [
+            {
+              "rule_id": "syncope_pret",
+              "after_rule": "sonorisation",
+              "overlap": [
+                350,
+                399
+              ],
+              "reason": "overlapping_relative_chronology",
+              "evidence_form": "[bǫnẹtátę]",
+              "explanation": "La règle d'amuiissement de la voyelle prétonique interne pourrait s'appliquer à la forme [bǫnẹtátę], mais elle se chevauche avec la règle de sonorisation. Cette hypothèse est conservée pour révision.",
+              "turn": 5,
+              "verification": "structurally_valid_hypothesis_not_historical_proof"
+            }
+          ]
+        },
+        {
+          "id": "2018_externe_phon_a",
+          "latin": "[púṅnōs]",
+          "final": "[pwę̃́]",
+          "decisions": []
+        },
+        {
+          "id": "2019_externe_phon_a",
+          "latin": "[rḗgĕm]",
+          "final": "[Rwá]",
+          "decisions": []
+        },
+        {
+          "id": "2020_externe_phon_a",
+          "latin": "[pekkā́tōs]",
+          "final": "[pęšẹ́]",
+          "decisions": []
+        },
+        {
+          "id": "2021_externe_phon_a",
+          "latin": "[kĭ́nĕrĕm]",
+          "final": "[sã́dR]",
+          "decisions": []
+        },
+        {
+          "id": "2022_externe_phon_a",
+          "latin": "[mĕlĭṓrĕm]",
+          "final": "[męyœ̨́R]",
+          "decisions": []
+        },
+        {
+          "id": "2023_externe_phon_a",
+          "latin": "[kālī́dŭm]",
+          "final": "[šœlī́]",
+          "decisions": []
+        }
+      ]
+    },
+    {
+      "id": "20261221_014112_143921_qwen3_14b_V2.2Fireworks_thinking_desligado_8palavras",
+      "path": "C:\\desenvolvimento\\agenteqwen\\V22Fireworks\\execucoes\\20261221_014112_143921_qwen3_14b_V2.2Fireworks_thinking_desligado_8palavras\\runs\\qwen3_14b_V2.2Fireworks_thinking_desligado\\dev_all_evaluation.json",
+      "model": "14B",
+      "thinking": "desligado",
+      "nwords": 8,
+      "summary": {
+        "entries_scored": 8,
+        "entries_total": 8,
+        "no_prediction": [],
+        "latin_form_correct": 6,
+        "final_form_correct": 7,
+        "exact_recall": 0.576,
+        "exact_precision": 0.508,
+        "recall": 0.592,
+        "precision": 0.538,
+        "order": 1.0,
+        "date_accuracy": 0.875,
+        "etymon_score": 1.0,
+        "transformation_score": 0.731,
+        "tag_counts": {
+          "diacritic": 40,
+          "missing_chars": 18,
+          "substituted_chars": 11,
+          "stress": 5,
+          "wrong_date": 5,
+          "parentheses": 5,
+          "extra_chars": 2,
+          "tie_bar": 1
+        }
+      },
+      "seconds": 155.21275299973786,
+      "calls": 151,
+      "turns": 151,
+      "config": {
+        "name": "qwen3_14b_V2.2Fireworks_thinking_desligado",
+        "variant": "V2.2Fireworks",
+        "provider": "fireworks",
+        "model": "accounts/marciopacheco-rz5eb4/deployments/qwen3-14b",
+        "base_url": "https://api.fireworks.ai/inference/v1",
+        "max_turns": 40,
+        "word_attempts": 1,
+        "http_retries": 6,
+        "extra": {
+          "chat_template_kwargs": {
+            "enable_thinking": false
+          },
+          "temperature": 0.7,
+          "top_p": 0.8,
+          "top_k": 20,
+          "min_p": 0,
+          "parallel_tool_calls": false,
+          "max_tokens": 2048,
+          "context_length_exceeded_behavior": "error"
+        },
+        "periods_years": [
+          [
+            -1000,
+            -1
+          ],
+          [
+            0,
+            199
+          ],
+          [
+            200,
+            399
+          ],
+          [
+            400,
+            599
+          ],
+          [
+            600,
+            799
+          ],
+          [
+            800,
+            999
+          ],
+          [
+            1000,
+            1199
+          ],
+          [
+            1200,
+            1399
+          ],
+          [
+            1400,
+            1599
+          ],
+          [
+            1600,
+            1799
+          ],
+          [
+            1800,
+            1999
+          ],
+          [
+            2000,
+            2099
+          ]
+        ],
+        "convert_ipa": true,
+        "engine_provenance": {
+          "engine": "V22Fireworks/src/rule_engine.py",
+          "engine_sha256": "68c381cb59cb02b1da7063eb5e5ca473035a4200b36361a0307be220260755ec",
+          "rules_sha256": "656826e48374b343902de91735b5d2abd50bdf40da73d387a51f2898db0021e3",
+          "controller_sha256": "151c808aa44d02b37f8a05069dec770c10789786f56ce051e9075e32c16ef675",
+          "historical_policy_sha256": "dba63d7a9c925443e8e3d2d4807e8779bbd5d0a2545e2a31bef6651b87c9d996"
+        },
+        "historical_policy": "intervals-explicit-deferral-v1",
+        "eligibility_policy": "copias integrais; intervalos e origem; adiamentos explicitos; sem consulta ao gabarito",
+        "comparison_note": "Motor, catalogo, amostragem e limite padrao preservados da V2.1; muda a politica temporal e a explicacao."
+      },
+      "counters": {
+        "latin_calls": 8,
+        "rule_calls": 135,
+        "completion_calls": 8,
+        "recovery_calls": 0,
+        "invalid_actions": 0,
+        "visible_changes": 126,
+        "internal_updates": 9,
+        "automatic_period_advances": 96,
+        "eligibility_checks": 3304,
+        "cache_hits": 270,
+        "temporal_exclusions": 1,
+        "origin_exclusions": 0,
+        "explicit_deferrals": 0,
+        "factual_steps": 128
+      },
+      "review": [],
+      "api_start": "2026-12-21T04:41:16.459625+00:00",
+      "api_end": "2026-12-21T04:43:48.368917+00:00",
+      "http_errors": [],
+      "words": [
+        {
+          "id": "2016_externe_phon_a",
+          "word": "cantare > chanter",
+          "recall": 0.3846,
+          "weighted_recall": 0.3846,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2017_externe_phon_a",
+          "word": "bonitate > bonté",
+          "recall": 1.0,
+          "weighted_recall": 1.0,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2018_externe_phon_a",
+          "word": "pugnos > poinz",
+          "recall": 0.5882,
+          "weighted_recall": 0.6176,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2019_externe_phon_a",
+          "word": "regem > rei",
+          "recall": 0.8182,
+          "weighted_recall": 0.8182,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2020_externe_phon_a",
+          "word": "peccatos > pechiez",
+          "recall": 0.125,
+          "weighted_recall": 0.125,
+          "final": 0.0,
+          "latin_ok": true,
+          "latin_tags": []
+        },
+        {
+          "id": "2021_externe_phon_a",
+          "word": "cinerem > cendre",
+          "recall": 0.8,
+          "weighted_recall": 0.8,
+          "final": 1.0,
+          "latin_ok": false,
+          "latin_tags": [
+            "parentheses"
+          ]
+        },
+        {
+          "id": "2022_externe_phon_a",
+          "word": "meliorem > meillor",
+          "recall": 0.3333,
+          "weighted_recall": 0.3333,
+          "final": 1.0,
+          "latin_ok": false,
+          "latin_tags": [
+            "parentheses"
+          ]
+        },
+        {
+          "id": "2023_externe_phon_a",
+          "word": "calidum > chaut",
+          "recall": 0.5625,
+          "weighted_recall": 0.6562,
+          "final": 1.0,
+          "latin_ok": true,
+          "latin_tags": []
+        }
+      ],
+      "choices": [
+        {
+          "id": "2016_externe_phon_a",
+          "latin": "[kantā́rĕ]",
+          "final": "[šãtẹ́]",
+          "decisions": []
+        },
+        {
+          "id": "2017_externe_phon_a",
+          "latin": "[bŏnĭtā́tĕ]",
+          "final": "[bǫ̃tẹ́]",
+          "decisions": []
+        },
+        {
+          "id": "2018_externe_phon_a",
+          "latin": "[púṅnōs]",
+          "final": "[pwę̃́]",
+          "decisions": []
+        },
+        {
+          "id": "2019_externe_phon_a",
+          "latin": "[rḗgĕm]",
+          "final": "[Rwá]",
+          "decisions": []
+        },
+        {
+          "id": "2020_externe_phon_a",
+          "latin": "[pekkā́tōs]",
+          "final": "[pęšẹ́]",
+          "decisions": []
+        },
+        {
+          "id": "2021_externe_phon_a",
+          "latin": "[kĭ́nĕrĕm]",
+          "final": "[sã́dR]",
+          "decisions": []
+        },
+        {
+          "id": "2022_externe_phon_a",
+          "latin": "[mĕlĭṓrĕm]",
+          "final": "[męyœ̨́R]",
+          "decisions": []
+        },
+        {
+          "id": "2023_externe_phon_a",
+          "latin": "[kắlĭdŭm]",
+          "final": "[šọ́]",
+          "decisions": []
+        }
+      ]
+    }
+  ],
+  "overlaps": [
+    {
+      "a": "20261221_012645_956591_qwen3_8b_V2.2Fireworks_thinking_ligado_2palavras",
+      "b": "20261221_012748_262630_qwen3_8b_V2.2Fireworks_thinking_ligado_8palavras",
+      "seconds": 274.808715
+    },
+    {
+      "a": "20261221_013320_990380_qwen3_8b_V2.2Fireworks_thinking_ligado_2palavras",
+      "b": "20261221_012748_262630_qwen3_8b_V2.2Fireworks_thinking_ligado_8palavras",
+      "seconds": 160.661797
+    },
+    {
+      "a": "20261221_013320_990380_qwen3_8b_V2.2Fireworks_thinking_ligado_2palavras",
+      "b": "20261221_013350_288946_qwen3_8b_V2.2Fireworks_thinking_desligado_8palavras",
+      "seconds": 131.285665
+    },
+    {
+      "a": "20261221_013942_069279_qwen3_8b_V2.2Fireworks_thinking_ligado_2palavras",
+      "b": "20261221_012748_262630_qwen3_8b_V2.2Fireworks_thinking_ligado_8palavras",
+      "seconds": 93.787087
+    },
+    {
+      "a": "20261221_013942_069279_qwen3_8b_V2.2Fireworks_thinking_ligado_2palavras",
+      "b": "20261221_013742_468837_qwen3_8b_V2.2Fireworks_thinking_desligado_8palavras",
+      "seconds": 32.621542
+    },
+    {
+      "a": "20261221_013015_010920_qwen3_14b_V2.2Fireworks_thinking_ligado_2palavras",
+      "b": "20261221_012817_399922_qwen3_14b_V2.2Fireworks_thinking_ligado_8palavras",
+      "seconds": 195.182404
+    },
+    {
+      "a": "20261221_013015_010920_qwen3_14b_V2.2Fireworks_thinking_ligado_2palavras",
+      "b": "20261221_012845_975028_qwen3_14b_V2.2Fireworks_thinking_desligado_8palavras",
+      "seconds": 150.545403
+    },
+    {
+      "a": "20261221_013444_692331_qwen3_14b_V2.2Fireworks_thinking_ligado_2palavras",
+      "b": "20261221_012817_399922_qwen3_14b_V2.2Fireworks_thinking_ligado_8palavras",
+      "seconds": 178.88639
+    },
+    {
+      "a": "20261221_014000_278539_qwen3_14b_V2.2Fireworks_thinking_ligado_2palavras",
+      "b": "20261221_012817_399922_qwen3_14b_V2.2Fireworks_thinking_ligado_8palavras",
+      "seconds": 136.787555
+    },
+    {
+      "a": "20261221_014000_278539_qwen3_14b_V2.2Fireworks_thinking_ligado_2palavras",
+      "b": "20261221_014112_143921_qwen3_14b_V2.2Fireworks_thinking_desligado_8palavras",
+      "seconds": 98.830203
+    },
+    {
+      "a": "20261221_012748_262630_qwen3_8b_V2.2Fireworks_thinking_ligado_8palavras",
+      "b": "20261221_013350_288946_qwen3_8b_V2.2Fireworks_thinking_desligado_8palavras",
+      "seconds": 156.966669
+    },
+    {
+      "a": "20261221_012748_262630_qwen3_8b_V2.2Fireworks_thinking_ligado_8palavras",
+      "b": "20261221_013742_468837_qwen3_8b_V2.2Fireworks_thinking_desligado_8palavras",
+      "seconds": 152.148344
+    },
+    {
+      "a": "20261221_012817_399922_qwen3_14b_V2.2Fireworks_thinking_ligado_8palavras",
+      "b": "20261221_012845_975028_qwen3_14b_V2.2Fireworks_thinking_desligado_8palavras",
+      "seconds": 239.401319
+    },
+    {
+      "a": "20261221_012817_399922_qwen3_14b_V2.2Fireworks_thinking_ligado_8palavras",
+      "b": "20261221_014112_143921_qwen3_14b_V2.2Fireworks_thinking_desligado_8palavras",
+      "seconds": 65.155089
+    }
+  ],
+  "excluded": [
+    "Piloto 14B 012711: incompleto e ausente do arquivo enviado.",
+    "Relatorios completed duplicados das mesmas corridas.",
+    "Historico interrompido com menos de oito previsoes excluido do grafico historico."
+  ],
+  "shared_dataset_sha256": "fd4a7749508d2c19e94963465150f3198e09dc4646b979028d1eeef2ebe31867",
+  "shared_evaluator_sha256": "97934c225a445510d74f3303ba6020f9be6650d3bf82cb6dc76668fcfc741522"
+}

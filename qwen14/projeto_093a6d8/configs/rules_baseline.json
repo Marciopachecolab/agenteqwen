@@ -1,0 +1,6 @@
+{
+  "name": "rules",
+  "output": "baselines",
+  "provider": "none",
+  "agent": "rules"
+}

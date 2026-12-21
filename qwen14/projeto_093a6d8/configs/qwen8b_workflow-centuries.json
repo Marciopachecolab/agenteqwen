@@ -1,0 +1,10 @@
+{
+  "name": "qwen8b_workflow-centuries",
+  "based_on": "agent/qwen8b_agent-latin-rules",
+  "change": "same tools (latin_form and the rules), but the code drives the derivation: latin_form first, then century by century the model only says which rules of that century apply to the current form (agent_steps.py)",
+  "output": "workflow",
+  "provider": "kaggle",
+  "prompt": "v4",
+  "agent": "stepwise",
+  "convert_ipa": true
+}

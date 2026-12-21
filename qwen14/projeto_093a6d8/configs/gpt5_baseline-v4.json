@@ -1,0 +1,10 @@
+{
+  "name": "gpt5-v4",
+  "based_on": "baselines/gpt5",
+  "change": "prompt v4 instead of v1 (says to derive the word down to modern French) and IPA symbols converted to Bourciez, like qwen8b_ipa-conversion and the agents",
+  "output": "baselines",
+  "provider": "azure",
+  "model": "gpt-5",
+  "prompt": "v4",
+  "convert_ipa": true
+}

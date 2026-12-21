@@ -1,0 +1,6 @@
+{
+  "name": "qwen8b",
+  "output": "baselines",
+  "provider": "kaggle",
+  "prompt": "v4"
+}

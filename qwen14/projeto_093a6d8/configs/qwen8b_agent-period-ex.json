@@ -1,0 +1,15 @@
+{
+  "name": "qwen8b_agent-period-ex",
+  "based_on": "agent/qwen8b_agent-latin-rules-ex",
+  "change": "only latin_form and rules_in_period (search_rules and get_rule removed, from the tools and the prompt); same worked example (sancta > sainte) (prompt react-period-ex)",
+  "output": "react/loop3",
+  "provider": "kaggle",
+  "prompt": "react-period-ex",
+  "agent": true,
+  "tools": [
+    "latin_form",
+    "rules_in_period"
+  ],
+  "max_turns": 15,
+  "convert_ipa": true
+}

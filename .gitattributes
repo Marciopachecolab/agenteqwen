@@ -1,2 +1,10 @@
 # SCM syntax highlighting & preventing 3-way merges
 pixi.lock merge=binary linguist-language=YAML linguist-generated=true -diff
+
+# Preserve source bytes used by the Fireworks provenance manifests on every OS.
+/V2fireworks/** -text
+/V21Fireworks/** -text
+/V22Fireworks/** -text
+/executar_V2fireworks.py -text
+/executar_V21Fireworks.py -text
+/executar_V22Fireworks.py -text
